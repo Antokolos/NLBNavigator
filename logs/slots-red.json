@@ -1,0 +1,132 @@
+{
+  "choices_failed_pending": {
+    "1": {
+      "file": "build/choices_failed_pending-1226591507/fixture/saves/slot1.sav",
+      "bytes": 6596,
+      "sha256": "7bd6a955acd1a2022d1e29c35140e8ed78f597cc27c477fe6d7f58f8a2e888b0",
+      "records": [
+        [
+          "page",
+          "start"
+        ],
+        [
+          "ui",
+          "vn.portion",
+          "2"
+        ],
+        [
+          "ui",
+          "vn.screen",
+          "choices"
+        ]
+      ]
+    },
+    "2": {
+      "file": "build/choices_failed_pending-1226591507/fixture/saves/slot2.sav",
+      "bytes": 6596,
+      "sha256": "7bd6a955acd1a2022d1e29c35140e8ed78f597cc27c477fe6d7f58f8a2e888b0",
+      "records": [
+        [
+          "page",
+          "start"
+        ],
+        [
+          "ui",
+          "vn.portion",
+          "2"
+        ],
+        [
+          "ui",
+          "vn.screen",
+          "choices"
+        ]
+      ]
+    },
+    "3": {
+      "file": "build/choices_failed_pending-1226591507/fixture/saves/slot3.sav",
+      "bytes": 6593,
+      "sha256": "eb82f269c220833a9a3065492c1a16d117b1cdb39fb50abae585b2a209be4fe3",
+      "records": [
+        [
+          "page",
+          "start"
+        ],
+        [
+          "ui",
+          "vn.portion",
+          "2"
+        ],
+        [
+          "ui",
+          "vn.screen",
+          "page"
+        ]
+      ]
+    }
+  },
+  "portion_failed_pending": {
+    "1": {
+      "file": "build/portion_failed_pending-4229450350/fixture/saves/slot1.sav",
+      "bytes": 6604,
+      "sha256": "d083b2d4b3697beec94d479491e3cb743b23907152f2f10748aa9ee7a8ecedeb",
+      "records": [
+        [
+          "page",
+          "start"
+        ],
+        [
+          "ui",
+          "vn.portion",
+          "1"
+        ],
+        [
+          "ui",
+          "vn.screen",
+          "page"
+        ]
+      ]
+    },
+    "2": {
+      "file": "build/portion_failed_pending-4229450350/fixture/saves/slot2.sav",
+      "bytes": 6604,
+      "sha256": "d083b2d4b3697beec94d479491e3cb743b23907152f2f10748aa9ee7a8ecedeb",
+      "records": [
+        [
+          "page",
+          "start"
+        ],
+        [
+          "ui",
+          "vn.portion",
+          "1"
+        ],
+        [
+          "ui",
+          "vn.screen",
+          "page"
+        ]
+      ]
+    },
+    "3": {
+      "file": "build/portion_failed_pending-4229450350/fixture/saves/slot3.sav",
+      "bytes": 6604,
+      "sha256": "8678b7152ef6a3b65921de178a8a092c77a34fb891978440ad4284178088d230",
+      "records": [
+        [
+          "page",
+          "start"
+        ],
+        [
+          "ui",
+          "vn.portion",
+          "0"
+        ],
+        [
+          "ui",
+          "vn.screen",
+          "page"
+        ]
+      ]
+    }
+  }
+}

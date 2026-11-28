@@ -1,0 +1,41 @@
+Internal ctest changing into directory: /workspace/nlb-pr78-pending.Q2kWuWTS/build
+UpdateCTestConfiguration  from :/workspace/nlb-pr78-pending.Q2kWuWTS/build/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/workspace/nlb-pr78-pending.Q2kWuWTS/build/DartConfiguration.tcl
+Test project /workspace/nlb-pr78-pending.Q2kWuWTS/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 18
+    Start 18: save_portion.choices_failed_pending
+
+18: Test command: /workspace/nlb-pr78-pending.Q2kWuWTS/build/nlb_save_portion_test "choices_failed_pending" "/workspace/nlb-pr78-pending.Q2kWuWTS/build"
+18: Working Directory: /workspace/nlb-pr78-pending.Q2kWuWTS/build
+18: Test timeout computed to be: 10000000
+18: Отказ: файл сохранения не найден
+18: Слот до update(0): choices, после: page
+18: Ожидался видимый экран вариантов, показан текст
+1/2 Test #18: save_portion.choices_failed_pending ...***Failed    0.01 sec
+test 19
+    Start 19: save_portion.portion_failed_pending
+
+19: Test command: /workspace/nlb-pr78-pending.Q2kWuWTS/build/nlb_save_portion_test "portion_failed_pending" "/workspace/nlb-pr78-pending.Q2kWuWTS/build"
+19: Working Directory: /workspace/nlb-pr78-pending.Q2kWuWTS/build
+19: Test timeout computed to be: 10000000
+19: Отказ: это не файл сохранения NLBNavigator
+19: Источник start 1/3, до загрузки на экране next 0/2, после update(0) порция 0/3
+19: Порция 0/3, ожидалась 1/3
+2/2 Test #19: save_portion.portion_failed_pending ...***Failed    0.01 sec
+
+0% tests passed, 2 tests failed out of 2
+
+Total Test time (real) =   0.01 sec
+
+The following tests FAILED:
+	 18 - save_portion.choices_failed_pending (Failed)
+	 19 - save_portion.portion_failed_pending (Failed)
+Errors while running CTest
+Output from these tests are in: /workspace/nlb-pr78-pending.Q2kWuWTS/build/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.

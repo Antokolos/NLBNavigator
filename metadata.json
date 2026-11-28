@@ -1,0 +1,14 @@
+{
+  "tested_head": "3d312618b77f3ec62f97e9bdc7b56ed585ce2254",
+  "base": "aa5f15e7517b38295879eeb473e3bf04df7d1230",
+  "pr": 78,
+  "issue": 76,
+  "production_patch": false,
+  "ctest_exit": 8,
+  "command": "ctest --test-dir /workspace/nlb-pr78-pending.Q2kWuWTS/build -V -R 'failed_pending$'",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead-am_i_a_monster_vn": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "instead": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  }
+}
