@@ -261,11 +261,12 @@ void restart(Game& game) {
 void failedLoad(Game& game) {
     advanceSave(game);
     game.load(1);
+    game.screen->update(0);
+    require(!game.session.hasRestoredViewState(), "Успешная загрузка ещё не применена экраном");
     write(game.slot(2), "ошибочный файл");
     std::string error;
     require(!game.session.load(2, error) && !error.empty(), "Повреждённый файл принят");
-    Session::ViewState restored;
-    require(!game.session.takeRestoredViewState(restored), "Осталась незавершённая загрузка");
+    require(!game.session.hasRestoredViewState(), "Отказ создал ожидающее состояние экрана");
     game.screen->update(0);
     game.expectPortion(1);
     game.save(3);
@@ -375,6 +376,59 @@ void openChoices(Game& game) {
     for (int i = 0; i < 3; ++i) game.nextPortion();
     game.expectPortion(2);
     expectChoices(game, *game.screen);
+}
+
+void choicesFailedPending(Game& game) {
+    openChoices(game);
+    game.save(1);
+    game.screen->key(GameScreen::Key::Back);
+    require(!game.screen->choicesScreenShown(), "Back не закрыл варианты");
+    game.load(1);
+    const auto revision = game.session.revision();
+    std::string error;
+    require(!game.session.load(4, error) && !error.empty(), "Отсутствующий слот принят");
+    require(game.session.revision() == revision && game.session.screen().pageId == "start",
+            "Отказ изменил игровое состояние");
+    game.save(2);
+    game.expectSaved(2, "2");
+    require(game.savedScreen(2) == "choices", "Запись до update(0) потеряла варианты");
+    game.screen->update(0);
+    game.save(3);
+    std::cout << "Отказ: " << error << "\nСлот до update(0): choices, после: "
+              << game.savedScreen(3).value_or("<нет>") << "\n";
+    expectChoices(game, *game.screen);
+    game.expectPortion(2);
+    game.expectSaved(3, "2");
+    require(game.savedScreen(3) == "choices", "Запись после update(0) потеряла варианты");
+    require(!game.session.hasRestoredViewState(), "Экран не применил восстановленное состояние");
+}
+
+void portionFailedPending(Game& game) {
+    advanceSave(game);
+    write(game.slot(4), "ошибочный файл");
+    game.screen->update(400);
+    require(game.session.screen().pageId == "next", "Не достигнута другая страница");
+    game.expectPortion(0, 2);
+
+    game.load(1);
+    const auto revision = game.session.revision();
+    std::string error;
+    require(!game.session.load(4, error) && !error.empty(), "Повреждённый слот принят");
+    require(game.session.revision() == revision && game.session.screen().pageId == "start",
+            "Отказ изменил успешно загруженную страницу");
+    game.save(2);
+    game.expectSaved(2, "1");
+    require(game.savedScreen(2) == "page", "Запись до update(0) потеряла экран текста");
+    game.screen->update(0);
+    game.save(3);
+    std::cout << "Отказ: " << error << "\nИсточник start 1/3, до загрузки на экране next 0/2, "
+              << "после update(0) порция " << game.screen->portionState().index << "/"
+              << game.screen->portionState().count << "\n";
+    game.expectPortion(1);
+    require(!game.screen->choicesScreenShown(), "Вместо текста открылись варианты");
+    game.expectSaved(3, "1");
+    require(game.savedScreen(3) == "page", "Запись после update(0) потеряла экран текста");
+    require(!game.session.hasRestoredViewState(), "Экран не применил восстановленное состояние");
 }
 
 void choicesMenu(Game& game) {
@@ -614,6 +668,7 @@ int main(int argc, char** argv) {
         {"choices_menu", choicesMenu}, {"choices_restore", choicesRestore}, {"choices_errors", choicesErrors},
         {"choices_lifecycle", choicesLifecycle}, {"choices_invalid", choicesInvalid}, {"ending_restore", endingRestore},
         {"choices_eligibility", choicesEligibility},
+        {"choices_failed_pending", choicesFailedPending}, {"portion_failed_pending", portionFailedPending},
     };
     try {
         require(argc == 3, "Укажите сценарий и абсолютный каталог результатов");

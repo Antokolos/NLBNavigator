@@ -430,7 +430,7 @@ if(NLB_BUILD_TESTS)
     target_link_libraries(nlb_save_portion_test PRIVATE NLBReader)
     foreach(scenario advance_save load_save snapshot restart failed_load legacy invalid clamp standard timer
                      choices_menu choices_restore choices_errors choices_lifecycle choices_invalid
-                     choices_eligibility ending_restore)
+                     choices_eligibility ending_restore choices_failed_pending portion_failed_pending)
         add_test(NAME save_portion.${scenario}
                  COMMAND nlb_save_portion_test "${scenario}" "${CMAKE_CURRENT_BINARY_DIR}")
     endforeach()

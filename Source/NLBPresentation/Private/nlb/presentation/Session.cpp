@@ -344,8 +344,7 @@ bool Session::save(int slot, std::string& error) {
 bool Session::load(int slot, std::string& error) {
     if (m_options.savesDir.empty()) { error = "сохранения недоступны"; return false; }
     logAction("Загрузить слот " + std::to_string(slot));
-    m_viewStateRestored = false;
-    m_restoredViewState.clear();
+    // При отказе экран всё ещё должен применить последнюю успешную загрузку.
     if (!m_engine->loadGame(slotPath(slot), error)) return false;
     m_logPage.clear();
     m_logRevision = static_cast<uint64_t>(-1);
