@@ -1,0 +1,23 @@
+comparisons/b3-roundtrip compare: exit=0
+comparisons/b3-restart compare: exit=0
+comparisons/resave compare: exit=0
+comparisons/corpse-baseline compare: exit=0
+comparisons/ending compare: exit=0
+{
+  "baseline": 0,
+  "cycles": 0,
+  "a0-write": 0,
+  "a0-restart": 0,
+  "a1-roundtrip": 0,
+  "a1-restart": 0,
+  "b2-roundtrip": 0,
+  "b2-restart": 0,
+  "b3-roundtrip": 0,
+  "b3-restart": 0,
+  "resave": 0,
+  "choices-live": 0,
+  "choices-restart-doctor": 0,
+  "choices-restart-corpse": 0,
+  "corpse-baseline": 0,
+  "ending": 0
+}

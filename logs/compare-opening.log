@@ -1,0 +1,10 @@
+comparisons/baseline compare: exit=0
+comparisons/choices-live compare: exit=0
+comparisons/choices-restart-doctor compare: exit=0
+comparisons/choices-restart-corpse compare: exit=0
+{
+  "baseline": 0,
+  "choices-live": 0,
+  "choices-restart-doctor": 0,
+  "choices-restart-corpse": 0
+}

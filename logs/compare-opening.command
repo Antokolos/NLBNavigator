@@ -1,0 +1,1 @@
+python3 /workspace/scratch/pr78-acceptance.FRhZQc/compare.py baseline choices-live choices-restart-doctor choices-restart-corpse 

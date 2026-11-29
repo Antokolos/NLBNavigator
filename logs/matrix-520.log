@@ -1,0 +1,36 @@
+runs/choices-live/nlbnavigator command: exit=0
+runs/choices-restart-doctor/nlbnavigator command: exit=0
+runs/choices-restart-corpse/nlbnavigator command: exit=0
+runs/baseline/nlbnavigator command: exit=0
+runs/cycles/nlbnavigator command: exit=0
+runs/a0-write/nlbnavigator command: exit=0
+runs/a0-restart/nlbnavigator command: exit=0
+runs/a1-roundtrip/nlbnavigator command: exit=0
+runs/a1-restart/nlbnavigator command: exit=0
+runs/b2-roundtrip/nlbnavigator command: exit=0
+runs/b2-restart/nlbnavigator command: exit=0
+runs/b3-roundtrip/nlbnavigator command: exit=0
+runs/b3-restart/nlbnavigator command: exit=0
+runs/missing-slot/nlbnavigator command: exit=1
+runs/resave/nlbnavigator command: exit=0
+runs/corpse-baseline/nlbnavigator command: exit=0
+runs/ending/nlbnavigator command: exit=0
+{
+  "choices-live": 0,
+  "choices-restart-doctor": 0,
+  "choices-restart-corpse": 0,
+  "baseline": 0,
+  "cycles": 0,
+  "a0-write": 0,
+  "a0-restart": 0,
+  "a1-roundtrip": 0,
+  "a1-restart": 0,
+  "b2-roundtrip": 0,
+  "b2-restart": 0,
+  "b3-roundtrip": 0,
+  "b3-restart": 0,
+  "missing-slot": 1,
+  "resave": 0,
+  "corpse-baseline": 0,
+  "ending": 0
+}

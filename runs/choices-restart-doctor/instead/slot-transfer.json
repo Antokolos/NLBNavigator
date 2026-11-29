@@ -1,0 +1,13 @@
+{
+  "original": {
+    "file": "runs/choices-live/instead/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 63675,
+    "sha256": "dd7b65fa90bf55ef30df9cf4f5f99918ab96e19a9ec71593ddec7b431fed9488"
+  },
+  "copy": {
+    "file": "runs/choices-restart-doctor/instead/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 63675,
+    "sha256": "dd7b65fa90bf55ef30df9cf4f5f99918ab96e19a9ec71593ddec7b431fed9488"
+  },
+  "identical": true
+}

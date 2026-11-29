@@ -1,0 +1,13 @@
+{
+  "original": {
+    "file": "runs/choices-live/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+    "bytes": 13914,
+    "sha256": "bca7c88fc262d13c916ffedc7a18345f8cc5e3cf2ec987187fc3091aece8e3c3"
+  },
+  "copy": {
+    "file": "runs/choices-restart-corpse/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+    "bytes": 13914,
+    "sha256": "bca7c88fc262d13c916ffedc7a18345f8cc5e3cf2ec987187fc3091aece8e3c3"
+  },
+  "identical": true
+}

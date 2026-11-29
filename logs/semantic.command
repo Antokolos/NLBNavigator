@@ -1,0 +1,1 @@
+python3 /workspace/scratch/pr78-acceptance.FRhZQc/audit.py /workspace/scratch/pr78-acceptance.FRhZQc/logs/semantic-verdict.json 

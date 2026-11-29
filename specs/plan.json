@@ -1,0 +1,142 @@
+{
+  "baseline": {
+    "route": "baseline.json",
+    "seed": null,
+    "expected": [],
+    "exit": 0
+  },
+  "cycles": {
+    "route": "cycles.json",
+    "seed": null,
+    "expected": [
+      "save",
+      "load",
+      "load",
+      "load"
+    ],
+    "exit": 0
+  },
+  "a0-write": {
+    "route": "a0-write.json",
+    "seed": null,
+    "expected": [
+      "save"
+    ],
+    "exit": 0
+  },
+  "a0-restart": {
+    "route": "a0-restart.json",
+    "seed": "a0-write",
+    "expected": [
+      "load"
+    ],
+    "exit": 0
+  },
+  "a1-roundtrip": {
+    "route": "a1-roundtrip.json",
+    "seed": null,
+    "expected": [
+      "save",
+      "load"
+    ],
+    "exit": 0
+  },
+  "a1-restart": {
+    "route": "a1-restart.json",
+    "seed": "a1-roundtrip",
+    "expected": [
+      "load"
+    ],
+    "exit": 0
+  },
+  "b2-roundtrip": {
+    "route": "b2-roundtrip.json",
+    "seed": null,
+    "expected": [
+      "save",
+      "load"
+    ],
+    "exit": 0
+  },
+  "b2-restart": {
+    "route": "b2-restart.json",
+    "seed": "b2-roundtrip",
+    "expected": [
+      "load"
+    ],
+    "exit": 0
+  },
+  "b3-roundtrip": {
+    "route": "b3-roundtrip.json",
+    "seed": null,
+    "expected": [
+      "save",
+      "load"
+    ],
+    "exit": 0
+  },
+  "b3-restart": {
+    "route": "b3-restart.json",
+    "seed": "b3-roundtrip",
+    "expected": [
+      "load"
+    ],
+    "exit": 0
+  },
+  "missing-slot": {
+    "route": "missing-slot.json",
+    "seed": null,
+    "expected": [],
+    "exit": 1
+  },
+  "resave": {
+    "route": "resave.json",
+    "seed": "a0-write",
+    "expected": [
+      "load",
+      "save"
+    ],
+    "exit": 0
+  },
+  "choices-live": {
+    "route": "choices-live.json",
+    "seed": null,
+    "expected": [
+      "save",
+      "load",
+      "save"
+    ],
+    "exit": 0
+  },
+  "choices-restart-doctor": {
+    "route": "choices-restart-doctor.json",
+    "seed": "choices-live",
+    "expected": [
+      "load"
+    ],
+    "exit": 0
+  },
+  "choices-restart-corpse": {
+    "route": "choices-restart-corpse.json",
+    "seed": "choices-live",
+    "expected": [
+      "load"
+    ],
+    "exit": 0
+  },
+  "corpse-baseline": {
+    "route": "corpse-baseline.json",
+    "seed": null,
+    "expected": [],
+    "exit": 0
+  },
+  "ending": {
+    "route": "ending.json",
+    "seed": null,
+    "expected": [
+      "save",
+      "load"
+    ],
+    "exit": 0
+  }
+}

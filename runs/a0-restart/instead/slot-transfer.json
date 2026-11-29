@@ -1,0 +1,13 @@
+{
+  "original": {
+    "file": "runs/a0-write/instead/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62384,
+    "sha256": "8e04ada76f5d2f6c48dc0c7eaaca42ad662dbc5348ce238870398f83bed35477"
+  },
+  "copy": {
+    "file": "runs/a0-restart/instead/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62384,
+    "sha256": "8e04ada76f5d2f6c48dc0c7eaaca42ad662dbc5348ce238870398f83bed35477"
+  },
+  "identical": true
+}

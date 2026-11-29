@@ -1,0 +1,1 @@
+python3 /workspace/scratch/pr78-acceptance.FRhZQc/compare.py cycles a0-write a0-restart a1-roundtrip a1-restart b2-roundtrip b2-restart 

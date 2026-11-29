@@ -1,0 +1,40 @@
+{
+  "navigator_commit": "5bcaf50b81357adc3163beccb62944c3576f1b96",
+  "main_base": "aa5f15e7517b38295879eeb473e3bf04df7d1230",
+  "draft_pr": 78,
+  "issue": 76,
+  "parent_issue": 28,
+  "role": "Тестировщик, независимая функциональная приёмка",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead_export": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "instead_base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "sha256": {
+    "nlb_sdl": "12ddb6bf99bcc71447f47807beafd0c984e0fd8f8c04ad5c11366e6724378542",
+    "nlb_save_portion_test": "a96fb95d8e2b412455b5cb04ab1fbf586c04862dd3101ea07e3b8aa645c9e119",
+    "sdl-instead": "2ea32c47664208ba5b718c787a423872c149d51da507b04c5c52ac8cafdf5097",
+    "run_route.py": "66f261d2d160ba8b4aa10de5d8713297b3fd075e71eceaae6d95b0753b003996"
+  },
+  "environment": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "arch": "x86_64",
+    "display": "Xvfb 1920x1080x24 -noreset",
+    "profiles": "отдельные HOME, USERPROFILE, XDG, APPDATA, LOCALAPPDATA, TMPDIR на процесс",
+    "dependency_install": "использованы зависимости опубликованной среды"
+  },
+  "tools": {
+    "instead": "3.5.2",
+    "sdl3": "3.4.18",
+    "python": "3.12.14",
+    "cmake": "3.31.6",
+    "ninja": "1.12.1",
+    "compiler": "Debian 14.2.0-19"
+  },
+  "integration_ci": {
+    "run": 46204821011,
+    "status": "success",
+    "attempt": 1,
+    "jobs": 28
+  }
+}

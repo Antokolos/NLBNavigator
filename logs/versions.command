@@ -1,0 +1,1 @@
+bash -c cmake\ --version\ \&\&\ ninja\ --version\ \&\&\ python3\ --version\ \&\&\ c++\ --version\ \&\&\ sdl-instead\ -version\ \&\&\ PKG_CONFIG_PATH=/workspace/nlb-environment/sdl/lib/pkgconfig\ pkg-config\ --modversion\ sdl3 

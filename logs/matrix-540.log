@@ -1,0 +1,14 @@
+runs/choices-live/instead command: exit=0
+runs/choices-restart-doctor/instead command: exit=0
+runs/choices-restart-corpse/instead command: exit=0
+runs/corpse-baseline/instead command: exit=0
+runs/ending/instead command: exit=0
+runs/missing-slot/instead command: exit=1
+{
+  "choices-live": 0,
+  "choices-restart-doctor": 0,
+  "choices-restart-corpse": 0,
+  "corpse-baseline": 0,
+  "ending": 0,
+  "missing-slot": 1
+}

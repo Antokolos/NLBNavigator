@@ -1,0 +1,13 @@
+{
+  "original": {
+    "file": "runs/b3-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 64650,
+    "sha256": "5bfedff0854f066581adadb095d297b6fd17019e1366e65240c1de91d08b551c"
+  },
+  "copy": {
+    "file": "runs/b3-restart/instead/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 64650,
+    "sha256": "5bfedff0854f066581adadb095d297b6fd17019e1366e65240c1de91d08b551c"
+  },
+  "identical": true
+}

@@ -1,0 +1,1 @@
+timeout --signal=TERM --kill-after=3s 180 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/pr78-acceptance.FRhZQc/checkout/tests/differential/run_route.py --runtime compare --route /workspace/scratch/pr78-acceptance.FRhZQc/specs/resave.json --output /workspace/scratch/pr78-acceptance.FRhZQc/comparisons/resave
