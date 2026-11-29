@@ -1,0 +1,25 @@
+[1/5] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/presentation/Session.cpp.o
+In file included from /workspace/nlb-issue76.nHxaHSiy/repo/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBPresentation/Public/nlb/presentation/Session.h:13,
+                 from /workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBPresentation/Private/nlb/presentation/Session.cpp:1:
+/workspace/nlb-issue76.nHxaHSiy/repo/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/nlb-issue76.nHxaHSiy/repo/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+In file included from /workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBCore/Public/nlb/api/PartialProgressData.h:4,
+                 from /workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBCore/Public/nlb/domain/PageImpl.h:4,
+                 from /workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBPresentation/Private/nlb/presentation/Session.cpp:5:
+/workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBCore/Public/nlb/api/DummyProgressData.h: In member function ‘virtual void DummyProgressData::setProgressValue(int)’:
+/workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBCore/Public/nlb/api/DummyProgressData.h:11:31: warning: unused parameter ‘progress’ [-Wunused-parameter]
+   11 |     void setProgressValue(int progress) override {};
+      |                           ~~~~^~~~~~~~
+/workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBCore/Public/nlb/api/DummyProgressData.h: In member function ‘virtual void DummyProgressData::setNoteText(const std::string&)’:
+/workspace/nlb-issue76.nHxaHSiy/repo/Source/NLBCore/Public/nlb/api/DummyProgressData.h:12:41: warning: unused parameter ‘text’ [-Wunused-parameter]
+   12 |     void setNoteText(const std::string& text) override {};
+      |                      ~~~~~~~~~~~~~~~~~~~^~~~
+[2/5] Linking CXX static library libNLBReader.a
+[3/5] Linking CXX executable nlb_save_portion_test
+[4/5] Linking CXX executable nlb_main
+[5/5] Linking CXX executable nlb_sdl

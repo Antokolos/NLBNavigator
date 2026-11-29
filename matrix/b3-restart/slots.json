@@ -1,0 +1,14 @@
+{
+  "nlbnavigator": {
+    "source": "matrix/b3-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+    "copy": "matrix/b3-restart/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+    "bytes": 13933,
+    "sha256": "0856a521723f7b719d2a7f0dcbe15f55102b8652fca4e5c763d7a17b4d971603"
+  },
+  "instead": {
+    "source": "matrix/b3-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+    "copy": "matrix/b3-restart/instead/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 64560,
+    "sha256": "4f1168dbf30228f10927dd13d7f9515438b1f6878b881a567112e4f4d94f45f4"
+  }
+}

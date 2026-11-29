@@ -1,0 +1,17 @@
+{
+  "cycles": {
+    "path": "/workspace/nlb-pr78-pending.Q2kWuWTS/results/c6-final/scenarios/cycles/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62762,
+    "sha256": "b398903f27907b4364fd6e169c00f38428d052b1b91224c21bf025c78223e866"
+  },
+  "original": {
+    "path": "/workspace/nlb-pr78-pending.Q2kWuWTS/results/c6-final/scenarios/restart-save/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62601,
+    "sha256": "8c6ebd4255e9c6c8a401e32c6946278e2ddd12b5a056080a68c2bf5cdc5874ed"
+  },
+  "copied": {
+    "path": "/workspace/nlb-pr78-pending.Q2kWuWTS/results/c6-final/scenarios/restart-load/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62601,
+    "sha256": "8c6ebd4255e9c6c8a401e32c6946278e2ddd12b5a056080a68c2bf5cdc5874ed"
+  }
+}
