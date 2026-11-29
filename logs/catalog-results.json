@@ -1,0 +1,296 @@
+{
+  "wolfman-opening": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-opening",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-eat-robber": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-eat-robber",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-chase-robber": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-chase-robber",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-zero-right": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-zero-right",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-zero-left": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-zero-left",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-two-right": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-two-right",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-two-left": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-two-left",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-two-page18-bypass": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-two-page18-bypass",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 1,
+          "compare": 0
+        }
+      },
+      {
+        "path": "catalog-retries/wolfman-forest-wolfiness-two-page18-bypass",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-two-page24-bypass": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-two-page24-bypass",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-zero-page18-bypass": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-zero-page18-bypass",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-zero-page25-bypass": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-zero-page25-bypass",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-guard-high-wolves-talk": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-guard-high-wolves-talk",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-guard-high-wolves-attack": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-guard-high-wolves-attack",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-guard-low-wolfiness-escape": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-guard-low-wolfiness-escape",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-police-hospital-doctor": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-police-hospital-doctor",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-police-hospital-corpse": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-police-hospital-corpse",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-guard-high-wolves-talk-ending38": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-guard-high-wolves-talk-ending38",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-three-ending37": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-three-ending37",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-one-rowan-ending34": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-one-rowan-ending34",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-one-kalina-ending34": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-one-kalina-ending34",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-one-hawthorn-ending39": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  },
+  "wolfman-police-hospital-corpse-ending41": {
+    "attempts": [
+      {
+        "path": "catalog-runs/wolfman-police-hospital-corpse-ending41",
+        "exit": {
+          "nlbnavigator": 0,
+          "instead": 0,
+          "compare": 0
+        }
+      }
+    ],
+    "ok": true
+  }
+}

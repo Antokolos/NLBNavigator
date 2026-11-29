@@ -129,10 +129,48 @@ choices через Back или щелчок мимо не используетс
 
 ## Полный каталог
 
-Локальный полный повтор 22 маршрутов запущен после основных сценариев.
-Первичные доказательства матрицы опубликованы до завершения этого
-дополнительного прогона. В интеграционном CI кандидата все 28 заданий
-прошли с первой попытки. [CI №46204821011](https://github.com/Antokolos/NLBNavigator/actions/runs/46204821011).
+Локально под Xvfb прошли 22/22 маршрутов, код 0. Маршрутов с повторным прогоном — 1. Для повтора после ошибки раннера успешный исходный прогон второго движка переиспользован при парном сравнении. Итоговое сравнение учитывает три фактических кода.
+
+[Все попытки и коды выхода](logs/catalog-results.json) · [Журнал очередей](logs/catalog-local.log).
+
+По исходным отчётам сверены 762 контрольных точки,
+551 текстовая проверка и 53 сравнения
+`advance_until`. Зафиксирован единственный повтор — `wolfman-forest-wolfiness-two-page18-bypass`.
+В первой попытке INSTEAD на `zoo-escape-final-portion` показал порцию
+9 вместо 10, строгий раннер дал 1 при штатном сравнении 0. Повтор
+в новом Xvfb и новом профиле с теми же шагами вернул 0, а
+`zoo-escape-final-portion` совпал с ожиданием.
+[Первый отчёт INSTEAD](catalog-runs/wolfman-forest-wolfiness-two-page18-bypass/instead/route-report.json) ·
+[Повтор INSTEAD](catalog-retries/wolfman-forest-wolfiness-two-page18-bypass/instead/route-report.json) ·
+[Сверка количества точек и происхождения отчётов](logs/catalog-verified.json) ·
+[Проверка закреплённых данных после каталога](logs/pins-after-catalog.txt).
+
+Интеграционный CI на том же SHA — самостоятельная проверка, 28/28 в первой попытке. [CI №46204821011](https://github.com/Antokolos/NLBNavigator/actions/runs/46204821011).
+
+| Маршрут | Первый SDL / INSTEAD / сравнение | Повтор SDL / INSTEAD / сравнение | Итог |
+|---|---|---|---|
+| `wolfman-opening` | 0/0/0 | — | прошёл |
+| `wolfman-eat-robber` | 0/0/0 | — | прошёл |
+| `wolfman-chase-robber` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-zero-right` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-zero-left` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-two-right` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-two-left` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-two-page18-bypass` | 0/1/0 | 0/0/0 | прошёл |
+| `wolfman-forest-wolfiness-two-page24-bypass` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-zero-page18-bypass` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-zero-page25-bypass` | 0/0/0 | — | прошёл |
+| `wolfman-guard-high-wolves-talk` | 0/0/0 | — | прошёл |
+| `wolfman-guard-high-wolves-attack` | 0/0/0 | — | прошёл |
+| `wolfman-guard-low-wolfiness-escape` | 0/0/0 | — | прошёл |
+| `wolfman-police-hospital-doctor` | 0/0/0 | — | прошёл |
+| `wolfman-police-hospital-corpse` | 0/0/0 | — | прошёл |
+| `wolfman-guard-high-wolves-talk-ending38` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-three-ending37` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-one-rowan-ending34` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-one-kalina-ending34` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-one-hawthorn-ending39` | 0/0/0 | — | прошёл |
+| `wolfman-police-hospital-corpse-ending41` | 0/0/0 | — | прошёл |
 
 ## Передача
 
