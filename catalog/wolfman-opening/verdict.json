@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-opening",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 31103,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "31103": 0,
+        "31115": 0,
+        "31104": 0
+      },
+      "seconds": 25.007
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 31218,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "31218": 0,
+        "31219": 0,
+        "31230": 0
+      },
+      "seconds": 36.814
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 31475,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "31475": 0
+    },
+    "seconds": 10.802
+  },
+  "ok": true
+}

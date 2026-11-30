@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-forest-wolfiness-two-right",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 25288,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "25288": 0,
+        "25289": 0,
+        "25300": 0
+      },
+      "seconds": 135.659
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 25804,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "25804": 0,
+        "25805": 0,
+        "25816": 0
+      },
+      "seconds": 178.925
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 26753,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "26753": 0
+    },
+    "seconds": 56.878
+  },
+  "ok": true
+}

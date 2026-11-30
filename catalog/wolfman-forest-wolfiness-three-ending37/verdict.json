@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-forest-wolfiness-three-ending37",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 21922,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "21922": 0,
+        "21934": 0,
+        "21923": 0
+      },
+      "seconds": 153.544
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 22696,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "22696": 0,
+        "22697": 0,
+        "22708": 0
+      },
+      "seconds": 221.395
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 23767,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "23767": 0
+    },
+    "seconds": 59.707
+  },
+  "ok": true
+}

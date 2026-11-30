@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-guard-high-wolves-talk",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 22617,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "22617": 0,
+        "22618": 0,
+        "22629": 0
+      },
+      "seconds": 139.325
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 23242,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "23242": 0,
+        "23254": 0,
+        "23243": 0
+      },
+      "seconds": 197.808
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 24184,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "24184": 0
+    },
+    "seconds": 56.091
+  },
+  "ok": true
+}

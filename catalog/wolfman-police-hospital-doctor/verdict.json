@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-police-hospital-doctor",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 20700,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "20700": 0,
+        "20718": 0,
+        "20701": 0
+      },
+      "seconds": 133.253
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 21438,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "21438": 0,
+        "21439": 0,
+        "21450": 0
+      },
+      "seconds": 183.576
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 22235,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "22235": 0
+    },
+    "seconds": 46.331
+  },
+  "ok": true
+}

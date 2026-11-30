@@ -1,0 +1,37 @@
+[INSTEAD] starting step 1/46: title
+[INSTEAD] completed 1/46: title (5.49s, page=f7cb8bed-47a9-4ce2-b713-c9b53571c93f, portion=0/0, screen=page, vars=wolfiness=0,hp=0,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 2/46: opening
+[INSTEAD] completed 2/46: opening (5.58s, page=f12432d9-dd8f-40fc-97bd-f9a15cc21ff6, portion=0/10, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 3/46: opening-next-portion
+[INSTEAD] completed 3/46: opening-next-portion (5.88s, page=f12432d9-dd8f-40fc-97bd-f9a15cc21ff6, portion=1/10, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 4/46: opening-choices
+[INSTEAD] completed 4/46: opening-choices (6.5s, page=f12432d9-dd8f-40fc-97bd-f9a15cc21ff6, portion=9/10, screen=choices, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 5/46: jump-over-fence
+[INSTEAD] completed 5/46: jump-over-fence (5.02s, page=5b5d038f-ce4d-4cc8-8bee-81de8528b1a5, portion=0/5, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 6/46: robbery-final-portion
+[INSTEAD] completed 6/46: robbery-final-portion (5.2s, page=5b5d038f-ce4d-4cc8-8bee-81de8528b1a5, portion=4/5, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 7/46: robbery-choices
+[INSTEAD] completed 7/46: robbery-choices (4.51s, page=5b5d038f-ce4d-4cc8-8bee-81de8528b1a5, portion=4/5, screen=choices, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 8/46: chase-robber
+[INSTEAD] completed 8/46: chase-robber (5.2s, page=5a8afdd9-5412-424e-b72e-1373d99795a2, portion=0/4, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 9/46: chase-robber-final-portion
+[INSTEAD] completed 9/46: chase-robber-final-portion (4.64s, page=5a8afdd9-5412-424e-b72e-1373d99795a2, portion=3/4, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 10/46: chase-branch-zoo
+[INSTEAD] completed 10/46: chase-branch-zoo (5.61s, page=5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915, portion=0/5, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 11/46: chase-branch-zoo-final-portion
+[INSTEAD] completed 11/46: chase-branch-zoo-final-portion (5.49s, page=5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915, portion=4/5, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 12/46: chase-branch-zero-condition
+[INSTEAD] completed 12/46: chase-branch-zero-condition (4.93s, page=ffa05a49-c979-4e9f-9b89-42936e21b81a, portion=0/12, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 13/46: zoo-escape-final-portion
+[INSTEAD] completed 13/46: zoo-escape-final-portion (5.87s, page=ffa05a49-c979-4e9f-9b89-42936e21b81a, portion=11/12, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 14/46: road-page
+[INSTEAD] completed 14/46: road-page (4.49s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=0/6, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 15/46: road-final-portion
+[INSTEAD] completed 15/46: road-final-portion (4.04s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=5/6, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 16/46: truckers-bar-entry
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: sending SIGTERM to process group 17859
+[INSTEAD] cleanup player: exited after SIGTERM with status 0
+[INSTEAD] cleanup openbox: sending SIGTERM to process group 17856
+[INSTEAD] cleanup openbox: exited after SIGTERM with status 0
+[INSTEAD] cleanup: process logs closed

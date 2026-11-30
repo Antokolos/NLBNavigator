@@ -63,11 +63,35 @@ Unit-тест проверяет случай выхода ведущего пр
 
 ## Каталог Wolfman
 
-Независимый прогон 22 сюжетных маршрутов ещё выполняется. Ниже опубликованы результаты матрицы.
-
+Итог 22/22. Первичная полная попытка — exit 1. Диагностические повторы сохранены отдельно от исходных результатов.
+[Все фактические коды](verification/catalog-verified.json) · [Первая попытка](verification/catalog-results.json).
 
 | Маршрут | Первая попытка SDL / INSTEAD / сравнение | Повтор | Итог |
 |---|---|---|---|
+| `wolfman-police-hospital-corpse-ending41` | 0/0/0 | — | прошёл |
+| `wolfman-police-hospital-doctor` | 0/0/0 | — | прошёл |
+| `wolfman-guard-high-wolves-talk` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-zero-left` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-two-left` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-zero-page25-bypass` | 0/0/0 | — | прошёл |
+| `wolfman-eat-robber` | 0/0/0 | — | прошёл |
+| `wolfman-opening` | 0/0/0 | — | прошёл |
+| `wolfman-guard-low-wolfiness-escape` | 0/1/— | 0/0/0 | прошёл |
+| ↳ журналы | [stderr](catalog/wolfman-guard-low-wolfiness-escape/logs/nlbnavigator/stderr.log) · [stderr](catalog/wolfman-guard-low-wolfiness-escape/logs/instead/stderr.log) | — | — |
+| ↳ журналы | [stderr](catalog-retry/wolfman-guard-low-wolfiness-escape/logs/instead/stderr.log) | — | — |
+| `wolfman-forest-wolfiness-one-kalina-ending34` | 0/0/0 | — | прошёл |
+| `wolfman-guard-high-wolves-talk-ending38` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-two-right` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-two-page24-bypass` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-zero-page18-bypass` | 0/0/0 | — | прошёл |
+| `wolfman-chase-robber` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-one-hawthorn-ending39` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-one-rowan-ending34` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-three-ending37` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-zero-right` | 0/0/0 | — | прошёл |
+| `wolfman-guard-high-wolves-attack` | 0/0/0 | — | прошёл |
+| `wolfman-forest-wolfiness-two-page18-bypass` | 0/0/0 | — | прошёл |
+| `wolfman-police-hospital-corpse` | 0/0/0 | — | прошёл |
 
 Post-merge CI базового main №46390326571 завершился Failure. По проверке Ревьюера
 INSTEAD на `wolfman-forest-wolfiness-zero-right` не прошёл `xwininfo` с лимитом 3 секунды.
@@ -75,8 +99,15 @@ INSTEAD на `wolfman-forest-wolfiness-zero-right` не прошёл `xwininfo` 
 Диагностика общей нестабильности раннера остаётся отдельной задачей.
 В первом прогоне тестового набора наблюдатель обнаружил отдельный потомок dbus-launch. Затем тестовый лаунчер получил собственную D-Bus-сессию, а проверка завершения потомков сохранилась.
 [Журналы первого коммита](https://github.com/Antokolos/NLBNavigator/blob/4a0287778c04b319b536a97aaca2d6ab048fc468/REVIEW_REPORT.md).
+При остановке раннего координатора каталога три его наблюдателя завершили свои деревья, записали clean=true и остались под PID 1 в состоянии zombie. Это следствие порядка ручной остановки старой попытки. [Состояния процессов](verification/prior-cancelled-processes.txt).
 [Post-merge CI](https://github.com/Antokolos/NLBNavigator/actions/runs/46390326571).
 
 Файлы с суффиксом `.part-001.txt` и далее объединяются в порядке `PARTS.json`.
 
 Handoff. Продолжай issue #28 на `87d05f4bfd48bb1262a353cea71f49b5dc13116a` как Тестировщик. Сверяй локальный набор с исходной приёмкой PR #78. При новых прогонах публикуй распакованные первичные данные в отдельной evidence-ветке по AGENTS.md. Интеграция в CI требует отдельного согласования.
+
+## Публикация ветки
+
+Ветка `test/wolfman-paired-save-load` опубликована, push exit 0.
+Попытка создать Draft PR через `gh` завершилась с exit 1. В облачной среде `api.github.com` отсутствует в списке разрешённых хостов. [Журнал](verification/pr-create.log) · [Текст Draft PR](verification/pr-body.md).
+[Функциональная ветка](https://github.com/Antokolos/NLBNavigator/tree/test/wolfman-paired-save-load) · [Проверка полного набора](verification/final-validation.log).

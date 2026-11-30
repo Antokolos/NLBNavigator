@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-police-hospital-corpse",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 29460,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "29460": 0,
+        "29461": 0,
+        "29472": 0
+      },
+      "seconds": 109.204
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 29857,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "29857": 0,
+        "29858": 0,
+        "29869": 0
+      },
+      "seconds": 150.498
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 30606,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "30606": 0
+    },
+    "seconds": 34.263
+  },
+  "ok": true
+}

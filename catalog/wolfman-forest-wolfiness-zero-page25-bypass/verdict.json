@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-forest-wolfiness-zero-page25-bypass",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 28060,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "28060": 0,
+        "28072": 0,
+        "28061": 0
+      },
+      "seconds": 124.167
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 28556,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "28556": 0,
+        "28557": 0,
+        "28568": 0
+      },
+      "seconds": 174.572
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 29600,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "29600": 0
+    },
+    "seconds": 45.386
+  },
+  "ok": true
+}

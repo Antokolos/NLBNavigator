@@ -1,0 +1,1068 @@
+{
+  "wolfman-police-hospital-corpse-ending41": {
+    "path": "catalog/wolfman-police-hospital-corpse-ending41",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 13847,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "13847": 0,
+          "13849": 0,
+          "13881": 0
+        },
+        "seconds": 199.258
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 18291,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "18291": 0,
+          "18307": 0,
+          "18293": 0
+        },
+        "seconds": 281.673
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 20187,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "20187": 0
+      },
+      "seconds": 71.532
+    },
+    "ok": true
+  },
+  "wolfman-police-hospital-doctor": {
+    "path": "catalog/wolfman-police-hospital-doctor",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 20700,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "20700": 0,
+          "20718": 0,
+          "20701": 0
+        },
+        "seconds": 133.253
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 21438,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "21438": 0,
+          "21439": 0,
+          "21450": 0
+        },
+        "seconds": 183.576
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 22235,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "22235": 0
+      },
+      "seconds": 46.331
+    },
+    "ok": true
+  },
+  "wolfman-guard-high-wolves-talk": {
+    "path": "catalog/wolfman-guard-high-wolves-talk",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 22617,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "22617": 0,
+          "22618": 0,
+          "22629": 0
+        },
+        "seconds": 139.325
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 23242,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "23242": 0,
+          "23254": 0,
+          "23243": 0
+        },
+        "seconds": 197.808
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 24184,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "24184": 0
+      },
+      "seconds": 56.091
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-zero-left": {
+    "path": "catalog/wolfman-forest-wolfiness-zero-left",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 24435,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "24435": 0,
+          "24447": 0,
+          "24436": 0
+        },
+        "seconds": 125.764
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 25198,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "25198": 0,
+          "25210": 0,
+          "25199": 0
+        },
+        "seconds": 175.266
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 25939,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "25939": 0
+      },
+      "seconds": 47.125
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-two-left": {
+    "path": "catalog/wolfman-forest-wolfiness-two-left",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 26385,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "26385": 0,
+          "26386": 0,
+          "26397": 0
+        },
+        "seconds": 123.069
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 26828,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "26828": 0,
+          "26840": 0,
+          "26829": 0
+        },
+        "seconds": 172.98
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 27854,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "27854": 0
+      },
+      "seconds": 46.975
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-zero-page25-bypass": {
+    "path": "catalog/wolfman-forest-wolfiness-zero-page25-bypass",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 28060,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "28060": 0,
+          "28072": 0,
+          "28061": 0
+        },
+        "seconds": 124.167
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 28556,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "28556": 0,
+          "28557": 0,
+          "28568": 0
+        },
+        "seconds": 174.572
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 29600,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "29600": 0
+      },
+      "seconds": 45.386
+    },
+    "ok": true
+  },
+  "wolfman-eat-robber": {
+    "path": "catalog/wolfman-eat-robber",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 29722,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "29722": 0,
+          "29734": 0,
+          "29723": 0
+        },
+        "seconds": 102.433
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 30157,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "30157": 0,
+          "30169": 0,
+          "30158": 0
+        },
+        "seconds": 138.904
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 30951,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "30951": 0
+      },
+      "seconds": 35.502
+    },
+    "ok": true
+  },
+  "wolfman-opening": {
+    "path": "catalog/wolfman-opening",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 31103,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "31103": 0,
+          "31115": 0,
+          "31104": 0
+        },
+        "seconds": 25.007
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 31218,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "31218": 0,
+          "31219": 0,
+          "31230": 0
+        },
+        "seconds": 36.814
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 31475,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "31475": 0
+      },
+      "seconds": 10.802
+    },
+    "ok": true
+  },
+  "wolfman-guard-low-wolfiness-escape": {
+    "path": "catalog/wolfman-guard-low-wolfiness-escape",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 13840,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "13840": 0,
+          "13841": 0,
+          "13876": 0
+        },
+        "seconds": 195.831
+      },
+      "instead": {
+        "exit": 1,
+        "pid": 17840,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "17840": 1,
+          "17852": 0,
+          "17841": 0
+        },
+        "seconds": 88.393
+      }
+    },
+    "comparator": null,
+    "ok": false
+  },
+  "wolfman-forest-wolfiness-one-kalina-ending34": {
+    "path": "catalog/wolfman-forest-wolfiness-one-kalina-ending34",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 18270,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "18270": 0,
+          "18271": 0,
+          "18284": 0
+        },
+        "seconds": 166.608
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 21617,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "21617": 0,
+          "21629": 0,
+          "21618": 0
+        },
+        "seconds": 233.993
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 22739,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "22739": 0
+      },
+      "seconds": 65.18
+    },
+    "ok": true
+  },
+  "wolfman-guard-high-wolves-talk-ending38": {
+    "path": "catalog/wolfman-guard-high-wolves-talk-ending38",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 23102,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "23102": 0,
+          "23114": 0,
+          "23103": 0
+        },
+        "seconds": 152.562
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 23781,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "23781": 0,
+          "23793": 0,
+          "23782": 0
+        },
+        "seconds": 220.651
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 25033,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "25033": 0
+      },
+      "seconds": 61.843
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-two-right": {
+    "path": "catalog/wolfman-forest-wolfiness-two-right",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 25288,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "25288": 0,
+          "25289": 0,
+          "25300": 0
+        },
+        "seconds": 135.659
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 25804,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "25804": 0,
+          "25805": 0,
+          "25816": 0
+        },
+        "seconds": 178.925
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 26753,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "26753": 0
+      },
+      "seconds": 56.878
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-two-page24-bypass": {
+    "path": "catalog/wolfman-forest-wolfiness-two-page24-bypass",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 27072,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "27072": 0,
+          "27073": 0,
+          "27084": 0
+        },
+        "seconds": 128.199
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 27754,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "27754": 0,
+          "27766": 0,
+          "27755": 0
+        },
+        "seconds": 169.516
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 28522,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "28522": 0
+      },
+      "seconds": 52.503
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-zero-page18-bypass": {
+    "path": "catalog/wolfman-forest-wolfiness-zero-page18-bypass",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 28838,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "28838": 0,
+          "28850": 0,
+          "28839": 0
+        },
+        "seconds": 120.099
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 29559,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "29559": 0,
+          "29560": 0,
+          "29571": 0
+        },
+        "seconds": 168.323
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 30224,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "30224": 0
+      },
+      "seconds": 50.533
+    },
+    "ok": true
+  },
+  "wolfman-chase-robber": {
+    "path": "catalog/wolfman-chase-robber",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 30402,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "30402": 0,
+          "30403": 0,
+          "30414": 0
+        },
+        "seconds": 102.248
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 31060,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "31060": 0,
+          "31072": 0,
+          "31061": 0
+        },
+        "seconds": 139.852
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 31619,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "31619": 0
+      },
+      "seconds": 36.896
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-one-hawthorn-ending39": {
+    "path": "catalog/wolfman-forest-wolfiness-one-hawthorn-ending39",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 13873,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "13873": 0,
+          "13878": 0,
+          "13898": 0
+        },
+        "seconds": 177.791
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 16253,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "16253": 0,
+          "16265": 0,
+          "16254": 0
+        },
+        "seconds": 243.618
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 17839,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "17839": 0
+      },
+      "seconds": 72.283
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-one-rowan-ending34": {
+    "path": "catalog/wolfman-forest-wolfiness-one-rowan-ending34",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 18170,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "18170": 0,
+          "18182": 0,
+          "18171": 0
+        },
+        "seconds": 172.582
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 20188,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "20188": 0,
+          "20200": 0,
+          "20189": 0
+        },
+        "seconds": 233.719
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 21616,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "21616": 0
+      },
+      "seconds": 71.748
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-three-ending37": {
+    "path": "catalog/wolfman-forest-wolfiness-three-ending37",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 21922,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "21922": 0,
+          "21934": 0,
+          "21923": 0
+        },
+        "seconds": 153.544
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 22696,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "22696": 0,
+          "22697": 0,
+          "22708": 0
+        },
+        "seconds": 221.395
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 23767,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "23767": 0
+      },
+      "seconds": 59.707
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-zero-right": {
+    "path": "catalog/wolfman-forest-wolfiness-zero-right",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 24012,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "24012": 0,
+          "24013": 0,
+          "24024": 0
+        },
+        "seconds": 131.626
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 24832,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "24832": 0,
+          "24844": 0,
+          "24833": 0
+        },
+        "seconds": 182.133
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 25650,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "25650": 0
+      },
+      "seconds": 54.113
+    },
+    "ok": true
+  },
+  "wolfman-guard-high-wolves-attack": {
+    "path": "catalog/wolfman-guard-high-wolves-attack",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 25842,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "25842": 0,
+          "25854": 0,
+          "25843": 0
+        },
+        "seconds": 127.73
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 26547,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "26547": 0,
+          "26548": 0,
+          "26559": 0
+        },
+        "seconds": 182.765
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 27442,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "27442": 0
+      },
+      "seconds": 45.418
+    },
+    "ok": true
+  },
+  "wolfman-forest-wolfiness-two-page18-bypass": {
+    "path": "catalog/wolfman-forest-wolfiness-two-page18-bypass",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 27666,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "27666": 0,
+          "27667": 0,
+          "27678": 0
+        },
+        "seconds": 118.623
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 28281,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "28281": 0,
+          "28282": 0,
+          "28293": 0
+        },
+        "seconds": 163.57
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 29081,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "29081": 0
+      },
+      "seconds": 42.15
+    },
+    "ok": true
+  },
+  "wolfman-police-hospital-corpse": {
+    "path": "catalog/wolfman-police-hospital-corpse",
+    "engines": {
+      "nlbnavigator": {
+        "exit": 0,
+        "pid": 29460,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "29460": 0,
+          "29461": 0,
+          "29472": 0
+        },
+        "seconds": 109.204
+      },
+      "instead": {
+        "exit": 0,
+        "pid": 29857,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "29857": 0,
+          "29858": 0,
+          "29869": 0
+        },
+        "seconds": 150.498
+      }
+    },
+    "comparator": {
+      "exit": 0,
+      "pid": 30606,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "30606": 0
+      },
+      "seconds": 34.263
+    },
+    "ok": true
+  }
+}

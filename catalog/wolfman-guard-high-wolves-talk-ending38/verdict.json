@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-guard-high-wolves-talk-ending38",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 23102,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "23102": 0,
+        "23114": 0,
+        "23103": 0
+      },
+      "seconds": 152.562
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 23781,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "23781": 0,
+        "23793": 0,
+        "23782": 0
+      },
+      "seconds": 220.651
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 25033,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "25033": 0
+    },
+    "seconds": 61.843
+  },
+  "ok": true
+}

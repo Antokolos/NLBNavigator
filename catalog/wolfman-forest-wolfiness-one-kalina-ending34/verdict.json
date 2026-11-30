@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-forest-wolfiness-one-kalina-ending34",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 18270,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "18270": 0,
+        "18271": 0,
+        "18284": 0
+      },
+      "seconds": 166.608
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 21617,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "21617": 0,
+        "21629": 0,
+        "21618": 0
+      },
+      "seconds": 233.993
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 22739,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "22739": 0
+    },
+    "seconds": 65.18
+  },
+  "ok": true
+}

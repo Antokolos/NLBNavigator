@@ -1,0 +1,12 @@
+12936
+Name:	python3
+State:	Z (zombie)
+PPid:	1
+13038
+Name:	python3
+State:	Z (zombie)
+PPid:	1
+13047
+Name:	python3
+State:	Z (zombie)
+PPid:	1

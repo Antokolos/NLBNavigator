@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-forest-wolfiness-zero-left",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 24435,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "24435": 0,
+        "24447": 0,
+        "24436": 0
+      },
+      "seconds": 125.764
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 25198,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "25198": 0,
+        "25210": 0,
+        "25199": 0
+      },
+      "seconds": 175.266
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 25939,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "25939": 0
+    },
+    "seconds": 47.125
+  },
+  "ok": true
+}

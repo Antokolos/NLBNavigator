@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-eat-robber",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 29722,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "29722": 0,
+        "29734": 0,
+        "29723": 0
+      },
+      "seconds": 102.433
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 30157,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "30157": 0,
+        "30169": 0,
+        "30158": 0
+      },
+      "seconds": 138.904
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 30951,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "30951": 0
+    },
+    "seconds": 35.502
+  },
+  "ok": true
+}

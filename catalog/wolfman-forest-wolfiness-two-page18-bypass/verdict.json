@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-forest-wolfiness-two-page18-bypass",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 27666,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "27666": 0,
+        "27667": 0,
+        "27678": 0
+      },
+      "seconds": 118.623
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 28281,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "28281": 0,
+        "28282": 0,
+        "28293": 0
+      },
+      "seconds": 163.57
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 29081,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "29081": 0
+    },
+    "seconds": 42.15
+  },
+  "ok": true
+}

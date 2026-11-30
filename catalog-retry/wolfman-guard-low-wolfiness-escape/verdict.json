@@ -1,0 +1,49 @@
+{
+  "path": "catalog-retry/wolfman-guard-low-wolfiness-escape",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 13840,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "13840": 0,
+        "13841": 0,
+        "13876": 0
+      },
+      "seconds": 195.831
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 31651,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "31651": 0,
+        "31652": 0,
+        "31663": 0
+      },
+      "seconds": 241.474
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 32635,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "32635": 0
+    },
+    "seconds": 66.878
+  },
+  "ok": true
+}

@@ -15,7 +15,7 @@ if initial:
     input_dirs = tuple(name for name in input_dirs if not name.startswith("catalog"))
 paths = [path for name in input_dirs for path in (root / name).rglob("*")]
 paths += [root / name for name in ("REVIEW_REPORT.md", "metadata.json", "accept_existing.py",
-                                  "lua-lifecycle.py", "collect_evidence.py", "prepare_report.py")]
+                                  "lua-lifecycle.py", "collect_evidence.py", "prepare_report.py", "verify_acceptance.py")]
 paths += list((root / "build").glob("*/fixture/saves/*.sav"))
 key_frames = {
     "baseline": {"05-hospital-page3.png", "07-eat-doctor.png"},

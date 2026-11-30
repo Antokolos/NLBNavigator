@@ -1,0 +1,1 @@
+gh pr create --repo Antokolos/NLBNavigator --base main --head test/wolfman-paired-save-load --draft --title Парный\ регрессионный\ набор\ сохранения\ и\ загрузки\ Wolfman --body-file /workspace/scratch/paired-suite.xL95uH/revision2/verification/pr-body.md 
