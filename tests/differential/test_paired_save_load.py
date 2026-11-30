@@ -1,5 +1,6 @@
 """Проверки плана, отказов и изоляции парного Wolfman save/load."""
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -12,7 +13,7 @@ from unittest.mock import patch
 
 from check_wolfman_paired_save_load import (Matrix, owned_file, prepare_output, preserve_partial_trace,
                                           run_plan, strict_result, verify_comparator, verify_transfer)
-from save_load_process import run_command
+from save_load_process import private_bus, run_command
 from save_load_semantics import (EXPECTED_INSTEAD_ERRORS, INSTEAD, SDL, SLOTS, equal, instead_slot_events,
                                 projection, prove_sdl_slot, prove_without_saves, raw_rows,
                                 reject_missing, verify_phase)
@@ -190,6 +191,18 @@ class PairTests(unittest.TestCase):
 
 @unittest.skipUnless(sys.platform.startswith("linux"), "Нужны Linux subreaper и pidfd")
 class ProcessTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("dbus-run-session"), "Не установлен dbus-run-session")
+    def test_private_bus_is_reaped_without_shared_socket(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp).resolve()
+            command = [*private_bus(root), sys.executable, "-c",
+                       "import os; print(os.environ['DBUS_SESSION_BUS_ADDRESS'])"]
+            result = run_command(command, root / "case", root, 5)
+            strict_result(result, 0)
+            address = (root / "case/stdout.log").read_text()
+            self.assertIn("unix:abstract=nlb-save-load-", address)
+            self.assertEqual(len(result["reaped"]), 2)
+
     def test_timeout_and_early_exit_clean_only_owned_children(self):
         # Дочерний процесс меняет сессию и сообщает о готовности через pipe.
         # Внешний соседний процесс специально остаётся живым.

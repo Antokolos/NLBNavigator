@@ -247,7 +247,8 @@ def first_branch(phase, engine, rows, receipt):
 
 
 def reject_missing(phase, output, engine, rows, runner_stderr):
-    require(not (output / SLOTS[engine]).exists(), f"{engine}: пустой слот появился после отказа")
+    slot = output / SLOTS[engine]
+    require(not slot.exists() and not slot.is_symlink(), f"{engine}: пустой слот появился после отказа")
     if engine == SDL:
         shots = phase.route["steps"]
         expected = [
@@ -291,7 +292,7 @@ def prove_without_saves(output, engine, rows):
         root = output / SLOTS[SDL].parent
         allowed = set()
     saves = [str(path.relative_to(root)) for path in root.rglob("*")
-             if (not path.is_dir() or path.is_symlink()) and path.relative_to(root) not in allowed]
+             if path.is_symlink() or (not path.is_dir() and path.relative_to(root) not in allowed)]
     commands = [row["command"] for row in rows
                 if row["command"].partition(" ")[0] in ("save", "load", "key:f5", "key:f9")]
     require(not saves and not commands, f"D1: появились записи сохранений: {saves}, {commands}")

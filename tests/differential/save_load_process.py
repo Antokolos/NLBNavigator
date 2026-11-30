@@ -6,6 +6,7 @@ import signal
 import subprocess
 import sys
 import time
+import uuid
 from pathlib import Path
 
 POLL = 0.025
@@ -137,12 +138,26 @@ def isolated_environment(profile):
                 OMP_NUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1")
 
 
+def private_bus(directory):
+    # Abstract-сокет не зависит от длины пути и не использует общий /tmp.
+    config = directory / "session-bus.conf"
+    address = "unix:abstract=nlb-save-load-" + uuid.uuid4().hex
+    with config.open("x", encoding="utf-8") as output:
+        output.write(
+            "<busconfig><type>session</type><auth>EXTERNAL</auth>"
+            f"<listen>{address}</listen>"
+            '<policy context="default"><allow send_destination="*"/>'
+            '<allow receive_sender="*"/><allow own="*"/></policy></busconfig>\n'
+        )
+    return ["dbus-run-session", f"--config-file={config}", "--"]
+
+
 def run_command(command, log, cwd, timeout, *, display=None):
     log.mkdir(parents=True, mode=0o700)
     env = isolated_environment(log / "profile")
     command = list(map(str, command))
     if display is not None:
-        command = ["xvfb-run", "-a", "-n", str(display), "-e", str(log / "xvfb.log"), "-s",
+        command = [*private_bus(log), "xvfb-run", "-a", "-n", str(display), "-e", str(log / "xvfb.log"), "-s",
                    "-screen 0 1920x1080x24 -noreset", *command]
     (log / "command.json").write_text(json.dumps(command, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     with (log / "supervisor.log").open("xb") as diagnostics:

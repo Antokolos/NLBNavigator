@@ -620,9 +620,10 @@ ctest --test-dir "$build_dir" --output-on-failure -R '^save_portion\.'
 Набор для Linux запускает штатный `run_route.py` в обоих движках и
 использует закреплённые версии книги, экспорта и базовой темы. Подготовьте
 собранный `nlb_sdl`, INSTEAD 3.5.2, привычные зависимости для Xvfb и
-Linux Python с `pidfd_open`/`pidfd_send_signal`. Передайте канонические
+Linux Python с `pidfd_open`/`pidfd_send_signal` и `dbus-run-session`. Передайте канонические
 пути и новые каталоги результатов с существующим родителем вне checkout
-и игровых данных. Каждый движок получает свой Xvfb и свой профиль.
+и игровых данных. Каждый движок получает свой Xvfb, профиль и D-Bus-сессию
+с отдельным абстрактным UNIX-сокетом.
 
 ```bash
 python3 tests/differential/check_wolfman_paired_save_load.py \
