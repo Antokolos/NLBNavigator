@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-forest-wolfiness-one-rowan-ending34",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 8411,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "8411": 0,
+        "8421": 0
+      },
+      "seconds": 185.711
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 9883,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "9908": 0,
+        "9907": 0,
+        "9883": 0,
+        "9893": 0
+      },
+      "seconds": 259.389
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 11474,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "11474": 0
+    },
+    "seconds": 92.471
+  },
+  "ok": true
+}

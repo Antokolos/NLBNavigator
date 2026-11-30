@@ -1,0 +1,49 @@
+{
+  "path": "catalog/wolfman-forest-wolfiness-one-hawthorn-ending39",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 4745,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "4745": 0,
+        "4765": 0
+      },
+      "seconds": 177.341
+    },
+    "instead": {
+      "exit": 0,
+      "pid": 5654,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "5681": 0,
+        "5680": 0,
+        "5654": 0,
+        "5664": 0
+      },
+      "seconds": 320.137
+    }
+  },
+  "comparator": {
+    "exit": 0,
+    "pid": 8084,
+    "timed_out": false,
+    "cancelled": false,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "8084": 0
+    },
+    "seconds": 78.331
+  },
+  "ok": true
+}

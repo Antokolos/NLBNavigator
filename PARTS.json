@@ -6,5 +6,61 @@
       "acceptance/phases/ending/nlbnavigator/state-log.jsonl.part-002.txt"
     ],
     "sha256": "b9f0f5f9e147ef94b7373ce32c5dc1aaed27a871ae24f74fab0f2912cf90ba87"
+  },
+  {
+    "original": "catalog/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+    "parts": [
+      "catalog/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl.part-001.txt",
+      "catalog/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl.part-002.txt"
+    ],
+    "sha256": "753ab6a797d16f96682b47e01ceeed350b1f63bd2bbcf70a746f26b9571e14e9"
+  },
+  {
+    "original": "catalog/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl",
+    "parts": [
+      "catalog/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl.part-001.txt",
+      "catalog/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl.part-002.txt"
+    ],
+    "sha256": "0ea4248cf0f3e9d5e02e1936cf6ccfa01bf07d97e5412645edab33c54e97d18a"
+  },
+  {
+    "original": "catalog/wolfman-guard-high-wolves-talk/nlbnavigator/state-log.jsonl",
+    "parts": [
+      "catalog/wolfman-guard-high-wolves-talk/nlbnavigator/state-log.jsonl.part-001.txt",
+      "catalog/wolfman-guard-high-wolves-talk/nlbnavigator/state-log.jsonl.part-002.txt"
+    ],
+    "sha256": "8c38fa08c6bdc5a697a647368085d5bfd0b6375574defef06e55df793eadaf07"
+  },
+  {
+    "original": "catalog/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl",
+    "parts": [
+      "catalog/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl.part-001.txt",
+      "catalog/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl.part-002.txt"
+    ],
+    "sha256": "dc2d1c75164bcb7718a377c8a01066f616fb8ddeceb023d6b084cf3c5d5730a8"
+  },
+  {
+    "original": "catalog/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+    "parts": [
+      "catalog/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl.part-001.txt",
+      "catalog/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl.part-002.txt"
+    ],
+    "sha256": "f07d105f95617a4b4c6d74676d83a5dbc9189a03188b44776939a7ff7d7e47fc"
+  },
+  {
+    "original": "catalog/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+    "parts": [
+      "catalog/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl.part-001.txt",
+      "catalog/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl.part-002.txt"
+    ],
+    "sha256": "19492fc494de65c73ace7792ea28267303356c979f4b50177ebd5a8ef6a2d876"
+  },
+  {
+    "original": "catalog/wolfman-police-hospital-doctor/nlbnavigator/state-log.jsonl",
+    "parts": [
+      "catalog/wolfman-police-hospital-doctor/nlbnavigator/state-log.jsonl.part-001.txt",
+      "catalog/wolfman-police-hospital-doctor/nlbnavigator/state-log.jsonl.part-002.txt"
+    ],
+    "sha256": "da04d33ac95ad35e78510171500f976d3922d2fb82289e20c88a79b1f6c6b05f"
   }
 ]

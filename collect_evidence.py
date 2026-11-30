@@ -10,12 +10,13 @@ out = Path(sys.argv[1])
 assert out.resolve() == out and out.is_dir() and not any(out.iterdir())
 initial = "--initial" in sys.argv
 input_dirs = ("acceptance", "acceptance-retry", "static-acceptance", "verification", "legacy68", "legacy69",
-              "legacy68-retry", "legacy69-retry", "lua-lifecycle", "catalog", "catalog-retry")
+              "legacy68-retry", "legacy69-retry", "lua-lifecycle", "catalog", "catalog-retry", "diagnose-missing")
 if initial:
     input_dirs = tuple(name for name in input_dirs if not name.startswith("catalog"))
 paths = [path for name in input_dirs for path in (root / name).rglob("*")]
 paths += [root / name for name in ("REVIEW_REPORT.md", "metadata.json", "accept_existing.py",
-                                  "lua-lifecycle.py", "collect_evidence.py")]
+                                  "lua-lifecycle.py", "collect_evidence.py",
+                                  "diagnose_process.py", "diagnose_missing.py")]
 paths += list((root / "build").glob("*/fixture/saves/*.sav"))
 key_frames = {
     "baseline": {"05-hospital-page3.png", "07-eat-doctor.png"},

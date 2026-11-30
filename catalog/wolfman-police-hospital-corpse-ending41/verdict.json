@@ -1,0 +1,42 @@
+{
+  "path": "catalog/wolfman-police-hospital-corpse-ending41",
+  "engines": {
+    "nlbnavigator": {
+      "exit": 0,
+      "pid": 4768,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "4768": 0,
+        "4785": 0
+      },
+      "seconds": 212.839
+    },
+    "instead": {
+      "exit": 1,
+      "pid": 5870,
+      "timed_out": false,
+      "cancelled": false,
+      "clean": true,
+      "leftover": true,
+      "signals": [
+        {
+          "pid": 5910,
+          "signal": "SIGTERM"
+        }
+      ],
+      "reaped": {
+        "5911": 0,
+        "5870": 1,
+        "5880": 0,
+        "5910": 0
+      },
+      "seconds": 216.557
+    }
+  },
+  "comparator": null,
+  "ok": false
+}

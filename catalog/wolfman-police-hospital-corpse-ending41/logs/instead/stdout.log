@@ -1,0 +1,77 @@
+[INSTEAD] starting step 1/53: wolfman-police-hospital-corpse-to-page13-choices.title
+[INSTEAD] completed 1/53: wolfman-police-hospital-corpse-to-page13-choices.title (5.63s, page=f7cb8bed-47a9-4ce2-b713-c9b53571c93f, portion=0/0, screen=page, vars=wolfiness=0,hp=0,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 2/53: wolfman-police-hospital-corpse-to-page13-choices.opening
+[INSTEAD] completed 2/53: wolfman-police-hospital-corpse-to-page13-choices.opening (5.12s, page=f12432d9-dd8f-40fc-97bd-f9a15cc21ff6, portion=0/10, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 3/53: wolfman-police-hospital-corpse-to-page13-choices.opening-next-portion
+[INSTEAD] completed 3/53: wolfman-police-hospital-corpse-to-page13-choices.opening-next-portion (5.55s, page=f12432d9-dd8f-40fc-97bd-f9a15cc21ff6, portion=1/10, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 4/53: wolfman-police-hospital-corpse-to-page13-choices.opening-choices
+[INSTEAD] completed 4/53: wolfman-police-hospital-corpse-to-page13-choices.opening-choices (6.93s, page=f12432d9-dd8f-40fc-97bd-f9a15cc21ff6, portion=9/10, screen=choices, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 5/53: wolfman-police-hospital-corpse-to-page13-choices.try-to-break-through-police
+[INSTEAD] completed 5/53: wolfman-police-hospital-corpse-to-page13-choices.try-to-break-through-police (6.75s, page=b12a01be-cd61-4dba-b427-1ce3afc06fc6, portion=0/10, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 6/53: wolfman-police-hospital-corpse-to-page13-choices.hospital-page3
+[INSTEAD] completed 6/53: wolfman-police-hospital-corpse-to-page13-choices.hospital-page3 (6.25s, page=8c1fa8c6-8027-43c8-8d8b-0bf454d5e717, portion=0/2, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 7/53: wolfman-police-hospital-corpse-to-page13-choices.hospital-page3-last
+[INSTEAD] completed 7/53: wolfman-police-hospital-corpse-to-page13-choices.hospital-page3-last (4.93s, page=8c1fa8c6-8027-43c8-8d8b-0bf454d5e717, portion=1/2, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 8/53: wolfman-police-hospital-corpse-to-page13-choices.hospital-choices
+[INSTEAD] completed 8/53: wolfman-police-hospital-corpse-to-page13-choices.hospital-choices (4.11s, page=8c1fa8c6-8027-43c8-8d8b-0bf454d5e717, portion=1/2, screen=choices, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 9/53: wolfman-police-hospital-corpse-to-page13-choices.eat-corpse
+[INSTEAD] completed 9/53: wolfman-police-hospital-corpse-to-page13-choices.eat-corpse (5.63s, page=a2b6a777-a95c-4518-8623-ec797a483c46, portion=0/2, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 10/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page14-portion-1
+[INSTEAD] completed 10/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page14-portion-1 (4.32s, page=a2b6a777-a95c-4518-8623-ec797a483c46, portion=1/2, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 11/53: wolfman-police-hospital-corpse-to-page13-choices.page5-after-corpse
+[INSTEAD] completed 11/53: wolfman-police-hospital-corpse-to-page13-choices.page5-after-corpse (7.36s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=0/6, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 12/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-1
+[INSTEAD] completed 12/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-1 (5.83s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=1/6, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 13/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-2
+[INSTEAD] completed 13/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-2 (4.25s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=2/6, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 14/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-3
+[INSTEAD] completed 14/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-3 (4.38s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=3/6, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 15/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-4
+[INSTEAD] completed 15/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-4 (4.24s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=4/6, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 16/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-5
+[INSTEAD] completed 16/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page5-portion-5 (4.26s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=5/6, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 17/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page6-portion-0
+[INSTEAD] completed 17/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page6-portion-0 (5.05s, page=4a4652ec-a6c1-4619-b82e-d469e6227589, portion=0/2, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 18/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page6-portion-1
+[INSTEAD] completed 18/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page6-portion-1 (4.6s, page=4a4652ec-a6c1-4619-b82e-d469e6227589, portion=1/2, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 19/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page7-portion-0
+[INSTEAD] completed 19/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page7-portion-0 (4.76s, page=2ff7b229-4eb9-4c30-8962-4d8ed95a490b, portion=0/1, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 20/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-0
+[INSTEAD] completed 20/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-0 (6.07s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=0/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 21/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-1
+[INSTEAD] completed 21/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-1 (5.29s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=1/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 22/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-2
+[INSTEAD] completed 22/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-2 (4.94s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=2/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 23/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-3
+[INSTEAD] completed 23/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-3 (5.54s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=3/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 24/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-4
+[INSTEAD] completed 24/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-4 (5.55s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=4/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 25/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-5
+[INSTEAD] completed 25/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-5 (5.67s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=5/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 26/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-6
+[INSTEAD] completed 26/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-6 (7.23s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=6/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 27/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-7
+[INSTEAD] completed 27/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-7 (6.32s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=7/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 28/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-8
+[INSTEAD] completed 28/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page12-portion-8 (6.06s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=8/9, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 29/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page13-portion-0
+[INSTEAD] completed 29/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-page13-portion-0 (5.81s, page=a470c96a-d30d-4944-80b4-4623c297afe3, portion=0/1, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 30/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-kitchen-choices
+[INSTEAD] completed 30/53: wolfman-police-hospital-corpse-to-page13-choices.corpse-kitchen-choices (8.0s, page=a470c96a-d30d-4944-80b4-4623c297afe3, portion=0/1, screen=choices, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 31/53: steal-food-from-kitchen
+[INSTEAD] completed 31/53: steal-food-from-kitchen (7.14s, page=338bd8d1-fc55-42c0-8e67-65f58628a5c0, portion=0/2, screen=page, vars=wolfiness=0,hp=2,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 32/53: kitchen-to-page10
+[INSTEAD] completed 32/53: kitchen-to-page10 (8.36s, page=e40f707a-3934-43b4-b302-9ea6b4461531, portion=0/1, screen=page, vars=wolfiness=0,hp=2,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 33/53: page10-to-forest-entry
+[INSTEAD] completed 33/53: page10-to-forest-entry (7.25s, page=05837065-8160-469f-8b29-e07d87549656, portion=0/1, screen=page, vars=wolfiness=0,hp=2,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 34/53: forest-entry-to-page17
+[INSTEAD] completed 34/53: forest-entry-to-page17 (8.1s, page=58180cad-f8db-42f7-a04a-994e1c56f991, portion=0/1, screen=page, vars=wolfiness=0,hp=2,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 35/53: page17-to-choices
+[INSTEAD] completed 35/53: page17-to-choices (8.32s, page=58180cad-f8db-42f7-a04a-994e1c56f991, portion=0/1, screen=choices, vars=wolfiness=0,hp=2,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 36/53: page17-choose-right
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: sending SIGTERM to process group 5905
+[INSTEAD] cleanup player: exited after SIGTERM with status 0
+[INSTEAD] cleanup openbox: sending SIGTERM to process group 5884
+[INSTEAD] cleanup openbox: exited after SIGTERM with status 0
+[INSTEAD] cleanup: process logs closed
