@@ -1,0 +1,4725 @@
+{
+  "schema": 1,
+  "navigator_commit": "810ae8bb9a82c1fb75dd190b477e375efd5cf9d5",
+  "pins": {
+    "book": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "game": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "phases": {
+    "baseline": {
+      "status": "passed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/baseline/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 4168,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "4168": 0,
+              "4188": 0
+            },
+            "seconds": 48.963
+          },
+          "states": {
+            "hospital-page3": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "doctor-page4-portion-1": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Вновь обретя звериный облик, вы настигли медработника уже в коридоре. Набросившись сзади, вы повалили его на пол и в мгновение ока перегрызли горло.",
+              "index": 1,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "doctor-page4-portion-2": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+              "index": 2,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "doctor-page4-portion-3": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {}
+        },
+        "instead": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/baseline/instead",
+          "process": {
+            "exit": 0,
+            "pid": 4172,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "4209": 0,
+              "4172": 0,
+              "4189": 0,
+              "4208": 0
+            },
+            "seconds": 67.008
+          },
+          "states": {
+            "hospital-page3": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "doctor-page4-portion-1": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Вновь обретя звериный облик, вы настигли медработника уже в коридоре. Набросившись сзади, вы повалили его на пол и в мгновение ока перегрызли горло.",
+              "index": 1,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "doctor-page4-portion-2": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+              "index": 2,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "doctor-page4-portion-3": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": null,
+              "model_choices": null
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": null,
+              "model_choices": null
+            }
+          },
+          "commands": {},
+          "game_pid": 4203
+        }
+      },
+      "comparator": {
+        "exit": 0,
+        "pid": 4444,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "4444": 0
+        },
+        "seconds": 15.613
+      }
+    },
+    "corpse-baseline": {
+      "status": "passed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/corpse-baseline/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 4485,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "4485": 0,
+              "4495": 0
+            },
+            "seconds": 39.19
+          },
+          "states": {
+            "eat-corpse": {
+              "page": "a2b6a777-a95c-4518-8623-ec797a483c46",
+              "screen": "page",
+              "visible": "Оскалив зубы, вы начали медленно подниматься со стола. Этого оказалось достаточно, чтобы патологоанатом с воплями выскочил из помещения.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {}
+        },
+        "instead": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/corpse-baseline/instead",
+          "process": {
+            "exit": 0,
+            "pid": 4496,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "4526": 0,
+              "4496": 0,
+              "4506": 0,
+              "4525": 0
+            },
+            "seconds": 50.713
+          },
+          "states": {
+            "eat-corpse": {
+              "page": "a2b6a777-a95c-4518-8623-ec797a483c46",
+              "screen": "page",
+              "visible": "Оскалив зубы, вы начали медленно подниматься со стола. Этого оказалось достаточно, чтобы патологоанатом с воплями выскочил из помещения.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": null,
+              "model_choices": null
+            }
+          },
+          "commands": {},
+          "game_pid": 4520
+        }
+      },
+      "comparator": {
+        "exit": 0,
+        "pid": 4880,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "4880": 0
+        },
+        "seconds": 9.717
+      }
+    },
+    "ending": {
+      "status": "passed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/ending/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 4900,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "4900": 0,
+              "4919": 0
+            },
+            "seconds": 190.096
+          },
+          "states": {
+            "page31-to-ending34": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "page",
+              "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+              "index": 0,
+              "count": 3,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": true,
+              "model_choices": []
+            },
+            "save-ending": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "page",
+              "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+              "index": 0,
+              "count": 3,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": true,
+              "model_choices": []
+            },
+            "first-page31-to-ending34-end-screen": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "end",
+              "visible": "Оборотень кинулся на вас. Вы резко выбросили из-за спины руку с зажатым в ней колом. Охранник, не успев остановиться, налетел грудью прямо на острую палку. Он заревел от боли и бросился на вас. Из его смертельных объятий вам уже не суждено было выбраться.",
+              "index": 2,
+              "count": 3,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": true,
+              "model_choices": []
+            },
+            "load-ending": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "page",
+              "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+              "index": 0,
+              "count": 3,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": true,
+              "model_choices": []
+            },
+            "second-page31-to-ending34-end-screen": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "end",
+              "visible": "Оборотень кинулся на вас. Вы резко выбросили из-за спины руку с зажатым в ней колом. Охранник, не успев остановиться, налетел грудью прямо на острую палку. Он заревел от боли и бросился на вас. Из его смертельных объятий вам уже не суждено было выбраться.",
+              "index": 2,
+              "count": 3,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": true,
+              "model_choices": []
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "save-ending": {
+              "verb": "save",
+              "index": 176,
+              "command": "menu:1",
+              "state": {
+                "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+                "screen": "page",
+                "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+                "index": 0,
+                "count": 3,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "4",
+                  "barExit": "true",
+                  "forestExit": "true",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "34",
+                "finished": true,
+                "model_choices": []
+              }
+            },
+            "load-ending": {
+              "verb": "load",
+              "index": 186,
+              "command": "menu:1",
+              "state": {
+                "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+                "screen": "page",
+                "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+                "index": 0,
+                "count": 3,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "4",
+                  "barExit": "true",
+                  "forestExit": "true",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "34",
+                "finished": true,
+                "model_choices": []
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/ending/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+            "bytes": 15024,
+            "sha256": "1dc9d24a35a2d2ede964bdc2f7b1f0e835adbb82f694046207c8ed2e5b682be9"
+          }
+        },
+        "instead": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/ending/instead",
+          "process": {
+            "exit": 0,
+            "pid": 4899,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "4940": 0,
+              "4939": 0,
+              "4899": 0,
+              "4920": 0
+            },
+            "seconds": 279.595
+          },
+          "states": {
+            "page31-to-ending34": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "page",
+              "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+              "index": 0,
+              "count": 3,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": null,
+              "model_choices": null
+            },
+            "save-ending": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "page",
+              "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+              "index": 0,
+              "count": 3,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": null,
+              "model_choices": null
+            },
+            "first-page31-to-ending34-end-screen": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "end",
+              "visible": [
+                "Попробовать ещё раз"
+              ],
+              "index": 2,
+              "count": 3,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": null,
+              "model_choices": null
+            },
+            "load-ending": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "page",
+              "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+              "index": 0,
+              "count": 3,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": null,
+              "model_choices": null
+            },
+            "second-page31-to-ending34-end-screen": {
+              "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+              "screen": "end",
+              "visible": [
+                "Попробовать ещё раз"
+              ],
+              "index": 2,
+              "count": 3,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "4",
+                "barExit": "true",
+                "forestExit": "true",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "34",
+              "finished": null,
+              "model_choices": null
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": null,
+              "model_choices": null
+            }
+          },
+          "commands": {
+            "save-ending": {
+              "verb": "save",
+              "seq": 478,
+              "command": "save /workspace/scratch/paired-suite.xL95uH/acceptance/phases/ending/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+                "screen": "page",
+                "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+                "index": 0,
+                "count": 3,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "4",
+                  "barExit": "true",
+                  "forestExit": "true",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "34",
+                "finished": null,
+                "model_choices": null
+              }
+            },
+            "load-ending": {
+              "verb": "load",
+              "seq": 495,
+              "command": "load /workspace/scratch/paired-suite.xL95uH/acceptance/phases/ending/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+                "screen": "page",
+                "visible": "На ней вы и остановили свой выбор. Вам удалось сломать толстую ветку под острым углом.  Соорудив примитивное оружие, вы вернулись к особняку.",
+                "index": 0,
+                "count": 3,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "4",
+                  "barExit": "true",
+                  "forestExit": "true",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "34",
+                "finished": null,
+                "model_choices": null
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/ending/instead/instead-appdata/saves/instead-game-overlay/save9",
+            "bytes": 81990,
+            "sha256": "aa0f1a871d0741bdbc826a56ba5900bb15b2b09f8e160ab9be4ecaf250365ecb"
+          },
+          "game_pid": 4934
+        }
+      },
+      "comparator": {
+        "exit": 0,
+        "pid": 6635,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "6635": 0
+        },
+        "seconds": 98.287
+      }
+    },
+    "cycles": {
+      "status": "passed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/cycles/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 7249,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "7249": 0,
+              "7269": 0
+            },
+            "seconds": 110.311
+          },
+          "states": {
+            "save-a": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "before-hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "before-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "before-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "load-a-1": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-1-hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-1-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-1-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "load-a-2": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-2-hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-2-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-2-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "load-a-3": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-3-hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-3-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "cycle-3-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "index": 36,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            },
+            "load-a-1": {
+              "verb": "load",
+              "index": 49,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            },
+            "load-a-2": {
+              "verb": "load",
+              "index": 62,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            },
+            "load-a-3": {
+              "verb": "load",
+              "index": 75,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/cycles/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+            "bytes": 13905,
+            "sha256": "9e8a2a57da012b29caec9c5f6da056616b263d3338a6fcd7496b54bfa17180b5"
+          }
+        },
+        "instead": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/cycles/instead",
+          "process": {
+            "exit": 0,
+            "pid": 7253,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "7293": 0,
+              "7292": 0,
+              "7253": 0,
+              "7270": 0
+            },
+            "seconds": 132.149
+          },
+          "states": {
+            "save-a": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "before-hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "before-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "before-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "load-a-1": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-1-hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-1-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-1-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "load-a-2": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-2-hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-2-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-2-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "load-a-3": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-3-hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-3-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "cycle-3-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": null,
+              "model_choices": null
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "seq": 110,
+              "command": "save /workspace/scratch/paired-suite.xL95uH/acceptance/phases/cycles/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": null,
+                "model_choices": null
+              }
+            },
+            "load-a-1": {
+              "verb": "load",
+              "seq": 131,
+              "command": "load /workspace/scratch/paired-suite.xL95uH/acceptance/phases/cycles/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": null,
+                "model_choices": null
+              }
+            },
+            "load-a-2": {
+              "verb": "load",
+              "seq": 158,
+              "command": "load /workspace/scratch/paired-suite.xL95uH/acceptance/phases/cycles/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": null,
+                "model_choices": null
+              }
+            },
+            "load-a-3": {
+              "verb": "load",
+              "seq": 185,
+              "command": "load /workspace/scratch/paired-suite.xL95uH/acceptance/phases/cycles/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": null,
+                "model_choices": null
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/cycles/instead/instead-appdata/saves/instead-game-overlay/save9",
+            "bytes": 62810,
+            "sha256": "81f200d4205163c929dd9c7e07f104ecce1614f5e48d7e25f88d8a5f27d55232"
+          },
+          "game_pid": 7287
+        }
+      },
+      "comparator": {
+        "exit": 0,
+        "pid": 8250,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "8250": 0
+        },
+        "seconds": 26.67
+      }
+    },
+    "a0-write": {
+      "status": "failed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a0-write/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 8349,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "8349": 0
+            },
+            "seconds": 31.239
+          },
+          "states": {
+            "save-a": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "index": 36,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+                "index": 0,
+                "count": 2,
+                "more": true,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a0-write/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+            "bytes": 13907,
+            "sha256": "32e99c1eb7d5175ed33fdefe6085c14faaef11d14831e95118d74c59f5c0869e"
+          }
+        },
+        "instead": {
+          "ok": false,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a0-write/instead",
+          "process": {
+            "exit": 0,
+            "pid": 8345,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": true,
+            "signals": [
+              {
+                "pid": 8385,
+                "signal": "SIGTERM"
+              }
+            ],
+            "reaped": {
+              "8386": 0,
+              "8345": 0,
+              "8365": 0,
+              "8385": 0
+            },
+            "seconds": 42.627
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': 0, 'pid': 8345, 'timed_out': False, 'cancelled': False, 'clean': True, 'leftover': True, 'signals': [{'pid': 8385, 'signal': 'SIGTERM'}], 'reaped': {'8386': 0, '8345': 0, '8365': 0, '8385': 0}, 'seconds': 42.627}",
+          "incomplete_trace": null
+        }
+      },
+      "comparator": null
+    },
+    "a1-roundtrip": {
+      "status": "passed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 8721,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "8721": 0
+            },
+            "seconds": 59.883
+          },
+          "states": {
+            "save-a": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "before-load-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "before-load-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "load-a": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "replay-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "replay-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "index": 39,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+                "index": 1,
+                "count": 2,
+                "more": false,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            },
+            "load-a": {
+              "verb": "load",
+              "index": 49,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+                "index": 1,
+                "count": 2,
+                "more": false,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+            "bytes": 13941,
+            "sha256": "a2fea3a13a1e606408b59180ee3f0d68a7d18dc50bedc4db2ec62dfb65b5e759"
+          }
+        },
+        "instead": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/instead",
+          "process": {
+            "exit": 0,
+            "pid": 8716,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "8759": 0,
+              "8716": 0,
+              "8735": 0,
+              "8758": 0
+            },
+            "seconds": 74.125
+          },
+          "states": {
+            "save-a": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "before-load-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "before-load-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "load-a": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "replay-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "replay-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": null,
+              "model_choices": null
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "seq": 114,
+              "command": "save /workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+                "index": 1,
+                "count": 2,
+                "more": false,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": null,
+                "model_choices": null
+              }
+            },
+            "load-a": {
+              "verb": "load",
+              "seq": 131,
+              "command": "load /workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+                "index": 1,
+                "count": 2,
+                "more": false,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": null,
+                "model_choices": null
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+            "bytes": 62769,
+            "sha256": "466da28263058ee9d0e66758c432f630f469a53066661dfac98b074070f02b87"
+          },
+          "game_pid": 8753
+        }
+      },
+      "comparator": {
+        "exit": 0,
+        "pid": 9225,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "9225": 0
+        },
+        "seconds": 17.254
+      }
+    },
+    "b2-roundtrip": {
+      "status": "passed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 9278,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "9278": 0,
+              "9288": 0
+            },
+            "seconds": 72.661
+          },
+          "states": {
+            "save-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+              "index": 2,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "before-load-doctor-page4-portion-3": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "before-load-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "load-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+              "index": 2,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "replay-doctor-page4-portion-3": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "replay-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "index": 51,
+              "command": "menu:1",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+                "index": 2,
+                "count": 4,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Далее",
+                    true
+                  ]
+                ]
+              }
+            },
+            "load-a": {
+              "verb": "load",
+              "index": 61,
+              "command": "menu:1",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+                "index": 2,
+                "count": 4,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Далее",
+                    true
+                  ]
+                ]
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+            "bytes": 13959,
+            "sha256": "c69b3739e1801cf74c20f62e30f325dec12fb964f60c81b5aa726d5fae4b92fe"
+          }
+        },
+        "instead": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/instead",
+          "process": {
+            "exit": 0,
+            "pid": 9289,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "9322": 0,
+              "9321": 0,
+              "9289": 0,
+              "9299": 0
+            },
+            "seconds": 99.713
+          },
+          "states": {
+            "save-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+              "index": 2,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "before-load-doctor-page4-portion-3": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "before-load-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": null,
+              "model_choices": null
+            },
+            "load-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+              "index": 2,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "replay-doctor-page4-portion-3": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "replay-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": null,
+              "model_choices": null
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": null,
+              "model_choices": null
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "seq": 138,
+              "command": "save /workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+                "index": 2,
+                "count": 4,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": null,
+                "model_choices": null
+              }
+            },
+            "load-a": {
+              "verb": "load",
+              "seq": 151,
+              "command": "load /workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+                "index": 2,
+                "count": 4,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": null,
+                "model_choices": null
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+            "bytes": 64367,
+            "sha256": "a5fb24fe1769cc4334eb23ba8a39321acf218b40307c36344abd8fcd81c6bad6"
+          },
+          "game_pid": 9316
+        }
+      },
+      "comparator": {
+        "exit": 0,
+        "pid": 10093,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "10093": 0
+        },
+        "seconds": 26.523
+      }
+    },
+    "b3-roundtrip": {
+      "status": "passed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 10155,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "10155": 0,
+              "10165": 0
+            },
+            "seconds": 70.937
+          },
+          "states": {
+            "save-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "before-load-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "load-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "replay-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "index": 54,
+              "command": "menu:1",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+                "index": 3,
+                "count": 4,
+                "more": false,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Далее",
+                    true
+                  ]
+                ]
+              }
+            },
+            "load-a": {
+              "verb": "load",
+              "index": 61,
+              "command": "menu:1",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+                "index": 3,
+                "count": 4,
+                "more": false,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Далее",
+                    true
+                  ]
+                ]
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+            "bytes": 13927,
+            "sha256": "c3113845136a1f58f46fbbb47730d7dd096e9b9c9c8f46d4557a6c678b8e14cc"
+          }
+        },
+        "instead": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/instead",
+          "process": {
+            "exit": 0,
+            "pid": 10166,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "10199": 0,
+              "10198": 0,
+              "10166": 0,
+              "10178": 0
+            },
+            "seconds": 98.428
+          },
+          "states": {
+            "save-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "before-load-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": null,
+              "model_choices": null
+            },
+            "load-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "replay-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": null,
+              "model_choices": null
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": null,
+              "model_choices": null
+            }
+          },
+          "commands": {
+            "save-a": {
+              "verb": "save",
+              "seq": 142,
+              "command": "save /workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+                "index": 3,
+                "count": 4,
+                "more": false,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": null,
+                "model_choices": null
+              }
+            },
+            "load-a": {
+              "verb": "load",
+              "seq": 151,
+              "command": "load /workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+                "index": 3,
+                "count": 4,
+                "more": false,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": null,
+                "model_choices": null
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+            "bytes": 64642,
+            "sha256": "6254f4b7c566c19dc8a5f6d8e01af53e9b3469a98ccbe957010be2f5f7aa6623"
+          },
+          "game_pid": 10193
+        }
+      },
+      "comparator": {
+        "exit": 0,
+        "pid": 10782,
+        "timed_out": false,
+        "cancelled": false,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "10782": 0
+        },
+        "seconds": 20.69
+      }
+    },
+    "missing-slot": {
+      "status": "failed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/missing-slot/nlbnavigator",
+          "process": {
+            "exit": 1,
+            "pid": 10851,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "10851": 1,
+              "10861": 0
+            },
+            "seconds": 8.157
+          },
+          "state_log_validation": {
+            "exit": 0,
+            "pid": 10943,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "10943": 0
+            },
+            "seconds": 0.058
+          },
+          "states": {
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {}
+        },
+        "instead": {
+          "ok": false,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/missing-slot/instead",
+          "process": {
+            "exit": 1,
+            "pid": 10862,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": true,
+            "signals": [
+              {
+                "pid": 10898,
+                "signal": "SIGTERM"
+              }
+            ],
+            "reaped": {
+              "10899": 0,
+              "10862": 1,
+              "10874": 0,
+              "10898": 0
+            },
+            "seconds": 16.926
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': 1, 'pid': 10862, 'timed_out': False, 'cancelled': False, 'clean': True, 'leftover': True, 'signals': [{'pid': 10898, 'signal': 'SIGTERM'}], 'reaped': {'10899': 0, '10862': 1, '10874': 0, '10898': 0}, 'seconds': 16.926}",
+          "incomplete_trace": null
+        }
+      },
+      "comparator": null
+    },
+    "choices-live": {
+      "status": "failed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/choices-live/nlbnavigator",
+          "process": {
+            "exit": 0,
+            "pid": 10986,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "10986": 0,
+              "11002": 0
+            },
+            "seconds": 51.752
+          },
+          "states": {
+            "save-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "leave-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "load-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "resave-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "save-choices": {
+              "verb": "save",
+              "index": 42,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "choices",
+                "visible": [
+                  "Съесть врача",
+                  "Съесть труп"
+                ],
+                "index": 1,
+                "count": 2,
+                "more": false,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            },
+            "load-choices": {
+              "verb": "load",
+              "index": 49,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "choices",
+                "visible": [
+                  "Съесть врача",
+                  "Съесть труп"
+                ],
+                "index": 1,
+                "count": 2,
+                "more": false,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            },
+            "resave-choices": {
+              "verb": "save",
+              "index": 53,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "choices",
+                "visible": [
+                  "Съесть врача",
+                  "Съесть труп"
+                ],
+                "index": 1,
+                "count": 2,
+                "more": false,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            }
+          },
+          "slot": {
+            "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/choices-live/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+            "bytes": 13922,
+            "sha256": "b7e45f0f05eff1a8e8ec4b4cfa043947d1ec81d806a12f856ee8c28194601b04"
+          }
+        },
+        "instead": {
+          "ok": false,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/choices-live/instead",
+          "process": {
+            "exit": 0,
+            "pid": 10981,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": true,
+            "signals": [
+              {
+                "pid": 11036,
+                "signal": "SIGTERM"
+              }
+            ],
+            "reaped": {
+              "11037": 0,
+              "10981": 0,
+              "10998": 0,
+              "11036": 0
+            },
+            "seconds": 67.954
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': 0, 'pid': 10981, 'timed_out': False, 'cancelled': False, 'clean': True, 'leftover': True, 'signals': [{'pid': 11036, 'signal': 'SIGTERM'}], 'reaped': {'11037': 0, '10981': 0, '10998': 0, '11036': 0}, 'seconds': 67.954}",
+          "incomplete_trace": null
+        }
+      },
+      "comparator": null
+    },
+    "a0-restart": {
+      "status": "blocked",
+      "dependencies_failed": [
+        "a0-write"
+      ]
+    },
+    "resave": {
+      "status": "blocked",
+      "dependencies_failed": [
+        "a0-write"
+      ]
+    },
+    "a1-restart": {
+      "status": "failed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-restart/nlbnavigator",
+          "transfer": {
+            "source_phase": "a1-roundtrip",
+            "engine": "nlbnavigator",
+            "source_before": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13941,
+              "sha256": "a2fea3a13a1e606408b59180ee3f0d68a7d18dc50bedc4db2ec62dfb65b5e759"
+            },
+            "source_after": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13941,
+              "sha256": "a2fea3a13a1e606408b59180ee3f0d68a7d18dc50bedc4db2ec62dfb65b5e759"
+            },
+            "destination_after": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-restart/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13941,
+              "sha256": "a2fea3a13a1e606408b59180ee3f0d68a7d18dc50bedc4db2ec62dfb65b5e759"
+            },
+            "identical": true
+          },
+          "process": {
+            "exit": 0,
+            "pid": 11554,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "11554": 0,
+              "11575": 0
+            },
+            "seconds": 22.905
+          },
+          "states": {
+            "load-a": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "replay-hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Съесть врача",
+                  true
+                ],
+                [
+                  "Съесть труп",
+                  true
+                ]
+              ]
+            },
+            "replay-eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "load-a": {
+              "verb": "load",
+              "index": 4,
+              "command": "menu:1",
+              "state": {
+                "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+                "screen": "page",
+                "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+                "index": 1,
+                "count": 2,
+                "more": false,
+                "variables": {
+                  "wolfiness": "0",
+                  "hp": "2",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "3",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Съесть врача",
+                    true
+                  ],
+                  [
+                    "Съесть труп",
+                    true
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "instead": {
+          "ok": false,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-restart/instead",
+          "transfer": {
+            "source_phase": "a1-roundtrip",
+            "engine": "instead",
+            "source_before": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/a1-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "bytes": 62769,
+              "sha256": "466da28263058ee9d0e66758c432f630f469a53066661dfac98b074070f02b87"
+            }
+          },
+          "process": {
+            "exit": 0,
+            "pid": 11555,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": true,
+            "signals": [
+              {
+                "pid": 11600,
+                "signal": "SIGTERM"
+              }
+            ],
+            "reaped": {
+              "11601": 0,
+              "11555": 0,
+              "11573": 0,
+              "11600": 0
+            },
+            "seconds": 27.129
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': 0, 'pid': 11555, 'timed_out': False, 'cancelled': False, 'clean': True, 'leftover': True, 'signals': [{'pid': 11600, 'signal': 'SIGTERM'}], 'reaped': {'11601': 0, '11555': 0, '11573': 0, '11600': 0}, 'seconds': 27.129}",
+          "incomplete_trace": null
+        }
+      },
+      "comparator": null
+    },
+    "b2-restart": {
+      "status": "failed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-restart/nlbnavigator",
+          "transfer": {
+            "source_phase": "b2-roundtrip",
+            "engine": "nlbnavigator",
+            "source_before": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13959,
+              "sha256": "c69b3739e1801cf74c20f62e30f325dec12fb964f60c81b5aa726d5fae4b92fe"
+            },
+            "source_after": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13959,
+              "sha256": "c69b3739e1801cf74c20f62e30f325dec12fb964f60c81b5aa726d5fae4b92fe"
+            },
+            "destination_after": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-restart/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13959,
+              "sha256": "c69b3739e1801cf74c20f62e30f325dec12fb964f60c81b5aa726d5fae4b92fe"
+            },
+            "identical": true
+          },
+          "process": {
+            "exit": 0,
+            "pid": 12024,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "12024": 0
+            },
+            "seconds": 23.798
+          },
+          "states": {
+            "load-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+              "index": 2,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "replay-doctor-page4-portion-3": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "replay-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "load-a": {
+              "verb": "load",
+              "index": 4,
+              "command": "menu:1",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+                "index": 2,
+                "count": 4,
+                "more": true,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Далее",
+                    true
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "instead": {
+          "ok": false,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-restart/instead",
+          "transfer": {
+            "source_phase": "b2-roundtrip",
+            "engine": "instead",
+            "source_before": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b2-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "bytes": 64367,
+              "sha256": "a5fb24fe1769cc4334eb23ba8a39321acf218b40307c36344abd8fcd81c6bad6"
+            }
+          },
+          "process": {
+            "exit": 0,
+            "pid": 12014,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": true,
+            "signals": [
+              {
+                "pid": 12063,
+                "signal": "SIGTERM"
+              }
+            ],
+            "reaped": {
+              "12064": 0,
+              "12014": 0,
+              "12026": 0,
+              "12063": 0
+            },
+            "seconds": 31.103
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': 0, 'pid': 12014, 'timed_out': False, 'cancelled': False, 'clean': True, 'leftover': True, 'signals': [{'pid': 12063, 'signal': 'SIGTERM'}], 'reaped': {'12064': 0, '12014': 0, '12026': 0, '12063': 0}, 'seconds': 31.103}",
+          "incomplete_trace": null
+        }
+      },
+      "comparator": null
+    },
+    "b3-restart": {
+      "status": "failed",
+      "engines": {
+        "nlbnavigator": {
+          "ok": true,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-restart/nlbnavigator",
+          "transfer": {
+            "source_phase": "b3-roundtrip",
+            "engine": "nlbnavigator",
+            "source_before": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13927,
+              "sha256": "c3113845136a1f58f46fbbb47730d7dd096e9b9c9c8f46d4557a6c678b8e14cc"
+            },
+            "source_after": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13927,
+              "sha256": "c3113845136a1f58f46fbbb47730d7dd096e9b9c9c8f46d4557a6c678b8e14cc"
+            },
+            "destination_after": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-restart/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+              "bytes": 13927,
+              "sha256": "c3113845136a1f58f46fbbb47730d7dd096e9b9c9c8f46d4557a6c678b8e14cc"
+            },
+            "identical": true
+          },
+          "process": {
+            "exit": 0,
+            "pid": 12200,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "12200": 0,
+              "12219": 0
+            },
+            "seconds": 17.637
+          },
+          "states": {
+            "load-a": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "replay-page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": false,
+              "model_choices": [
+                [
+                  "Далее",
+                  true
+                ]
+              ]
+            }
+          },
+          "commands": {
+            "load-a": {
+              "verb": "load",
+              "index": 4,
+              "command": "menu:1",
+              "state": {
+                "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+                "screen": "page",
+                "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+                "index": 3,
+                "count": 4,
+                "more": false,
+                "variables": {
+                  "wolfiness": "1",
+                  "hp": "3",
+                  "barExit": "false",
+                  "forestExit": "false",
+                  "wolvesTalk": "false",
+                  "guardDone": "false"
+                },
+                "background": "4",
+                "finished": false,
+                "model_choices": [
+                  [
+                    "Далее",
+                    true
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "instead": {
+          "ok": false,
+          "output": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-restart/instead",
+          "transfer": {
+            "source_phase": "b3-roundtrip",
+            "engine": "instead",
+            "source_before": {
+              "path": "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/b3-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+              "bytes": 64642,
+              "sha256": "6254f4b7c566c19dc8a5f6d8e01af53e9b3469a98ccbe957010be2f5f7aa6623"
+            }
+          },
+          "process": {
+            "exit": 0,
+            "pid": 12196,
+            "timed_out": false,
+            "cancelled": false,
+            "clean": true,
+            "leftover": true,
+            "signals": [
+              {
+                "pid": 12247,
+                "signal": "SIGTERM"
+              }
+            ],
+            "reaped": {
+              "12248": 0,
+              "12196": 0,
+              "12218": 0,
+              "12247": 0
+            },
+            "seconds": 22.179
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': 0, 'pid': 12196, 'timed_out': False, 'cancelled': False, 'clean': True, 'leftover': True, 'signals': [{'pid': 12247, 'signal': 'SIGTERM'}], 'reaped': {'12248': 0, '12196': 0, '12218': 0, '12247': 0}, 'seconds': 22.179}",
+          "incomplete_trace": null
+        }
+      },
+      "comparator": null
+    },
+    "choices-restart-doctor": {
+      "status": "blocked",
+      "dependencies_failed": [
+        "choices-live"
+      ]
+    },
+    "choices-restart-corpse": {
+      "status": "blocked",
+      "dependencies_failed": [
+        "choices-live"
+      ]
+    }
+  },
+  "status": "complete",
+  "ok": false,
+  "seconds": 1226.036
+}

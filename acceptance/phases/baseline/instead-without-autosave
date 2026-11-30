@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/paired-suite.xL95uH/checkout/tests/differential/check_wolfman_paired_save_load.py --disable-autosave /workspace/scratch/paired-suite.xL95uH/acceptance/phases/baseline/instead/instead-appdata /workspace/nlb-environment/instead/bin/sdl-instead "$@"

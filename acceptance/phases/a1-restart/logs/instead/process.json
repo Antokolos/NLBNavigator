@@ -1,0 +1,21 @@
+{
+  "exit": 0,
+  "pid": 11555,
+  "timed_out": false,
+  "cancelled": false,
+  "clean": true,
+  "leftover": true,
+  "signals": [
+    {
+      "pid": 11600,
+      "signal": "SIGTERM"
+    }
+  ],
+  "reaped": {
+    "11601": 0,
+    "11555": 0,
+    "11573": 0,
+    "11600": 0
+  },
+  "seconds": 27.129
+}

@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/scratch/paired-suite.xL95uH/checkout/tests/differential/run_route.py",
+  "--runtime",
+  "compare",
+  "--route",
+  "/workspace/scratch/paired-suite.xL95uH/acceptance/specs/ending.json",
+  "--output",
+  "/workspace/scratch/paired-suite.xL95uH/acceptance/phases/ending"
+]

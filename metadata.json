@@ -1,0 +1,11 @@
+{
+  "tested_head": "810ae8bb9a82c1fb75dd190b477e375efd5cf9d5",
+  "base": "b1bab21377b859609890181eb18446c6d6dfb363",
+  "pins": {
+    "book": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "game": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "environment": "Codex Cloud Linux, SDL 3.4.18, INSTEAD 3.5.2, Xvfb",
+  "player_sha256": "12ddb6bf99bcc71447f47807beafd0c984e0fd8f8c04ad5c11366e6724378542"
+}
