@@ -1,0 +1,29 @@
+{
+  "tested_head": "87d05f4bfd48bb1262a353cea71f49b5dc13116a",
+  "base": "b1bab21377b859609890181eb18446c6d6dfb363",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead-am_i_a_monster_vn": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "instead": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "tester": "Codex Cloud, Тестировщик issue #28",
+  "environment": {
+    "distribution": "Debian GNU/Linux 13 (trixie)",
+    "linux": "6.18.57",
+    "arch": "x86_64",
+    "python": "3.12.14",
+    "instead": "3.5.2",
+    "sdl3": "3.4.18",
+    "luajit": "2.1.1737090214",
+    "Xvfb": "1920x1080x24 -noreset"
+  },
+  "sha256": {
+    "nlb_sdl": "12ddb6bf99bcc71447f47807beafd0c984e0fd8f8c04ad5c11366e6724378542",
+    "nlb_save_portion_test": "a96fb95d8e2b412455b5cb04ab1fbf586c04862dd3101ea07e3b8aa645c9e119",
+    "sdl-instead": "2ea32c47664208ba5b718c787a423872c149d51da507b04c5c52ac8cafdf5097",
+    "run_route.py": "66f261d2d160ba8b4aa10de5d8713297b3fd075e71eceaae6d95b0753b003996"
+  },
+  "matrix_seconds": 1196.473,
+  "matrix_runner_invocations": 34,
+  "matrix_comparator_invocations": 16
+}

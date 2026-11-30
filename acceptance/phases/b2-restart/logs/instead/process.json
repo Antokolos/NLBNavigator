@@ -1,0 +1,15 @@
+{
+  "exit": 0,
+  "pid": 20038,
+  "timed_out": false,
+  "cancelled": false,
+  "clean": true,
+  "leftover": false,
+  "signals": [],
+  "reaped": {
+    "20038": 0,
+    "20061": 0,
+    "20040": 0
+  },
+  "seconds": 21.902
+}

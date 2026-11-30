@@ -1,0 +1,17 @@
+{
+  "cycles": {
+    "path": "/workspace/scratch/paired-suite.xL95uH/revision2/legacy69/runs/cycles/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62754,
+    "sha256": "42a39fc2a413eea9b6c3e1d757cf66fbb72845f6536e71768131737763ec8b90"
+  },
+  "original": {
+    "path": "/workspace/scratch/paired-suite.xL95uH/revision2/legacy69/runs/restart-save/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62601,
+    "sha256": "4188b44ae5a4623b9be5c04fd8581197e3be86a162c9356dc770b34d0ed55ab5"
+  },
+  "copied": {
+    "path": "/workspace/scratch/paired-suite.xL95uH/revision2/legacy69/runs/restart-load/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62601,
+    "sha256": "4188b44ae5a4623b9be5c04fd8581197e3be86a162c9356dc770b34d0ed55ab5"
+  }
+}
