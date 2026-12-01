@@ -1,0 +1,14 @@
+instead wolfman-guard-low-wolfiness-escape 1 None 32.73 /workspace/nlb-issue80-fix.9UtAagsi/out/final/pressure/1-wolfman-guard-low-wolfiness-escape
+instead wolfman-forest-wolfiness-two-page18-bypass 1 False 166.08 /workspace/nlb-issue80-fix.9UtAagsi/out/final/pressure/1-wolfman-forest-wolfiness-two-page18-bypass
+instead wolfman-forest-wolfiness-zero-right 1 False 177.68 /workspace/nlb-issue80-fix.9UtAagsi/out/final/pressure/1-wolfman-forest-wolfiness-zero-right
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/suite.py", line 114, in <module>
+    attempts.extend(job.result() for job in pending)
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/suite.py", line 114, in <genexpr>
+    attempts.extend(job.result() for job in pending)
+                    ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/threading.py", line 355, in wait
+    waiter.acquire()
+KeyboardInterrupt

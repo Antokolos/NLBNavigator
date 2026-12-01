@@ -1,0 +1,117 @@
+{
+  "runtime": "instead",
+  "route": "wolfman-guard-low-wolfiness-escape",
+  "result": {
+    "exit": 1,
+    "pid": 14404,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "14404": 1,
+      "14420": 0,
+      "14405": 0
+    },
+    "seconds": 32.73,
+    "monitor_pid": 14380,
+    "monitor_exit": 0
+  },
+  "ok": null,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 2082928216\nuser_usec 1966217374\nsystem_usec 116710842\nnice_usec 41390\nnr_periods 26078\nnr_throttled 5598\nthrottled_usec 432014939\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 2148707282\nuser_usec 2027684206\nsystem_usec 121023076\nnice_usec 45390\nnr_periods 26407\nnr_throttled 5926\nthrottled_usec 464686898\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "metrics": {
+    "import": {
+      "n": 5,
+      "p50": 0.8637259729994184,
+      "p95": 1.0559310149992598,
+      "max": 1.0559310149992598,
+      "bytes": 0,
+      "rcs": [
+        0
+      ]
+    },
+    "capture": {
+      "n": 5,
+      "p50": 1.8570877579995795,
+      "p95": 2.790740636999544,
+      "max": 2.790740636999544,
+      "bytes": 11968504,
+      "rcs": [
+        null
+      ]
+    },
+    "startup": {
+      "x11_ready": {
+        "kind": "ready",
+        "phase": "x11_ready",
+        "step": null,
+        "time_s": 0.04985886499980552,
+        "root_size": [
+          1920,
+          1080
+        ]
+      },
+      "openbox_ready": {
+        "kind": "ready",
+        "phase": "openbox_ready",
+        "step": null,
+        "time_s": 0.16386683200016705,
+        "window_id": "0x20011f"
+      },
+      "window_discovery": {
+        "kind": "ready",
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 1.271683807000045,
+        "window_id": "4194310",
+        "pid": 14468
+      },
+      "window_geometry": {
+        "kind": "ready",
+        "phase": "window_geometry",
+        "step": null,
+        "time_s": 1.27174672000001,
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "root_size": [
+          1920,
+          1080
+        ],
+        "window_id": "4194310"
+      },
+      "window_focus": {
+        "kind": "ready",
+        "phase": "window_focus",
+        "step": null,
+        "time_s": 1.2934036380001999,
+        "window_id": "4194310"
+      }
+    },
+    "failure": [
+      {
+        "phase": "trace",
+        "step": "robbery-final-portion",
+        "time_s": 32.06296816200029,
+        "type": "RuntimeError",
+        "message": "advance: после щелчка 1 нет подтверждённой сцены INSTEAD",
+        "cleanup_errors": []
+      }
+    ]
+  }
+}

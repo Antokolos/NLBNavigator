@@ -1,0 +1,74 @@
+[INSTEAD] starting step 1/34: title
+[INSTEAD] completed 1/34: title (3.32s, page=f7cb8bed-47a9-4ce2-b713-c9b53571c93f, portion=0/0, screen=page, vars=wolfiness=0,hp=0,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 2/34: opening
+[INSTEAD] completed 2/34: opening (5.69s, page=, portion=/, screen=, vars=wolfiness=,hp=,barExit=,forestExit=,wolvesTalk=,guardDone=)
+[INSTEAD] starting step 3/34: opening-next-portion
+[INSTEAD] completed 3/34: opening-next-portion (3.46s, page=f12432d9-dd8f-40fc-97bd-f9a15cc21ff6, portion=1/10, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 4/34: opening-choices
+[INSTEAD] completed 4/34: opening-choices (6.52s, page=f12432d9-dd8f-40fc-97bd-f9a15cc21ff6, portion=9/10, screen=choices, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 5/34: jump-over-fence
+[INSTEAD] completed 5/34: jump-over-fence (4.34s, page=5b5d038f-ce4d-4cc8-8bee-81de8528b1a5, portion=0/5, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 6/34: robbery-final-portion
+[INSTEAD] completed 6/34: robbery-final-portion (5.17s, page=5b5d038f-ce4d-4cc8-8bee-81de8528b1a5, portion=4/5, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 7/34: robbery-choices
+[INSTEAD] completed 7/34: robbery-choices (4.18s, page=5b5d038f-ce4d-4cc8-8bee-81de8528b1a5, portion=4/5, screen=choices, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 8/34: chase-robber
+[INSTEAD] completed 8/34: chase-robber (4.32s, page=5a8afdd9-5412-424e-b72e-1373d99795a2, portion=0/4, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 9/34: chase-robber-final-portion
+[INSTEAD] completed 9/34: chase-robber-final-portion (5.47s, page=5a8afdd9-5412-424e-b72e-1373d99795a2, portion=3/4, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 10/34: chase-branch-zoo
+[INSTEAD] completed 10/34: chase-branch-zoo (4.93s, page=5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915, portion=0/5, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 11/34: chase-branch-zoo-final-portion
+[INSTEAD] completed 11/34: chase-branch-zoo-final-portion (5.63s, page=5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915, portion=4/5, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 12/34: chase-branch-zero-condition
+[INSTEAD] completed 12/34: chase-branch-zero-condition (4.84s, page=ffa05a49-c979-4e9f-9b89-42936e21b81a, portion=0/12, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 13/34: zoo-escape-final-portion
+[INSTEAD] completed 13/34: zoo-escape-final-portion (8.53s, page=ffa05a49-c979-4e9f-9b89-42936e21b81a, portion=11/12, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 14/34: road-page
+[INSTEAD] completed 14/34: road-page (4.58s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=0/6, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 15/34: road-final-portion
+[INSTEAD] completed 15/34: road-final-portion (5.5s, page=c28ae684-785a-4442-8756-8f5a7e9fb0c1, portion=5/6, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 16/34: truckers-bar-entry
+[INSTEAD] completed 16/34: truckers-bar-entry (4.33s, page=4a4652ec-a6c1-4619-b82e-d469e6227589, portion=0/2, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 17/34: truckers-bar-final-portion
+[INSTEAD] completed 17/34: truckers-bar-final-portion (5.11s, page=4a4652ec-a6c1-4619-b82e-d469e6227589, portion=1/2, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 18/34: truckers-bar-greeting
+[INSTEAD] completed 18/34: truckers-bar-greeting (4.77s, page=2ff7b229-4eb9-4c30-8962-4d8ed95a490b, portion=0/1, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 19/34: wolfiness-zero-dialogue-outcome
+[INSTEAD] completed 19/34: wolfiness-zero-dialogue-outcome (4.49s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=0/9, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 20/34: wolfiness-zero-final-portion
+[INSTEAD] completed 20/34: wolfiness-zero-final-portion (6.21s, page=94e84eb0-0ba0-475f-b839-71da445fa595, portion=8/9, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 21/34: page13-zero-dialogue
+[INSTEAD] completed 21/34: page13-zero-dialogue (3.99s, page=a470c96a-d30d-4944-80b4-4623c297afe3, portion=0/1, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 22/34: page13-zero-choices
+[INSTEAD] completed 22/34: page13-zero-choices (3.13s, page=a470c96a-d30d-4944-80b4-4623c297afe3, portion=0/1, screen=choices, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 23/34: steal-food-from-kitchen
+[INSTEAD] completed 23/34: steal-food-from-kitchen (3.75s, page=338bd8d1-fc55-42c0-8e67-65f58628a5c0, portion=0/2, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 24/34: steal-food-final-portion
+[INSTEAD] completed 24/34: steal-food-final-portion (3.5s, page=338bd8d1-fc55-42c0-8e67-65f58628a5c0, portion=1/2, screen=page, vars=wolfiness=0,hp=3,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 25/34: page10-after-kitchen
+[INSTEAD] completed 25/34: page10-after-kitchen (4.4s, page=e40f707a-3934-43b4-b302-9ea6b4461531, portion=0/1, screen=page, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 26/34: forest-entry-wolfiness-zero
+[INSTEAD] completed 26/34: forest-entry-wolfiness-zero (5.53s, page=05837065-8160-469f-8b29-e07d87549656, portion=0/1, screen=page, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 27/34: wolfiness-not-greater-than-one-outcome
+[INSTEAD] completed 27/34: wolfiness-not-greater-than-one-outcome (4.99s, page=58180cad-f8db-42f7-a04a-994e1c56f991, portion=0/1, screen=page, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 28/34: forest-page-17-choices
+[INSTEAD] completed 28/34: forest-page-17-choices (4.92s, page=58180cad-f8db-42f7-a04a-994e1c56f991, portion=0/1, screen=choices, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 29/34: forest-page-17-right-to-page23
+[INSTEAD] completed 29/34: forest-page-17-right-to-page23 (4.75s, page=e10b657b-d06c-4b34-be66-a7322266755c, portion=0/1, screen=page, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 30/34: wolves-avoided-page25
+[INSTEAD] completed 30/34: wolves-avoided-page25 (6.21s, page=a27840f3-04f2-4156-8854-1abf0061e0c9, portion=0/1, screen=page, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 31/34: page25-traveler-branch-choices
+[INSTEAD] completed 31/34: page25-traveler-branch-choices (4.74s, page=a27840f3-04f2-4156-8854-1abf0061e0c9, portion=0/1, screen=choices, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 32/34: page25-left-to-page19
+[INSTEAD] completed 32/34: page25-left-to-page19 (4.1s, page=f87e0749-c4b3-4a3f-878b-47964d1994ab, portion=0/1, screen=page, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 33/34: page19-traveler-choices
+[INSTEAD] completed 33/34: page19-traveler-choices (4.49s, page=f87e0749-c4b3-4a3f-878b-47964d1994ab, portion=0/1, screen=choices, vars=wolfiness=0,hp=3,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 34/34: eat-traveler-page20
+[INSTEAD] completed 34/34: eat-traveler-page20 (4.09s, page=0d9f5052-9f0a-4a5d-892b-05d8ac7f713f, portion=0/1, screen=page, vars=wolfiness=1,hp=4,barExit=true,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: sending SIGTERM to process group 14443
+[INSTEAD] cleanup player: exited after SIGTERM with status 0
+[INSTEAD] cleanup openbox: sending SIGTERM to process group 14433
+[INSTEAD] cleanup openbox: exited after SIGTERM with status 0
+[INSTEAD] cleanup: process logs closed

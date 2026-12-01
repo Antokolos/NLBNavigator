@@ -1,0 +1,117 @@
+{
+  "runtime": "instead",
+  "route": "wolfman-forest-wolfiness-zero-right",
+  "result": {
+    "exit": 1,
+    "pid": 14391,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "14391": 1,
+      "14414": 0,
+      "14392": 0
+    },
+    "seconds": 177.677,
+    "monitor_pid": 14378,
+    "monitor_exit": 0
+  },
+  "ok": false,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 2082922561\nuser_usec 1966211718\nsystem_usec 116710842\nnice_usec 41390\nnr_periods 26078\nnr_throttled 5598\nthrottled_usec 432014939\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 2438459896\nuser_usec 2308322855\nsystem_usec 130137040\nnice_usec 45390\nnr_periods 27856\nnr_throttled 7375\nthrottled_usec 608236000\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "metrics": {
+    "import": {
+      "n": 34,
+      "p50": 0.7510825965000549,
+      "p95": 1.151458494000508,
+      "max": 1.3521685050000087,
+      "bytes": 0,
+      "rcs": [
+        0
+      ]
+    },
+    "capture": {
+      "n": 34,
+      "p50": 1.6674362234998625,
+      "p95": 2.5225482129999364,
+      "max": 2.560220611000659,
+      "bytes": 85822370,
+      "rcs": [
+        null
+      ]
+    },
+    "startup": {
+      "x11_ready": {
+        "kind": "ready",
+        "phase": "x11_ready",
+        "step": null,
+        "time_s": 0.008480851000058465,
+        "root_size": [
+          1920,
+          1080
+        ]
+      },
+      "openbox_ready": {
+        "kind": "ready",
+        "phase": "openbox_ready",
+        "step": null,
+        "time_s": 0.11702218000027642,
+        "window_id": "0x20011f"
+      },
+      "window_discovery": {
+        "kind": "ready",
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 0.7561785990001226,
+        "window_id": "6291462",
+        "pid": 14443
+      },
+      "window_geometry": {
+        "kind": "ready",
+        "phase": "window_geometry",
+        "step": null,
+        "time_s": 0.7562300250001499,
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "root_size": [
+          1920,
+          1080
+        ],
+        "window_id": "6291462"
+      },
+      "window_focus": {
+        "kind": "ready",
+        "phase": "window_focus",
+        "step": null,
+        "time_s": 0.824056897000446,
+        "window_id": "6291462"
+      }
+    },
+    "failure": [
+      {
+        "phase": "validation",
+        "step": null,
+        "time_s": 177.26198054900033,
+        "type": "RuntimeError",
+        "message": "Проверка INSTEAD не прошла: title: кадр пустой или почти одноцветный; opening: отсутствует Lua state trace для контрольной точки; opening: после действия нет новой сцены; inv/way и старый текст не подходят",
+        "cleanup_errors": []
+      }
+    ]
+  }
+}

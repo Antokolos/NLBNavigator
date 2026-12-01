@@ -1,0 +1,1 @@
+{"phase": "validation", "step": null, "time_s": 177.26198054900033, "type": "RuntimeError", "message": "Проверка INSTEAD не прошла: title: кадр пустой или почти одноцветный; opening: отсутствует Lua state trace для контрольной точки; opening: после действия нет новой сцены; inv/way и старый текст не подходят", "cleanup_errors": []}
