@@ -1,0 +1,40 @@
+{
+  "sha": "83120be64ad695928b204c64358030d969fa07dd",
+  "node_id": "C_kwDONh5YadoAKDgzMTIwYmU2NGFkNjk1OTI4YjIwNGM2NDM1ODAzMGQ5NjlmYTA3ZGQ",
+  "url": "https://api.github.com/repos/Antokolos/NLBNavigator/git/commits/83120be64ad695928b204c64358030d969fa07dd",
+  "html_url": "https://github.com/Antokolos/NLBNavigator/commit/83120be64ad695928b204c64358030d969fa07dd",
+  "author": {
+    "name": "Anton P. Kolosov",
+    "email": "antokolos@gmail.com",
+    "date": "2026-12-01T20:18:24Z"
+  },
+  "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-01T20:18:24Z"
+  },
+  "tree": {
+    "sha": "a26e9dd4026e08bff52e9c96f87c48fb5ad651a7",
+    "url": "https://api.github.com/repos/Antokolos/NLBNavigator/git/trees/a26e9dd4026e08bff52e9c96f87c48fb5ad651a7"
+  },
+  "message": "Merge 1159bade80646125925e2239c3715ecf87a4b0e5 into 0ebc446998d627cdfa2d9efa76f88393cd136f2f",
+  "parents": [
+    {
+      "sha": "0ebc446998d627cdfa2d9efa76f88393cd136f2f",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/git/commits/0ebc446998d627cdfa2d9efa76f88393cd136f2f",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/commit/0ebc446998d627cdfa2d9efa76f88393cd136f2f"
+    },
+    {
+      "sha": "1159bade80646125925e2239c3715ecf87a4b0e5",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/git/commits/1159bade80646125925e2239c3715ecf87a4b0e5",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/commit/1159bade80646125925e2239c3715ecf87a4b0e5"
+    }
+  ],
+  "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDyuQCRC1aQ7uu5UhlAAASX8QAKNbIxGLySeie6EqcuR5qG5P\nWLUFWajRM6HDWpOA08KQIlkx5csh0H8KEcURImKnrDqQ4UPcsle/xOWHPewCFLCM\nSIyX20C9OsJXCgp4w35JEiOgqbXbUicpHieoHp9Q7r3rH5fS5yEoIDuaEcdBh6j+\n0V4sB9PznoMcnCrVJkTB+Wp/smqvOgESHcpn7MNmI4c0MNRtyBjvqpd1EPj2ubSu\n3f/ZrDkWTibT67H90Q+yLsqMKpSnfx0yuTnxqa6JwXH+Uem8/j3uE7bl+YLqIf3w\nYWJ7UnEO2ca5LE9MepgcDSIT3SvAwEIi64jNtglFR4btWyhVHEnImTdnLcBC65L3\nwi/D6LCuWJkfzJbr8SFKxQrjXI4n+2C//8Mr3C7s5jX4VmkOZg2FcD3na/vrUaLa\nQ/P+7DM4vg2h8FXhYoB/igexLCR5khZwB0tmPGHDQTK5qIbrzQB2Fkc4YIUJJeHP\nPglO0XsngKkfARGa/SzJEjEmytjJLnog/RjrAI4lQpt7jLOMfhaczCB5JFq99PoQ\nmqVW+jX7zM2uf0zcivOdsFzcrYNF9ti1u3wXiEM8Wic/4M3bx6UCn1GaXFpQnukT\n4LXvizjUJ0Hu4nl0xReoftUg7Dokv/F5J8idjHeDu/JX6jOtiY+zjXZXYZVynDLl\nJSwDlUn+jwfhI0ZZp7uj\n=wvL3\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a26e9dd4026e08bff52e9c96f87c48fb5ad651a7\nparent 0ebc446998d627cdfa2d9efa76f88393cd136f2f\nparent 1159bade80646125925e2239c3715ecf87a4b0e5\nauthor Anton P. Kolosov <antokolos@gmail.com> 1796156304 +0000\ncommitter GitHub <noreply@github.com> 1796156304 +0000\n\nMerge 1159bade80646125925e2239c3715ecf87a4b0e5 into 0ebc446998d627cdfa2d9efa76f88393cd136f2f\n",
+    "verified_at": "2026-12-01T20:18:25Z"
+  }
+}
