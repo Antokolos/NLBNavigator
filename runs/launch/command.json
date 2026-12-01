@@ -1,0 +1,16 @@
+[
+  "dbus-run-session",
+  "--config-file=/workspace/nlb-issue80-fix.9UtAagsi/out/historical-xwininfo/launch/session-bus.conf",
+  "--",
+  "xvfb-run",
+  "-a",
+  "-n",
+  "218",
+  "-e",
+  "/workspace/nlb-issue80-fix.9UtAagsi/out/historical-xwininfo/launch/xvfb.log",
+  "-s",
+  "-screen 0 1920x1080x24 -noreset",
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/nlb-issue80-fix.9UtAagsi/work/explain-xwininfo-id.py",
+  "experiment"
+]

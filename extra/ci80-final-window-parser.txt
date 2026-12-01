@@ -1,0 +1,23 @@
+def find_instead_window(pid):
+    if IS_WINDOWS:
+        found = win_gui.find_window(pid)
+        if not found:
+            return None
+        hwnd, bounds = found
+        return (bounds[2] * bounds[3], hwnd, bounds[0], bounds[1], bounds[2], bounds[3])
+    result = run_command(["xdotool", "search", "--onlyvisible", "--pid", str(pid)], 3)
+    if result.returncode == 1 and not command_output(result):
+        return None  # Окно ещё не отображено.
+    require_command(result, "Не удалось найти окно INSTEAD по PID")
+    candidates = []
+    for window_id in result.stdout.split():
+        if not window_id.isdecimal():
+            raise RuntimeError(f"Некорректный идентификатор окна INSTEAD: {window_id}")
+        info = run_command(["xwininfo", "-id", window_id], 3)
+        if info.returncode and "(BadWindow)" in command_output(info):
+            continue  # Кандидат исчез до получения геометрии.
+        require_command(info, f"Не удалось получить геометрию окна {window_id}")
+        bounds = geometry(info.stdout)
+        if bounds and "Map State: IsViewable" in info.stdout:
+            _, _, width, height = bounds
+            if width >= 640 and height >= 400:

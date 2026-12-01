@@ -1,0 +1,53 @@
+{
+  "tested_head": "1159bade80646125925e2239c3715ecf87a4b0e5",
+  "cases": [
+    {
+      "exit": 0,
+      "result": "rejected",
+      "command": [
+        "xdotool",
+        "search",
+        "--onlyvisible",
+        "--pid",
+        "123"
+      ],
+      "simulated_rc": 1,
+      "simulated_stdout": "",
+      "simulated_stderr": "X Error: контролируемый пример\n",
+      "diagnostic": "Не удалось найти окно INSTEAD по PID, код 1: X Error: контролируемый пример",
+      "calls": [
+        [
+          "xdotool",
+          "search",
+          "--onlyvisible",
+          "--pid",
+          "123"
+        ]
+      ]
+    },
+    {
+      "exit": 0,
+      "result": "rejected",
+      "command": [
+        "xdotool",
+        "search",
+        "--onlyvisible",
+        "--pid",
+        "123"
+      ],
+      "simulated_rc": 0,
+      "simulated_stdout": "X\n",
+      "simulated_stderr": "",
+      "diagnostic": "Некорректный идентификатор окна INSTEAD: X",
+      "calls": [
+        [
+          "xdotool",
+          "search",
+          "--onlyvisible",
+          "--pid",
+          "123"
+        ]
+      ]
+    }
+  ]
+}

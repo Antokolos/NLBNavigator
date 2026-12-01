@@ -1,0 +1,17 @@
+def run_command(command, timeout_seconds=5, env=None, cwd=None):
+    return subprocess.run(
+        command, cwd=cwd, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+        text=True, encoding="utf-8", errors="replace", timeout=timeout_seconds
+    )
+def find_instead_window(pid):
+    if IS_WINDOWS:
+        found = win_gui.find_window(pid)
+        if not found:
+            return None
+        hwnd, bounds = found
+        return (bounds[2] * bounds[3], hwnd, bounds[0], bounds[1], bounds[2], bounds[3])
+    result = run_command(["xdotool", "search", "--onlyvisible", "--pid", str(pid)], 3)
+    candidates = []
+    for window_id in result.stdout.split():
+        info = run_command(["xwininfo", "-id", window_id], 3)
+        x_match = re.search(r"Absolute upper-left X:\s+(-?\d+)", info.stdout)

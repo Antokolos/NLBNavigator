@@ -1,0 +1,35 @@
+[
+  {
+    "exit": 0,
+    "stdout": "\nxwininfo: Window id: 0x21f (the root window) (has no name)\n\n  Absolute upper-left X:  0\n  Absolute upper-left Y:  0\n  Relative upper-left X:  0\n  Relative upper-left Y:  0\n  Width: 1920\n  Height: 1080\n  Depth: 24\n  Visual: 0x21\n  Visual Class: TrueColor\n  Border width: 0\n  Class: InputOutput\n  Colormap: 0x20 (installed)\n  Bit Gravity State: ForgetGravity\n  Window Gravity State: NorthWestGravity\n  Backing Store State: NotUseful\n  Save Under State: no\n  Map State: IsViewable\n  Override Redirect State: no\n  Corners:  +0+0  -0+0  -0-0  +0-0\n  -geometry 1920x1080+0+0\n\n",
+    "stderr": "",
+    "command": [
+      "xwininfo",
+      "-root"
+    ],
+    "seconds": 0.002263
+  },
+  {
+    "exit": null,
+    "exception": "TimeoutExpired",
+    "limit_seconds": 3,
+    "stdout": null,
+    "stderr": null,
+    "command": [
+      "xwininfo",
+      "-id",
+      "X"
+    ],
+    "seconds": 3.004323
+  },
+  {
+    "exit": 0,
+    "stdout": "\nxwininfo: Window id: 0x21f (the root window) (has no name)\n\n  Absolute upper-left X:  0\n  Absolute upper-left Y:  0\n  Relative upper-left X:  0\n  Relative upper-left Y:  0\n  Width: 1920\n  Height: 1080\n  Depth: 24\n  Visual: 0x21\n  Visual Class: TrueColor\n  Border width: 0\n  Class: InputOutput\n  Colormap: 0x20 (installed)\n  Bit Gravity State: ForgetGravity\n  Window Gravity State: NorthWestGravity\n  Backing Store State: NotUseful\n  Save Under State: no\n  Map State: IsViewable\n  Override Redirect State: no\n  Corners:  +0+0  -0+0  -0-0  +0-0\n  -geometry 1920x1080+0+0\n\n",
+    "stderr": "",
+    "command": [
+      "xwininfo",
+      "-root"
+    ],
+    "seconds": 0.002179
+  }
+]
