@@ -1,0 +1,6 @@
+award: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/achievements/award.log
+award: подтверждены вызов площадки и строки id/granted
+readback: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/achievements/readback.log
+readback: RIGHT_CHOICE записано, строк VILLAIN_PUNISHED: 2
+clean: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/achievements/clean.log
+clean: RIGHT_CHOICE записано, строк VILLAIN_PUNISHED: 0
