@@ -1,0 +1,1 @@
+{"phase": "window_discovery", "step": null, "time_s": 3.935531061000006, "type": "TimeoutExpired", "message": "Command '['xwininfo', '-id', '4194310']' timed out after 3 seconds", "cleanup_errors": []}

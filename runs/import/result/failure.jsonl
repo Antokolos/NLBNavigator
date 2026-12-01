@@ -1,0 +1,1 @@
+{"phase": "capture", "step": "title", "time_s": 7.779504905999971, "type": "RuntimeError", "message": "Не удалось снять X11-экран /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/target/import/result/00-title.png, код 124: ", "cleanup_errors": []}

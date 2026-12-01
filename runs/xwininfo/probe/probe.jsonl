@@ -1,0 +1,2 @@
+{"kind": "xvfb-paused", "t_ns": 249446325239, "pid": 1216, "argv": ["xwininfo", "-id", "4194310"]}
+{"kind": "xvfb-resumed", "t_ns": 252464490445, "pid": 1216}

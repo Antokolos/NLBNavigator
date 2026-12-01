@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/probe.py", line 147, in <module>
+    code = runner.main()
+           ^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py", line 2255, in main
+    report = run_instead(args, route, output_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py", line 1674, in run_instead
+    return _run_instead(args, route, output_dir, diagnostics)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py", line 1786, in _run_instead
+    window = find_instead_window(player.pid)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py", line 938, in find_instead_window
+    info = run_command(["xwininfo", "-id", window_id], 3)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/probe.py", line 107, in command
+    return original_command(args, *limits)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/instead_x11.py", line 59, in run_command
+    result = subprocess.run(command, cwd=cwd, env=env, capture_output=True,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['xwininfo', '-id', '4194310']' timed out after 3 seconds

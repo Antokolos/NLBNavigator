@@ -1,0 +1,2 @@
+{"kind": "xvfb-paused", "t_ns": 255639591602, "pid": 1268, "argv": ["timeout", "--kill-after=1s", "5s", "import", "-window", "root", "-define", "png:compression-level=1", "/workspace/nlb-issue80-fix.9UtAagsi/out/accepted/target/import/result/00-title.png.root.png"]}
+{"kind": "xvfb-resumed", "t_ns": 260644542513, "pid": 1268}

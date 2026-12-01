@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/probe.py", line 147, in <module>
+    code = runner.main()
+           ^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py", line 2255, in main
+    report = run_instead(args, route, output_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py", line 1674, in run_instead
+    return _run_instead(args, route, output_dir, diagnostics)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py", line 1889, in _run_instead
+    capture_root(path, window, player.pid, root_size)
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/probe.py", line 134, in capture
+    original_capture(path, bounds, pid, root_size)
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py", line 963, in capture_root
+    require_command(result, f"Не удалось снять X11-экран {path}")
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/instead_x11.py", line 81, in require_command
+    raise RuntimeError(f"{label}, код {result.returncode}: {command_output(result)}")
+RuntimeError: Не удалось снять X11-экран /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/target/import/result/00-title.png, код 124: 
