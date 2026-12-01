@@ -1,0 +1,190 @@
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+from types import SimpleNamespace
+import unittest
+from unittest.mock import patch
+
+import run_route
+from instead_x11 import CURRENT_DIAGNOSTICS, Diagnostics, check_bounds, run_command
+
+
+def event(seq, kind="scene", command="click true,1,960,540"):
+    return {"seq": seq, "kind": kind, "command": command, "rendered": "Текст"}
+
+
+@unittest.skipIf(sys.platform == "win32", "Проверки Linux/X11")
+class CaptureTests(unittest.TestCase):
+    def setUp(self):
+        import PIL.Image
+        self.image = PIL.Image
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.directory = Path(directory.name)
+        self.target = self.directory / "frame.png"
+        self.root_frame = self.directory / "frame.png.root.png"
+        self.bounds = (24, "21", 0, 0, 6, 4)
+        self.diagnostics = Diagnostics(self.directory)
+        token = CURRENT_DIAGNOSTICS.set(self.diagnostics)
+        self.addCleanup(CURRENT_DIAGNOSTICS.reset, token)
+
+    def png(self):
+        frame = self.image.new("RGB", (6, 4))
+        frame.putdata([(x * 10, x % 3, 255 - x) for x in range(24)])
+        frame.save(self.root_frame)
+        return hashlib.sha256(frame.tobytes()).hexdigest()
+
+    def capture(self, rc=0):
+        result = subprocess.CompletedProcess([], rc, stdout="вывод", stderr="ошибка" if rc else "")
+        data = self.root_frame.read_bytes() if self.root_frame.exists() else None
+        if data is not None:
+            self.root_frame.unlink()
+
+        def invoke(*_args):
+            if data is not None:
+                self.root_frame.write_bytes(data)
+            return result
+
+        with patch("run_route.run_command", side_effect=invoke) as command:
+            run_route.capture_root(self.target, self.bounds)
+        return command
+
+    def test_import_options_and_lossless_crop(self):
+        expected = self.png()
+        command = self.capture()
+        command.assert_called_once_with(
+            ["timeout", "--kill-after=1s", "5s", "import", "-window", "root",
+             "-define", "png:compression-level=1", str(self.root_frame)], 7)
+        with self.image.open(self.target) as image:
+            self.assertEqual(hashlib.sha256(image.tobytes()).hexdigest(), expected)
+        self.assertFalse(self.root_frame.exists())
+        entry = json.loads((self.directory / "x11-diagnostics.jsonl").read_text())
+        self.assertEqual(entry["root_size"], [6, 4])
+        self.assertGreater(entry["bytes"], 0)
+
+    def test_failures_by_return_code(self):
+        for rc in (1, 124, 137):
+            with self.subTest(rc=rc), self.assertRaisesRegex(RuntimeError, f"(?s)код {rc}.*ошибка"):
+                self.capture(rc)
+        self.assertFalse(self.target.exists())
+
+    def test_empty_missing_truncated_and_damaged_png(self):
+        with self.assertRaisesRegex(RuntimeError, "не создал непустой PNG"):
+            self.capture()
+        self.root_frame.touch()
+        with self.assertRaisesRegex(RuntimeError, "не создал непустой PNG"):
+            self.capture()
+        for damage in (lambda data: data[:len(data) // 2], lambda data: b"broken" + data):
+            self.png()
+            self.root_frame.write_bytes(damage(self.root_frame.read_bytes()))
+            with self.subTest(damage=damage), self.assertRaises((OSError, SyntaxError, ValueError)):
+                self.capture()
+            self.assertFalse(self.target.exists())
+            self.assertTrue(self.root_frame.exists())
+
+    def test_rejects_outside_root_before_crop(self):
+        self.png()
+        for bounds in ((1, 1, 6, 4), (-1, 0, 6, 4), (0, 0, 6, 5), (0, 0, 0, 4)):
+            with self.subTest(bounds=bounds), self.assertRaisesRegex(RuntimeError, "выходит за границы"):
+                check_bounds(bounds, (6, 4))
+        self.bounds = (24, "21", 1, 1, 6, 4)
+        with self.assertRaisesRegex(RuntimeError, "выходит за границы"):
+            self.capture()
+        self.assertFalse(self.target.exists())
+
+    def test_outer_timeout_keeps_both_streams_and_original_exception(self):
+        error = subprocess.TimeoutExpired(["import"], 7, output=b"out", stderr=b"err")
+        with patch("instead_x11.subprocess.run", side_effect=error), self.assertRaises(subprocess.TimeoutExpired) as caught:
+            run_command(["import"], 7)
+        self.assertIs(caught.exception, error)
+        entry = json.loads((self.directory / "x11-diagnostics.jsonl").read_text())
+        self.assertEqual((entry["rc"], entry["timeout_s"], entry["stdout"], entry["stderr"]),
+                         (None, 7, "out", "err"))
+
+    def test_failure_retains_raw_tsv_when_cleanup_fails(self):
+        game = self.directory / "game"
+        game.mkdir()
+        (game / "main.lua").touch()
+        (game / "module_ru.lua").touch()
+        theme = self.directory / "theme"
+        theme.mkdir()
+        (theme / "theme.ini").touch()
+        output = self.directory / "output"
+        output.mkdir()
+        runner = SimpleNamespace(game=game, base_theme=theme, instead_seed_save=None,
+                                 instead_binary=sys.executable)
+        wm = SimpleNamespace(pid=123, returncode=0, poll=lambda: 0)
+        player = SimpleNamespace(pid=124, returncode=None, poll=lambda: None)
+        raw = b"# seq\tkind\n1\tscene\n"
+        route = {"steps": [{"id": "title", "action": {"type": "capture"}, "screenshot": "title.png"}]}
+        primary = RuntimeError("первичный отказ кадра")
+
+        def spawn(argv, *, cwd=None, **kwargs):
+            if cwd is None:
+                return wm
+            (cwd / ".nlb-test-trace.tsv").write_bytes(raw)
+            return player
+
+        focus = subprocess.CompletedProcess([], 0, stdout="42\n", stderr="")
+        with patch("run_route.subprocess.Popen", side_effect=spawn), \
+             patch("run_route.root_window", return_value=(1920, 1080)), \
+             patch("run_route.openbox_window", return_value=None), \
+             patch("run_route.wait_openbox", return_value="0x2"), \
+             patch("run_route.find_instead_window", return_value=(1, "42", 0, 0, 1920, 1080)), \
+             patch("run_route.run_command", return_value=focus), \
+             patch("run_route.capture_root", side_effect=primary), \
+             patch("run_route.stop_process_group", side_effect=[RuntimeError("вторичный отказ"), None]) as cleanup, \
+             self.assertRaises(RuntimeError) as caught:
+            run_route.run_instead(runner, route, output)
+        self.assertIs(caught.exception, primary)
+        self.assertEqual(cleanup.call_count, 2)
+        self.assertEqual((output / "instead-state.tsv").read_bytes(), raw)
+        failure = json.loads((output / "failure.jsonl").read_text())
+        self.assertEqual((failure["phase"], failure["step"], failure["message"]),
+                         ("capture", "title", str(primary)))
+        self.assertEqual(failure["cleanup_errors"], ["player: вторичный отказ"])
+
+
+class AdvanceTests(unittest.TestCase):
+    def setUp(self):
+        self.action = {"type": "advance", "x_ratio": 0.5, "y_ratio": 0.5, "clicks": {"instead": 2}}
+        self.trace = Path("test.tsv")
+        self.before = [event(1)]
+
+    def test_requires_fresh_click_scene(self):
+        non_confirming = [*self.before, event(2, "fmt"), event(3, command="save /tmp/autosave"),
+                          event(4, "event"), event(5, command="click false,1,960,540"),
+                          event(6, command="look"), event(7, command="click true,2,960,540")]
+        with patch("run_route.read_instead_trace", return_value=non_confirming):
+            self.assertIsNone(run_route.wait_instead_input_scene(self.action, self.trace, self.before, timeout=0)[0])
+        after = [*non_confirming, event(8)]
+        with patch("run_route.read_instead_trace", return_value=after):
+            self.assertEqual(run_route.wait_instead_input_scene(self.action, self.trace, self.before, timeout=0),
+                             (event(8), after))
+
+    def test_rejects_rewritten_prefix_and_nonmonotonic_seq(self):
+        for trace in ([event(1, command="look"), event(2)], [*self.before, event(1)]):
+            with self.subTest(trace=trace), patch("run_route.read_instead_trace", return_value=trace), \
+                 self.assertRaisesRegex(RuntimeError, "непрерывность"):
+                run_route.wait_instead_input_scene(self.action, self.trace, self.before, timeout=0)
+
+    def test_one_send_per_confirmation_with_no_retry_on_timeout(self):
+        events = [*self.before, event(2)]
+        with patch("run_route.read_instead_trace", side_effect=[self.before, events]), \
+             patch("run_route.execute_instead_action") as send, \
+             patch("run_route.wait_instead_input_scene", side_effect=[(event(2), events), (None, events)]) as wait, \
+             patch("run_route.time.sleep"), self.assertRaisesRegex(RuntimeError, "после щелчка 2"):
+            run_route.execute_instead_advance(self.action, None, self.trace, self.before)
+        self.assertEqual(send.call_count, 2)
+        self.assertEqual(wait.call_count, 2)
+        self.assertEqual(wait.call_args.args[-1], events)
+
+    def test_zero_clicks_leave_trace_and_input_untouched(self):
+        with patch("run_route.read_instead_trace") as read, patch("run_route.execute_instead_action") as send:
+            run_route.execute_instead_advance(dict(self.action, clicks={"instead": 0}),
+                                              None, self.trace, self.before)
+        read.assert_not_called()
+        send.assert_not_called()

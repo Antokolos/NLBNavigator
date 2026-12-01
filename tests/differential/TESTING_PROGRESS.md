@@ -474,3 +474,13 @@ run ID `45060932721`, HEAD `9a58d748f65a80f1029f8c759e41d7d6af9d9309` — SUCCES
   концовки сохраняется `screen: page` / `finished: true`.
 - Артефакт `nlb-sdl-test-logs`, ID `14769992316`, содержит объединённые
   runtime и comparison отчёты. Отдельные route artifacts также загружены.
+
+### Issue #80. Раздельная диагностика X11 и очереди INSTEAD
+
+На базе `0ebc446998d627cdfa2d9efa76f88393cd136f2f` лабораторная нагрузка
+воспроизвела тайм-аут `import` с кодом 124. Отдельная контролируемая пауза
+INSTEAD воспроизвела десять нажатий SDL и девять сцен `click` в Lua.
+Исторический тайм-аут `xwininfo` в CI 46390326571 требует отдельной
+диагностики. Артефакты сохраняют исходы успешных и неуспешных запусков.
+[Контрольные измерения](https://github.com/Antokolos/NLBNavigator/blob/9d11c403e8f01d5c0adaa1a2fb5d5a2c019c25c1/REVIEW_REPORT.md) ·
+[Первичные отказы](https://github.com/Antokolos/NLBNavigator/blob/aa29f05bc618beefec2a9c25634778f9f2a1a270/REVIEW_REPORT.md).

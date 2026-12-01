@@ -292,19 +292,21 @@ def prove_missing_step(phase, output, rows, report, route, stdout, input_log):
         "D5a: stdout не подтверждает начало и завершение load-missing")
 
     actions = [json.loads(line) for line in input_log.read_text(encoding="utf-8").splitlines()]
-    require(len(actions) >= 4 and all(item["exit"] == 0 for item in actions[-4:])
-            and all(item["exit"] in (0, 1) for item in actions[:-4])
+    require(len(actions) >= 5 and all(item["exit"] == 0 for item in actions[-5:])
+            and all(item["exit"] in (0, 1) for item in actions[:-5])
             and bool(actions[0]["display"]) and len({item["display"] for item in actions}) == 1,
             "D5a: отправка F9 через X11 не подтверждена")
-    search, focus, down, up = actions[-4:]
+    search, focus, focused, down, up = actions[-5:]
     expected_search = ["search", "--onlyvisible", "--pid", str(report["process"]["pid"])]
-    require(all(item["argv"] == expected_search for item in actions[:-3])
+    require(all(item["argv"] == expected_search for item in actions[:-4])
             and len(focus["argv"]) == 3 and focus["argv"][:2] == ["windowfocus", "--sync"]
             and focus["argv"][2] in search["stdout"].splitlines()
+            and focused["argv"] == ["getwindowfocus", "-f"]
+            and focused["stdout"].strip() == focus["argv"][2]
             and down["argv"] == ["keydown", "--delay", "0", "F9"]
             and up["argv"] == ["keyup", "--delay", "0", "F9"],
             "D5a: неверное окно или последовательность отправки F9")
-    return {"verb": "load-attempt", "step": MISSING, "x11": actions[-3:],
+    return {"verb": "load-attempt", "step": MISSING, "x11": actions[-4:],
             "route_sha256": metadata["route_sha256"], "game_delivery": "unobserved"}
 
 
