@@ -52,6 +52,18 @@ if state.path ~= trace_path then
     state.path, state.sequence = trace_path, last_seq
 end
 
+-- Состояние отрисовки публикуется отдельно от семантических строк и seq.
+-- Проверка только читает флаги экспорта и никогда не завершает анимацию.
+local readiness_path = os.getenv("NLB_TEST_READINESS")
+state.report_readiness = readiness_path and function()
+    local ready = type(vn) ~= "table" or vn.stopped == nil
+        or (vn.stopped and not vn.bg_changing and not vn.direct_lock)
+    local status = string.format("%d\t%s", state.last_scene or 0, ready and "ready" or "busy")
+    if status ~= state.last_readiness and append_line(readiness_path, status) then
+        state.last_readiness = status
+    end
+end or nil
+
 local unpack_values = table.unpack or unpack
 
 local function pack(...)
@@ -167,6 +179,7 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
     for index = 1, 25 do encoded[index] = encode_field(fields[index]) end
     if append_line(state.path, table.concat(encoded, "\t")) then
         state.sequence = sequence
+        if kind == "scene" then state.last_scene = sequence end
     end
 end
 
@@ -232,6 +245,8 @@ install("cmd", function(original, active)
             for index = 1, arguments.n do argument_text[index] = tostring(arguments[index]) end
             record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil)
         end
+        local current = rawget(_G, "__nlb_trace_state")
+        if log and current and current.report_readiness then current.report_readiness() end
         return unpack_values(returns, 1, returns.n)
     end
 end)

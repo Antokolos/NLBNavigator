@@ -95,6 +95,15 @@ class CaptureTests(unittest.TestCase):
             self.capture()
         self.assertFalse(self.target.exists())
 
+    def test_render_readiness_rejects_stale_busy_and_partial_lines(self):
+        marker = self.directory / "readiness.tsv"
+        for rows in ("2\tready\n", "3\tbusy\n", "3\tready"):
+            marker.write_text(rows, encoding="ascii")
+            with self.subTest(rows=rows), self.assertRaisesRegex(RuntimeError, "seq=3"):
+                run_route.wait_instead_render_ready(marker, [event(3)], timeout=0)
+        marker.write_text("3\tbusy\n3\tready\n", encoding="ascii")
+        run_route.wait_instead_render_ready(marker, [event(3)], timeout=0)
+
     def test_outer_timeout_keeps_both_streams_and_original_exception(self):
         error = subprocess.TimeoutExpired(["import"], 7, output=b"out", stderr=b"err")
         with patch("instead_x11.subprocess.run", side_effect=error), self.assertRaises(subprocess.TimeoutExpired) as caught:
@@ -134,6 +143,7 @@ class CaptureTests(unittest.TestCase):
              patch("run_route.openbox_window", return_value=None), \
              patch("run_route.wait_openbox", return_value="0x2"), \
              patch("run_route.find_instead_window", return_value=(1, "42", 0, 0, 1920, 1080)), \
+             patch("run_route.wait_instead_render_ready"), \
              patch("run_route.run_command", return_value=focus), \
              patch("run_route.capture_root", side_effect=primary), \
              patch("run_route.stop_process_group", side_effect=[RuntimeError("вторичный отказ"), None]) as cleanup, \

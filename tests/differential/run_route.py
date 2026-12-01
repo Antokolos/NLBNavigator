@@ -1232,6 +1232,34 @@ def wait_instead_input_scene(action, trace_path, before, timeout=INSTEAD_ADVANCE
         time.sleep(min(0.05, remaining))
 
 
+def wait_instead_render_ready(path, records, timeout=5.0):
+    """Дождаться окончания VN-перехода, не отправляя ввод и не меняя состояние."""
+    if path is None:
+        return
+    scene_seq = next((row["seq"] for row in reversed(records) if row["kind"] == "scene"), 0)
+    diagnostics = CURRENT_DIAGNOSTICS.get()
+    if diagnostics:
+        diagnostics.phase = "render_ready"
+    started = time.monotonic()
+    while True:
+        try:
+            lines = path.read_text(encoding="ascii").splitlines(keepends=True)
+        except FileNotFoundError:
+            lines = []
+        last = next((line for line in reversed(lines) if line.endswith("\n")), "")
+        fields = re.fullmatch(r"(\d+)\t(ready|busy)\n", last)
+        if fields and int(fields[1]) >= scene_seq and fields[2] == "ready":
+            if diagnostics:
+                diagnostics.event("render_ack", seq=int(fields[1]), seconds=time.monotonic() - started)
+            return
+        remaining = started + timeout - time.monotonic()
+        if remaining <= 0:
+            if diagnostics:
+                diagnostics.event("render_wait", seq=scene_seq, timeout_s=timeout, last_status=last)
+            raise RuntimeError(f"INSTEAD не завершил отрисовку сцены seq={scene_seq}")
+        time.sleep(min(0.05, remaining))
+
+
 def execute_instead_key_press(action, trace_path, before):
     key = str(action["key"])
     down = run_command(timeout_command(["xdotool", "keydown", "--delay", "0", key], 3), 5)
@@ -1262,7 +1290,7 @@ def execute_instead_key_press(action, trace_path, before):
     return confirmed, trace_identity(seen)
 
 
-def execute_instead_advance(action, window, trace_path, before):
+def execute_instead_advance(action, window, trace_path, before, readiness_path=None):
     click = dict(action, type="click")
     previous = trace_identity(before)
     diagnostics = CURRENT_DIAGNOSTICS.get()
@@ -1271,6 +1299,7 @@ def execute_instead_advance(action, window, trace_path, before):
         identity = trace_identity(before)
         if not trace_sequence_valid(before) or trace_reinitialized(previous, identity):
             raise RuntimeError("Перед щелчком advance изменилась уже подтверждённая трасса INSTEAD")
+        wait_instead_render_ready(readiness_path, before)
         if diagnostics:
             diagnostics.phase = "input"
         execute_instead_action(click, window)
@@ -1677,6 +1706,7 @@ def _run_instead(args, route, output_dir, diagnostics):
     adapter = Path(__file__).resolve().with_name("instead_trace.lua")
     create_instead_overlay(game, overlay)
     trace_path = (overlay / ".nlb-test-trace.tsv").resolve()
+    readiness_path = output_dir / "instead-readiness.tsv" if not IS_WINDOWS else None
 
     env = dict(os.environ)
     env["HOME"] = str(isolated_home)
@@ -1687,6 +1717,8 @@ def _run_instead(args, route, output_dir, diagnostics):
     env["SDL_AUDIODRIVER"] = "dummy"
     env["NLB_TEST_TRACE"] = str(trace_path)
     env["NLB_TEST_TRACE_ADAPTER"] = str(adapter)
+    if readiness_path is not None:
+        env["NLB_TEST_READINESS"] = str(readiness_path)
     if IS_WINDOWS:
         env["USERPROFILE"] = str(isolated_home)
         env["APPDATA"] = str(isolated_home / "AppData" / "Roaming")
@@ -1798,6 +1830,9 @@ def _run_instead(args, route, output_dir, diagnostics):
             if player.poll() is not None:
                 raise RuntimeError("INSTEAD завершился на шаге " + step["id"])
             before = read_instead_trace(trace_path)
+            if action["type"] != "capture" and not zero_advance:
+                wait_instead_render_ready(readiness_path, before)
+                diagnostics.phase = "input"
             cursor = max((record["seq"] for record in before), default=cursor)
             advance_sequence = None
             choose_index = None
@@ -1815,7 +1850,7 @@ def _run_instead(args, route, output_dir, diagnostics):
                 if advance_error:
                     trace_errors.append("{}: {}".format(step["id"], advance_error))
             elif action["type"] == "advance" and not IS_WINDOWS:
-                confirmed_identity = execute_instead_advance(action, window, trace_path, before)
+                confirmed_identity = execute_instead_advance(action, window, trace_path, before, readiness_path)
             elif action["type"] == "key" and menu_kind is None and not IS_WINDOWS:
                 key_scene, confirmed_identity = execute_instead_key_press(action, trace_path, before)
             else:
@@ -1848,6 +1883,7 @@ def _run_instead(args, route, output_dir, diagnostics):
                 menu_identity = trace_identity(observed)
                 diagnostics.event("slot_wait", seconds=time.monotonic() - started,
                                   command=menu_kind, seq=observed[-1]["seq"] if observed else None)
+            wait_instead_render_ready(readiness_path, read_instead_trace(trace_path))
             diagnostics.phase = "capture"
             path = screenshot_path(output_dir, step)
             capture_root(path, window, player.pid, root_size)
