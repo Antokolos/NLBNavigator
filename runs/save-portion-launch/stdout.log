@@ -1,0 +1,10 @@
+baseline: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/baseline.log
+first-portion: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/first-portion.log
+second-portion: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/second-portion.log
+second-portion-save: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/second-portion-save.log
+second-portion-restart: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/second-portion-restart.log
+middle-portion: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/middle-portion.log
+middle-portion-restart: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/middle-portion-restart.log
+baseline-page4-3: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/baseline-page4-3.log
+last-portion: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/last-portion.log
+last-portion-restart: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/save-portion/last-portion-restart.log
