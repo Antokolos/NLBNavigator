@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/run_route.py",
+  "--runtime",
+  "compare",
+  "--route",
+  "/workspace/nlb-issue80-fix.9UtAagsi/out/d1-ci-fix/result/specs/choices-restart-doctor.json",
+  "--output",
+  "/workspace/nlb-issue80-fix.9UtAagsi/out/d1-ci-fix/result/phases/choices-restart-doctor"
+]

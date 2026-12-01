@@ -1,0 +1,13 @@
+Оформление: тема игры: /workspace/nlb-issue80.vcv8HaXm/pins/export/themes/default; базовая тема: /workspace/nlb-issue80.vcv8HaXm/pins/instead/themes/default; фон страниц STANDARD (gfx/bg.jpg): /workspace/nlb-issue80.vcv8HaXm/pins/export/themes/default/gfx/bg.jpg; scr.gfx.bg: нет; шрифт текста: /workspace/nlb-issue80.vcv8HaXm/pins/export/themes/default/fonts/sans.ttf; щелчок (snd.click): /workspace/nlb-issue80.vcv8HaXm/pins/instead/themes/default/click.wav
+settle:2000
+shot:/workspace/nlb-issue80-fix.9UtAagsi/out/d1-ci-fix/result/phases/b2-restart/nlbnavigator/00-title.png
+key:f9
+menu:1
+settle:2500
+shot:/workspace/nlb-issue80-fix.9UtAagsi/out/d1-ci-fix/result/phases/b2-restart/nlbnavigator/load-a.png
+click:960,540
+settle:2000
+shot:/workspace/nlb-issue80-fix.9UtAagsi/out/d1-ci-fix/result/phases/b2-restart/nlbnavigator/replay-doctor-page4-portion-3.png
+click:960,540
+settle:3000
+shot:/workspace/nlb-issue80-fix.9UtAagsi/out/d1-ci-fix/result/phases/b2-restart/nlbnavigator/replay-page5-after-doctor.png
