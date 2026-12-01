@@ -1,0 +1,34 @@
+{
+  "runtime": "nlbnavigator",
+  "route": "wolfman-chase-robber",
+  "result": {
+    "exit": 0,
+    "pid": 4633,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "4633": 0,
+      "4634": 0,
+      "4651": 0
+    },
+    "seconds": 146.475,
+    "monitor_pid": 4631,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 1003473042\nuser_usec 956571717\nsystem_usec 46901325\nnice_usec 191136946\nnr_periods 6489\nnr_throttled 2832\nthrottled_usec 192627200\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 1291255342\nuser_usec 1233078044\nsystem_usec 58177298\nnice_usec 311681154\nnr_periods 7954\nnr_throttled 4061\nthrottled_usec 293949416\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

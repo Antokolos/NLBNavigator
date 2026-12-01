@@ -1,0 +1,32 @@
+{
+  "runtime": "compare",
+  "route": "wolfman-police-hospital-corpse",
+  "result": {
+    "exit": 0,
+    "pid": 22608,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "22608": 0
+    },
+    "seconds": 36.827,
+    "monitor_pid": 22607,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 7157909827\nuser_usec 6826586593\nsystem_usec 331323234\nnice_usec 2950344386\nnr_periods 39663\nnr_throttled 26140\nthrottled_usec 2076475068\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 7194844851\nuser_usec 6862929702\nsystem_usec 331915149\nnice_usec 2984539145\nnr_periods 40032\nnr_throttled 26140\nthrottled_usec 2076475068\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

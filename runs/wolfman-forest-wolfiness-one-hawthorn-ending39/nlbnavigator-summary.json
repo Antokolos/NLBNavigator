@@ -1,0 +1,34 @@
+{
+  "runtime": "nlbnavigator",
+  "route": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+  "result": {
+    "exit": 0,
+    "pid": 25196,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "25196": 0,
+      "25199": 0,
+      "25221": 0
+    },
+    "seconds": 163.88,
+    "monitor_pid": 25194,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 8322170492\nuser_usec 7944243038\nsystem_usec 377927453\nnice_usec 4016827009\nnr_periods 48686\nnr_throttled 27166\nthrottled_usec 2112831278\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 8557251794\nuser_usec 8167983897\nsystem_usec 389267896\nnice_usec 4231141323\nnr_periods 50325\nnr_throttled 27410\nthrottled_usec 2121719585\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

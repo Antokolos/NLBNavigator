@@ -1,0 +1,32 @@
+{
+  "runtime": "compare",
+  "route": "wolfman-guard-high-wolves-talk-ending38",
+  "result": {
+    "exit": 0,
+    "pid": 23321,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "23321": 0
+    },
+    "seconds": 59.659,
+    "monitor_pid": 23320,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 7420974041\nuser_usec 7076753224\nsystem_usec 344220816\nnice_usec 3186180113\nnr_periods 41584\nnr_throttled 26450\nthrottled_usec 2086910471\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 7480916233\nuser_usec 7135874958\nsystem_usec 345041274\nnice_usec 3242448758\nnr_periods 42181\nnr_throttled 26450\nthrottled_usec 2086910471\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

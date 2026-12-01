@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/run_route.py",
+  "--runtime",
+  "compare",
+  "--route",
+  "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/routes/wolfman-chase-robber.json",
+  "--output",
+  "/workspace/nlb-issue80-fix.9UtAagsi/out/accepted/catalog-parallel/wolfman-chase-robber"
+]

@@ -1,0 +1,34 @@
+{
+  "runtime": "nlbnavigator",
+  "route": "wolfman-guard-high-wolves-talk",
+  "result": {
+    "exit": 0,
+    "pid": 19169,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "19169": 0,
+      "19191": 0,
+      "19170": 0
+    },
+    "seconds": 170.027,
+    "monitor_pid": 19165,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 5646592448\nuser_usec 5385157863\nsystem_usec 261434585\nnice_usec 1912382517\nnr_periods 30029\nnr_throttled 23024\nthrottled_usec 1891005146\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 5966914085\nuser_usec 5686242044\nsystem_usec 280672040\nnice_usec 2074650726\nnr_periods 31730\nnr_throttled 24229\nthrottled_usec 1977106497\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

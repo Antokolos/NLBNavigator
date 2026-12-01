@@ -1,0 +1,33 @@
+{
+  "runtime": "nlbnavigator",
+  "route": "wolfman-forest-wolfiness-one-rowan-ending34",
+  "result": {
+    "exit": 0,
+    "pid": 23975,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "23975": 0,
+      "23977": 0
+    },
+    "seconds": 156.644,
+    "monitor_pid": 23973,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 7756377516\nuser_usec 7400333772\nsystem_usec 356043744\nnice_usec 3495768048\nnr_periods 44278\nnr_throttled 26726\nthrottled_usec 2096395827\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 7977735029\nuser_usec 7611257547\nsystem_usec 366477482\nnice_usec 3697513969\nnr_periods 45845\nnr_throttled 26962\nthrottled_usec 2104907101\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

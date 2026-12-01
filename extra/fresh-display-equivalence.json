@@ -1,0 +1,1594 @@
+{
+  "tested_head": "9128ff704d1d03d51a951fd0b599d76f75004053",
+  "replayed_with": "a6128e52a4007340db7a436b0c31fc5e9de2a49e",
+  "changed_files": [
+    "tests/differential/instead_x11.py",
+    "tests/differential/test_instead_x11.py"
+  ],
+  "verified": 52,
+  "cases": [
+    {
+      "mode": "serial",
+      "case": "1-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "1-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "1-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "2-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "2-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "2-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "3-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "3-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "3-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "4-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "4-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "4-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "5-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "5-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "serial",
+      "case": "5-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "1-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "1-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "1-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "2-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "2-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "2-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x40011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x40011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "3-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "3-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "3-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "4-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "4-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "4-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "5-wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "5-wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "pressure",
+      "case": "5-wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-chase-robber",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-eat-robber",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-one-kalina-ending34",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-one-rowan-ending34",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-three-ending37",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-two-left",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-two-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-two-page24-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-two-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-zero-left",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-zero-page18-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-zero-page25-bypass",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-forest-wolfiness-zero-right",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-guard-high-wolves-attack",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-guard-high-wolves-talk",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-guard-high-wolves-talk-ending38",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-guard-low-wolfiness-escape",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-opening",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-police-hospital-corpse",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-police-hospital-corpse-ending41",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x20011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x20011f"
+    },
+    {
+      "mode": "catalog-parallel",
+      "case": "wolfman-police-hospital-doctor",
+      "calls": [
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-root",
+          "_NET_SUPPORTING_WM_CHECK"
+        ],
+        [
+          "xprop",
+          "-id",
+          "0x40011f",
+          "_NET_SUPPORTING_WM_CHECK",
+          "_NET_WM_NAME"
+        ]
+      ],
+      "window": "0x40011f"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "runtime": "compare",
+  "route": "wolfman-eat-robber",
+  "result": {
+    "exit": 0,
+    "pid": 4467,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "4467": 0
+    },
+    "seconds": 45.023,
+    "monitor_pid": 4466,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 913868612\nuser_usec 870246796\nsystem_usec 43621815\nnice_usec 155018833\nnr_periods 6038\nnr_throttled 2527\nthrottled_usec 171401191\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 1003467258\nuser_usec 956566012\nsystem_usec 46901245\nnice_usec 191136946\nnr_periods 6489\nnr_throttled 2832\nthrottled_usec 192627200\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

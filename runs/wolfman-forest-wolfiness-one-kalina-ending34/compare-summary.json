@@ -1,0 +1,32 @@
+{
+  "runtime": "compare",
+  "route": "wolfman-forest-wolfiness-one-kalina-ending34",
+  "result": {
+    "exit": 0,
+    "pid": 25174,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "25174": 0
+    },
+    "seconds": 63.921,
+    "monitor_pid": 25173,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 8258132292\nuser_usec 7881003027\nsystem_usec 377129264\nnice_usec 3956418821\nnr_periods 48046\nnr_throttled 27166\nthrottled_usec 2112831278\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 8322168488\nuser_usec 7944241126\nsystem_usec 377927362\nnice_usec 4016827009\nnr_periods 48686\nnr_throttled 27166\nthrottled_usec 2112831278\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

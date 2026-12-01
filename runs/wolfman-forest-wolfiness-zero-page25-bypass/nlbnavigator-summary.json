@@ -1,0 +1,34 @@
+{
+  "runtime": "nlbnavigator",
+  "route": "wolfman-forest-wolfiness-zero-page25-bypass",
+  "result": {
+    "exit": 0,
+    "pid": 18110,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "18110": 0,
+      "18128": 0,
+      "18111": 0
+    },
+    "seconds": 151.84,
+    "monitor_pid": 18108,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 5247046420\nuser_usec 5003320296\nsystem_usec 243726124\nnice_usec 1722902523\nnr_periods 27974\nnr_throttled 21581\nthrottled_usec 1795900577\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 5541374349\nuser_usec 5282711553\nsystem_usec 258662795\nnice_usec 1866465405\nnr_periods 29493\nnr_throttled 22710\nthrottled_usec 1874623507\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

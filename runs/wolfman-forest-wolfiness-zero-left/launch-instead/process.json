@@ -1,0 +1,17 @@
+{
+  "exit": 0,
+  "pid": 7162,
+  "timed_out": false,
+  "cancelled": false,
+  "cancel_signal": null,
+  "supervisor_error": null,
+  "clean": true,
+  "leftover": false,
+  "signals": [],
+  "reaped": {
+    "7162": 0,
+    "7165": 0,
+    "7187": 0
+  },
+  "seconds": 154.538
+}

@@ -1,0 +1,32 @@
+{
+  "runtime": "compare",
+  "route": "wolfman-forest-wolfiness-two-right",
+  "result": {
+    "exit": 0,
+    "pid": 9462,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "9462": 0
+    },
+    "seconds": 61.638,
+    "monitor_pid": 9461,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 2788791543\nuser_usec 2661108494\nsystem_usec 127683048\nnice_usec 861760277\nnr_periods 15546\nnr_throttled 10607\nthrottled_usec 840797146\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 2910875191\nuser_usec 2780448346\nsystem_usec 130426844\nnice_usec 911036277\nnr_periods 16163\nnr_throttled 11014\nthrottled_usec 870195589\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

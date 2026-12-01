@@ -1,0 +1,32 @@
+{
+  "runtime": "compare",
+  "route": "wolfman-guard-high-wolves-attack",
+  "result": {
+    "exit": 0,
+    "pid": 21155,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "21155": 0
+    },
+    "seconds": 49.932,
+    "monitor_pid": 21154,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 6261349752\nuser_usec 5967235910\nsystem_usec 294113841\nnice_usec 2285962916\nnr_periods 33607\nnr_throttled 24777\nthrottled_usec 2002262764\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 6329012773\nuser_usec 6033919185\nsystem_usec 295093588\nnice_usec 2333148018\nnr_periods 34106\nnr_throttled 24810\nthrottled_usec 2002350483\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

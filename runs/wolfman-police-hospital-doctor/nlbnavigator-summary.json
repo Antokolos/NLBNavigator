@@ -1,0 +1,34 @@
+{
+  "runtime": "nlbnavigator",
+  "route": "wolfman-police-hospital-doctor",
+  "result": {
+    "exit": 0,
+    "pid": 21777,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "21777": 0,
+      "21802": 0,
+      "21779": 0
+    },
+    "seconds": 141.056,
+    "monitor_pid": 21775,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 6726255800\nuser_usec 6415026537\nsystem_usec 311229263\nnice_usec 2618733243\nnr_periods 36737\nnr_throttled 25535\nthrottled_usec 2047454123\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 6949473342\nuser_usec 6627943936\nsystem_usec 321529406\nnice_usec 2780118300\nnr_periods 38148\nnr_throttled 25932\nthrottled_usec 2069826836\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}
