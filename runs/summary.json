@@ -1,0 +1,126 @@
+{
+  "cases": [
+    {
+      "case": "unchanged",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-unchanged",
+        "unchanged"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "cmd",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-cmd",
+        "cmd"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "fmt",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-fmt",
+        "fmt"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "both",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-both",
+        "both"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "nested",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-nested",
+        "nested"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "scene",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-scene",
+        "scene"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "repeat",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-repeat",
+        "repeat"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "inflight",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-inflight",
+        "inflight"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "global-reset",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-global-reset",
+        "global-reset"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "append",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-append",
+        "append"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "new-file",
+      "command": [
+        "/workspace/nlb-issue80-fix.9UtAagsi/work/lua-run",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_instead_trace_lifecycle.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/instead_trace.lua",
+        "/workspace/nlb-issue80-fix.9UtAagsi/out/lua-ci-fix/lua-new-file",
+        "new-file"
+      ],
+      "exit": 0
+    }
+  ],
+  "exit": 0
+}
