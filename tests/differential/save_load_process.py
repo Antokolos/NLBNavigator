@@ -7,6 +7,7 @@ import subprocess
 import sys
 import time
 import uuid
+from contextlib import contextmanager
 from pathlib import Path
 
 POLL = 0.025
@@ -14,6 +15,27 @@ NATURAL_EXIT = 0.5
 TERM_GRACE = 1.0
 KILL_GRACE = 3.0
 PR_SET_CHILD_SUBREAPER = 36
+CANCEL_WAIT = TERM_GRACE + KILL_GRACE + NATURAL_EXIT + 2
+
+
+class Cancellation:
+    def __init__(self):
+        self.signal = None
+
+    def request(self, number, _frame=None):
+        # Обработчик работает в главном потоке. Он только сохраняет первый сигнал.
+        if self.signal is None:
+            self.signal = signal.Signals(number)
+
+    @contextmanager
+    def watch(self):
+        handlers = {number: signal.signal(number, self.request)
+                    for number in (signal.SIGINT, signal.SIGTERM)}
+        try:
+            yield self
+        finally:
+            for number, handler in handlers.items():
+                signal.signal(number, handler)
 
 
 def child_subreaper():
@@ -83,6 +105,14 @@ def drain(exits, seconds, sig=None, deliveries=None):
     return True
 
 
+def wait_game(pid, deadline, exits, cancellation):
+    while cancellation.signal is None and time.monotonic() < deadline:
+        reap(exits)
+        if pid in exits:
+            return
+        time.sleep(POLL)
+
+
 def supervise(directory, seconds, command):
     child_subreaper()
     # Проверка доступности /proc и pidfd до запуска игровых процессов.
@@ -92,37 +122,40 @@ def supervise(directory, seconds, command):
     os.close(fd)
     if not hasattr(signal, "pidfd_send_signal") or not hasattr(os, "P_PIDFD"):
         raise RuntimeError("Linux Python не предоставляет pidfd_send_signal")
-    cancelled = False
-
-    def cancel(_signum, _frame):
-        nonlocal cancelled
-        cancelled = True
-
-    signal.signal(signal.SIGTERM, cancel)
-    signal.signal(signal.SIGINT, cancel)
+    cancellation = Cancellation()
     exits, signals = {}, []
     started = time.monotonic()
-    with (directory / "stdout.log").open("xb") as stdout, (directory / "stderr.log").open("xb") as stderr:
-        process = subprocess.Popen(command, stdin=subprocess.DEVNULL, stdout=stdout, stderr=stderr)
-        deadline = started + seconds
-        while not cancelled and time.monotonic() < deadline:
-            reap(exits)
-            if process.pid in exits:
-                break
-            time.sleep(POLL)
-        timed_out = process.pid not in exits and not cancelled
-        # Осиротевшие потомки, в том числе setsid(), усыновляются этим subreaper.
-        # Короткое ожидание допускает штатный выход Xvfb после выхода оболочки.
-        clean = drain(exits, 0 if timed_out or cancelled else NATURAL_EXIT)
-        leftover = not clean and not timed_out and not cancelled
-        if not clean:
-            clean = drain(exits, TERM_GRACE, signal.SIGTERM, signals)
-        if not clean:
-            clean = drain(exits, KILL_GRACE, signal.SIGKILL, signals)
-        process.returncode = exits.get(process.pid)
-    return {"exit": process.returncode, "pid": process.pid, "timed_out": timed_out, "cancelled": cancelled,
-            "clean": clean, "leftover": leftover, "signals": signals, "reaped": exits,
-            "seconds": round(time.monotonic() - started, 3)}
+    error = None
+    with cancellation.watch(), (directory / "stdout.log").open("xb") as stdout, \
+            (directory / "stderr.log").open("xb") as stderr:
+        # До этой отметки игровой процесс запущен быть не может.
+        (directory / "supervisor.ready").touch(exist_ok=False)
+        process = None
+        timed_out = False
+        try:
+            if cancellation.signal is None:
+                process = subprocess.Popen(command, stdin=subprocess.DEVNULL, stdout=stdout, stderr=stderr)
+                wait_game(process.pid, started + seconds, exits, cancellation)
+                timed_out = process.pid not in exits and cancellation.signal is None
+        except BaseException as caught:
+            error = f"{type(caught).__name__}: {caught}"
+        finally:
+            interrupted = timed_out or cancellation.signal is not None or error is not None
+            # Осиротевшие потомки, в том числе setsid(), усыновляются этим subreaper.
+            # Короткое ожидание допускает штатный выход Xvfb после выхода оболочки.
+            clean = drain(exits, 0 if interrupted else NATURAL_EXIT)
+            leftover = not clean and not interrupted
+            if not clean:
+                clean = drain(exits, TERM_GRACE, signal.SIGTERM, signals)
+            if not clean:
+                clean = drain(exits, KILL_GRACE, signal.SIGKILL, signals)
+            if process is not None:
+                process.returncode = exits.get(process.pid)
+    return {"exit": process.returncode if process else None, "pid": process.pid if process else None,
+            "timed_out": timed_out, "cancelled": cancellation.signal is not None,
+            "cancel_signal": cancellation.signal.name if cancellation.signal else None,
+            "supervisor_error": error, "clean": clean, "leftover": leftover,
+            "signals": signals, "reaped": exits, "seconds": round(time.monotonic() - started, 3)}
 
 
 def isolated_environment(profile):
@@ -152,9 +185,35 @@ def private_bus(directory):
     return ["dbus-run-session", f"--config-file={config}", "--"]
 
 
-def run_command(command, log, cwd, timeout, *, display=None):
+def cancel_monitor(monitor, ready, number):
+    deadline = time.monotonic() + 1
+    while monitor.poll() is None and not ready.exists() and time.monotonic() < deadline:
+        time.sleep(POLL)
+    monitor.send_signal(number)
+    try:
+        return monitor.wait(timeout=CANCEL_WAIT)
+    except subprocess.TimeoutExpired as error:
+        raise RuntimeError(f"Наблюдатель {monitor.pid}: очистка после отмены не подтверждена") from error
+
+
+def wait_monitor(monitor, ready, cancellation):
+    if cancellation is None:
+        return monitor.wait()
+    while cancellation.signal is None:
+        try:
+            return monitor.wait(timeout=0.1)
+        except subprocess.TimeoutExpired:
+            pass
+    return cancel_monitor(monitor, ready, cancellation.signal)
+
+
+def run_command(command, log, cwd, timeout, *, display=None, cancellation=None, path_prefix=None):
+    if cancellation is not None and cancellation.signal is not None:
+        raise RuntimeError(f"Отмена до запуска: {cancellation.signal.name}")
     log.mkdir(parents=True, mode=0o700)
     env = isolated_environment(log / "profile")
+    if path_prefix is not None:
+        env["PATH"] = str(path_prefix) + os.pathsep + env["PATH"]
     command = list(map(str, command))
     if display is not None:
         command = [*private_bus(log), "xvfb-run", "-a", "-n", str(display), "-e", str(log / "xvfb.log"), "-s",
@@ -164,16 +223,18 @@ def run_command(command, log, cwd, timeout, *, display=None):
         monitor = subprocess.Popen([sys.executable, __file__, str(log), str(timeout), *command],
                                    env=env, cwd=cwd, stdout=diagnostics, stderr=subprocess.STDOUT,
                                    start_new_session=True)
+        ready = log / "supervisor.ready"
         try:
-            code = monitor.wait()
+            code = wait_monitor(monitor, ready, cancellation)
         except BaseException:
-            monitor.terminate()
-            monitor.wait(timeout=TERM_GRACE + KILL_GRACE + NATURAL_EXIT + 2)
+            if monitor.poll() is None:
+                cancel_monitor(monitor, ready, signal.SIGTERM)
             raise
     path = log / "process.json"
     if code != 0 or not path.is_file():
         raise RuntimeError(f"Наблюдатель завершился с кодом {code}, см. {log / 'supervisor.log'}")
-    return json.loads(path.read_text(encoding="utf-8"))
+    result = json.loads(path.read_text(encoding="utf-8"))
+    return dict(result, monitor_pid=monitor.pid, monitor_exit=code)
 
 
 if __name__ == "__main__":

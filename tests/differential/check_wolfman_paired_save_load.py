@@ -13,7 +13,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from save_load_process import run_command
+from save_load_process import Cancellation, run_command
 from save_load_semantics import (ENGINES, INSTEAD, SDL, SDL_HOME_SLOT, SLOTS, compare_phase,
                                 prove_sdl_slot, require, verify_phase)
 from wolfman_save_load_cases import HERE, build_phases, write_routes
@@ -74,26 +74,33 @@ def publish_summary(path, value):
     temporary.replace(path)
 
 
-def run_plan(phases, summary_path, metadata, execute):
+def run_plan(phases, summary_path, metadata, execute, cancellation=None):
     started = time.monotonic()
     summary = dict(metadata, phases={}, status="running", ok=False)
     publish_summary(summary_path, summary)
     outcomes = summary["phases"]
     for phase in phases:
+        if cancellation is not None and cancellation.signal is not None:
+            break
         unavailable = sorted(name for name in phase.dependencies() if outcomes[name]["status"] not in PASSED)
         result = ({"status": "blocked", "dependencies_failed": unavailable}
                   if unavailable else execute(phase, outcomes))
         outcomes[phase.name] = result
         print(f"{phase.name}: {result['status']}", flush=True)
         publish_summary(summary_path, summary)
-    summary["status"] = "complete"
-    summary["ok"] = all(result["status"] in PASSED for result in outcomes.values())
+    reason = cancellation.signal if cancellation is not None else None
+    if reason is not None:
+        summary.update(status="cancelled", cancel_signal=reason.name, exit_code=128 + reason)
+    else:
+        ok = len(outcomes) == len(phases) and all(result["status"] in PASSED for result in outcomes.values())
+        summary.update(status="complete", ok=ok, exit_code=int(not ok))
     summary["seconds"] = round(time.monotonic() - started, 3)
     publish_summary(summary_path, summary)
     return summary
 
 
 def strict_result(process, expected):
+    require(not process.get("supervisor_error"), f"Ошибка наблюдателя: {process.get('supervisor_error')}")
     require(process["clean"] and not any(process[key] for key in ("timed_out", "cancelled", "leftover")),
             f"Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {process}")
     require(process["exit"] == expected, f"Код {process['exit']}, ожидался {expected}")
@@ -156,10 +163,38 @@ def launcher(root, phase, args):
     return path
 
 
+def trace_xdotool(root, logs):
+    real = shutil.which("xdotool")
+    require(real is not None, "D5a: не найден xdotool")
+    directory = root / "input-tools"
+    directory.mkdir(mode=0o700)
+    wrapper = directory / "xdotool"
+    command = [sys.executable, __file__, "--record-x11", Path(real).resolve(), logs / "x11-input.jsonl"]
+    with wrapper.open("x", encoding="utf-8") as file:
+        file.write("#!/bin/sh\nexec " + shlex.join(map(str, command)) + ' "$@"\n')
+    wrapper.chmod(0o700)
+    return directory
+
+
+def record_xdotool(binary, destination, arguments):
+    result = subprocess.run([binary, *arguments], stdout=subprocess.PIPE)
+    sys.stdout.buffer.write(result.stdout)
+    sys.stdout.buffer.flush()
+    receipt = {"argv": arguments, "display": os.environ["DISPLAY"], "exit": result.returncode,
+               "stdout": result.stdout.decode("utf-8", errors="replace")}
+    with Path(destination).open("a", encoding="utf-8") as log:
+        log.write(json.dumps(receipt, ensure_ascii=False) + "\n")
+    return result.returncode
+
+
 class Matrix:
-    def __init__(self, args, output):
+    def __init__(self, args, output, cancellation=None):
         self.args = args
         self.output = output
+        self.cancellation = cancellation
+
+    def cancelled(self):
+        return self.cancellation is not None and self.cancellation.signal is not None
 
     def run_engine(self, phase, engine, root, outcomes, route, instead_binary):
         output = root / engine
@@ -190,16 +225,21 @@ class Matrix:
                     command += ["--instead-seed-save", source["path"]]
             require(not output.exists() and not output.is_symlink(), f"Нужен новый output: {output}")
             display = 620 if engine == SDL else 640
-            result["process"] = run_command(command, logs, REPO, args.case_timeout + 15, display=display)
+            path_prefix = trace_xdotool(root, logs) if phase.empty_slot and engine == INSTEAD else None
+            result["process"] = run_command(command, logs, REPO, args.case_timeout + 15, display=display,
+                                            cancellation=self.cancellation, path_prefix=path_prefix)
             strict_result(result["process"], 1 if phase.empty_slot else 0)
             stderr = (logs / "stderr.log").read_text(encoding="utf-8")
             if phase.empty_slot and engine == SDL:
                 validation = run_command(
                     [sys.executable, REPO / "tools/check_state_log.py", output / "state-log.jsonl",
-                     "--commands", "6"], root / "logs/validate-missing-sdl", REPO, 15)
+                     "--commands", "6"], root / "logs/validate-missing-sdl", REPO, 15,
+                    cancellation=self.cancellation)
                 result["state_log_validation"] = validation
                 strict_result(validation, 0)
-            states, receipts = verify_phase(phase, engine, output, result["process"]["exit"], stderr)
+            states, receipts = verify_phase(phase, engine, output, result["process"]["exit"], stderr,
+                                            route=route, stdout=logs / "stdout.log",
+                                            input_log=logs / "x11-input.jsonl")
             result.update(states=states, commands=receipts)
             writes = [value for value in receipts.values() if value["verb"] == "save"]
             if source or writes:
@@ -245,13 +285,16 @@ class Matrix:
                        for engine in ENGINES}
             engines = {engine: future.result() for engine, future in futures.items()}
         result = {"status": "failed", "engines": engines, "comparator": None}
+        if self.cancelled():
+            result["status"] = "cancelled"
+            return result
         if not all(engine["ok"] for engine in engines.values()):
             return result
         try:
             if not phase.empty_slot:
                 result["comparator"] = run_command(
                     [sys.executable, RUNNER, "--runtime", "compare", "--route", route, "--output", root],
-                    root / "logs/compare", REPO, self.args.case_timeout)
+                    root / "logs/compare", REPO, self.args.case_timeout, cancellation=self.cancellation)
                 verify_comparator(root, phase, result["comparator"])
             refs = {name: {key: value["states"] for key, value in outcomes[name]["engines"].items()}
                     for name in phase.dependencies()}
@@ -260,6 +303,8 @@ class Matrix:
             result["status"] = "expected_rejection" if phase.empty_slot else "passed"
         except (OSError, ValueError, RuntimeError, KeyError, TypeError, IndexError) as error:
             result["error"] = str(error)
+        if self.cancelled():
+            result["status"] = "cancelled"
         return result
 
 
@@ -308,16 +353,19 @@ def main(argv=None):
         print(f"Валидных фаз: {len(phases)}")
         return 0
     metadata = {"schema": 1, "navigator_commit": git(REPO, "rev-parse", "HEAD"), "pins": PINS}
-    matrix = Matrix(args, output)
-    result = run_plan(phases, output / "save-load-summary.json", metadata, matrix.run_phase)
+    with Cancellation().watch() as cancellation:
+        matrix = Matrix(args, output, cancellation)
+        result = run_plan(phases, output / "save-load-summary.json", metadata, matrix.run_phase, cancellation)
     print(f"Длительность: {result['seconds']} с")
-    return int(not result["ok"])
+    return result["exit_code"]
 
 
 if __name__ == "__main__":
     try:
         if sys.argv[1:2] == ["--disable-autosave"]:
             disable_autosave(Path(sys.argv[2]), sys.argv[3], sys.argv[4:])
+        if sys.argv[1:2] == ["--record-x11"]:
+            sys.exit(record_xdotool(sys.argv[2], sys.argv[3], sys.argv[4:]))
         sys.exit(main())
     except (OSError, ValueError, RuntimeError, KeyError) as error:
         sys.exit(str(error))

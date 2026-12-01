@@ -3,10 +3,10 @@ import json
 import re
 from pathlib import Path, PurePosixPath
 
-from run_route import (CHOICE_LINK, TRACE_VARIABLES, normalize_story_text, paragraphs_text,
-                       read_instead_trace, read_state_log, semantic_state, trace_sequence_valid,
+from run_route import (CHOICE_LINK, TRACE_VARIABLES, file_sha256, normalize_story_text, paragraphs_text,
+                       read_instead_trace, read_state_log, semantic_state,
                        variable_text)
-from wolfman_save_load_cases import (A, A0, A1, B, B0, B1, B2, B3, CHOICES, CORPSE, ENDING,
+from wolfman_save_load_cases import (HERE, A, A0, A1, B, B0, B1, B2, B3, CHOICES, CORPSE, ENDING,
                                     NEXT, OPTIONS, PAGE5, READING, TITLE)
 
 SDL, INSTEAD = "nlbnavigator", "instead"
@@ -15,6 +15,11 @@ SDL_HOME_SLOT = ".nlbnavigator/wolfman.saves/slot1.sav"
 SLOTS = {SDL: Path("nlbnavigator-home") / SDL_HOME_SLOT,
          INSTEAD: Path("instead-appdata/saves/instead-game-overlay/save9")}
 MISSING = "load-missing"
+TRACE_COLUMNS = (
+    "seq", "kind", "command", "arguments", "rendered", "page_id", "location_id", "room_id",
+    "screen_kind", "page_name", "background", "portion_index", "portion_count", "more",
+    "room_text", "action_text", "objects_text", "player_text", *TRACE_VARIABLES, "end_screen",
+)
 EXPECTED_INSTEAD_ERRORS = {
     f"{MISSING}: отсутствует Lua state trace для контрольной точки",
     f"{MISSING}: нет свежей записи команды load для save9 — выполнение не подтверждено",
@@ -37,10 +42,11 @@ def raw_rows(output, engine):
 
     path = output / "instead-state.tsv"
     content = path.read_text(encoding="utf-8")
-    header, *lines = content.splitlines()
-    require(header.startswith("# seq\tkind\tcommand\t") and header.endswith("\tend_screen")
-            and content.endswith("\n") and bool(lines), "Неполная TSV-трасса")
-    columns = len(header.split("\t"))
+    header, _, _ = content.partition("\n")
+    require(header == "# " + "\t".join(TRACE_COLUMNS), "TSV: неверный заголовок")
+    lines = content.splitlines()[1:]
+    require(content.endswith("\n") and bool(lines), "Неполная TSV-трасса")
+    columns = len(TRACE_COLUMNS)
     for line in lines:
         fields = line.split("\t")
         require(len(fields) == columns and fields[1] in ("fmt", "scene", "event", "inventory")
@@ -48,8 +54,10 @@ def raw_rows(output, engine):
                 and fields[13] in ("true", "false") and fields[-1] in ("true", "false"),
                 "Повреждённая строка TSV")
     rows = read_instead_trace(path)
-    require(len(rows) == len(lines) and rows[0]["seq"] == 1 and trace_sequence_valid(rows),
-            "TSV: повреждены строки или порядок seq")
+    # В новом overlay трасса пишет каждую запись и начинает с 1.
+    # Общий раннер по-прежнему допускает произвольный строго возрастающий seq.
+    require(len(rows) == len(lines) and all(row["seq"] == i for i, row in enumerate(rows, 1)),
+            "TSV: повреждены строки или нарушена непрерывность seq")
     return rows
 
 
@@ -246,9 +254,64 @@ def first_branch(phase, engine, rows, receipt):
                 f"INSTEAD: первое сюжетное действие {actions}")
 
 
-def reject_missing(phase, output, engine, rows, runner_stderr):
+def prove_missing_step(phase, output, rows, report, route, stdout, input_log):
+    metadata = report["metadata"]
+    require(json.loads(route.read_text(encoding="utf-8")) == phase.route
+            and metadata["route_sha256"] == file_sha256(route)
+            and metadata["runner_sha256"] == file_sha256(HERE / "run_route.py")
+            and metadata["appdata"] == str(output / "instead-appdata"),
+            "D5a: отчёт не относится к запущенному маршруту и профилю")
+    steps = phase.route["steps"]
+    names = [step["id"] for step in steps]
+    receipts = report["steps"]
+    require([step["id"] for step in receipts] == names
+            and all(step["screenshot"] == str(output / source["screenshot"])
+                    and (output / source["screenshot"]).stat().st_size > 0
+                    for step, source in zip(receipts, steps)),
+            "D5a: отчёт не подтверждает выполнение обоих шагов")
+    records = report["state_records"]
+    require(len(records) == 1 and records[0]["step_id"] == names[0]
+            and receipts[0]["state_trace"] == records[0] and receipts[1]["state_trace"] is None,
+            "D5a: неверные наблюдения в отчёте")
+    primary = rows[records[0]["seq"] - 1]
+    require(primary["kind"] == "scene" and all(records[0][key] == value for key, value in primary.items()),
+            "D5a: контроль титула отсутствует в первичной трассе")
+    progress = json.loads((output / "progress.json").read_text(encoding="utf-8"))
+    require(progress["runtime"] == INSTEAD and progress["completed_steps"] == names
+            and progress["total_steps"] == len(steps) and progress["state_records"] == records
+            and progress["trace_errors"] == [
+                f"{MISSING}: нет свежей записи команды load для save9 — выполнение не подтверждено"],
+            "D5a: progress не подтверждает выполненный load-missing")
+    events = [line for line in stdout.read_text(encoding="utf-8").splitlines()
+              if line.startswith(("[INSTEAD] starting step ", "[INSTEAD] completed "))]
+    require(len(events) == 4 and all(
+        events[i].startswith(prefix) for i, prefix in enumerate((
+            "[INSTEAD] starting step 1/2: title", "[INSTEAD] completed 1/2: title (",
+            f"[INSTEAD] starting step 2/2: {MISSING}", f"[INSTEAD] completed 2/2: {MISSING} (")))
+        and events[0].endswith(": title") and events[2].endswith(": " + MISSING),
+        "D5a: stdout не подтверждает начало и завершение load-missing")
+
+    actions = [json.loads(line) for line in input_log.read_text(encoding="utf-8").splitlines()]
+    require(len(actions) >= 4 and all(item["exit"] == 0 for item in actions[-4:])
+            and all(item["exit"] in (0, 1) for item in actions[:-4])
+            and bool(actions[0]["display"]) and len({item["display"] for item in actions}) == 1,
+            "D5a: отправка F9 через X11 не подтверждена")
+    search, focus, down, up = actions[-4:]
+    expected_search = ["search", "--onlyvisible", "--pid", str(report["process"]["pid"])]
+    require(all(item["argv"] == expected_search for item in actions[:-3])
+            and len(focus["argv"]) == 3 and focus["argv"][:2] == ["windowfocus", "--sync"]
+            and focus["argv"][2] in search["stdout"].splitlines()
+            and down["argv"] == ["keydown", "--delay", "0", "F9"]
+            and up["argv"] == ["keyup", "--delay", "0", "F9"],
+            "D5a: неверное окно или последовательность отправки F9")
+    return {"verb": "load-attempt", "step": MISSING, "x11": actions[-3:],
+            "route_sha256": metadata["route_sha256"], "game_delivery": "unobserved"}
+
+
+def reject_missing(phase, output, engine, rows, runner_stderr, *, route=None, stdout=None, input_log=None):
     slot = output / SLOTS[engine]
     require(not slot.exists() and not slot.is_symlink(), f"{engine}: пустой слот появился после отказа")
+    evidence = {}
     if engine == SDL:
         shots = phase.route["steps"]
         expected = [
@@ -270,6 +333,9 @@ def reject_missing(phase, output, engine, rows, runner_stderr):
         require(runner_stderr.strip() == "[ERROR] Проверка INSTEAD не прошла: " + "; ".join(report["errors"]),
                 "INSTEAD: посторонняя ошибка на stderr")
         require(not instead_slot_events(rows, output), "INSTEAD: загрузка отсутствующего слота")
+        require(route is not None and stdout is not None and input_log is not None,
+                "D5a: отсутствует доказательство исполнения маршрута")
+        evidence[MISSING] = prove_missing_step(phase, output, rows, report, route, stdout, input_log)
         candidates = [row for row in rows if row["kind"] == "scene"]
     require(bool(candidates), f"{engine}: отказ без наблюдаемой сцены")
     start = projection(candidates[0], engine)
@@ -277,7 +343,7 @@ def reject_missing(phase, output, engine, rows, runner_stderr):
     for row in candidates:
         # Autosave INSTEAD на титуле может дать пустой rendered; его структурное состояние наблюдаемо.
         equal(projection(row, engine), start, f"{engine}: изменился титул после отказа")
-    return {"title": start}, {}
+    return {"title": start}, evidence
 
 
 def prove_without_saves(output, engine, rows):
@@ -307,12 +373,12 @@ def prove_sdl_slot(data, expected):
         require(matches == [f"{name}\t{value}"], f"SDL: слот не содержит подтверждённое {name}")
 
 
-def verify_phase(phase, engine, output, code, runner_stderr):
+def verify_phase(phase, engine, output, code, runner_stderr, **execution_evidence):
     expected = 1 if phase.empty_slot else 0
     require(code == expected, f"{engine}: раннер {code}, ожидался {expected}")
     rows = raw_rows(output, engine)
     if phase.empty_slot:
-        return reject_missing(phase, output, engine, rows, runner_stderr)
+        return reject_missing(phase, output, engine, rows, runner_stderr, **execution_evidence)
     report = matching_report(output, phase, engine, True)
     records = checkpoints(phase, engine, rows, report)
     receipts = slot_events(phase, output, engine, rows, records)
