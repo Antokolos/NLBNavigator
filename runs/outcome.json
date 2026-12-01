@@ -1,0 +1,19 @@
+{
+  "exit": 1,
+  "pid": 10341,
+  "timed_out": false,
+  "cancelled": false,
+  "cancel_signal": null,
+  "supervisor_error": null,
+  "clean": true,
+  "leftover": false,
+  "signals": [],
+  "reaped": {
+    "10341": 1,
+    "10342": 0,
+    "10355": 0
+  },
+  "seconds": 321.513,
+  "monitor_pid": 10340,
+  "monitor_exit": 0
+}

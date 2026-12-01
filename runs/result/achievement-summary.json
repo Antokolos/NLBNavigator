@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "award": "VILLAIN_PUNISHED",
+  "cases": [
+    {
+      "name": "award",
+      "ok": false
+    }
+  ]
+}
