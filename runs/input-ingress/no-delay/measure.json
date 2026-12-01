@@ -1,0 +1,22 @@
+{
+  "process": {
+    "exit": 0,
+    "pid": 5124,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "5124": 0,
+      "5136": 0,
+      "5125": 0
+    },
+    "seconds": 65.406,
+    "monitor_pid": 5122,
+    "monitor_exit": 0
+  },
+  "mode": "no-delay"
+}

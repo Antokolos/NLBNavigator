@@ -1,0 +1,54 @@
+{
+  "repository": "Antokolos/NLBNavigator",
+  "issue": 80,
+  "parent_issue": 28,
+  "date": "2026-12-01",
+  "tested_head": "0ebc446998d627cdfa2d9efa76f88393cd136f2f",
+  "pr79_head": "72bfa94b8b89a551838ae418ae8531c0c3704afc",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead_export": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+    "wolfman_verified_in": "catalog and workflow",
+    "checked_out_and_used": [
+      "instead_export",
+      "base_theme"
+    ]
+  },
+  "os": "Debian 13.7 amd64",
+  "quota": "200000 100000",
+  "memory_limit_bytes": 8589934592,
+  "xvfb": "1920x1080x24 -noreset",
+  "dbus": "1.16.2 private abstract socket",
+  "tools": {
+    "python": "3.12.14",
+    "openbox": "3.6.1",
+    "instead": "3.5.2",
+    "instead_source": "85c0244fb04fb0359135bc45165b2d2d02d22d53",
+    "imagemagick": "7.1.1-43 Q16",
+    "pillow": "13.0.0"
+  },
+  "thread_limits": {
+    "MAGICK_THREAD_LIMIT": 2,
+    "LP_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "repository_files": {
+    "tests/differential/run_route.py": "66f261d2d160ba8b4aa10de5d8713297b3fd075e71eceaae6d95b0753b003996",
+    "tests/differential/instead_trace.lua": "3fc265b34f98ffe4fbe988fde8c2fe3bac43c23f83709521e9b1bd24b0bfb9cd",
+    "tests/differential/save_load_process.py": "5546cec6971ab8b6cc5353789441c7e742aeb2aaea4aecd4e513e0c19522c35d"
+  },
+  "unsafe_profiles_published": false,
+  "outcomes": {
+    "quiet": [
+      0,
+      0,
+      0
+    ],
+    "ingress_control": 0,
+    "frame_probe": 0,
+    "catalog": 0,
+    "python": 0,
+    "diff": 0
+  }
+}

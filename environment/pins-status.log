@@ -1,0 +1,6 @@
+0ebc446998d627cdfa2d9efa76f88393cd136f2f
+pins/export: 0db8d2c611faa596987baaf041763ef6c9282484
+pins/instead: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+Pin catalog Wolfman (no SDL runtime): 888b4b7a7a564693274f53341728ee9f3b4c2879
+66f261d2d160ba8b4aa10de5d8713297b3fd075e71eceaae6d95b0753b003996  repo/tests/differential/run_route.py
+3fc265b34f98ffe4fbe988fde8c2fe3bac43c23f83709521e9b1bd24b0bfb9cd  repo/tests/differential/instead_trace.lua

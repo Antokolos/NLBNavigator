@@ -1,0 +1,86 @@
+Opening game: /workspace/nlb-issue80.vcv8HaXm/runs/input-ingress/no-delay/result/instead-game-overlay
+Using own themes directory...
+Video mode: 1920x1080@32bpp (opengl)
+SDL_INGRESS 960278043034 WaitEvent type=1025 ts=9135 button=1 window=1 x=960 y=540
+SDL_INGRESS 960282069108 WaitEvent type=1026 ts=9135 button=1 window=1 x=960 y=540
+SDL_INGRESS 964485919078 WaitEvent type=1025 ts=13361 button=1 window=1 x=960 y=540
+SDL_INGRESS 964489338237 WaitEvent type=1026 ts=13361 button=1 window=1 x=960 y=540
+SDL_INGRESS 964602225715 WaitEvent type=1025 ts=13477 button=1 window=1 x=960 y=540
+SDL_INGRESS 964605647989 WaitEvent type=1026 ts=13477 button=1 window=1 x=960 y=540
+SDL_INGRESS 964745456908 WaitEvent type=1025 ts=13620 button=1 window=1 x=960 y=540
+SDL_INGRESS 964748748198 WaitEvent type=1026 ts=13620 button=1 window=1 x=960 y=540
+SDL_INGRESS 964863461423 WaitEvent type=1025 ts=13738 button=1 window=1 x=960 y=540
+SDL_INGRESS 964866906450 WaitEvent type=1026 ts=13738 button=1 window=1 x=960 y=540
+SDL_INGRESS 965017624950 WaitEvent type=1025 ts=13872 button=1 window=1 x=960 y=540
+SDL_INGRESS 965020982188 WaitEvent type=1026 ts=13872 button=1 window=1 x=960 y=540
+SDL_INGRESS 965129416114 WaitEvent type=1025 ts=14004 button=1 window=1 x=960 y=540
+SDL_INGRESS 965133404333 WaitEvent type=1026 ts=14004 button=1 window=1 x=960 y=540
+SDL_INGRESS 965248152309 WaitEvent type=1025 ts=14123 button=1 window=1 x=960 y=540
+SDL_INGRESS 965251388288 WaitEvent type=1026 ts=14123 button=1 window=1 x=960 y=540
+SDL_INGRESS 965390085135 WaitEvent type=1025 ts=14265 button=1 window=1 x=960 y=540
+SDL_INGRESS 965393318229 WaitEvent type=1026 ts=14265 button=1 window=1 x=960 y=540
+SDL_INGRESS 965507897036 WaitEvent type=1025 ts=14383 button=1 window=1 x=960 y=540
+SDL_INGRESS 965537927372 WaitEvent type=1026 ts=14383 button=1 window=1 x=960 y=540
+SDL_INGRESS 969976768718 WaitEvent type=1025 ts=18852 button=1 window=1 x=538 y=378
+SDL_INGRESS 969976876006 WaitEvent type=1026 ts=18852 button=1 window=1 x=538 y=378
+SDL_INGRESS 974391616623 WaitEvent type=1025 ts=23267 button=1 window=1 x=960 y=540
+SDL_INGRESS 974395885032 WaitEvent type=1026 ts=23267 button=1 window=1 x=960 y=540
+SDL_INGRESS 974551387958 WaitEvent type=1025 ts=23411 button=1 window=1 x=960 y=540
+SDL_INGRESS 974554689730 WaitEvent type=1026 ts=23411 button=1 window=1 x=960 y=540
+SDL_INGRESS 974674838777 WaitEvent type=1025 ts=23535 button=1 window=1 x=960 y=540
+SDL_INGRESS 974678088773 WaitEvent type=1026 ts=23535 button=1 window=1 x=960 y=540
+SDL_INGRESS 974776128854 WaitEvent type=1025 ts=23651 button=1 window=1 x=960 y=540
+SDL_INGRESS 974779542141 WaitEvent type=1026 ts=23651 button=1 window=1 x=960 y=540
+SDL_INGRESS 978826619672 WaitEvent type=1025 ts=27684 button=1 window=1 x=960 y=540
+SDL_INGRESS 978887102517 WaitEvent type=1026 ts=27684 button=1 window=1 x=960 y=540
+SDL_INGRESS 983003608903 WaitEvent type=1025 ts=31855 button=1 window=1 x=499 y=292
+SDL_INGRESS 983003678846 WaitEvent type=1026 ts=31855 button=1 window=1 x=499 y=292
+SDL_INGRESS 987520492006 WaitEvent type=1025 ts=36369 button=1 window=1 x=960 y=540
+SDL_INGRESS 987523769852 WaitEvent type=1026 ts=36369 button=1 window=1 x=960 y=540
+SDL_INGRESS 987639989209 WaitEvent type=1025 ts=36497 button=1 window=1 x=960 y=540
+SDL_INGRESS 987643182761 WaitEvent type=1026 ts=36497 button=1 window=1 x=960 y=540
+SDL_INGRESS 991750187217 WaitEvent type=1025 ts=40610 button=1 window=1 x=960 y=540
+SDL_INGRESS 991809242537 WaitEvent type=1026 ts=40610 button=1 window=1 x=960 y=540
+SDL_INGRESS 997032766236 WaitEvent type=1025 ts=45890 button=1 window=1 x=960 y=540
+SDL_INGRESS 997037093283 WaitEvent type=1026 ts=45890 button=1 window=1 x=960 y=540
+SDL_INGRESS 997134788956 WaitEvent type=1025 ts=46010 button=1 window=1 x=960 y=540
+SDL_INGRESS 997138751706 WaitEvent type=1026 ts=46010 button=1 window=1 x=960 y=540
+SDL_INGRESS 997294240891 WaitEvent type=1025 ts=46154 button=1 window=1 x=960 y=540
+SDL_INGRESS 997297438692 WaitEvent type=1026 ts=46154 button=1 window=1 x=960 y=540
+SDL_INGRESS 997413981968 WaitEvent type=1025 ts=46273 button=1 window=1 x=960 y=540
+SDL_INGRESS 997417603975 WaitEvent type=1026 ts=46273 button=1 window=1 x=960 y=540
+SDL_INGRESS 1002183870533 WaitEvent type=1025 ts=51040 button=1 window=1 x=960 y=540
+SDL_INGRESS 1002218167845 WaitEvent type=1026 ts=51040 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007056308944 WaitEvent type=1025 ts=55911 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007059253862 WaitEvent type=1026 ts=55911 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007198906648 WaitEvent type=1025 ts=56056 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007202164578 WaitEvent type=1026 ts=56057 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007300830539 WaitEvent type=1025 ts=56158 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007304055010 WaitEvent type=1026 ts=56158 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007434170391 WaitEvent type=1025 ts=56290 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007437387320 WaitEvent type=1026 ts=56290 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007562601870 WaitEvent type=1025 ts=56419 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007565460911 WaitEvent type=1026 ts=56419 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007671296652 WaitEvent type=1025 ts=56547 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007694593626 WaitEvent type=1026 ts=56547 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007815684494 WaitEvent type=1025 ts=56673 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007818533470 WaitEvent type=1026 ts=56673 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007941110241 WaitEvent type=1025 ts=56796 button=1 window=1 x=960 y=540
+SDL_INGRESS 1007945134713 WaitEvent type=1026 ts=56796 button=1 window=1 x=960 y=540
+SDL_INGRESS 1008080881236 WaitEvent type=1025 ts=56941 button=1 window=1 x=960 y=540
+SDL_INGRESS 1008083728300 WaitEvent type=1026 ts=56941 button=1 window=1 x=960 y=540
+SDL_INGRESS 1008202510219 WaitEvent type=1025 ts=57061 button=1 window=1 x=960 y=540
+SDL_INGRESS 1008205667600 WaitEvent type=1026 ts=57061 button=1 window=1 x=960 y=540
+DPI scale: 1.000000
+Initializing API...
+
+API initialized.
+
+Initializing API...
+
+Already initialized!
+
+Setting achievement 'THE_ZOO'...
+
+Achievement set.
+
