@@ -57,7 +57,7 @@ end
 local readiness_path = os.getenv("NLB_TEST_READINESS")
 state.report_readiness = readiness_path and function()
     local ready = type(vn) ~= "table" or vn.stopped == nil
-        or (vn.stopped and not vn.bg_changing and not vn.direct_lock)
+        or (vn.stopped and not vn.bg_changing)
     local status = string.format("%d\t%s", state.last_scene or 0, ready and "ready" or "busy")
     if status ~= state.last_readiness then
         local ok, written = pcall(append_line, readiness_path, status)
