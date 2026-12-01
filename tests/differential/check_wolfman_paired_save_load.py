@@ -145,9 +145,12 @@ def preserve_partial_trace(directory):
 
 def disable_autosave(expected, instead_binary, arguments):
     appdata = canonical(arguments[arguments.index("-appdata") + 1])
-    require(appdata == expected and not any(appdata.iterdir()), f"Профиль D1 уже использован: {appdata}")
-    with (appdata / "insteadrc").open("x", encoding="utf-8") as config:
-        config.write("autosave = 0\n")
+    require(appdata == expected and sorted(p.name for p in appdata.iterdir()) == ["insteadrc"],
+            f"Профиль D1 уже использован: {appdata}")
+    config = owned_file(appdata, Path("insteadrc"))
+    require(config.read_bytes() == b"fading = 0\n", f"Профиль D1 уже использован: {appdata}")
+    with config.open("a", encoding="utf-8") as output:
+        output.write("autosave = 0\n")
     os.execv(instead_binary, [instead_binary, *arguments])
 
 

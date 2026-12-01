@@ -313,7 +313,8 @@ class PairTests(unittest.TestCase):
         search = ["search", "--onlyvisible", "--pid", "12"]
         receipts = [dict(argv=argv, exit=code, display=":42", stdout=value)
                     for argv, code, value in ((search, 1, ""), (search, 0, "34\n"),
-                    (["windowfocus", "--sync", "34"], 0, ""), (["keydown", "--delay", "0", "F9"], 0, ""),
+                    (["windowfocus", "--sync", "34"], 0, ""), (["getwindowfocus", "-f"], 0, "34\n"),
+                    (["keydown", "--delay", "0", "F9"], 0, ""),
                     (["keyup", "--delay", "0", "F9"], 0, ""))]
         lines = ["[INSTEAD] starting step 1/2: title", "[INSTEAD] completed 1/2: title (1.0s)",
                  "[INSTEAD] starting step 2/2: load-missing", "[INSTEAD] completed 2/2: load-missing (1.0s)"]
@@ -338,6 +339,8 @@ class PairTests(unittest.TestCase):
             (dict(report=dict(report, metadata=dict(report["metadata"], route_id="wrong"))), "другого движка"),
             (dict(report=dict(report, metadata=dict(report["metadata"], route_sha256="wrong"))), "маршруту и профилю"),
             (dict(receipts=receipts[:-1]), "отправки F9|отправка F9"),
+            (dict(receipts=receipts[:-3] + [dict(receipts[-3], stdout="35\n")] + receipts[-2:]),
+             "неверное окно"),
             (dict(receipts=receipts[:-1] + [dict(receipts[-1], exit=1)]), "отправка F9"),
             (dict(receipts=receipts[:-1] + [dict(receipts[-1], argv=["keyup", "--delay", "0", "F8"])]),
              "последовательность отправки F9"),
