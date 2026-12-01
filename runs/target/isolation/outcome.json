@@ -1,0 +1,37 @@
+{
+  "exit": 0,
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/run_route.py",
+    "--isolated-x11",
+    "--runtime",
+    "instead",
+    "--base-theme",
+    "/workspace/nlb-issue80.vcv8HaXm/pins/instead/themes/default",
+    "--game",
+    "/workspace/nlb-issue80.vcv8HaXm/pins/export",
+    "--route",
+    "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/routes/wolfman-opening.json",
+    "--instead-binary",
+    "/workspace/nlb-developer-env-v1/instead/bin/sdl-instead",
+    "--output",
+    "/workspace/nlb-issue80-fix.9UtAagsi/out/exact/target/isolation/result"
+  ],
+  "process": {
+    "exit": 0,
+    "pid": 13861,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "13861": 0,
+      "13873": 0,
+      "13862": 0
+    },
+    "seconds": 35.194
+  }
+}

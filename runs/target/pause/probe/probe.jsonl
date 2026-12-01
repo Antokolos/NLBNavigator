@@ -1,0 +1,12 @@
+{"kind": "paused", "t_ns": 2222134163566, "pid": 13092}
+{"kind": "click", "t_ns": 2222140898103, "count": 1, "rc": 0}
+{"kind": "resumed", "t_ns": 2222424076669, "pid": 13092}
+{"kind": "click", "t_ns": 2222780698968, "count": 2, "rc": 0}
+{"kind": "click", "t_ns": 2223062371558, "count": 3, "rc": 0}
+{"kind": "click", "t_ns": 2223428978695, "count": 4, "rc": 0}
+{"kind": "click", "t_ns": 2223724082834, "count": 5, "rc": 0}
+{"kind": "click", "t_ns": 2224043812258, "count": 6, "rc": 0}
+{"kind": "click", "t_ns": 2224427053268, "count": 7, "rc": 0}
+{"kind": "click", "t_ns": 2224877208355, "count": 8, "rc": 0}
+{"kind": "click", "t_ns": 2225370587919, "count": 9, "rc": 0}
+{"kind": "click", "t_ns": 2225979461572, "count": 10, "rc": 0}

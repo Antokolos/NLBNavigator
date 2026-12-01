@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "tests/differential",
+  "-p",
+  "test_*.py"
+]
