@@ -1691,6 +1691,10 @@ def _run_instead(args, route, output_dir, diagnostics):
             config = isolated_home / ".config" / "openbox-route.xml"
             config.write_text(OPENBOX_CONFIG, encoding="utf-8")
             env["SDL_VIDEO_X11_WMCLASS"] = WINDOW_CLASS
+            # Как в SDL-раннере, отключаем анимацию перехода только в новом
+            # тестовом профиле. Иначе Lua уже публикует новую сцену, пока окно
+            # ещё показывает прежнюю и не принимает ввод во время перехода.
+            (isolated_appdata / "insteadrc").write_text("fading = 0\n", encoding="utf-8")
             command = ["openbox", "--sm-disable", "--config-file", str(config)]
             wm = subprocess.Popen(command, stdout=openbox_log, stderr=subprocess.STDOUT, env=env,
                                   start_new_session=True)
