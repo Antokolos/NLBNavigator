@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import patch
 
 import run_route
-from instead_x11 import CURRENT_DIAGNOSTICS, Diagnostics, check_bounds, run_command
+from instead_x11 import CURRENT_DIAGNOSTICS, Diagnostics, check_bounds, openbox_window, run_command
 
 
 def event(seq, kind="scene", command="click true,1,960,540"):
@@ -103,6 +103,20 @@ class CaptureTests(unittest.TestCase):
                 run_route.wait_instead_render_ready(marker, [event(3)], timeout=0)
         marker.write_text("3\tbusy\n3\tready\n", encoding="ascii")
         run_route.wait_instead_render_ready(marker, [event(3)], timeout=0)
+
+    def test_openbox_distinguishes_stale_root_property_from_live_manager(self):
+        marker = "_NET_SUPPORTING_WM_CHECK(WINDOW): window id # 0x20011f\n"
+        root = subprocess.CompletedProcess([], 0, stdout=marker, stderr="")
+        stale = subprocess.CompletedProcess([], 1, stdout="", stderr="X Error: BadWindow")
+        live = subprocess.CompletedProcess([], 0, stdout=marker + '_NET_WM_NAME(UTF8_STRING) = "Openbox"\n',
+                                           stderr="")
+        inaccessible = subprocess.CompletedProcess([], 1, stdout="", stderr="unable to open display")
+        for response, expected in ((stale, None), (live, "0x20011f")):
+            with self.subTest(expected=expected), patch("run_route.run_command", side_effect=[root, response]) as command:
+                self.assertEqual(openbox_window(command), expected)
+        with patch("run_route.run_command", side_effect=[root, inaccessible]) as command, \
+             self.assertRaisesRegex(RuntimeError, "unable to open display"):
+            openbox_window(command)
 
     def test_outer_timeout_keeps_both_streams_and_original_exception(self):
         error = subprocess.TimeoutExpired(["import"], 7, output=b"out", stderr=b"err")

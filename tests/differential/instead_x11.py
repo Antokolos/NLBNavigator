@@ -104,11 +104,23 @@ def root_window(command):
     return bounds[2:]
 
 
-def openbox_window(command):
+def openbox_window(command, *, require_openbox=False):
     result = command(["xprop", "-root", "_NET_SUPPORTING_WM_CHECK"], 3)
     require_command(result, "Не удалось проверить готовность Openbox")
-    window = re.search(r"window id # (0x[0-9a-fA-F]+)", result.stdout)
-    return window[1] if window else None
+    marker = re.search(r"window id # (0x[0-9a-fA-F]+)", result.stdout)
+    if not marker:
+        return None
+    window = marker[1]
+    result = command(["xprop", "-id", window, "_NET_SUPPORTING_WM_CHECK", "_NET_WM_NAME"], 3)
+    if result.returncode != 0 and "BadWindow" in command_output(result):
+        # При повторном использовании Xvfb свойство root может пережить Openbox.
+        return None
+    require_command(result, "Не удалось проверить служебное окно оконного менеджера")
+    if f"window id # {window}" not in result.stdout:
+        raise RuntimeError(f"Служебное окно {window} не подтверждает владение X11")
+    if require_openbox and not re.search(r'_NET_WM_NAME\([^)]*\)\s*=\s*"Openbox"', result.stdout):
+        raise RuntimeError(f"Служебное окно {window} не принадлежит Openbox")
+    return window
 
 
 def wait_openbox(process, command, timeout=5):
@@ -116,14 +128,9 @@ def wait_openbox(process, command, timeout=5):
     while True:
         if process.poll() is not None:
             raise RuntimeError(f"Openbox завершился при запуске с кодом {process.returncode}")
-        window = openbox_window(command)
+        window = openbox_window(command, require_openbox=True)
         if window:
-            result = command(["xprop", "-id", window, "_NET_SUPPORTING_WM_CHECK", "_NET_WM_NAME"], 3)
-            require_command(result, "Не удалось проверить служебное окно Openbox")
-            if (f"window id # {window}" in result.stdout
-                    and re.search(r'_NET_WM_NAME\([^)]*\)\s*=\s*"Openbox"', result.stdout)):
-                return window
-            raise RuntimeError(f"Служебное окно {window} не подтверждает готовность Openbox")
+            return window
         if time.monotonic() >= deadline:
             raise RuntimeError("Openbox не опубликовал готовность на X11")
         time.sleep(0.05)
