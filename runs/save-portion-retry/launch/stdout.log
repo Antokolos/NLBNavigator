@@ -1,0 +1,12 @@
+baseline: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/baseline.log
+first-portion: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/first-portion.log
+second-portion: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/second-portion.log
+second-portion-save: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/second-portion-save.log
+second-portion-restart: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/second-portion-restart.log
+middle-portion: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/middle-portion.log
+middle-portion-restart: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/middle-portion-restart.log
+baseline-page4-3: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/baseline-page4-3.log
+last-portion: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/last-portion.log
+last-portion-restart: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/last-portion-restart.log
+old-save-restart: runner exit=0, журнал /workspace/nlb-issue80-fix.9UtAagsi/out/accepted/save-portion-retry/result/old-save-restart.log
+OK: порция VN восстанавливается на всех проверенных позициях; старые сохранения совместимы
