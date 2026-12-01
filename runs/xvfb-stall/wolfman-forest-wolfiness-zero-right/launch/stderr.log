@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80.vcv8HaXm/work/observe-xvfb.py", line 137, in <module>
+    result = runner.main()
+             ^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 1973, in main
+    report = run_instead(args, route, output_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 1612, in run_instead
+    window = find_instead_window(player.pid)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 937, in find_instead_window
+    info = run_command(["xwininfo", "-id", window_id], 3)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/work/observe-xvfb.py", line 79, in command
+    result = original_run(args, timeout_seconds, env, cwd)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 917, in run_command
+    return subprocess.run(
+           ^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['xwininfo', '-id', '4194310']' timed out after 3 seconds

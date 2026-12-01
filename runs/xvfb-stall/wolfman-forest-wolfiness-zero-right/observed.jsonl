@@ -1,0 +1,10 @@
+{"kind": "start", "t_ns": 936205376060, "argv": ["--runtime", "instead", "--route", "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/routes/wolfman-forest-wolfiness-zero-right.json", "--game", "/workspace/nlb-issue80.vcv8HaXm/pins/export", "--base-theme", "/workspace/nlb-issue80.vcv8HaXm/pins/instead/themes/default", "--instead-binary", "/workspace/nlb-developer-env-v1/instead/bin/sdl-instead", "--output", "/workspace/nlb-issue80.vcv8HaXm/runs/xvfb-stall/wolfman-forest-wolfiness-zero-right/result"], "mode": "window-stop", "display": ":140", "origin": 936205363362}
+{"kind": "command_start", "t_ns": 937210986017, "token": 937210981630, "argv": ["xdotool", "search", "--onlyvisible", "--pid", "5050"], "limit_s": 3}
+{"kind": "command_exit", "t_ns": 937218031459, "token": 937210981630, "argv": ["xdotool", "search", "--onlyvisible", "--pid", "5050"], "rc": 1, "elapsed_ns": 7046173, "combined": ""}
+{"kind": "command_start", "t_ns": 937718166035, "token": 937718159716, "argv": ["xdotool", "search", "--onlyvisible", "--pid", "5050"], "limit_s": 3}
+{"kind": "command_exit", "t_ns": 937726723321, "token": 937718159716, "argv": ["xdotool", "search", "--onlyvisible", "--pid", "5050"], "rc": 0, "elapsed_ns": 8561462, "combined": "4194310\n"}
+{"kind": "command_start", "t_ns": 937726755489, "token": 937726754938, "argv": ["xwininfo", "-id", "4194310"], "limit_s": 3}
+{"kind": "injected", "t_ns": 937727900221, "mode": "window-stop", "pid": 5039, "token": 937726754938}
+{"kind": "command_timeout", "t_ns": 940733521051, "token": 937726754938, "argv": ["xwininfo", "-id", "4194310"], "limit_s": 3, "elapsed_ns": 3006755968, "output": null, "stderr": null}
+{"kind": "resumed", "t_ns": 940733594339, "pid": 5039, "token": 937726754938}
+{"kind": "exception", "t_ns": 940959893496, "exception_type": "TimeoutExpired", "msg": "Command '['xwininfo', '-id', '4194310']' timed out after 3 seconds"}

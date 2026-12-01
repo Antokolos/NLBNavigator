@@ -1,0 +1,35 @@
+{
+  "mode": "normal",
+  "route": "wolfman-guard-low-wolfiness-escape",
+  "process": {
+    "exit": 1,
+    "pid": 4496,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "4496": 1,
+      "4520": 0,
+      "4499": 0
+    },
+    "seconds": 9.444,
+    "monitor_pid": 4476,
+    "monitor_exit": 0
+  },
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 801394580\nuser_usec 769755788\nsystem_usec 31638792\nnice_usec 11767\nnr_periods 7173\nnr_throttled 715\nthrottled_usec 3776893\nnr_bursts 0\nburst_usec 0\n",
+    "memory.current": "796340224\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 820515238\nuser_usec 787705862\nsystem_usec 32809376\nnice_usec 15767\nnr_periods 7268\nnr_throttled 806\nthrottled_usec 12315726\nnr_bursts 0\nburst_usec 0\n",
+    "memory.current": "816869376\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

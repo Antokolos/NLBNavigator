@@ -1,0 +1,154 @@
+[
+  {
+    "mode": "no-delay",
+    "sent_exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sdl_button_down": [
+      {
+        "t_ns": 1007056308944,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1007198906648,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1007300830539,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1007434170391,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1007562601870,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1007671296652,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1007815684494,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1007941110241,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1008080881236,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1008202510219,
+        "origin": "WaitEvent"
+      }
+    ],
+    "scene_click_seqs": [
+      137,
+      141,
+      145,
+      149,
+      153,
+      157,
+      161,
+      165,
+      169,
+      173
+    ],
+    "portion_index": 10,
+    "portion_count": 11,
+    "page": "30f2da3a-76a3-40b2-84f0-41714eb48ae4",
+    "pause_ms": null,
+    "ok": true,
+    "errors": []
+  },
+  {
+    "mode": "delayed-player",
+    "sent_exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sdl_button_down": [
+      {
+        "t_ns": 1073583447815,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1073583473964,
+        "origin": "PeepEvents(GET_MOUSE_DOWN)"
+      },
+      {
+        "t_ns": 1073605974387,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1073686325796,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1073821358059,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1073965155783,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1074071979382,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1074209229610,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1074362041214,
+        "origin": "WaitEvent"
+      },
+      {
+        "t_ns": 1074462871029,
+        "origin": "WaitEvent"
+      }
+    ],
+    "scene_click_seqs": [
+      137,
+      141,
+      145,
+      149,
+      153,
+      157,
+      161,
+      165,
+      169
+    ],
+    "portion_index": 9,
+    "portion_count": 11,
+    "page": "30f2da3a-76a3-40b2-84f0-41714eb48ae4",
+    "pause_ms": 262.018747,
+    "ok": false,
+    "errors": [
+      "zoo-escape-final-portion: INSTEAD portion_index=9, ожидалось 10",
+      "zoo-escape-final-portion: INSTEAD в отображённой порции нет 'других полицейских на своём пути вы не встретили'"
+    ]
+  }
+]

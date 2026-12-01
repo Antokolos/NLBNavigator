@@ -1,0 +1,7 @@
+{"kind": "start", "t_ns": 829926979194, "argv": ["--runtime", "instead", "--route", "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/routes/wolfman-forest-wolfiness-zero-right.json", "--game", "/workspace/nlb-issue80.vcv8HaXm/pins/export", "--base-theme", "/workspace/nlb-issue80.vcv8HaXm/pins/instead/themes/default", "--instead-binary", "/workspace/nlb-developer-env-v1/instead/bin/sdl-instead", "--output", "/workspace/nlb-issue80.vcv8HaXm/runs/injected/wolfman-forest-wolfiness-zero-right/result"], "mode": "window-stop", "display": ":140", "origin": 829926966015}
+{"kind": "command_start", "t_ns": 830931375078, "token": 830931370652, "argv": ["xdotool", "search", "--onlyvisible", "--pid", "4644"], "limit_s": 3}
+{"kind": "command_exit", "t_ns": 830934198151, "token": 830931370652, "argv": ["xdotool", "search", "--onlyvisible", "--pid", "4644"], "rc": 1, "elapsed_ns": 2825086, "combined": ""}
+{"kind": "command_start", "t_ns": 831434357909, "token": 831434351490, "argv": ["xdotool", "search", "--onlyvisible", "--pid", "4644"], "limit_s": 3}
+{"kind": "command_exit", "t_ns": 831446936077, "token": 831434351490, "argv": ["xdotool", "search", "--onlyvisible", "--pid", "4644"], "rc": 0, "elapsed_ns": 12580651, "combined": "4194310\n"}
+{"kind": "command_start", "t_ns": 831446989306, "token": 831446988364, "argv": ["xwininfo", "-id", "4194310"], "limit_s": 3}
+{"kind": "exception", "t_ns": 831620201347, "exception_type": "FileNotFoundError", "msg": "[Errno 2] No such file or directory: '/proc/4624/task/4624/children'"}

@@ -1,0 +1,46 @@
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+6.18.64
+200000 100000
+8589934592
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3
+/workspace/nlb-developer-env-v1/debian/usr/bin/Xvfb
+/workspace/nlb-developer-env-v1/debian/usr/bin/openbox
+/workspace/nlb-developer-env-v1/debian/usr/bin/xdotool
+/usr/bin/xwininfo
+/usr/bin/xdpyinfo
+/usr/bin/import
+/usr/bin/dbus-run-session
+/workspace/nlb-developer-env-v1/instead/bin/sdl-instead
+Python 3.12.14
+Pillow 13.0.0
+3.5.2
+Openbox 3.6.1
+Copyright (c) 2004   Mikael Magnusson
+Copyright (c) 2002   Dana Jansens
+
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions. See the file COPYING for details.
+
+Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org
+Copyright: (C) 1999 ImageMagick Studio LLC
+License: https://imagemagick.org/script/license.php
+Features: Cipher DPC Modules OpenMP(4.5) 
+Delegates (built-in): bzlib djvu fftw fontconfig freetype heic jbig jng jp2 jpeg lcms lqr ltdl lzma openexr pangocairo png raw tiff webp wmf x xml zlib zstd
+Compiler: gcc (14.2)
+D-Bus Message Bus Daemon 1.16.2
+Copyright (C) 2002, 2003 Red Hat, Inc., CodeFactory AB, and others
+This is free software; see the source for copying conditions.
+There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+x11-utils	7.7+7
+xauth	1:1.1.2-1.1
+INSTEAD commit: 85c0244fb04fb0359135bc45165b2d2d02d22d53

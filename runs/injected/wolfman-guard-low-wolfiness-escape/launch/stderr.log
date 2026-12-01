@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80.vcv8HaXm/work/observe.py", line 129, in <module>
+    result = runner.main()
+             ^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 1973, in main
+    report = run_instead(args, route, output_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 1665, in run_instead
+    capture_root(path, window, player.pid)
+  File "/workspace/nlb-issue80.vcv8HaXm/work/observe.py", line 97, in capture
+    return original_capture(path, window, pid)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 959, in capture_root
+    result = run_command(timeout_command(["import", "-window", "root", str(root_path)], 5), 7)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/work/observe.py", line 67, in command
+    owned, signal = own_xvfb()
+                    ^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/work/observe.py", line 37, in own_xvfb
+    for pid in Path(f"/proc/{ppid}/task/{ppid}/children").read_text().split():
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/proc/4657/task/4657/children'

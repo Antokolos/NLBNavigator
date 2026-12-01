@@ -1,0 +1,35 @@
+{
+  "mode": "window-stop",
+  "route": "wolfman-forest-wolfiness-zero-right",
+  "process": {
+    "exit": 1,
+    "pid": 5027,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "5027": 1,
+      "5039": 0,
+      "5028": 0
+    },
+    "seconds": 4.96,
+    "monitor_pid": 5026,
+    "monitor_exit": 0
+  },
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 829211896\nuser_usec 794058035\nsystem_usec 35153860\nnice_usec 19726\nnr_periods 7822\nnr_throttled 806\nthrottled_usec 12315726\nnr_bursts 0\nburst_usec 0\n",
+    "memory.current": "792420352\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 830491515\nuser_usec 794744685\nsystem_usec 35746830\nnice_usec 19726\nnr_periods 7865\nnr_throttled 806\nthrottled_usec 12315726\nnr_bursts 0\nburst_usec 0\n",
+    "memory.current": "796323840\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

@@ -1,0 +1,2 @@
+no-delay {'exit': 0, 'pid': 5124, 'timed_out': False, 'cancelled': False, 'cancel_signal': None, 'supervisor_error': None, 'clean': True, 'leftover': False, 'signals': [], 'reaped': {'5124': 0, '5136': 0, '5125': 0}, 'seconds': 65.406, 'monitor_pid': 5122, 'monitor_exit': 0}
+delayed-player {'exit': 1, 'pid': 5495, 'timed_out': False, 'cancelled': False, 'cancel_signal': None, 'supervisor_error': None, 'clean': True, 'leftover': False, 'signals': [], 'reaped': {'5495': 1, '5507': 0, '5496': 0}, 'seconds': 66.214, 'monitor_pid': 5494, 'monitor_exit': 0}

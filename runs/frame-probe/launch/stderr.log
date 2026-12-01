@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80.vcv8HaXm/work/frame-probe.py", line 23, in <module>
+    invoke(["display", "-window", "root", str(source)])
+  File "/workspace/nlb-issue80.vcv8HaXm/work/frame-probe.py", line 20, in invoke
+    raise RuntimeError(report)
+RuntimeError: {'argv': ['display', '-window', 'root', '/workspace/nlb-issue80.vcv8HaXm/runs/quiet/wolfman-forest-wolfiness-zero-right/result/14-road-final-portion.png'], 'seconds': 0.083749868, 'rc': 1, 'stdout': '', 'stderr': ''}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80.vcv8HaXm/work/observe.py", line 129, in <module>
+    result = runner.main()
+             ^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 1973, in main
+    report = run_instead(args, route, output_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80.vcv8HaXm/repo/tests/differential/run_route.py", line 1812, in run_instead
+    raise RuntimeError("Проверка INSTEAD не прошла: " + "; ".join(report["errors"]))
+RuntimeError: Проверка INSTEAD не прошла: zoo-escape-final-portion: INSTEAD portion_index=9, ожидалось 10; zoo-escape-final-portion: INSTEAD в отображённой порции нет 'других полицейских на своём пути вы не встретили'

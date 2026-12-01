@@ -1,0 +1,35 @@
+{
+  "mode": "normal",
+  "route": "wolfman-forest-wolfiness-two-page18-bypass",
+  "process": {
+    "exit": 1,
+    "pid": 4492,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "4492": 1,
+      "4513": 0,
+      "4493": 0
+    },
+    "seconds": 9.35,
+    "monitor_pid": 4478,
+    "monitor_exit": 0
+  },
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 801418946\nuser_usec 769771852\nsystem_usec 31647094\nnice_usec 11767\nnr_periods 7173\nnr_throttled 715\nthrottled_usec 3776893\nnr_bursts 0\nburst_usec 0\n",
+    "memory.current": "803926016\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 820333248\nuser_usec 787531137\nsystem_usec 32802110\nnice_usec 15767\nnr_periods 7267\nnr_throttled 805\nthrottled_usec 12260575\nnr_bursts 0\nburst_usec 0\n",
+    "memory.current": "925118464\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  }
+}

@@ -1,0 +1,13 @@
+{"kind": "start", "t_ns": 1015500181608, "mode": "delayed-player"}
+{"kind": "paused", "t_ns": 1073261686007, "mode": "delayed-player", "pid": 5516}
+{"kind": "click", "t_ns": 1073266737237, "mode": "delayed-player", "counter": 1, "rc": 0}
+{"kind": "click", "t_ns": 1073394875279, "mode": "delayed-player", "counter": 2, "rc": 0}
+{"kind": "click", "t_ns": 1073523654270, "mode": "delayed-player", "counter": 3, "rc": 0}
+{"kind": "resumed", "t_ns": 1073523704754, "mode": "delayed-player", "pid": 5516, "clicks": 3}
+{"kind": "click", "t_ns": 1073651071630, "mode": "delayed-player", "counter": 4, "rc": 0}
+{"kind": "click", "t_ns": 1073781247920, "mode": "delayed-player", "counter": 5, "rc": 0}
+{"kind": "click", "t_ns": 1073913970742, "mode": "delayed-player", "counter": 6, "rc": 0}
+{"kind": "click", "t_ns": 1074044975917, "mode": "delayed-player", "counter": 7, "rc": 0}
+{"kind": "click", "t_ns": 1074174545737, "mode": "delayed-player", "counter": 8, "rc": 0}
+{"kind": "click", "t_ns": 1074305466422, "mode": "delayed-player", "counter": 9, "rc": 0}
+{"kind": "click", "t_ns": 1074435692897, "mode": "delayed-player", "counter": 10, "rc": 0}
