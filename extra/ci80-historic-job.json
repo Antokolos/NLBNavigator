@@ -1,0 +1,148 @@
+{
+  "id": 141755294741,
+  "run_id": 46390326571,
+  "workflow_name": "NLB SDL differential test",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/46390326571",
+  "run_attempt": 1,
+  "node_id": "CR_kwDONh5Yac8AAAAhAUYkFQ",
+  "head_sha": "b1bab21377b859609890181eb18446c6d6dfb363",
+  "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/141755294741",
+  "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/46390326571/job/141755294741",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-11-30T09:33:28Z",
+  "started_at": "2026-11-30T09:33:31Z",
+  "completed_at": "2026-11-30T09:36:35Z",
+  "name": "wolfman-forest-wolfiness-zero-right",
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-30T09:33:31Z",
+      "completed_at": "2026-11-30T09:33:33Z"
+    },
+    {
+      "name": "Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-30T09:33:33Z",
+      "completed_at": "2026-11-30T09:33:37Z"
+    },
+    {
+      "name": "Install runtime dependencies",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-30T09:33:38Z",
+      "completed_at": "2026-11-30T09:34:14Z"
+    },
+    {
+      "name": "Download nlb_sdl",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-30T09:34:14Z",
+      "completed_at": "2026-11-30T09:34:15Z"
+    },
+    {
+      "name": "Restore test data",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-30T09:34:15Z",
+      "completed_at": "2026-11-30T09:34:18Z"
+    },
+    {
+      "name": "Fetch pinned test data",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-30T09:34:18Z",
+      "completed_at": "2026-11-30T09:34:18Z"
+    },
+    {
+      "name": "Run in INSTEAD",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-30T09:34:18Z",
+      "completed_at": "2026-11-30T09:34:31Z"
+    },
+    {
+      "name": "Run in NLBNavigator",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-11-30T09:34:31Z",
+      "completed_at": "2026-11-30T09:36:30Z"
+    },
+    {
+      "name": "Compare INSTEAD and NLBNavigator",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 9,
+      "started_at": "2026-11-30T09:36:30Z",
+      "completed_at": "2026-11-30T09:36:30Z"
+    },
+    {
+      "name": "Prepare compact diagnostic artifacts",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 10,
+      "started_at": "2026-11-30T09:36:30Z",
+      "completed_at": "2026-11-30T09:36:33Z"
+    },
+    {
+      "name": "Upload route results",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 11,
+      "started_at": "2026-11-30T09:36:33Z",
+      "completed_at": "2026-11-30T09:36:34Z"
+    },
+    {
+      "name": "Verdict",
+      "status": "completed",
+      "conclusion": "failure",
+      "number": 12,
+      "started_at": "2026-11-30T09:36:34Z",
+      "completed_at": "2026-11-30T09:36:34Z"
+    },
+    {
+      "name": "Post Restore test data",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 23,
+      "started_at": "2026-11-30T09:36:34Z",
+      "completed_at": "2026-11-30T09:36:34Z"
+    },
+    {
+      "name": "Post Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 24,
+      "started_at": "2026-11-30T09:36:34Z",
+      "completed_at": "2026-11-30T09:36:34Z"
+    },
+    {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 25,
+      "started_at": "2026-11-30T09:36:34Z",
+      "completed_at": "2026-11-30T09:36:34Z"
+    }
+  ],
+  "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/141755294741",
+  "labels": [
+    "ubuntu-24.04"
+  ],
+  "runner_id": 1000002769,
+  "runner_name": "GitHub Actions 1000002769",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+}
