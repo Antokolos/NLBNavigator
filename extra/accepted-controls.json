@@ -1,0 +1,212 @@
+{
+  "pause_ms": 262.580053,
+  "clicks": [
+    {
+      "kind": "click",
+      "t_ns": 334764161335,
+      "count": 1,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 335243721239,
+      "count": 2,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 335452043043,
+      "count": 3,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 335689197811,
+      "count": 4,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 335902376402,
+      "count": 5,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 336121054068,
+      "count": 6,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 336332940148,
+      "count": 7,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 336562814198,
+      "count": 8,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 336835059337,
+      "count": 9,
+      "rc": 0
+    },
+    {
+      "kind": "click",
+      "t_ns": 337120245065,
+      "count": 10,
+      "rc": 0
+    }
+  ],
+  "sdl_button_down": [
+    {
+      "time_ns": 335063404607,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 335289901808,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 335497268910,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 335720417914,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 335944101410,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 336171490765,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 336364359925,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 336624153044,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 336871658892,
+      "origin": "WaitEvent"
+    },
+    {
+      "time_ns": 337156532050,
+      "origin": "WaitEvent"
+    }
+  ],
+  "scene_seqs": [
+    138,
+    142,
+    146,
+    150,
+    154,
+    158,
+    162,
+    166,
+    170,
+    174
+  ],
+  "portion": [
+    10,
+    11
+  ],
+  "rgb": [
+    {
+      "kind": "rgb-compare",
+      "t_ns": 266871493719,
+      "name": "00-title.png",
+      "bounds": [
+        2073600,
+        "6291462",
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "expected": [
+        "5fcd63095ef578d5e0c98c1005579bb2020d78029b1dacd64325fdb18419f445",
+        [
+          1920,
+          1080
+        ]
+      ],
+      "actual": [
+        "5fcd63095ef578d5e0c98c1005579bb2020d78029b1dacd64325fdb18419f445",
+        [
+          1920,
+          1080
+        ]
+      ],
+      "old_bytes": 2545887,
+      "new_bytes": 2924847
+    },
+    {
+      "kind": "rgb-compare",
+      "t_ns": 279582661649,
+      "name": "03-opening-choices.png",
+      "bounds": [
+        2073600,
+        "6291462",
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "expected": [
+        "49e9f5dbdb2189d11945cd3fea6c7e616c548a6b7cadae48b99747988c55b072",
+        [
+          1920,
+          1080
+        ]
+      ],
+      "actual": [
+        "49e9f5dbdb2189d11945cd3fea6c7e616c548a6b7cadae48b99747988c55b072",
+        [
+          1920,
+          1080
+        ]
+      ],
+      "old_bytes": 1655837,
+      "new_bytes": 1998095
+    },
+    {
+      "kind": "rgb-compare",
+      "t_ns": 284844097338,
+      "name": "04-jump-over-fence.png",
+      "bounds": [
+        2073600,
+        "6291462",
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "expected": [
+        "570875b87a9321c287752f4cd3830f764af2b43177e9b894f2a640c65367e163",
+        [
+          1920,
+          1080
+        ]
+      ],
+      "actual": [
+        "570875b87a9321c287752f4cd3830f764af2b43177e9b894f2a640c65367e163",
+        [
+          1920,
+          1080
+        ]
+      ],
+      "old_bytes": 2949341,
+      "new_bytes": 3075261
+    }
+  ]
+}
