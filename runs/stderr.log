@@ -1,0 +1,89 @@
+..........................................................................ss.........sssss............................................EEEEEEEE.baseline: failed
+corpse-baseline: failed
+ending: passed
+cycles: blocked
+a0-write: blocked
+a1-roundtrip: blocked
+b2-roundtrip: blocked
+b3-roundtrip: blocked
+missing-slot: blocked
+choices-live: blocked
+a0-restart: blocked
+resave: blocked
+a1-restart: blocked
+b2-restart: blocked
+b3-restart: blocked
+choices-restart-doctor: blocked
+choices-restart-corpse: blocked
+.............baseline: passed
+a0-write: failed
+a0-restart: blocked
+.............................................sssssssssss
+======================================================================
+ERROR: test_empty_missing_truncated_and_damaged_png (test_instead_x11.CaptureTests.test_empty_missing_truncated_and_damaged_png)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/test_instead_x11.py", line 22, in setUp
+    import PIL.Image
+ModuleNotFoundError: No module named 'PIL'
+
+======================================================================
+ERROR: test_failure_retains_raw_tsv_when_cleanup_fails (test_instead_x11.CaptureTests.test_failure_retains_raw_tsv_when_cleanup_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/test_instead_x11.py", line 22, in setUp
+    import PIL.Image
+ModuleNotFoundError: No module named 'PIL'
+
+======================================================================
+ERROR: test_failures_by_return_code (test_instead_x11.CaptureTests.test_failures_by_return_code)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/test_instead_x11.py", line 22, in setUp
+    import PIL.Image
+ModuleNotFoundError: No module named 'PIL'
+
+======================================================================
+ERROR: test_import_options_and_lossless_crop (test_instead_x11.CaptureTests.test_import_options_and_lossless_crop)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/test_instead_x11.py", line 22, in setUp
+    import PIL.Image
+ModuleNotFoundError: No module named 'PIL'
+
+======================================================================
+ERROR: test_openbox_distinguishes_stale_root_property_from_live_manager (test_instead_x11.CaptureTests.test_openbox_distinguishes_stale_root_property_from_live_manager)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/test_instead_x11.py", line 22, in setUp
+    import PIL.Image
+ModuleNotFoundError: No module named 'PIL'
+
+======================================================================
+ERROR: test_outer_timeout_keeps_both_streams_and_original_exception (test_instead_x11.CaptureTests.test_outer_timeout_keeps_both_streams_and_original_exception)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/test_instead_x11.py", line 22, in setUp
+    import PIL.Image
+ModuleNotFoundError: No module named 'PIL'
+
+======================================================================
+ERROR: test_rejects_outside_root_before_crop (test_instead_x11.CaptureTests.test_rejects_outside_root_before_crop)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/test_instead_x11.py", line 22, in setUp
+    import PIL.Image
+ModuleNotFoundError: No module named 'PIL'
+
+======================================================================
+ERROR: test_render_readiness_rejects_stale_busy_and_partial_lines (test_instead_x11.CaptureTests.test_render_readiness_rejects_stale_busy_and_partial_lines)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/test_instead_x11.py", line 22, in setUp
+    import PIL.Image
+ModuleNotFoundError: No module named 'PIL'
+
+----------------------------------------------------------------------
+Ran 212 tests in 9.056s
+
+FAILED (errors=8, skipped=18)
