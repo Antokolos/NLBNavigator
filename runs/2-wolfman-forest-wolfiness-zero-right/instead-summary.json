@@ -1,0 +1,107 @@
+{
+  "runtime": "instead",
+  "route": "wolfman-forest-wolfiness-zero-right",
+  "result": {
+    "exit": 0,
+    "pid": 3778,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "3778": 0,
+      "3790": 0,
+      "3779": 0
+    },
+    "seconds": 133.889,
+    "monitor_pid": 3777,
+    "monitor_exit": 0
+  },
+  "ok": true,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 689404839\nuser_usec 654970176\nsystem_usec 34434663\nnice_usec 59470849\nnr_periods 4904\nnr_throttled 1549\nthrottled_usec 94788216\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 954822324\nuser_usec 909199192\nsystem_usec 45623132\nnice_usec 171284418\nnr_periods 6244\nnr_throttled 2670\nthrottled_usec 181260915\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "metrics": {
+    "import": {
+      "n": 34,
+      "p50": 0.37612615149998874,
+      "p95": 0.8051021830000309,
+      "max": 0.8177859329999819,
+      "bytes": 0,
+      "rcs": [
+        0
+      ]
+    },
+    "capture": {
+      "n": 34,
+      "p50": 0.7406255659999488,
+      "p95": 1.4572481459999835,
+      "max": 1.6142454829999906,
+      "bytes": 88717560,
+      "rcs": [
+        null
+      ]
+    },
+    "startup": {
+      "x11_ready": {
+        "kind": "ready",
+        "phase": "x11_ready",
+        "step": null,
+        "time_s": 0.006284285999981876,
+        "root_size": [
+          1920,
+          1080
+        ]
+      },
+      "openbox_ready": {
+        "kind": "ready",
+        "phase": "openbox_ready",
+        "step": null,
+        "time_s": 0.12885616699998081,
+        "window_id": "0x20011f"
+      },
+      "window_discovery": {
+        "kind": "ready",
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 0.6888797909999766,
+        "window_id": "4194310",
+        "pid": 3803
+      },
+      "window_geometry": {
+        "kind": "ready",
+        "phase": "window_geometry",
+        "step": null,
+        "time_s": 0.6889597089999597,
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "root_size": [
+          1920,
+          1080
+        ],
+        "window_id": "4194310"
+      },
+      "window_focus": {
+        "kind": "ready",
+        "phase": "window_focus",
+        "step": null,
+        "time_s": 0.7034907030000568,
+        "window_id": "4194310"
+      }
+    }
+  }
+}

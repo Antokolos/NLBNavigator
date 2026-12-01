@@ -1,0 +1,17 @@
+{
+  "exit": 0,
+  "pid": 8031,
+  "timed_out": false,
+  "cancelled": false,
+  "cancel_signal": null,
+  "supervisor_error": null,
+  "clean": true,
+  "leftover": false,
+  "signals": [],
+  "reaped": {
+    "8031": 0,
+    "8043": 0,
+    "8032": 0
+  },
+  "seconds": 121.64
+}
