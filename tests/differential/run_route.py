@@ -1216,6 +1216,9 @@ def wait_instead_input_scene(action, trace_path, before, timeout=INSTEAD_ADVANCE
             confirmed = next((record for record in new
                               if record["kind"] == "scene"
                               and re.fullmatch(r"click true,1,\d+,\d+", record["command"])), None)
+        elif action["type"] == "key":
+            confirmed = next((record for record in new if record["kind"] == "scene"
+                              and trace_input_matches(action, record)), None)
         else:
             inputs = [record["seq"] for record in new
                       if record["kind"] in ("event", "scene") and trace_input_matches(action, record)]
@@ -1227,6 +1230,36 @@ def wait_instead_input_scene(action, trace_path, before, timeout=INSTEAD_ADVANCE
         if remaining <= 0:
             return None, after
         time.sleep(min(0.05, remaining))
+
+
+def execute_instead_key_press(action, trace_path, before):
+    key = str(action["key"])
+    down = run_command(timeout_command(["xdotool", "keydown", "--delay", "0", key], 3), 5)
+    require_command(down, f"Не удалось нажать клавишу {key}")
+    diagnostics = CURRENT_DIAGNOSTICS.get()
+    try:
+        if diagnostics:
+            diagnostics.phase = "trace"
+        started = time.monotonic()
+        confirmed, seen = wait_instead_input_scene(action, trace_path, before)
+        if diagnostics:
+            diagnostics.event("input_ack", seconds=time.monotonic() - started,
+                              timeout_s=INSTEAD_ADVANCE_WAIT,
+                              seq=confirmed["seq"] if confirmed else None)
+        if confirmed is None:
+            raise RuntimeError(f"После нажатия {key} нет подтверждённой сцены INSTEAD")
+    finally:
+        # В VN INSTEAD может пропустить keydown, если keyup уже стоит в очереди.
+        # Отпускаем клавишу только после сцены или при отказе, без второго нажатия.
+        primary_error = sys.exc_info()[1]
+        try:
+            up = run_command(timeout_command(["xdotool", "keyup", "--delay", "0", key], 3), 5)
+            require_command(up, f"Не удалось отпустить клавишу {key}")
+        except Exception as error:
+            if primary_error is None:
+                raise
+            primary_error.cleanup_errors = [str(error)]
+    return confirmed, trace_identity(seen)
 
 
 def execute_instead_advance(action, window, trace_path, before):
@@ -1769,6 +1802,7 @@ def _run_instead(args, route, output_dir, diagnostics):
             advance_sequence = None
             choose_index = None
             confirmed_identity = ()
+            key_scene = None
             if step["action"]["type"] == "choose":
                 current_scene = [record for record in before if record["kind"] == "scene"]
                 choose_index, choose_error = instead_choose(step["action"], current_scene[-1] if current_scene else None, window)
@@ -1782,6 +1816,8 @@ def _run_instead(args, route, output_dir, diagnostics):
                     trace_errors.append("{}: {}".format(step["id"], advance_error))
             elif action["type"] == "advance" and not IS_WINDOWS:
                 confirmed_identity = execute_instead_advance(action, window, trace_path, before)
+            elif action["type"] == "key" and menu_kind is None and not IS_WINDOWS:
+                key_scene, confirmed_identity = execute_instead_key_press(action, trace_path, before)
             else:
                 execute_instead_action(action, window)
             delay = int(step.get("settle_ms", 0))
@@ -1793,7 +1829,7 @@ def _run_instead(args, route, output_dir, diagnostics):
             check_action = (dict(action, type="select_choice", index=choose_index)
                             if action["type"] == "choose" and choose_index is not None else action)
             if (not IS_WINDOWS and menu_kind is None
-                    and check_action["type"] in ("key", "click", "select_choice")):
+                    and check_action["type"] in ("click", "select_choice")):
                 diagnostics.phase = "trace"
                 started = time.monotonic()
                 confirmed, seen = wait_instead_input_scene(check_action, trace_path, before)
@@ -1851,6 +1887,8 @@ def _run_instead(args, route, output_dir, diagnostics):
                 if check_action["type"] in ("key", "click", "advance", "select_choice")
                 and trace_input_matches(check_action, record)
             ]
+            if key_scene:
+                action_events = [event for event in action_events if event["seq"] <= key_scene["seq"]]
             if check_action["type"] in ("key", "click", "advance", "select_choice") and not zero_advance and not action_events:
                 trace_errors.append("{}: INSTEAD trace не зафиксировал ожидаемый input event".format(
                     step["id"]
@@ -1949,7 +1987,7 @@ def _run_instead(args, route, output_dir, diagnostics):
         print("[INSTEAD] cleanup: process logs closed", flush=True)
         if cleanup_errors:
             if primary_error is not None:
-                primary_error.cleanup_errors = cleanup_errors
+                primary_error.cleanup_errors = [*getattr(primary_error, "cleanup_errors", ()), *cleanup_errors]
             else:
                 raise RuntimeError("Ошибки завершения INSTEAD: " + " | ".join(cleanup_errors))
 

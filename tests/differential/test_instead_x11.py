@@ -182,6 +182,27 @@ class AdvanceTests(unittest.TestCase):
         self.assertEqual(wait.call_count, 2)
         self.assertEqual(wait.call_args.args[-1], events)
 
+    def test_key_release_follows_scene_and_occurs_on_timeout(self):
+        action = {"type": "key", "key": "space"}
+        scene = event(2, command="user_kbd")
+        response = subprocess.CompletedProcess([], 0, stdout="", stderr="")
+        for confirmation in (scene, None):
+            commands = unittest.mock.Mock(return_value=response)
+
+            def wait(*args):
+                self.assertEqual(commands.call_count, 1)
+                self.assertEqual(commands.call_args.args[0][4], "keydown")
+                return confirmation, [*self.before, scene]
+
+            with self.subTest(scene=confirmation), patch("run_route.run_command", commands), \
+                 patch("run_route.wait_instead_input_scene", side_effect=wait):
+                if confirmation:
+                    self.assertEqual(run_route.execute_instead_key_press(action, self.trace, self.before)[0], scene)
+                else:
+                    with self.assertRaisesRegex(RuntimeError, "нет подтверждённой сцены"):
+                        run_route.execute_instead_key_press(action, self.trace, self.before)
+            self.assertEqual([c.args[0][4] for c in commands.call_args_list], ["keydown", "keyup"])
+
     def test_zero_clicks_leave_trace_and_input_untouched(self):
         with patch("run_route.read_instead_trace") as read, patch("run_route.execute_instead_action") as send:
             run_route.execute_instead_advance(dict(self.action, clicks={"instead": 0}),
