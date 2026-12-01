@@ -1,0 +1,18 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_wolfman_paired_save_load.py",
+  "--player",
+  "/workspace/nlb-issue80-fix.9UtAagsi/build/nlb_sdl",
+  "--book",
+  "/workspace/nlb-issue80-fix.9UtAagsi/pins/wolfman",
+  "--theme",
+  "/workspace/nlb-issue80.vcv8HaXm/pins/export/themes/default",
+  "--base-theme",
+  "/workspace/nlb-issue80.vcv8HaXm/pins/instead/themes/default",
+  "--instead-binary",
+  "/workspace/nlb-developer-env-v1/instead/bin/sdl-instead",
+  "--game",
+  "/workspace/nlb-issue80.vcv8HaXm/pins/export",
+  "--output",
+  "/workspace/nlb-issue80-fix.9UtAagsi/out/acceptance-d1/result"
+]
