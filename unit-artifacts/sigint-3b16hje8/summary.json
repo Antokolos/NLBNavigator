@@ -1,0 +1,88 @@
+{
+  "phases": {
+    "corpse-baseline": {
+      "status": "cancelled",
+      "engines": {
+        "nlbnavigator": {
+          "ok": false,
+          "output": "/workspace/scratch/paired-review.j8B9rrLg/unit-artifacts/sigint-3b16hje8/phases/corpse-baseline/nlbnavigator",
+          "process": {
+            "exit": -15,
+            "pid": 2138,
+            "timed_out": false,
+            "cancelled": true,
+            "cancel_signal": "SIGINT",
+            "supervisor_error": null,
+            "clean": true,
+            "leftover": false,
+            "signals": [
+              {
+                "pid": 2138,
+                "signal": "SIGTERM"
+              },
+              {
+                "pid": 2140,
+                "signal": "SIGTERM"
+              },
+              {
+                "pid": 2140,
+                "signal": "SIGKILL"
+              }
+            ],
+            "reaped": {
+              "2138": -15,
+              "2140": -9
+            },
+            "seconds": 1.196,
+            "monitor_pid": 2135,
+            "monitor_exit": 0
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': -15, 'pid': 2138, 'timed_out': False, 'cancelled': True, 'cancel_signal': 'SIGINT', 'supervisor_error': None, 'clean': True, 'leftover': False, 'signals': [{'pid': 2138, 'signal': 'SIGTERM'}, {'pid': 2140, 'signal': 'SIGTERM'}, {'pid': 2140, 'signal': 'SIGKILL'}], 'reaped': {'2138': -15, '2140': -9}, 'seconds': 1.196, 'monitor_pid': 2135, 'monitor_exit': 0}"
+        },
+        "instead": {
+          "ok": false,
+          "output": "/workspace/scratch/paired-review.j8B9rrLg/unit-artifacts/sigint-3b16hje8/phases/corpse-baseline/instead",
+          "process": {
+            "exit": -15,
+            "pid": 2137,
+            "timed_out": false,
+            "cancelled": true,
+            "cancel_signal": "SIGINT",
+            "supervisor_error": null,
+            "clean": true,
+            "leftover": false,
+            "signals": [
+              {
+                "pid": 2137,
+                "signal": "SIGTERM"
+              },
+              {
+                "pid": 2139,
+                "signal": "SIGTERM"
+              },
+              {
+                "pid": 2139,
+                "signal": "SIGKILL"
+              }
+            ],
+            "reaped": {
+              "2137": -15,
+              "2139": -9
+            },
+            "seconds": 1.216,
+            "monitor_pid": 2136,
+            "monitor_exit": 0
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': -15, 'pid': 2137, 'timed_out': False, 'cancelled': True, 'cancel_signal': 'SIGINT', 'supervisor_error': None, 'clean': True, 'leftover': False, 'signals': [{'pid': 2137, 'signal': 'SIGTERM'}, {'pid': 2139, 'signal': 'SIGTERM'}, {'pid': 2139, 'signal': 'SIGKILL'}], 'reaped': {'2137': -15, '2139': -9}, 'seconds': 1.216, 'monitor_pid': 2136, 'monitor_exit': 0}",
+          "incomplete_trace": "/workspace/scratch/paired-review.j8B9rrLg/unit-artifacts/sigint-3b16hje8/phases/corpse-baseline/instead/instead-state.incomplete.tsv"
+        }
+      },
+      "comparator": null
+    }
+  },
+  "status": "cancelled",
+  "ok": false,
+  "cancel_signal": "SIGINT",
+  "exit_code": 130,
+  "seconds": 1.325
+}

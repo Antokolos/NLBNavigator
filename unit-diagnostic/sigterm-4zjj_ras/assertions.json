@@ -1,0 +1,18 @@
+{
+  "signal": "SIGTERM",
+  "exit": 143,
+  "seconds_after_signal": 1.218,
+  "limit_seconds": 8,
+  "unrelated_pid": 1965,
+  "unrelated_alive": true,
+  "owned_game_pids": {
+    "nlbnavigator": {
+      "leader": 1971,
+      "detached": 1973
+    },
+    "instead": {
+      "leader": 1972,
+      "detached": 1974
+    }
+  }
+}

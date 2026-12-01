@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/scratch/paired-suite.xL95uH/final-checkout/tests/differential/run_route.py",
+  "--runtime",
+  "compare",
+  "--route",
+  "/workspace/scratch/paired-review.j8B9rrLg/acceptance/specs/choices-restart-corpse.json",
+  "--output",
+  "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse"
+]

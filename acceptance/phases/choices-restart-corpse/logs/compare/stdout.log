@@ -1,0 +1,88 @@
+{
+  "route": "wolfman-paired-save-load-choices-restart-corpse",
+  "comparison_is_advisory": true,
+  "advance_comparison": [],
+  "runtime_metadata": {
+    "instead": {
+      "route_id": "wolfman-paired-save-load-choices-restart-corpse",
+      "route_sha256": "09a698a1bdbaaafed7d341713172b5c7729ef315d83e56057075bfbbd8dc1752",
+      "runner_sha256": "66f261d2d160ba8b4aa10de5d8713297b3fd075e71eceaae6d95b0753b003996",
+      "instead_export_commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "base_theme_commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "instead_binary": "/workspace/nlb-environment/instead/bin/sdl-instead",
+      "instead_package_version": null,
+      "appdata": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/instead/instead-appdata"
+    },
+    "nlbnavigator": {
+      "route_id": "wolfman-paired-save-load-choices-restart-corpse",
+      "route_sha256": "09a698a1bdbaaafed7d341713172b5c7729ef315d83e56057075bfbbd8dc1752",
+      "runner_sha256": "66f261d2d160ba8b4aa10de5d8713297b3fd075e71eceaae6d95b0753b003996",
+      "navigator_commit": "72bfa94b8b89a551838ae418ae8531c0c3704afc",
+      "book_commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "theme_commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "base_theme_commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+    }
+  },
+  "text_comparison": [
+    {
+      "step_id": "choose-eat-corpse",
+      "instead_expected_fragment": "Оскалив зубы, вы начали медленно подниматься",
+      "nlbnavigator_expected_fragment": "Оскалив зубы, вы начали медленно подниматься",
+      "instead_check": {
+        "step_id": "choose-eat-corpse",
+        "expected_fragment": "Оскалив зубы, вы начали медленно подниматься",
+        "passed": true,
+        "source": "iface.cmd",
+        "raw_text": "Оскалив зубы, вы начали медленно подниматься со стола. Этого оказалось достаточно, чтобы патологоанатом с воплями выскочил из помещения.\n",
+        "normalized_text": "Оскалив зубы, вы начали медленно подниматься со стола. Этого оказалось достаточно, чтобы патологоанатом с воплями выскочил из помещения.\n",
+        "page_id": "a2b6a777-a95c-4518-8623-ec797a483c46",
+        "screen_kind": "page",
+        "portion_index": 0,
+        "portion_count": 2
+      },
+      "nlbnavigator_check": {
+        "step_id": "choose-eat-corpse",
+        "expected_fragment": "Оскалив зубы, вы начали медленно подниматься",
+        "passed": true,
+        "source": "state-log",
+        "raw_text": "Оскалив зубы, вы начали медленно подниматься со стола. Этого оказалось достаточно, чтобы патологоанатом с воплями выскочил из помещения.",
+        "normalized_text": "Оскалив зубы, вы начали медленно подниматься со стола. Этого оказалось достаточно, чтобы патологоанатом с воплями выскочил из помещения.",
+        "portion_index": 0,
+        "portion_count": 2,
+        "screen": "page"
+      }
+    }
+  ],
+  "ok": true,
+  "steps": [
+    {
+      "id": "title",
+      "instead": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/instead/00-title.png",
+      "nlbnavigator": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/nlbnavigator/00-title.png",
+      "changed_pixels": 1900484,
+      "changed_fraction": 0.916514274691358,
+      "mean_absolute_channel_error": 3.3554927019032923,
+      "diff_image": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/diff/title-diff.png"
+    },
+    {
+      "id": "load-choices",
+      "instead": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/instead/load-choices.png",
+      "nlbnavigator": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/nlbnavigator/load-choices.png",
+      "changed_pixels": 1485837,
+      "changed_fraction": 0.7165494791666667,
+      "mean_absolute_channel_error": 13.520751350308643,
+      "diff_image": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/diff/load-choices-diff.png"
+    },
+    {
+      "id": "choose-eat-corpse",
+      "instead": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/instead/choose-eat-corpse.png",
+      "nlbnavigator": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/nlbnavigator/choose-eat-corpse.png",
+      "changed_pixels": 1223504,
+      "changed_fraction": 0.5900385802469136,
+      "mean_absolute_channel_error": 2.5304483346193414,
+      "diff_image": "/workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/choices-restart-corpse/diff/choose-eat-corpse-diff.png"
+    }
+  ],
+  "errors": [],
+  "note": "Разные рендереры могут отличаться сглаживанием и композитингом; метрики не являются pixel-perfect критерием."
+}

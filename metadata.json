@@ -1,0 +1,56 @@
+{
+  "tested_head": "72bfa94b8b89a551838ae418ae8531c0c3704afc",
+  "base": "b1bab21377b859609890181eb18446c6d6dfb363",
+  "previous_candidate": "87d05f4bfd48bb1262a353cea71f49b5dc13116a",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead-am_i_a_monster_vn": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "instead": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "tester": "Codex Cloud, Тестировщик issue #28",
+  "environment": {
+    "platform": "Debian GNU/Linux 13, Linux x86_64",
+    "display": "Xvfb 1920x1080x24 -noreset",
+    "processes": "Отдельные HOME, XDG, APPDATA, TMPDIR и D-Bus для каждого движка",
+    "manual_dependencies": false,
+    "versions": {
+      "Python": "3.12.14",
+      "CMake": "3.31.6",
+      "Ninja": "1.12.1",
+      "INSTEAD": "3.5.2",
+      "SDL3": "3.4.18",
+      "Linux": "6.18.64",
+      "xvfb": "2:21.1.16-1.3+deb13u4",
+      "xdotool": "1:3.20160805.1-5.1",
+      "libluajit-5.1-2": "2.1.0+openresty20250117-2"
+    },
+    "version_log": "verification/tools.log"
+  },
+  "sha256": {
+    "nlb_sdl": "60821a55ad28a0e94f6b8b0fb2f4bbf375f01ab1c7a93cc09d0d0f0b3e544145",
+    "sdl-instead": "2ea32c47664208ba5b718c787a423872c149d51da507b04c5c52ac8cafdf5097",
+    "run_route.py": "66f261d2d160ba8b4aa10de5d8713297b3fd075e71eceaae6d95b0753b003996",
+    "instead_trace.lua": "3fc265b34f98ffe4fbe988fde8c2fe3bac43c23f83709521e9b1bd24b0bfb9cd"
+  },
+  "seconds": 1139.433,
+  "exit_code": 0,
+  "counts": {
+    "phases": {
+      "passed": 16,
+      "expected_rejection": 1
+    },
+    "runners": {
+      "nlbnavigator": {
+        "0": 16,
+        "1": 1
+      },
+      "instead": {
+        "0": 16,
+        "1": 1
+      }
+    },
+    "comparators": {
+      "0": 16
+    }
+  }
+}

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/paired-suite.xL95uH/final-checkout/tests/differential/check_wolfman_paired_save_load.py --record-x11 /workspace/nlb-environment/root/usr/bin/xdotool /workspace/scratch/paired-review.j8B9rrLg/acceptance/phases/missing-slot/logs/instead/x11-input.jsonl "$@"

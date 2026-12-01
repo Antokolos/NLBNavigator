@@ -1,0 +1,10 @@
+{
+  "nlbnavigator": {
+    "pid": 2145,
+    "waitpid": "ECHILD"
+  },
+  "instead": {
+    "pid": 2146,
+    "waitpid": "ECHILD"
+  }
+}

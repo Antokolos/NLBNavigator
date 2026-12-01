@@ -1,0 +1,5 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-c",
+  "\nimport json, os, signal, time\nread, write = os.pipe()\nchild = os.fork()\nif not child:\n    os.close(read)\n    os.setsid()\n    signal.signal(signal.SIGTERM, signal.SIG_IGN)\n    os.write(write, b'x')\n    os.close(write)\n    time.sleep(30)\n    os._exit(0)\nos.close(write)\nassert os.read(read, 1) == b'x'\nos.close(read)\nprint(json.dumps({'leader': os.getpid(), 'detached': child}), flush=True)\ntime.sleep(30)\n"
+]

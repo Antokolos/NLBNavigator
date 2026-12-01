@@ -1,0 +1,80 @@
+Python 3.12.14
+cmake version 3.31.6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.12.1
+Linux 6.18.64 x86_64 GNU/Linux
+Package sdl3 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `sdl3.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'sdl3', required by 'virtual:world', not found
+3.5.2
+
+Версии из сборки и установленных пакетов
+CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
+SDL3_DIR:PATH=/workspace/nlb-environment/sdl/lib/cmake/SDL3
+/workspace/nlb-environment/sdl-build/SDL3ConfigVersion.cmake:10:set(PACKAGE_VERSION "3.4.18")
+/workspace/nlb-environment/sdl-build/SDL3ConfigVersion.cmake:17:    set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/sdl-build/SDL3ConfigVersion.cmake:19:    set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/sdl-build/SDL3ConfigVersion.cmake:23:    set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/sdl-build/SDL3ConfigVersion.cmake:25:    set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/sdl-build/SDL3ConfigVersion.cmake:27:      set(PACKAGE_VERSION_EXACT TRUE)
+/workspace/nlb-environment/sdl-build/SDL3ConfigVersion.cmake:41:  set(PACKAGE_VERSION "${PACKAGE_VERSION} (${installedBits}bit)")
+/workspace/nlb-environment/sdl-build/SDL3ConfigVersion.cmake:42:  set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake:10:set(PACKAGE_VERSION "3.4.18")
+/workspace/nlb-environment/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake:17:    set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake:19:    set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake:23:    set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake:25:    set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake:27:      set(PACKAGE_VERSION_EXACT TRUE)
+/workspace/nlb-environment/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake:41:  set(PACKAGE_VERSION "${PACKAGE_VERSION} (${installedBits}bit)")
+/workspace/nlb-environment/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake:42:  set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/cmake/SDL3/SDL3ConfigVersion.cmake:10:set(PACKAGE_VERSION "3.2.10")
+/workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/cmake/SDL3/SDL3ConfigVersion.cmake:17:    set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/cmake/SDL3/SDL3ConfigVersion.cmake:19:    set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/cmake/SDL3/SDL3ConfigVersion.cmake:23:    set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/cmake/SDL3/SDL3ConfigVersion.cmake:25:    set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/cmake/SDL3/SDL3ConfigVersion.cmake:27:      set(PACKAGE_VERSION_EXACT TRUE)
+/workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/cmake/SDL3/SDL3ConfigVersion.cmake:41:  set(PACKAGE_VERSION "${PACKAGE_VERSION} (${installedBits}bit)")
+/workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/cmake/SDL3/SDL3ConfigVersion.cmake:42:  set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/build-scripts/pkg-support/mingw/cmake/SDL3ConfigVersion.cmake:9:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/build-scripts/pkg-support/mingw/cmake/SDL3ConfigVersion.cmake:15:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:19:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:37:    set(PACKAGE_VERSION "${_sdl_major}.${_sdl_minor}.${_sdl_micro}")
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:40:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:56:        set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:58:        set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:62:        set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:64:        set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:66:            set(PACKAGE_VERSION_EXACT TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:73:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/share/cmake/SDL3/SDL3ConfigVersion.cmake:77:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:19:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:31:    set(PACKAGE_VERSION "${_sdl_major}.${_sdl_minor}.${_sdl_micro}")
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:34:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:52:        set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:54:        set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:58:        set(PACKAGE_VERSION_COMPATIBLE FALSE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:60:        set(PACKAGE_VERSION_COMPATIBLE TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:62:            set(PACKAGE_VERSION_EXACT TRUE)
+/workspace/nlb-environment/SDL-release-3.4.18/Xcode/SDL/pkg-support/resources/CMake/SDL3ConfigVersion.cmake:69:    set(PACKAGE_VERSION_UNSUITABLE TRUE)
+dpkg-query: no packages found matching xvfb
+dpkg-query: no packages found matching xdotool
+dpkg-query: no packages found matching luajit
+dpkg-query: no packages found matching libluajit-5.1-2
+/workspace/nlb-environment/root/usr/bin/xdotool
+/workspace/nlb-environment/root/usr/bin/Xvfb
+	libSDL3_image.so.0 => /workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/libSDL3_image.so.0 (0x00007f0dcde04000)
+	libSDL3_ttf.so.0 => /workspace/nlb-environment/root/usr/lib/x86_64-linux-gnu/libSDL3_ttf.so.0 (0x00007f0dcdde5000)
+	libSDL3_mixer.so.0 => /workspace/nlb-environment/sdl/lib/libSDL3_mixer.so.0 (0x00007f0dcdd8a000)
+	libSDL3.so.0 => /workspace/nlb-environment/sdl/lib/libSDL3.so.0 (0x00007f0dcda12000)
+
+Версии из подготовленного sysroot
+dpkg-query: no packages found matching xvfb
+dpkg-query: no packages found matching xdotool
+dpkg-query: no packages found matching luajit
+dpkg-query: no packages found matching libluajit-5.1-2
+Error: Can't open display: (null)
+Failed creating new xdo instance
+c++ (Debian 14.2.0-19) 14.2.0
+13.7

@@ -1,0 +1,29 @@
+{
+  "exit": -15,
+  "pid": 1962,
+  "timed_out": false,
+  "cancelled": true,
+  "cancel_signal": "SIGINT",
+  "supervisor_error": null,
+  "clean": true,
+  "leftover": false,
+  "signals": [
+    {
+      "pid": 1962,
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 1964,
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 1964,
+      "signal": "SIGKILL"
+    }
+  ],
+  "reaped": {
+    "1962": -15,
+    "1964": -9
+  },
+  "seconds": 1.102
+}

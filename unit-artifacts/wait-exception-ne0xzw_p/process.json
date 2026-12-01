@@ -1,0 +1,29 @@
+{
+  "exit": -15,
+  "pid": 2172,
+  "timed_out": false,
+  "cancelled": false,
+  "cancel_signal": null,
+  "supervisor_error": "RuntimeError: синтетическая ошибка после Popen",
+  "clean": true,
+  "leftover": false,
+  "signals": [
+    {
+      "pid": 2172,
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 2173,
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 2173,
+      "signal": "SIGKILL"
+    }
+  ],
+  "reaped": {
+    "2172": -15,
+    "2173": -9
+  },
+  "seconds": 1.061
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "original": "acceptance/phases/ending/nlbnavigator/state-log.jsonl",
+    "parts": [
+      "acceptance/phases/ending/nlbnavigator/state-log.jsonl.part-001.txt",
+      "acceptance/phases/ending/nlbnavigator/state-log.jsonl.part-002.txt"
+    ],
+    "sha256": "91ffbd573345179dab77481c08187dbe04b8220af0fd187ae520ef8cb749292b"
+  }
+]

@@ -1,0 +1,2 @@
+cmake -S . -B /workspace/scratch/paired-review.j8B9rrLg/build -G Ninja -DNLB_BUILD_APPS=ON -DNLB_WITH_SDL3=ON -DNLB_BUILD_TESTS=ON	0
+cmake --build /workspace/scratch/paired-review.j8B9rrLg/build --target nlb_sdl --parallel 4	0
