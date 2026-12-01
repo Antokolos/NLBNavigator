@@ -1,0 +1,1 @@
+{'exit': 0, 'pid': 27200, 'timed_out': False, 'cancelled': False, 'cancel_signal': None, 'supervisor_error': None, 'clean': True, 'leftover': False, 'signals': [], 'reaped': {'27200': 0, '27212': 0, '27201': 0}, 'seconds': 130.244, 'monitor_pid': 27198, 'monitor_exit': 0}
