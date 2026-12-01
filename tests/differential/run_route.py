@@ -1706,7 +1706,7 @@ def _run_instead(args, route, output_dir, diagnostics):
     adapter = Path(__file__).resolve().with_name("instead_trace.lua")
     create_instead_overlay(game, overlay)
     trace_path = (overlay / ".nlb-test-trace.tsv").resolve()
-    readiness_path = output_dir / "instead-readiness.tsv" if not IS_WINDOWS else None
+    readiness_path = overlay / ".nlb-test-readiness.tsv" if not IS_WINDOWS else None
 
     env = dict(os.environ)
     env["HOME"] = str(isolated_home)
@@ -2014,12 +2014,14 @@ def _run_instead(args, route, output_dir, diagnostics):
                         log.close()
                     except OSError as error:
                         cleanup_errors.append(f"{name}: {error}")
-        try:
-            if trace_path.is_file():
-                shutil.copy2(trace_path, output_dir / "instead-state.tsv")
-                trace_path.unlink()
-        except OSError as error:
-            cleanup_errors.append(f"итоговый TSV: {error}")
+        for source, destination in ((trace_path, "instead-state.tsv"),
+                                    (readiness_path, "instead-readiness.tsv")):
+            try:
+                if source is not None and source.is_file():
+                    shutil.copy2(source, output_dir / destination)
+                    source.unlink()
+            except OSError as error:
+                cleanup_errors.append(f"{destination}: {error}")
         print("[INSTEAD] cleanup: process logs closed", flush=True)
         if cleanup_errors:
             if primary_error is not None:
