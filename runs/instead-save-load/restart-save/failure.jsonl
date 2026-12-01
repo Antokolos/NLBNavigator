@@ -1,0 +1,1 @@
+{"phase": "openbox_ready", "step": null, "time_s": 0.01537452000002304, "type": "RuntimeError", "message": "На DISPLAY уже работает оконный менеджер. Используйте отдельный Xvfb", "cleanup_errors": []}

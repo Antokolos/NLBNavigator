@@ -1,0 +1,5 @@
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: not started
+[INSTEAD] cleanup openbox: not started
+[INSTEAD] cleanup: process logs closed
+[ERROR] На DISPLAY уже работает оконный менеджер. Используйте отдельный Xvfb

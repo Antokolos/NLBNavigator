@@ -1,0 +1,23 @@
+[
+  "dbus-run-session",
+  "--config-file=/workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/instead-save-load-launch/session-bus.conf",
+  "--",
+  "xvfb-run",
+  "-a",
+  "-n",
+  "190",
+  "-e",
+  "/workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/instead-save-load-launch/xvfb.log",
+  "-s",
+  "-screen 0 1920x1080x24 -noreset",
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/nlb-issue80-fix.9UtAagsi/repo-ready/tests/differential/check_instead_save_load.py",
+  "--game",
+  "/workspace/nlb-issue80.vcv8HaXm/pins/export",
+  "--base-theme",
+  "/workspace/nlb-issue80.vcv8HaXm/pins/instead/themes/default",
+  "--instead-binary",
+  "/workspace/nlb-developer-env-v1/instead/bin/sdl-instead",
+  "--output",
+  "/workspace/nlb-issue80-fix.9UtAagsi/out/accepted/regression/instead-save-load"
+]
