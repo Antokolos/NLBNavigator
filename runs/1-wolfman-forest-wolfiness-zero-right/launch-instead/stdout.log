@@ -1,0 +1,10 @@
+[INSTEAD] starting step 1/34: title
+[INSTEAD] completed 1/34: title (3.53s, page=f7cb8bed-47a9-4ce2-b713-c9b53571c93f, portion=0/0, screen=page, vars=wolfiness=0,hp=0,barExit=false,forestExit=false,wolvesTalk=false,guardDone=false)
+[INSTEAD] starting step 2/34: opening
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: sending SIGTERM to process group 15918
+[INSTEAD] cleanup player: grace period expired; sending SIGKILL
+[INSTEAD] cleanup player: reaped after SIGKILL with status -9
+[INSTEAD] cleanup openbox: sending SIGTERM to process group 15908
+[INSTEAD] cleanup openbox: exited after SIGTERM with status 0
+[INSTEAD] cleanup: process logs closed

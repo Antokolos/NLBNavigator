@@ -1,0 +1,117 @@
+{
+  "runtime": "instead",
+  "route": "wolfman-guard-low-wolfiness-escape",
+  "result": {
+    "exit": 1,
+    "pid": 15857,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "15857": 1,
+      "15869": 0,
+      "15858": 0
+    },
+    "seconds": 8.194,
+    "monitor_pid": 15855,
+    "monitor_exit": 0
+  },
+  "ok": null,
+  "cpu_before": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 2439413093\nuser_usec 2308710350\nsystem_usec 130702743\nnice_usec 45390\nnr_periods 27970\nnr_throttled 7375\nthrottled_usec 608236000\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "cpu_after": {
+    "cpu.max": "200000 100000\n",
+    "cpu.stat": "usage_usec 2456029000\nuser_usec 2322561348\nsystem_usec 133467652\nnice_usec 49159\nnr_periods 28053\nnr_throttled 7457\nthrottled_usec 616333487\nnr_bursts 0\nburst_usec 0\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+  },
+  "metrics": {
+    "import": {
+      "n": 1,
+      "p50": 0.5011849550000989,
+      "p95": 0.5011849550000989,
+      "max": 0.5011849550000989,
+      "bytes": 0,
+      "rcs": [
+        0
+      ]
+    },
+    "capture": {
+      "n": 1,
+      "p50": 0.7204896299999746,
+      "p95": 0.7204896299999746,
+      "max": 0.7204896299999746,
+      "bytes": 29657,
+      "rcs": [
+        null
+      ]
+    },
+    "startup": {
+      "x11_ready": {
+        "kind": "ready",
+        "phase": "x11_ready",
+        "step": null,
+        "time_s": 0.015883168999607733,
+        "root_size": [
+          1920,
+          1080
+        ]
+      },
+      "openbox_ready": {
+        "kind": "ready",
+        "phase": "openbox_ready",
+        "step": null,
+        "time_s": 0.2763947309995274,
+        "window_id": "0x20011f"
+      },
+      "window_discovery": {
+        "kind": "ready",
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 1.4065377869992517,
+        "window_id": "4194310",
+        "pid": 15927
+      },
+      "window_geometry": {
+        "kind": "ready",
+        "phase": "window_geometry",
+        "step": null,
+        "time_s": 1.4065754329994888,
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "root_size": [
+          1920,
+          1080
+        ],
+        "window_id": "4194310"
+      },
+      "window_focus": {
+        "kind": "ready",
+        "phase": "window_focus",
+        "step": null,
+        "time_s": 1.4877876719992855,
+        "window_id": "4194310"
+      }
+    },
+    "failure": [
+      {
+        "phase": "trace",
+        "step": "opening",
+        "time_s": 7.564176060999671,
+        "type": "RuntimeError",
+        "message": "После нажатия space нет подтверждённой сцены INSTEAD",
+        "cleanup_errors": []
+      }
+    ]
+  }
+}

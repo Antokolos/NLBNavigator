@@ -1,0 +1,11 @@
+{
+  "runtime": "instead",
+  "completed_steps": [
+    "title"
+  ],
+  "total_steps": 46,
+  "state_records": [],
+  "trace_errors": [
+    "title: после действия нет новой сцены; inv/way и старый текст не подходят"
+  ]
+}

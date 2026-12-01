@@ -1,0 +1,10 @@
+[
+  {
+    "pid": 15837,
+    "signal": "SIGTERM"
+  },
+  {
+    "pid": 15848,
+    "signal": "SIGINT"
+  }
+]

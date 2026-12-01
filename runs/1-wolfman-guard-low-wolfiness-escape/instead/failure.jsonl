@@ -1,0 +1,1 @@
+{"phase": "trace", "step": "opening", "time_s": 7.564176060999671, "type": "RuntimeError", "message": "После нажатия space нет подтверждённой сцены INSTEAD", "cleanup_errors": []}
