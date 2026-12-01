@@ -1,0 +1,1234 @@
+diff --git a/tests/differential/README.md b/tests/differential/README.md
+index ba0a7a6..e6107a1 100644
+--- a/tests/differential/README.md
++++ b/tests/differential/README.md
+@@ -697,3 +697,38 @@ PR #78. Числа в средней колонке относятся к пре
+ однодвижковые проверки и 22 сюжетных маршрута запускаются отдельно.
+ 
+ [Первичная приёмка и соответствие проверок](https://github.com/Antokolos/NLBNavigator/tree/66c53be3a60571fc5068c0c7f230a8b95ee4dd0f).
++
++### Изоляция сюжетного прогона INSTEAD под Linux (#80)
++
++Локальный запуск без общего X11-дисплея использует тот же наблюдатель, что
++парная проверка сохранений. Добавьте к команде INSTEAD
++`--isolated-x11 --timeout 360` и укажите новый каталог `--output`.
++Наблюдатель запускает собственные Xvfb 1920×1080×24 с `-noreset` и D-Bus,
++передаёт отмену, ждёт завершения дерева и сохраняет исходы в `isolation/`.
++Этот режим требует Linux с subreaper/pidfd, `xvfb-run` и `dbus-run-session`.
++При запуске снаружи отдельного Xvfb нужен дисплей без другого оконного
++менеджера. Раннер использует `xprop` из `x11-utils`.
++
++Как в SDL-прогоне, анимация смены сцены INSTEAD отключена в новом
++тестовом профиле. Это убирает интервал, в котором Lua уже сообщила
++о переходе, а обработчик INSTEAD ещё пропускает ввод. Игровые данные
++и сохраняемое состояние остаются прежними.
++
++Linux-раннер запускает Openbox с отдельным профилем. У SDL-окна INSTEAD
++отключены декорации и рамка, клиентское разрешение сохраняется. Раннер
++проверяет владение окном по PID, область захвата относительно root и
++результат фокусировки. ImageMagick и Pillow используют PNG-уровень 1 без
++потери пикселей. Пределы захвата остались 5 секунд для `import` и 7 секунд
++для вызова из Python. После `advance` следующий щелчок ждёт сцены Lua
++предыдущего. Обычная клавиша отпускается после сцены от нажатия
++или при отказе, чтобы пара keydown/keyup не сливалась в очереди INSTEAD.
++Тестовый Lua-адаптер отдельно публикует окончание VN-отрисовки.
++Раннер перед вводом и кадром ждёт отметку для текущей сцены. Клики
++и проверка семантического TSV работают независимо от этого сигнала.
++Для `advance_until` сохранено существующее поведение.
++
++При ошибке сверяйте фазу и шаг в `failure.jsonl`, команды, раздельный вывод
++и длительности в `x11-diagnostics.jsonl`, последнюю сырую трассу
++`instead-state.tsv`, отметки `instead-readiness.tsv` и промежуточный
++`progress.json`. В `isolation/process.json`
++указаны исходы наблюдателя и дочерних процессов. [Диагностика #80](https://github.com/Antokolos/NLBNavigator/issues/80).
+diff --git a/tests/differential/TESTING_PROGRESS.md b/tests/differential/TESTING_PROGRESS.md
+index 2355c2e..3f9a0b2 100644
+--- a/tests/differential/TESTING_PROGRESS.md
++++ b/tests/differential/TESTING_PROGRESS.md
+@@ -474,3 +474,13 @@ run ID `45060932721`, HEAD `9a58d748f65a80f1029f8c759e41d7d6af9d9309` — SUCCES
+   концовки сохраняется `screen: page` / `finished: true`.
+ - Артефакт `nlb-sdl-test-logs`, ID `14769992316`, содержит объединённые
+   runtime и comparison отчёты. Отдельные route artifacts также загружены.
++
++### Issue #80. Раздельная диагностика X11 и очереди INSTEAD
++
++На базе `0ebc446998d627cdfa2d9efa76f88393cd136f2f` лабораторная нагрузка
++воспроизвела тайм-аут `import` с кодом 124. Отдельная контролируемая пауза
++INSTEAD воспроизвела десять нажатий SDL и девять сцен `click` в Lua.
++Исторический тайм-аут `xwininfo` в CI 46390326571 требует отдельной
++диагностики. Артефакты сохраняют исходы успешных и неуспешных запусков.
++[Контрольные измерения](https://github.com/Antokolos/NLBNavigator/blob/9d11c403e8f01d5c0adaa1a2fb5d5a2c019c25c1/REVIEW_REPORT.md) ·
++[Первичные отказы](https://github.com/Antokolos/NLBNavigator/blob/aa29f05bc618beefec2a9c25634778f9f2a1a270/REVIEW_REPORT.md).
+diff --git a/tests/differential/check_wolfman_paired_save_load.py b/tests/differential/check_wolfman_paired_save_load.py
+index 4e0423c..31dc53f 100644
+--- a/tests/differential/check_wolfman_paired_save_load.py
++++ b/tests/differential/check_wolfman_paired_save_load.py
+@@ -145,9 +145,12 @@ def preserve_partial_trace(directory):
+ 
+ def disable_autosave(expected, instead_binary, arguments):
+     appdata = canonical(arguments[arguments.index("-appdata") + 1])
+-    require(appdata == expected and not any(appdata.iterdir()), f"Профиль D1 уже использован: {appdata}")
+-    with (appdata / "insteadrc").open("x", encoding="utf-8") as config:
+-        config.write("autosave = 0\n")
++    require(appdata == expected and sorted(p.name for p in appdata.iterdir()) == ["insteadrc"],
++            f"Профиль D1 уже использован: {appdata}")
++    config = owned_file(appdata, Path("insteadrc"))
++    require(config.read_bytes() == b"fading = 0\n", f"Профиль D1 уже использован: {appdata}")
++    with config.open("a", encoding="utf-8") as output:
++        output.write("autosave = 0\n")
+     os.execv(instead_binary, [instead_binary, *arguments])
+ 
+ 
+diff --git a/tests/differential/instead_trace.lua b/tests/differential/instead_trace.lua
+index 5d740ae..30fd1c4 100644
+--- a/tests/differential/instead_trace.lua
++++ b/tests/differential/instead_trace.lua
+@@ -52,6 +52,20 @@ if state.path ~= trace_path then
+     state.path, state.sequence = trace_path, last_seq
+ end
+ 
++-- Состояние отрисовки публикуется отдельно от семантических строк и seq.
++-- Проверка только читает флаги экспорта и никогда не завершает анимацию.
++local readiness_path = os.getenv("NLB_TEST_READINESS")
++state.report_readiness = readiness_path and function()
++    local ready = type(vn) ~= "table" or vn.stopped == nil
++        or (vn.stopped and not vn.bg_changing)
++    local status = string.format("%d\t%s", state.last_scene or 0, ready and "ready" or "busy")
++    if status ~= state.last_readiness then
++        local ok, written = pcall(append_line, readiness_path, status)
++        if ok and written then state.last_readiness = status end
++        if not ok then print("NLB_TEST_READINESS: " .. tostring(written)) end
++    end
++end or nil
++
+ local unpack_values = table.unpack or unpack
+ 
+ local function pack(...)
+@@ -167,6 +181,7 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
+     for index = 1, 25 do encoded[index] = encode_field(fields[index]) end
+     if append_line(state.path, table.concat(encoded, "\t")) then
+         state.sequence = sequence
++        if kind == "scene" then state.last_scene = sequence end
+     end
+ end
+ 
+@@ -232,6 +247,8 @@ install("cmd", function(original, active)
+             for index = 1, arguments.n do argument_text[index] = tostring(arguments[index]) end
+             record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil)
+         end
++        local current = rawget(_G, "__nlb_trace_state")
++        if log and current and current.report_readiness then current.report_readiness() end
+         return unpack_values(returns, 1, returns.n)
+     end
+ end)
+diff --git a/tests/differential/instead_x11.py b/tests/differential/instead_x11.py
+new file mode 100644
+index 0000000..437ffa1
+--- /dev/null
++++ b/tests/differential/instead_x11.py
+@@ -0,0 +1,136 @@
++"""Диагностика команд, геометрии и кадров Linux-раннера INSTEAD."""
++
++from contextvars import ContextVar
++import json
++import re
++import subprocess
++import sys
++import time
++
++
++CURRENT_DIAGNOSTICS = ContextVar("instead_diagnostics", default=None)
++WINDOW_CLASS = "NLB-Instead-Route"
++OPENBOX_CONFIG = """<openbox_config xmlns="http://openbox.org/3.4/rc">
++  <theme><keepBorder>no</keepBorder></theme>
++  <applications>
++    <application class="NLB-Instead-Route">
++      <decor>no</decor>
++      <position force="yes"><x>0</x><y>0</y></position>
++    </application>
++  </applications>
++</openbox_config>
++"""
++
++
++class Diagnostics:
++    def __init__(self, directory):
++        self.directory = directory
++        self.started = time.monotonic()
++        self.phase = "setup"
++        self.step = None
++
++    def write(self, filename, data):
++        try:
++            with (self.directory / filename).open("a", encoding="utf-8") as output:
++                output.write(json.dumps(data, ensure_ascii=False) + "\n")
++        except OSError as error:
++            print(f"[INSTEAD] диагностика {filename}: {error}", file=sys.stderr, flush=True)
++
++    def event(self, kind, **fields):
++        self.write("x11-diagnostics.jsonl", {"kind": kind, "phase": self.phase,
++                   "step": self.step, "time_s": time.monotonic() - self.started, **fields})
++
++    def failure(self, error, cleanup_errors=()):
++        self.write("failure.jsonl", {"phase": self.phase, "step": self.step,
++                   "time_s": time.monotonic() - self.started,
++                   "type": type(error).__name__, "message": str(error),
++                   "cleanup_errors": list(cleanup_errors)})
++
++
++def _decoded(value):
++    return value.decode("utf-8", "replace") if isinstance(value, bytes) else value
++
++
++def run_command(command, timeout_seconds=5, env=None, cwd=None):
++    diagnostics = CURRENT_DIAGNOSTICS.get()
++    started = time.monotonic()
++    fields = {"argv": list(map(str, command)), "timeout_s": timeout_seconds}
++    try:
++        result = subprocess.run(command, cwd=cwd, env=env, capture_output=True,
++                                text=True, encoding="utf-8", errors="replace",
++                                timeout=timeout_seconds)
++    except (subprocess.TimeoutExpired, OSError) as error:
++        if diagnostics:
++            diagnostics.event("command", **fields, seconds=time.monotonic() - started,
++                              status=type(error).__name__, error=str(error), rc=None,
++                              stdout=_decoded(getattr(error, "stdout", None)),
++                              stderr=_decoded(getattr(error, "stderr", None)))
++        raise
++    if diagnostics:
++        diagnostics.event("command", **fields, seconds=time.monotonic() - started,
++                          rc=result.returncode, stdout=result.stdout, stderr=result.stderr)
++    return result
++
++
++def command_output(result):
++    return "\n".join(value for value in (result.stdout.strip(), result.stderr.strip()) if value)
++
++
++def require_command(result, label):
++    if result.returncode != 0:
++        raise RuntimeError(f"{label}, код {result.returncode}: {command_output(result)}")
++
++
++def geometry(text):
++    values = [re.search(pattern, text) for pattern in (
++        r"Absolute upper-left X:\s+(-?\d+)", r"Absolute upper-left Y:\s+(-?\d+)",
++        r"Width:\s+(\d+)", r"Height:\s+(\d+)")]
++    return tuple(int(value[1]) for value in values) if all(values) else None
++
++
++def check_bounds(bounds, root_size):
++    x, y, width, height = bounds
++    if (x < 0 or y < 0 or width <= 0 or height <= 0
++            or x + width > root_size[0] or y + height > root_size[1]):
++        raise RuntimeError(f"Окно INSTEAD {bounds} выходит за границы X11 root {root_size}")
++
++
++def root_window(command):
++    result = command(["xwininfo", "-root"], 3)
++    require_command(result, "Недоступен X11 root")
++    bounds = geometry(result.stdout)
++    if not bounds or bounds[:2] != (0, 0) or min(bounds[2:]) <= 0:
++        raise RuntimeError("Не определена геометрия X11 root")
++    return bounds[2:]
++
++
++def openbox_window(command, *, require_openbox=False):
++    result = command(["xprop", "-root", "_NET_SUPPORTING_WM_CHECK"], 3)
++    require_command(result, "Не удалось проверить готовность Openbox")
++    marker = re.search(r"window id # (0x[0-9a-fA-F]+)", result.stdout)
++    if not marker:
++        return None
++    window = marker[1]
++    result = command(["xprop", "-id", window, "_NET_SUPPORTING_WM_CHECK", "_NET_WM_NAME"], 3)
++    if result.returncode != 0 and "BadWindow" in command_output(result):
++        # При повторном использовании Xvfb свойство root может пережить Openbox.
++        return None
++    require_command(result, "Не удалось проверить служебное окно оконного менеджера")
++    if f"window id # {window}" not in result.stdout:
++        raise RuntimeError(f"Служебное окно {window} не подтверждает владение X11")
++    if require_openbox and not re.search(r'_NET_WM_NAME\([^)]*\)\s*=\s*"Openbox"', result.stdout):
++        raise RuntimeError(f"Служебное окно {window} не принадлежит Openbox")
++    return window
++
++
++def wait_openbox(process, command, timeout=5):
++    deadline = time.monotonic() + timeout
++    while True:
++        if process.poll() is not None:
++            raise RuntimeError(f"Openbox завершился при запуске с кодом {process.returncode}")
++        window = openbox_window(command, require_openbox=True)
++        if window:
++            return window
++        if time.monotonic() >= deadline:
++            raise RuntimeError("Openbox не опубликовал готовность на X11")
++        time.sleep(0.05)
+diff --git a/tests/differential/run_route.py b/tests/differential/run_route.py
+index 48efe32..37c30de 100644
+--- a/tests/differential/run_route.py
++++ b/tests/differential/run_route.py
+@@ -15,6 +15,9 @@ import unicodedata
+ from pathlib import Path
+ from urllib.parse import unquote
+ 
++from instead_x11 import (CURRENT_DIAGNOSTICS, OPENBOX_CONFIG, WINDOW_CLASS, Diagnostics,
++                         check_bounds, command_output, geometry, openbox_window,
++                         require_command, root_window, run_command, wait_openbox)
+ from route_validation import expand_prefix, validate_route
+ 
+ IS_WINDOWS = sys.platform == "win32"
+@@ -913,13 +916,6 @@ def run_nlbnavigator(args, route, output_dir):
+ 
+ 
+ 
+-def run_command(command, timeout_seconds=5, env=None, cwd=None):
+-    return subprocess.run(
+-        command, cwd=cwd, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+-        text=True, encoding="utf-8", errors="replace", timeout=timeout_seconds
+-    )
+-
+-
+ def timeout_command(command, seconds):
+     return ["timeout", "--kill-after=1s", "{}s".format(seconds)] + command
+ 
+@@ -932,42 +928,58 @@ def find_instead_window(pid):
+         hwnd, bounds = found
+         return (bounds[2] * bounds[3], hwnd, bounds[0], bounds[1], bounds[2], bounds[3])
+     result = run_command(["xdotool", "search", "--onlyvisible", "--pid", str(pid)], 3)
++    if result.returncode == 1 and not command_output(result):
++        return None  # Окно ещё не отображено.
++    require_command(result, "Не удалось найти окно INSTEAD по PID")
+     candidates = []
+     for window_id in result.stdout.split():
++        if not window_id.isdecimal():
++            raise RuntimeError(f"Некорректный идентификатор окна INSTEAD: {window_id}")
+         info = run_command(["xwininfo", "-id", window_id], 3)
+-        x_match = re.search(r"Absolute upper-left X:\s+(-?\d+)", info.stdout)
+-        y_match = re.search(r"Absolute upper-left Y:\s+(-?\d+)", info.stdout)
+-        width_match = re.search(r"Width:\s+(\d+)", info.stdout)
+-        height_match = re.search(r"Height:\s+(\d+)", info.stdout)
+-        if not x_match or not y_match or not width_match or not height_match:
+-            continue
+-        x, y = int(x_match.group(1)), int(y_match.group(1))
+-        width, height = int(width_match.group(1)), int(height_match.group(1))
+-        if width >= 640 and height >= 400:
+-            candidates.append((width * height, window_id, x, y, width, height))
++        if info.returncode and "(BadWindow)" in command_output(info):
++            continue  # Кандидат исчез до получения геометрии.
++        require_command(info, f"Не удалось получить геометрию окна {window_id}")
++        bounds = geometry(info.stdout)
++        if bounds and "Map State: IsViewable" in info.stdout:
++            _, _, width, height = bounds
++            if width >= 640 and height >= 400:
++                candidates.append((width * height, window_id, *bounds))
+     return max(candidates) if candidates else None
+ 
+ 
+-def capture_root(path, window_bounds, pid=None):
++def capture_root(path, window_bounds, pid=None, root_size=None):
+     Image, _, _ = image_api()
+     if IS_WINDOWS:
+         if pid is None:
+             raise RuntimeError("Windows-захват требует PID процесса")
+         win_gui.capture_client(window_bounds[1], pid, window_bounds[2:], path)
+         return
++    started = time.monotonic()
+     root_path = path.with_suffix(path.suffix + ".root.png")
+-    result = run_command(timeout_command(["import", "-window", "root", str(root_path)], 5), 7)
+-    if result.returncode != 0 or not root_path.is_file() or root_path.stat().st_size == 0:
+-        raise RuntimeError("Не удалось снять X11-экран {}: {}".format(path, result.stdout))
+-    _, _, x, y, width, height = window_bounds
+-    try:
+-        with Image.open(root_path) as root_image:
+-            frame = root_image.convert("RGB").crop((x, y, x + width, y + height))
+-            if frame.size != (width, height):
+-                raise RuntimeError("Не удалось обрезать INSTEAD кадр по геометрии окна")
+-            frame.save(path)
+-    finally:
+-        root_path.unlink(missing_ok=True)
++    if root_path.exists() or root_path.is_symlink():
++        raise RuntimeError(f"Временный X11 кадр уже существует: {root_path}")
++    result = run_command(timeout_command(
++        ["import", "-window", "root", "-define", "png:compression-level=1", str(root_path)], 5), 7)
++    require_command(result, f"Не удалось снять X11-экран {path}")
++    if not root_path.is_file() or root_path.stat().st_size == 0:
++        raise RuntimeError(f"Захват X11 не создал непустой PNG: {root_path}")
++
++    with Image.open(root_path, formats=["PNG"]) as root_image:
++        root_image.verify()
++    with Image.open(root_path, formats=["PNG"]) as root_image:
++        root_image.load()
++        if root_size is not None and root_image.size != root_size:
++            raise RuntimeError(f"PNG X11 имеет размер {root_image.size}, ожидался root {root_size}")
++        _, _, x, y, width, height = window_bounds
++        check_bounds((x, y, width, height), root_image.size)
++        frame = root_image.convert("RGB").crop((x, y, x + width, y + height))
++        frame.save(path, compress_level=1)
++    diagnostics = CURRENT_DIAGNOSTICS.get()
++    if diagnostics:
++        diagnostics.event("frame", seconds=time.monotonic() - started, path=path.name,
++                          bounds=window_bounds[2:], root_size=root_image.size,
++                          root_bytes=root_path.stat().st_size, bytes=path.stat().st_size)
++    root_path.unlink()
+ 
+ 
+ def execute_instead_action(action, window_bounds):
+@@ -998,7 +1010,7 @@ def execute_instead_action(action, window_bounds):
+         if down.returncode != 0 or up.returncode != 0:
+             raise RuntimeError(
+                 "INSTEAD: не удалось отправить нажатие {} (keydown={}, keyup={})".format(
+-                    key, down.stdout.strip(), up.stdout.strip()
++                    key, command_output(down), command_output(up)
+                 )
+             )
+         return
+@@ -1023,7 +1035,7 @@ def execute_instead_action(action, window_bounds):
+             if move.returncode != 0:
+                 raise RuntimeError(
+                     "INSTEAD: не удалось переместить указатель в ({}, {}): {}".format(
+-                        x, y, move.stdout.strip() or "exit code {}".format(move.returncode)
++                        x, y, command_output(move) or "exit code {}".format(move.returncode)
+                     )
+                 )
+             click = run_command(
+@@ -1032,7 +1044,7 @@ def execute_instead_action(action, window_bounds):
+             if click.returncode != 0:
+                 raise RuntimeError(
+                     "INSTEAD: не удалось отправить щелчок в ({}, {}): {}".format(
+-                        x, y, click.stdout.strip() or "exit code {}".format(click.returncode)
++                        x, y, command_output(click) or "exit code {}".format(click.returncode)
+                     )
+                 )
+             if kind == "advance":
+@@ -1104,7 +1116,7 @@ def instead_choose(action, current, window):
+     for command in (["xdotool", "mousemove", str(x), str(y)], ["xdotool", "click", "--delay", "0", "1"]):
+         result = run_command(timeout_command(command, 3), 5)
+         if result.returncode != 0:
+-            return None, "choose: INSTEAD: не удалось {}: {}".format(command[1], result.stdout.strip())
++            return None, "choose: INSTEAD: не удалось {}: {}".format(command[1], command_output(result))
+     return index, None
+ 
+ 
+@@ -1180,6 +1192,133 @@ INSTEAD_SAVE_KEYS = {"f8"}
+ INSTEAD_LOAD_KEYS = {"f9"}
+ 
+ 
++def advance_click_count(action):
++    return int(action.get("clicks", {}).get("instead", 1))
++
++
++def wait_instead_input_scene(action, trace_path, before, timeout=INSTEAD_ADVANCE_WAIT):
++    """Ждать новую сцену для входного события, контролируя каждый увиденный префикс."""
++    deadline = time.monotonic() + timeout
++    identity = trace_identity(before)
++    if not trace_sequence_valid(before):
++        raise RuntimeError("Перед вводом seq трассы INSTEAD не строго возрастает")
++    cursor = before[-1]["seq"] if before else 0
++    while True:
++        after = read_instead_trace(trace_path)
++        next_identity = trace_identity(after)
++        if not trace_sequence_valid(after) or trace_reinitialized(identity, next_identity):
++            raise RuntimeError("При ожидании ввода нарушена непрерывность трассы INSTEAD")
++        identity = next_identity
++        new = [record for record in after if record["seq"] > cursor]
++        if action["type"] == "advance":
++            # Для пакетного листания доказательством служит только сцена iface.cmd
++            # с нажатием левой кнопки. fmt, отпускание и autosave его не заменяют.
++            confirmed = next((record for record in new
++                              if record["kind"] == "scene"
++                              and re.fullmatch(r"click true,1,\d+,\d+", record["command"])), None)
++        elif action["type"] == "key":
++            confirmed = next((record for record in new if record["kind"] == "scene"
++                              and trace_input_matches(action, record)), None)
++        else:
++            inputs = [record["seq"] for record in new
++                      if record["kind"] in ("event", "scene") and trace_input_matches(action, record)]
++            confirmed = next((record for record in new if inputs and record["kind"] == "scene"
++                              and record["seq"] >= inputs[-1]), None)
++        if confirmed is not None:
++            return confirmed, after
++        remaining = deadline - time.monotonic()
++        if remaining <= 0:
++            return None, after
++        time.sleep(min(0.05, remaining))
++
++
++def wait_instead_render_ready(path, records, timeout=5.0):
++    """Дождаться окончания VN-перехода, не отправляя ввод и не меняя состояние."""
++    if path is None:
++        return
++    scene_seq = next((row["seq"] for row in reversed(records) if row["kind"] == "scene"), 0)
++    diagnostics = CURRENT_DIAGNOSTICS.get()
++    if diagnostics:
++        diagnostics.phase = "render_ready"
++    started = time.monotonic()
++    while True:
++        try:
++            lines = path.read_text(encoding="ascii").splitlines(keepends=True)
++        except FileNotFoundError:
++            lines = []
++        last = next((line for line in reversed(lines) if line.endswith("\n")), "")
++        fields = re.fullmatch(r"(\d+)\t(ready|busy)\n", last)
++        if fields and int(fields[1]) >= scene_seq and fields[2] == "ready":
++            if diagnostics:
++                diagnostics.event("render_ack", seq=int(fields[1]), seconds=time.monotonic() - started)
++            return
++        remaining = started + timeout - time.monotonic()
++        if remaining <= 0:
++            if diagnostics:
++                diagnostics.event("render_wait", seq=scene_seq, timeout_s=timeout, last_status=last)
++            raise RuntimeError(f"INSTEAD не завершил отрисовку сцены seq={scene_seq}")
++        time.sleep(min(0.05, remaining))
++
++
++def execute_instead_key_press(action, trace_path, before):
++    key = str(action["key"])
++    down = run_command(timeout_command(["xdotool", "keydown", "--delay", "0", key], 3), 5)
++    require_command(down, f"Не удалось нажать клавишу {key}")
++    diagnostics = CURRENT_DIAGNOSTICS.get()
++    try:
++        if diagnostics:
++            diagnostics.phase = "trace"
++        started = time.monotonic()
++        confirmed, seen = wait_instead_input_scene(action, trace_path, before)
++        if diagnostics:
++            diagnostics.event("input_ack", seconds=time.monotonic() - started,
++                              timeout_s=INSTEAD_ADVANCE_WAIT,
++                              seq=confirmed["seq"] if confirmed else None)
++        if confirmed is None:
++            raise RuntimeError(f"После нажатия {key} нет подтверждённой сцены INSTEAD")
++    finally:
++        # В VN INSTEAD может пропустить keydown, если keyup уже стоит в очереди.
++        # Отпускаем клавишу только после сцены или при отказе, без второго нажатия.
++        primary_error = sys.exc_info()[1]
++        try:
++            up = run_command(timeout_command(["xdotool", "keyup", "--delay", "0", key], 3), 5)
++            require_command(up, f"Не удалось отпустить клавишу {key}")
++        except Exception as error:
++            if primary_error is None:
++                raise
++            primary_error.cleanup_errors = [str(error)]
++    return confirmed, trace_identity(seen)
++
++
++def execute_instead_advance(action, window, trace_path, before, readiness_path=None):
++    click = dict(action, type="click")
++    previous = trace_identity(before)
++    diagnostics = CURRENT_DIAGNOSTICS.get()
++    for index in range(advance_click_count(action)):
++        before = read_instead_trace(trace_path)
++        identity = trace_identity(before)
++        if not trace_sequence_valid(before) or trace_reinitialized(previous, identity):
++            raise RuntimeError("Перед щелчком advance изменилась уже подтверждённая трасса INSTEAD")
++        wait_instead_render_ready(readiness_path, before)
++        if diagnostics:
++            diagnostics.phase = "input"
++        execute_instead_action(click, window)
++        if diagnostics:
++            diagnostics.phase = "trace"
++        started = time.monotonic()
++        confirmed, after = wait_instead_input_scene(action, trace_path, before)
++        if diagnostics:
++            diagnostics.event("advance_ack", click=index + 1, timeout_s=INSTEAD_ADVANCE_WAIT,
++                              seconds=time.monotonic() - started,
++                              seq=confirmed["seq"] if confirmed else None)
++        if confirmed is None:
++            raise RuntimeError(f"advance: после щелчка {index + 1} нет подтверждённой сцены INSTEAD")
++        # Сохраняем паузу после действия для переходов графического движка.
++        time.sleep(0.12)
++        previous = trace_identity(after)
++    return previous
++
++
+ def instead_menu_kind(action):
+     """('save'|'load'|None) по клавишам INSTEAD в menu-действии"""
+     if action.get("type") != "menu":
+@@ -1338,7 +1477,7 @@ def read_instead_trace(path):
+     records = []
+     with path.open("r", encoding="utf-8", errors="replace") as source:
+         for line in source:
+-            if not line.strip() or line.startswith("#"):
++            if not line.endswith("\n") or not line.strip() or line.startswith("#"):
+                 continue
+             fields = [unquote(value) for value in line.rstrip("\n").split("\t")]
+             if len(fields) == len(columns) - 1:
+@@ -1358,7 +1497,8 @@ def read_instead_trace(path):
+     return records
+ 
+ 
+-def wait_instead_fresh_scene(trace_path, cursor, expected_command=None, timeout=3.0, previous_identity=()):
++def wait_instead_fresh_scene(trace_path, cursor, expected_command=None, timeout=3.0,
++                             previous_identity=(), *, require_text=True):
+     """Ждёт свежую сцену с текстом, при заданной команде — от подтверждения save9."""
+     deadline = time.monotonic() + timeout
+     records = read_instead_trace(trace_path)
+@@ -1371,7 +1511,7 @@ def wait_instead_fresh_scene(trace_path, cursor, expected_command=None, timeout=
+                        else _instead_quick_slot_seq(new_events, expected_command))
+         fresh = command_seq is not None and any(
+             record["seq"] >= command_seq and record["kind"] == "scene"
+-            and normalize_story_text(record.get("rendered", "")) for record in new_events)
++            and (not require_text or normalize_story_text(record.get("rendered", ""))) for record in new_events)
+         if fresh or time.monotonic() >= deadline:
+             return records, False
+         time.sleep(0.15)
+@@ -1528,6 +1668,18 @@ def stop_process_group(process, name, log_path, grace_seconds=1, kill_wait_secon
+ 
+ 
+ def run_instead(args, route, output_dir):
++    diagnostics = Diagnostics(output_dir)
++    token = CURRENT_DIAGNOSTICS.set(diagnostics)
++    try:
++        return _run_instead(args, route, output_dir, diagnostics)
++    except BaseException as error:
++        diagnostics.failure(error, getattr(error, "cleanup_errors", ()))
++        raise
++    finally:
++        CURRENT_DIAGNOSTICS.reset(token)
++
++
++def _run_instead(args, route, output_dir, diagnostics):
+     game = Path(args.game).resolve()
+     base_theme = Path(args.base_theme).resolve()
+     if not (game / "module_ru.lua").is_file() or not (game / "main.lua").is_file():
+@@ -1554,6 +1706,7 @@ def run_instead(args, route, output_dir):
+     adapter = Path(__file__).resolve().with_name("instead_trace.lua")
+     create_instead_overlay(game, overlay)
+     trace_path = (overlay / ".nlb-test-trace.tsv").resolve()
++    readiness_path = overlay / ".nlb-test-readiness.tsv" if not IS_WINDOWS else None
+ 
+     env = dict(os.environ)
+     env["HOME"] = str(isolated_home)
+@@ -1564,6 +1717,8 @@ def run_instead(args, route, output_dir):
+     env["SDL_AUDIODRIVER"] = "dummy"
+     env["NLB_TEST_TRACE"] = str(trace_path)
+     env["NLB_TEST_TRACE_ADAPTER"] = str(adapter)
++    if readiness_path is not None:
++        env["NLB_TEST_READINESS"] = str(readiness_path)
+     if IS_WINDOWS:
+         env["USERPROFILE"] = str(isolated_home)
+         env["APPDATA"] = str(isolated_home / "AppData" / "Roaming")
+@@ -1576,10 +1731,10 @@ def run_instead(args, route, output_dir):
+     if not Path(binary).exists() and shutil.which(binary) is None:
+         raise RuntimeError("Не найден исполняемый файл sdl-instead: " + binary)
+ 
+-    openbox_log = (output_dir / "openbox.log").open("w", encoding="utf-8")
+-    session_log = (output_dir / "session.log").open("w", encoding="utf-8")
++    openbox_log = session_log = None
+     wm = None
+     player = None
++    root_size = None
+     records = []
+     state_records = []
+     trace_errors = []
+@@ -1588,25 +1743,44 @@ def run_instead(args, route, output_dir):
+     trace_seen = []
+     cursor = 0
+     try:
++        openbox_log = (output_dir / "openbox.log").open("w", encoding="utf-8")
++        session_log = (output_dir / "session.log").open("w", encoding="utf-8")
+         if not IS_WINDOWS:
+-            wm = subprocess.Popen(
+-                ["openbox", "--sm-disable"], stdout=openbox_log, stderr=subprocess.STDOUT, env=env,
+-                start_new_session=True
+-            )
+-            time.sleep(1)
+-        player = subprocess.Popen(
+-            [
++            diagnostics.phase = "x11_ready"
++            diagnostics.event("display", display=env.get("DISPLAY"))
++            root_size = root_window(run_command)
++            diagnostics.event("ready", root_size=root_size)
++            diagnostics.phase = "openbox_ready"
++            if openbox_window(run_command):
++                raise RuntimeError("На DISPLAY уже работает оконный менеджер. Используйте отдельный Xvfb")
++            config = isolated_home / ".config" / "openbox-route.xml"
++            config.write_text(OPENBOX_CONFIG, encoding="utf-8")
++            env["SDL_VIDEO_X11_WMCLASS"] = WINDOW_CLASS
++            # Как в SDL-раннере, отключаем анимацию перехода только в новом
++            # тестовом профиле. Иначе Lua уже публикует новую сцену, пока окно
++            # ещё показывает прежнюю и не принимает ввод во время перехода.
++            (isolated_appdata / "insteadrc").write_text("fading = 0\n", encoding="utf-8")
++            command = ["openbox", "--sm-disable", "--config-file", str(config)]
++            wm = subprocess.Popen(command, stdout=openbox_log, stderr=subprocess.STDOUT, env=env,
++                                  start_new_session=True)
++            diagnostics.event("started", argv=command, pid=wm.pid)
++            diagnostics.event("ready", window_id=wait_openbox(wm, run_command))
++        diagnostics.phase = "player_start"
++        command = [
+                 binary, "-nosound", "-noautosave",
+                 "-appdata", str(isolated_appdata),
+                 "-themespath", str(base_theme.parent),
+                 "-theme", "default",
+                 str(overlay),
+-            ],
+-            cwd=overlay, env=env,
++        ]
++        player = subprocess.Popen(
++            command, cwd=overlay, env=env,
+             stdout=session_log, stderr=subprocess.STDOUT,
+             start_new_session=not IS_WINDOWS
+         )
+ 
++        diagnostics.event("started", argv=command, pid=player.pid)
++        diagnostics.phase = "window_discovery"
+         window = None
+         for _ in range(40 if IS_WINDOWS else 30):
+             window = find_instead_window(player.pid)
+@@ -1617,8 +1791,14 @@ def run_instead(args, route, output_dir):
+             time.sleep(0.5)
+         if not window:
+             raise RuntimeError("Не удалось найти окно INSTEAD")
+-        _, window_id, _, _, _, _ = window
++        _, window_id, *bounds = window
+         player._nlb_hwnd = window_id
++        diagnostics.event("ready", window_id=window_id, pid=player.pid)
++        if not IS_WINDOWS:
++            diagnostics.phase = "window_geometry"
++            check_bounds(bounds, root_size)
++            diagnostics.event("ready", bounds=bounds, root_size=root_size, window_id=window_id)
++        diagnostics.phase = "window_focus"
+ 
+         if IS_WINDOWS:
+             if not win_gui.focus(window_id):
+@@ -1627,11 +1807,20 @@ def run_instead(args, route, output_dir):
+             focus = run_command(
+                 timeout_command(["xdotool", "windowfocus", "--sync", window_id], 3), 5
+             )
+-            if focus.returncode != 0:
+-                raise RuntimeError("Не удалось передать фокус окну INSTEAD")
++            require_command(focus, "Не удалось передать фокус окну INSTEAD")
++            focused = run_command(["xdotool", "getwindowfocus", "-f"], 3)
++            require_command(focused, "Не удалось подтвердить фокус окна INSTEAD")
++            if focused.stdout.strip() != window_id:
++                raise RuntimeError(f"Фокус X11 не принадлежит окну INSTEAD {window_id}")
++            diagnostics.event("ready", window_id=window_id)
+ 
+         for step_index, step in enumerate(route["steps"], 1):
+             step_started = time.monotonic()
++            diagnostics.phase = "input"
++            diagnostics.step = step["id"]
++            action = step["action"]
++            menu_kind = instead_menu_kind(action)
++            zero_advance = action["type"] == "advance" and advance_click_count(action) == 0
+             print(
+                 "[INSTEAD] starting step {}/{}: {}".format(
+                     step_index, len(route["steps"]), step["id"]
+@@ -1641,9 +1830,14 @@ def run_instead(args, route, output_dir):
+             if player.poll() is not None:
+                 raise RuntimeError("INSTEAD завершился на шаге " + step["id"])
+             before = read_instead_trace(trace_path)
++            if action["type"] != "capture" and not zero_advance:
++                wait_instead_render_ready(readiness_path, before)
++                diagnostics.phase = "input"
+             cursor = max((record["seq"] for record in before), default=cursor)
+             advance_sequence = None
+             choose_index = None
++            confirmed_identity = ()
++            key_scene = None
+             if step["action"]["type"] == "choose":
+                 current_scene = [record for record in before if record["kind"] == "scene"]
+                 choose_index, choose_error = instead_choose(step["action"], current_scene[-1] if current_scene else None, window)
+@@ -1655,16 +1849,47 @@ def run_instead(args, route, output_dir):
+                     step["action"], window, trace_path, current_scene[-1] if current_scene else None, player)
+                 if advance_error:
+                     trace_errors.append("{}: {}".format(step["id"], advance_error))
++            elif action["type"] == "advance" and not IS_WINDOWS:
++                confirmed_identity = execute_instead_advance(action, window, trace_path, before, readiness_path)
++            elif action["type"] == "key" and menu_kind is None and not IS_WINDOWS:
++                key_scene, confirmed_identity = execute_instead_key_press(action, trace_path, before)
+             else:
+-                execute_instead_action(step["action"], window)
++                execute_instead_action(action, window)
+             delay = int(step.get("settle_ms", 0))
+             if delay > 0:
+                 time.sleep(delay / 1000.0)
+ 
++            # Явно ждём сцену обычного ввода до кадра. Раньше часть этой паузы
++            # случайно обеспечивало медленное кодирование PNG.
++            check_action = (dict(action, type="select_choice", index=choose_index)
++                            if action["type"] == "choose" and choose_index is not None else action)
++            if (not IS_WINDOWS and menu_kind is None
++                    and check_action["type"] in ("click", "select_choice")):
++                diagnostics.phase = "trace"
++                started = time.monotonic()
++                confirmed, seen = wait_instead_input_scene(check_action, trace_path, before)
++                confirmed_identity = trace_identity(seen)
++                diagnostics.event("input_ack", seconds=time.monotonic() - started,
++                                  timeout_s=INSTEAD_ADVANCE_WAIT,
++                                  seq=confirmed["seq"] if confirmed else None)
++            menu_identity = ()
++            wait_reset = False
++            if not IS_WINDOWS and menu_kind in ("save", "load"):
++                diagnostics.phase = "trace"
++                started = time.monotonic()
++                observed, wait_reset = wait_instead_fresh_scene(
++                    trace_path, cursor, expected_command=menu_kind,
++                    previous_identity=trace_identity(before), require_text=menu_kind == "load")
++                menu_identity = trace_identity(observed)
++                diagnostics.event("slot_wait", seconds=time.monotonic() - started,
++                                  command=menu_kind, seq=observed[-1]["seq"] if observed else None)
++            wait_instead_render_ready(readiness_path, read_instead_trace(trace_path))
++            diagnostics.phase = "capture"
+             path = screenshot_path(output_dir, step)
+-            capture_root(path, window, player.pid)
++            capture_root(path, window, player.pid, root_size)
+             records.append({"id": step["id"], "screenshot": str(path)})
+ 
++            diagnostics.phase = "trace"
+             after = read_instead_trace(trace_path)
+             trace_max = max((record["seq"] for record in after), default=0)
+             identity = trace_identity(after)
+@@ -1672,13 +1897,14 @@ def run_instead(args, route, output_dir):
+                 trace_errors.append("{}: seq трассы не строго возрастает".format(step["id"]))
+                 trace_reset = True
+             else:
+-                trace_reset = trace_reinitialized(trace_seen, identity)
++                trace_reset = (trace_reinitialized(trace_seen, identity)
++                               or trace_reinitialized(confirmed_identity, identity)
++                               or wait_reset or trace_reinitialized(menu_identity, identity))
+             if trace_reset:
+                 trace_errors.append(
+                     "{}: трасса INSTEAD переинициализирована (префикс записей изменился)".format(step["id"]))
+                 cursor = trace_max
+-            menu_kind = instead_menu_kind(step["action"])
+-            if menu_kind == "load" and not trace_reset:
++            if IS_WINDOWS and menu_kind == "load" and not trace_reset:
+                 before_wait = identity
+                 after, wait_reset = wait_instead_fresh_scene(
+                     trace_path, cursor, expected_command="load", previous_identity=before_wait)
+@@ -1692,14 +1918,14 @@ def run_instead(args, route, output_dir):
+             trace_seen = identity
+             new_events = [record for record in after if record["seq"] > cursor]
+             # choose — как select_choice с найденным номером (act NN)
+-            check_action = (dict(step["action"], type="select_choice", index=choose_index)
+-                            if step["action"]["type"] == "choose" and choose_index is not None else step["action"])
+             action_events = [
+                 record for record in new_events
+                 if check_action["type"] in ("key", "click", "advance", "select_choice")
+                 and trace_input_matches(check_action, record)
+             ]
+-            if check_action["type"] in ("key", "click", "advance", "select_choice") and not action_events:
++            if key_scene:
++                action_events = [event for event in action_events if event["seq"] <= key_scene["seq"]]
++            if check_action["type"] in ("key", "click", "advance", "select_choice") and not zero_advance and not action_events:
+                 trace_errors.append("{}: INSTEAD trace не зафиксировал ожидаемый input event".format(
+                     step["id"]
+                 ))
+@@ -1719,7 +1945,7 @@ def run_instead(args, route, output_dir):
+                 state_record = scene_events[-1] if scene_events else None
+                 # capture и advance_until без щелчков (условие уже выполнено) могут не дать
+                 # новой сцены — тогда последняя
+-                if step["action"]["type"] in ("capture", "advance_until") and state_record is None:
++                if (action["type"] in ("capture", "advance_until") or zero_advance) and state_record is None:
+                     all_scene = [event for event in after if event["kind"] == "scene"]
+                     state_record = all_scene[-1] if all_scene else None
+ 
+@@ -1730,7 +1956,7 @@ def run_instead(args, route, output_dir):
+                     ))
+             else:
+                 signature = trace_state_signature(state_record)
+-                if step["action"]["type"] in ("key", "click", "advance", "select_choice") and previous_state is not None:
++                if action["type"] in ("key", "click", "advance", "select_choice") and not zero_advance and previous_state is not None:
+                     if signature == previous_state:
+                         trace_errors.append("{}: input зарегистрирован, но видимое состояние не изменилось".format(
+                             step["id"]
+@@ -1770,20 +1996,41 @@ def run_instead(args, route, output_dir):
+                 flush=True,
+             )
+     finally:
+-        # Stop each GUI process group with bounded waits. INSTEAD/Openbox may
+-        # spawn descendants, so terminating only the direct child can leave
+-        # X11 clients alive and prevent the test runner from exiting cleanly.
++        primary_error = sys.exc_info()[1]
++        cleanup_errors = []
+         print("[INSTEAD] cleanup: begin", flush=True)
+-        stop_process_group(player, "player", session_log.name)
+-        stop_process_group(wm, "openbox", openbox_log.name)
+-        session_log.close()
+-        openbox_log.close()
++        for process, name, log in ((player, "player", session_log), (wm, "openbox", openbox_log)):
++            try:
++                stop_process_group(process, name, log.name if log else None)
++                if process is not None:
++                    diagnostics.event("process_exit", name=name, pid=process.pid, rc=process.poll())
++                    if process.returncode is None:
++                        cleanup_errors.append(f"{name}: процесс {process.pid} остался запущен")
++            except Exception as error:
++                cleanup_errors.append(f"{name}: {error}")
++            finally:
++                if log is not None:
++                    try:
++                        log.close()
++                    except OSError as error:
++                        cleanup_errors.append(f"{name}: {error}")
++        for source, destination in ((trace_path, "instead-state.tsv"),
++                                    (readiness_path, "instead-readiness.tsv")):
++            try:
++                if source is not None and source.is_file():
++                    shutil.copy2(source, output_dir / destination)
++                    source.unlink()
++            except OSError as error:
++                cleanup_errors.append(f"{destination}: {error}")
+         print("[INSTEAD] cleanup: process logs closed", flush=True)
++        if cleanup_errors:
++            if primary_error is not None:
++                primary_error.cleanup_errors = [*getattr(primary_error, "cleanup_errors", ()), *cleanup_errors]
++            else:
++                raise RuntimeError("Ошибки завершения INSTEAD: " + " | ".join(cleanup_errors))
+ 
+-    if trace_path.is_file():
+-        shutil.copy2(trace_path, output_dir / "instead-state.tsv")
+-        trace_path.unlink(missing_ok=True)
+-
++    diagnostics.phase = "validation"
++    diagnostics.step = None
+     report = validate_run(route, output_dir, "instead", [], None, state_records)
+     report["process"] = {"pid": player.pid, "exit_code": player.poll()}
+     if player.returncode is None:
+@@ -1944,9 +2191,42 @@ def parse_args():
+     parser.add_argument("--instead-seed-save", type=Path,
+                         help="Скопировать один файл в быстрый слот 9 изолированного INSTEAD")
+     parser.add_argument("--timeout", type=int, default=90)
++    parser.add_argument("--isolated-x11", action="store_true",
++                        help="Linux: запустить INSTEAD в отдельном Xvfb и D-Bus, --timeout задаёт предел прогона")
+     return parser.parse_args()
+ 
+ 
++def run_isolated_instead(args, output_dir):
++    if not sys.platform.startswith("linux") or args.runtime != "instead":
++        raise ValueError("--isolated-x11 поддерживается только для INSTEAD под Linux")
++    if args.timeout <= 0:
++        raise ValueError("--timeout должен быть положительным")
++    from save_load_process import Cancellation, run_command as supervise_command
++
++    command = [sys.executable, str(Path(__file__).resolve()),
++               *(arg for arg in sys.argv[1:] if arg != "--isolated-x11")]
++    log = output_dir / "isolation"
++    with Cancellation().watch() as cancellation:
++        result = supervise_command(command, log, Path.cwd(), args.timeout, display=99,
++                                   cancellation=cancellation)
++    for stream, name in ((sys.stdout, "stdout.log"), (sys.stderr, "stderr.log")):
++        with (log / name).open(encoding="utf-8", errors="replace") as output:
++            shutil.copyfileobj(output, stream)
++    if not result["clean"]:
++        print("[ERROR] Наблюдатель не подтвердил завершение процессов INSTEAD", file=sys.stderr)
++        return 1
++    if result["cancelled"]:
++        return 128 + signal.Signals[result["cancel_signal"]].value
++    if result["timed_out"]:
++        print(f"[ERROR] Изолированный прогон INSTEAD завершился по тайм-ауту {args.timeout} с",
++              file=sys.stderr)
++        return 124
++    if result["supervisor_error"] or result["leftover"] or result["exit"] is None:
++        print(f"[ERROR] Наблюдатель INSTEAD: {result}", file=sys.stderr)
++        return 1
++    return result["exit"] if result["exit"] >= 0 else 128 - result["exit"]
++
++
+ def main():
+     args = parse_args()
+     route = load_route(args.route)
+@@ -1959,6 +2239,8 @@ def main():
+         raise ValueError("Для запуска runtime требуется --output")
+     output_dir = Path(args.output).resolve()
+     output_dir.mkdir(parents=True, exist_ok=True)
++    if args.isolated_x11:
++        return run_isolated_instead(args, output_dir)
+ 
+     if args.runtime == "nlbnavigator":
+         for name in ("player", "book", "theme", "base_theme"):
+diff --git a/tests/differential/save_load_semantics.py b/tests/differential/save_load_semantics.py
+index 7431190..9c05395 100644
+--- a/tests/differential/save_load_semantics.py
++++ b/tests/differential/save_load_semantics.py
+@@ -292,19 +292,21 @@ def prove_missing_step(phase, output, rows, report, route, stdout, input_log):
+         "D5a: stdout не подтверждает начало и завершение load-missing")
+ 
+     actions = [json.loads(line) for line in input_log.read_text(encoding="utf-8").splitlines()]
+-    require(len(actions) >= 4 and all(item["exit"] == 0 for item in actions[-4:])
+-            and all(item["exit"] in (0, 1) for item in actions[:-4])
++    require(len(actions) >= 5 and all(item["exit"] == 0 for item in actions[-5:])
++            and all(item["exit"] in (0, 1) for item in actions[:-5])
+             and bool(actions[0]["display"]) and len({item["display"] for item in actions}) == 1,
+             "D5a: отправка F9 через X11 не подтверждена")
+-    search, focus, down, up = actions[-4:]
++    search, focus, focused, down, up = actions[-5:]
+     expected_search = ["search", "--onlyvisible", "--pid", str(report["process"]["pid"])]
+-    require(all(item["argv"] == expected_search for item in actions[:-3])
++    require(all(item["argv"] == expected_search for item in actions[:-4])
+             and len(focus["argv"]) == 3 and focus["argv"][:2] == ["windowfocus", "--sync"]
+             and focus["argv"][2] in search["stdout"].splitlines()
++            and focused["argv"] == ["getwindowfocus", "-f"]
++            and focused["stdout"].strip() == focus["argv"][2]
+             and down["argv"] == ["keydown", "--delay", "0", "F9"]
+             and up["argv"] == ["keyup", "--delay", "0", "F9"],
+             "D5a: неверное окно или последовательность отправки F9")
+-    return {"verb": "load-attempt", "step": MISSING, "x11": actions[-3:],
++    return {"verb": "load-attempt", "step": MISSING, "x11": actions[-4:],
+             "route_sha256": metadata["route_sha256"], "game_delivery": "unobserved"}
+ 
+ 
+diff --git a/tests/differential/test_instead_x11.py b/tests/differential/test_instead_x11.py
+new file mode 100644
+index 0000000..048ab14
+--- /dev/null
++++ b/tests/differential/test_instead_x11.py
+@@ -0,0 +1,235 @@
++import hashlib
++import json
++from pathlib import Path
++import subprocess
++import sys
++import tempfile
++from types import SimpleNamespace
++import unittest
++from unittest.mock import patch
++
++import run_route
++from instead_x11 import CURRENT_DIAGNOSTICS, Diagnostics, check_bounds, openbox_window, run_command
++
++
++def event(seq, kind="scene", command="click true,1,960,540"):
++    return {"seq": seq, "kind": kind, "command": command, "rendered": "Текст"}
++
++
++@unittest.skipIf(sys.platform == "win32", "Проверки Linux/X11")
++class CaptureTests(unittest.TestCase):
++    def setUp(self):
++        import PIL.Image
++        self.image = PIL.Image
++        directory = tempfile.TemporaryDirectory()
++        self.addCleanup(directory.cleanup)
++        self.directory = Path(directory.name)
++        self.target = self.directory / "frame.png"
++        self.root_frame = self.directory / "frame.png.root.png"
++        self.bounds = (24, "21", 0, 0, 6, 4)
++        self.diagnostics = Diagnostics(self.directory)
++        token = CURRENT_DIAGNOSTICS.set(self.diagnostics)
++        self.addCleanup(CURRENT_DIAGNOSTICS.reset, token)
++
++    def png(self):
++        frame = self.image.new("RGB", (6, 4))
++        frame.putdata([(x * 10, x % 3, 255 - x) for x in range(24)])
++        frame.save(self.root_frame)
++        return hashlib.sha256(frame.tobytes()).hexdigest()
++
++    def capture(self, rc=0):
++        result = subprocess.CompletedProcess([], rc, stdout="вывод", stderr="ошибка" if rc else "")
++        data = self.root_frame.read_bytes() if self.root_frame.exists() else None
++        if data is not None:
++            self.root_frame.unlink()
++
++        def invoke(*_args):
++            if data is not None:
++                self.root_frame.write_bytes(data)
++            return result
++
++        with patch("run_route.run_command", side_effect=invoke) as command:
++            run_route.capture_root(self.target, self.bounds)
++        return command
++
++    def test_import_options_and_lossless_crop(self):
++        expected = self.png()
++        command = self.capture()
++        command.assert_called_once_with(
++            ["timeout", "--kill-after=1s", "5s", "import", "-window", "root",
++             "-define", "png:compression-level=1", str(self.root_frame)], 7)
++        with self.image.open(self.target) as image:
++            self.assertEqual(hashlib.sha256(image.tobytes()).hexdigest(), expected)
++        self.assertFalse(self.root_frame.exists())
++        entry = json.loads((self.directory / "x11-diagnostics.jsonl").read_text())
++        self.assertEqual(entry["root_size"], [6, 4])
++        self.assertGreater(entry["bytes"], 0)
++
++    def test_failures_by_return_code(self):
++        for rc in (1, 124, 137):
++            with self.subTest(rc=rc), self.assertRaisesRegex(RuntimeError, f"(?s)код {rc}.*ошибка"):
++                self.capture(rc)
++        self.assertFalse(self.target.exists())
++
++    def test_empty_missing_truncated_and_damaged_png(self):
++        with self.assertRaisesRegex(RuntimeError, "не создал непустой PNG"):
++            self.capture()
++        self.root_frame.touch()
++        with self.assertRaisesRegex(RuntimeError, "не создал непустой PNG"):
++            self.capture()
++        for damage in (lambda data: data[:len(data) // 2], lambda data: b"broken" + data):
++            self.png()
++            self.root_frame.write_bytes(damage(self.root_frame.read_bytes()))
++            with self.subTest(damage=damage), self.assertRaises((OSError, SyntaxError, ValueError)):
++                self.capture()
++            self.assertFalse(self.target.exists())
++            self.assertTrue(self.root_frame.exists())
++
++    def test_rejects_outside_root_before_crop(self):
++        self.png()
++        for bounds in ((1, 1, 6, 4), (-1, 0, 6, 4), (0, 0, 6, 5), (0, 0, 0, 4)):
++            with self.subTest(bounds=bounds), self.assertRaisesRegex(RuntimeError, "выходит за границы"):
++                check_bounds(bounds, (6, 4))
++        self.bounds = (24, "21", 1, 1, 6, 4)
++        with self.assertRaisesRegex(RuntimeError, "выходит за границы"):
++            self.capture()
++        self.assertFalse(self.target.exists())
++
++    def test_render_readiness_rejects_stale_busy_and_partial_lines(self):
++        marker = self.directory / "readiness.tsv"
++        for rows in ("2\tready\n", "3\tbusy\n", "3\tready"):
++            marker.write_text(rows, encoding="ascii")
++            with self.subTest(rows=rows), self.assertRaisesRegex(RuntimeError, "seq=3"):
++                run_route.wait_instead_render_ready(marker, [event(3)], timeout=0)
++        marker.write_text("3\tbusy\n3\tready\n", encoding="ascii")
++        run_route.wait_instead_render_ready(marker, [event(3)], timeout=0)
++
++    def test_openbox_distinguishes_stale_root_property_from_live_manager(self):
++        marker = "_NET_SUPPORTING_WM_CHECK(WINDOW): window id # 0x20011f\n"
++        root = subprocess.CompletedProcess([], 0, stdout=marker, stderr="")
++        stale = subprocess.CompletedProcess([], 1, stdout="", stderr="X Error: BadWindow")
++        live = subprocess.CompletedProcess([], 0, stdout=marker + '_NET_WM_NAME(UTF8_STRING) = "Openbox"\n',
++                                           stderr="")
++        inaccessible = subprocess.CompletedProcess([], 1, stdout="", stderr="unable to open display")
++        for response, expected in ((stale, None), (live, "0x20011f")):
++            with self.subTest(expected=expected), patch("run_route.run_command", side_effect=[root, response]) as command:
++                self.assertEqual(openbox_window(command), expected)
++        with patch("run_route.run_command", side_effect=[root, inaccessible]) as command, \
++             self.assertRaisesRegex(RuntimeError, "unable to open display"):
++            openbox_window(command)
++
++    def test_outer_timeout_keeps_both_streams_and_original_exception(self):
++        error = subprocess.TimeoutExpired(["import"], 7, output=b"out", stderr=b"err")
++        with patch("instead_x11.subprocess.run", side_effect=error), self.assertRaises(subprocess.TimeoutExpired) as caught:
++            run_command(["import"], 7)
++        self.assertIs(caught.exception, error)
++        entry = json.loads((self.directory / "x11-diagnostics.jsonl").read_text())
++        self.assertEqual((entry["rc"], entry["timeout_s"], entry["stdout"], entry["stderr"]),
++                         (None, 7, "out", "err"))
++
++    def test_failure_retains_raw_tsv_when_cleanup_fails(self):
++        game = self.directory / "game"
++        game.mkdir()
++        (game / "main.lua").touch()
++        (game / "module_ru.lua").touch()
++        theme = self.directory / "theme"
++        theme.mkdir()
++        (theme / "theme.ini").touch()
++        output = self.directory / "output"
++        output.mkdir()
++        runner = SimpleNamespace(game=game, base_theme=theme, instead_seed_save=None,
++                                 instead_binary=sys.executable)
++        wm = SimpleNamespace(pid=123, returncode=0, poll=lambda: 0)
++        player = SimpleNamespace(pid=124, returncode=None, poll=lambda: None)
++        raw = b"# seq\tkind\n1\tscene\n"
++        route = {"steps": [{"id": "title", "action": {"type": "capture"}, "screenshot": "title.png"}]}
++        primary = RuntimeError("первичный отказ кадра")
++
++        def spawn(argv, *, cwd=None, **kwargs):
++            if cwd is None:
++                return wm
++            (cwd / ".nlb-test-trace.tsv").write_bytes(raw)
++            return player
++
++        focus = subprocess.CompletedProcess([], 0, stdout="42\n", stderr="")
++        with patch("run_route.subprocess.Popen", side_effect=spawn), \
++             patch("run_route.root_window", return_value=(1920, 1080)), \
++             patch("run_route.openbox_window", return_value=None), \
++             patch("run_route.wait_openbox", return_value="0x2"), \
++             patch("run_route.find_instead_window", return_value=(1, "42", 0, 0, 1920, 1080)), \
++             patch("run_route.wait_instead_render_ready"), \
++             patch("run_route.run_command", return_value=focus), \
++             patch("run_route.capture_root", side_effect=primary), \
++             patch("run_route.stop_process_group", side_effect=[RuntimeError("вторичный отказ"), None]) as cleanup, \
++             self.assertRaises(RuntimeError) as caught:
++            run_route.run_instead(runner, route, output)
++        self.assertIs(caught.exception, primary)
++        self.assertEqual(cleanup.call_count, 2)
++        self.assertEqual((output / "instead-state.tsv").read_bytes(), raw)
++        failure = json.loads((output / "failure.jsonl").read_text())
++        self.assertEqual((failure["phase"], failure["step"], failure["message"]),
++                         ("capture", "title", str(primary)))
++        self.assertEqual(failure["cleanup_errors"], ["player: вторичный отказ"])
++
++
++class AdvanceTests(unittest.TestCase):
++    def setUp(self):
++        self.action = {"type": "advance", "x_ratio": 0.5, "y_ratio": 0.5, "clicks": {"instead": 2}}
++        self.trace = Path("test.tsv")
++        self.before = [event(1)]
++
++    def test_requires_fresh_click_scene(self):
++        non_confirming = [*self.before, event(2, "fmt"), event(3, command="save /tmp/autosave"),
++                          event(4, "event"), event(5, command="click false,1,960,540"),
++                          event(6, command="look"), event(7, command="click true,2,960,540")]
++        with patch("run_route.read_instead_trace", return_value=non_confirming):
++            self.assertIsNone(run_route.wait_instead_input_scene(self.action, self.trace, self.before, timeout=0)[0])
++        after = [*non_confirming, event(8)]
++        with patch("run_route.read_instead_trace", return_value=after):
++            self.assertEqual(run_route.wait_instead_input_scene(self.action, self.trace, self.before, timeout=0),
++                             (event(8), after))
++
++    def test_rejects_rewritten_prefix_and_nonmonotonic_seq(self):
++        for trace in ([event(1, command="look"), event(2)], [*self.before, event(1)]):
++            with self.subTest(trace=trace), patch("run_route.read_instead_trace", return_value=trace), \
++                 self.assertRaisesRegex(RuntimeError, "непрерывность"):
++                run_route.wait_instead_input_scene(self.action, self.trace, self.before, timeout=0)
++
++    def test_one_send_per_confirmation_with_no_retry_on_timeout(self):
++        events = [*self.before, event(2)]
++        with patch("run_route.read_instead_trace", side_effect=[self.before, events]), \
++             patch("run_route.execute_instead_action") as send, \
++             patch("run_route.wait_instead_input_scene", side_effect=[(event(2), events), (None, events)]) as wait, \
++             patch("run_route.time.sleep"), self.assertRaisesRegex(RuntimeError, "после щелчка 2"):
++            run_route.execute_instead_advance(self.action, None, self.trace, self.before)
++        self.assertEqual(send.call_count, 2)
++        self.assertEqual(wait.call_count, 2)
++        self.assertEqual(wait.call_args.args[-1], events)
++
++    def test_key_release_follows_scene_and_occurs_on_timeout(self):
++        action = {"type": "key", "key": "space"}
++        scene = event(2, command="user_kbd")
++        response = subprocess.CompletedProcess([], 0, stdout="", stderr="")
++        for confirmation in (scene, None):
++            commands = unittest.mock.Mock(return_value=response)
++
++            def wait(*args):
++                self.assertEqual(commands.call_count, 1)
++                self.assertEqual(commands.call_args.args[0][4], "keydown")
++                return confirmation, [*self.before, scene]
++
++            with self.subTest(scene=confirmation), patch("run_route.run_command", commands), \
++                 patch("run_route.wait_instead_input_scene", side_effect=wait):
++                if confirmation:
++                    self.assertEqual(run_route.execute_instead_key_press(action, self.trace, self.before)[0], scene)
++                else:
++                    with self.assertRaisesRegex(RuntimeError, "нет подтверждённой сцены"):
++                        run_route.execute_instead_key_press(action, self.trace, self.before)
++            self.assertEqual([c.args[0][4] for c in commands.call_args_list], ["keydown", "keyup"])
++
++    def test_zero_clicks_leave_trace_and_input_untouched(self):
++        with patch("run_route.read_instead_trace") as read, patch("run_route.execute_instead_action") as send:
++            run_route.execute_instead_advance(dict(self.action, clicks={"instead": 0}),
++                                              None, self.trace, self.before)
++        read.assert_not_called()
++        send.assert_not_called()
+diff --git a/tests/differential/test_paired_save_load.py b/tests/differential/test_paired_save_load.py
+index 0b23a56..ec921a4 100644
+--- a/tests/differential/test_paired_save_load.py
++++ b/tests/differential/test_paired_save_load.py
+@@ -313,7 +313,8 @@ class PairTests(unittest.TestCase):
+         search = ["search", "--onlyvisible", "--pid", "12"]
+         receipts = [dict(argv=argv, exit=code, display=":42", stdout=value)
+                     for argv, code, value in ((search, 1, ""), (search, 0, "34\n"),
+-                    (["windowfocus", "--sync", "34"], 0, ""), (["keydown", "--delay", "0", "F9"], 0, ""),
++                    (["windowfocus", "--sync", "34"], 0, ""), (["getwindowfocus", "-f"], 0, "34\n"),
++                    (["keydown", "--delay", "0", "F9"], 0, ""),
+                     (["keyup", "--delay", "0", "F9"], 0, ""))]
+         lines = ["[INSTEAD] starting step 1/2: title", "[INSTEAD] completed 1/2: title (1.0s)",
+                  "[INSTEAD] starting step 2/2: load-missing", "[INSTEAD] completed 2/2: load-missing (1.0s)"]
+@@ -338,6 +339,8 @@ class PairTests(unittest.TestCase):
+             (dict(report=dict(report, metadata=dict(report["metadata"], route_id="wrong"))), "другого движка"),
+             (dict(report=dict(report, metadata=dict(report["metadata"], route_sha256="wrong"))), "маршруту и профилю"),
+             (dict(receipts=receipts[:-1]), "отправки F9|отправка F9"),
++            (dict(receipts=receipts[:-3] + [dict(receipts[-3], stdout="35\n")] + receipts[-2:]),
++             "неверное окно"),
+             (dict(receipts=receipts[:-1] + [dict(receipts[-1], exit=1)]), "отправка F9"),
+             (dict(receipts=receipts[:-1] + [dict(receipts[-1], argv=["keyup", "--delay", "0", "F8"])]),
+              "последовательность отправки F9"),

@@ -1,0 +1,7 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/check_wolfman_paired_save_load.py",
+  "--check",
+  "--output",
+  "/workspace/nlb-issue80-fix.9UtAagsi/out/exact/static/d1-d5-check"
+]

@@ -1,0 +1,6 @@
+[
+  "ctest",
+  "--test-dir",
+  "/workspace/nlb-issue80-fix.9UtAagsi/build",
+  "--output-on-failure"
+]
