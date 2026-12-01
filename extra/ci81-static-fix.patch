@@ -1,0 +1,103 @@
+diff --git a/tests/differential/test_instead_x11.py b/tests/differential/test_instead_x11.py
+index 048ab14..1cc5008 100644
+--- a/tests/differential/test_instead_x11.py
++++ b/tests/differential/test_instead_x11.py
+@@ -1,4 +1,5 @@
+ import hashlib
++from importlib.util import find_spec
+ import json
+ from pathlib import Path
+ import subprocess
+@@ -16,11 +17,12 @@ def event(seq, kind="scene", command="click true,1,960,540"):
+     return {"seq": seq, "kind": kind, "command": command, "rendered": "Текст"}
+ 
+ 
++needs_pillow = unittest.skipUnless(find_spec("PIL") is not None, "Для реального PNG нужен Pillow")
++
++
+ @unittest.skipIf(sys.platform == "win32", "Проверки Linux/X11")
+ class CaptureTests(unittest.TestCase):
+     def setUp(self):
+-        import PIL.Image
+-        self.image = PIL.Image
+         directory = tempfile.TemporaryDirectory()
+         self.addCleanup(directory.cleanup)
+         self.directory = Path(directory.name)
+@@ -32,7 +34,9 @@ class CaptureTests(unittest.TestCase):
+         self.addCleanup(CURRENT_DIAGNOSTICS.reset, token)
+ 
+     def png(self):
+-        frame = self.image.new("RGB", (6, 4))
++        from PIL import Image
++
++        frame = Image.new("RGB", (6, 4))
+         frame.putdata([(x * 10, x % 3, 255 - x) for x in range(24)])
+         frame.save(self.root_frame)
+         return hashlib.sha256(frame.tobytes()).hexdigest()
+@@ -52,13 +56,16 @@ class CaptureTests(unittest.TestCase):
+             run_route.capture_root(self.target, self.bounds)
+         return command
+ 
++    @needs_pillow
+     def test_import_options_and_lossless_crop(self):
++        from PIL import Image
++
+         expected = self.png()
+         command = self.capture()
+         command.assert_called_once_with(
+             ["timeout", "--kill-after=1s", "5s", "import", "-window", "root",
+              "-define", "png:compression-level=1", str(self.root_frame)], 7)
+-        with self.image.open(self.target) as image:
++        with Image.open(self.target) as image:
+             self.assertEqual(hashlib.sha256(image.tobytes()).hexdigest(), expected)
+         self.assertFalse(self.root_frame.exists())
+         entry = json.loads((self.directory / "x11-diagnostics.jsonl").read_text())
+@@ -66,17 +73,22 @@ class CaptureTests(unittest.TestCase):
+         self.assertGreater(entry["bytes"], 0)
+ 
+     def test_failures_by_return_code(self):
+-        for rc in (1, 124, 137):
+-            with self.subTest(rc=rc), self.assertRaisesRegex(RuntimeError, f"(?s)код {rc}.*ошибка"):
+-                self.capture(rc)
++        with patch("run_route.image_api", return_value=(None, None, None)):
++            for rc in (1, 124, 137):
++                with self.subTest(rc=rc), self.assertRaisesRegex(RuntimeError, f"(?s)код {rc}.*ошибка"):
++                    self.capture(rc)
+         self.assertFalse(self.target.exists())
+ 
+-    def test_empty_missing_truncated_and_damaged_png(self):
+-        with self.assertRaisesRegex(RuntimeError, "не создал непустой PNG"):
+-            self.capture()
+-        self.root_frame.touch()
+-        with self.assertRaisesRegex(RuntimeError, "не создал непустой PNG"):
+-            self.capture()
++    def test_missing_or_empty_capture(self):
++        with patch("run_route.image_api", return_value=(None, None, None)):
++            with self.assertRaisesRegex(RuntimeError, "не создал непустой PNG"):
++                self.capture()
++            self.root_frame.touch()
++            with self.assertRaisesRegex(RuntimeError, "не создал непустой PNG"):
++                self.capture()
++
++    @needs_pillow
++    def test_truncated_and_damaged_png(self):
+         for damage in (lambda data: data[:len(data) // 2], lambda data: b"broken" + data):
+             self.png()
+             self.root_frame.write_bytes(damage(self.root_frame.read_bytes()))
+@@ -85,11 +97,14 @@ class CaptureTests(unittest.TestCase):
+             self.assertFalse(self.target.exists())
+             self.assertTrue(self.root_frame.exists())
+ 
+-    def test_rejects_outside_root_before_crop(self):
+-        self.png()
++    def test_bounds_reject_overflow_and_empty_area(self):
+         for bounds in ((1, 1, 6, 4), (-1, 0, 6, 4), (0, 0, 6, 5), (0, 0, 0, 4)):
+             with self.subTest(bounds=bounds), self.assertRaisesRegex(RuntimeError, "выходит за границы"):
+                 check_bounds(bounds, (6, 4))
++
++    @needs_pillow
++    def test_rejects_outside_root_before_crop(self):
++        self.png()
+         self.bounds = (24, "21", 1, 1, 6, 4)
+         with self.assertRaisesRegex(RuntimeError, "выходит за границы"):
+             self.capture()

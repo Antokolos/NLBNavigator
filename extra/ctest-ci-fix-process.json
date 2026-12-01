@@ -1,0 +1,1 @@
+{"tested_head":"1159bade80646125925e2239c3715ecf87a4b0e5","command":"ctest --test-dir build --output-on-failure","exit":0}
