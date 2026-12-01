@@ -1,0 +1,24 @@
+{
+  "tested_head": "a6128e52a4007340db7a436b0c31fc5e9de2a49e",
+  "base": "0ebc446998d627cdfa2d9efa76f88393cd136f2f",
+  "issue": 80,
+  "repository": "Antokolos/NLBNavigator",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "environment": {
+    "os": "Debian 13.7 amd64",
+    "INSTEAD": "3.5.2",
+    "SDL2": "SDL2 runtime in NLB-Developer",
+    "python": "3.12.14",
+    "Pillow": "13.0.0",
+    "ImageMagick": "7.1.1-43",
+    "Openbox": "3.6.1",
+    "display": "1920x1080x24 -noreset",
+    "cpus": 2,
+    "MAGICK_THREAD_LIMIT": 2,
+    "sample": "rgb-reference-timeout"
+  }
+}

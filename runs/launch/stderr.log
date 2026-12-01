@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/exact-probe.py", line 147, in <module>
+    code = runner.main()
+           ^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/run_route.py", line 2255, in main
+    report = run_instead(args, route, output_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/run_route.py", line 1674, in run_instead
+    return _run_instead(args, route, output_dir, diagnostics)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nlb-issue80-fix.9UtAagsi/repo-acceptance/tests/differential/run_route.py", line 1889, in _run_instead
+    capture_root(path, window, player.pid, root_size)
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/exact-probe.py", line 133, in capture
+    assert result.returncode == 0
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

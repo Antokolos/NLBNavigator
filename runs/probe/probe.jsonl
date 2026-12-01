@@ -1,0 +1,1 @@
+{"kind": "reference", "t_ns": 2159124048000, "argv": ["timeout", "--kill-after=1s", "5s", "import", "-window", "root", "/workspace/nlb-issue80-fix.9UtAagsi/out/exact/target/rgb/probe/reference-00-title.png"], "rc": 124, "seconds": 5.052474624000297, "stdout": "", "stderr": ""}
