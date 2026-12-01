@@ -1,0 +1,17 @@
+{
+  "cycles": {
+    "path": "/workspace/nlb-issue80-fix.9UtAagsi/out/reused-display/result/cycles/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62384,
+    "sha256": "47076827bc3076825b79c8b5c2e5c79568bd61e17509fe8309b22539d24d9b7f"
+  },
+  "original": {
+    "path": "/workspace/nlb-issue80-fix.9UtAagsi/out/reused-display/result/restart-save/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62810,
+    "sha256": "be25f39c7e90b1cd5a00f5d5278330ba8b1be58be460097dc62c9d4efb3ec393"
+  },
+  "copied": {
+    "path": "/workspace/nlb-issue80-fix.9UtAagsi/out/reused-display/result/restart-load/instead-appdata/saves/instead-game-overlay/save9",
+    "bytes": 62810,
+    "sha256": "be25f39c7e90b1cd5a00f5d5278330ba8b1be58be460097dc62c9d4efb3ec393"
+  }
+}
