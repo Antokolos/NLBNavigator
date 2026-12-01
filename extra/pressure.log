@@ -1,0 +1,17 @@
+instead wolfman-guard-low-wolfiness-escape 1 None 31.73 /workspace/nlb-issue80-fix.9UtAagsi/out/pressure/1-wolfman-guard-low-wolfiness-escape
+instead wolfman-forest-wolfiness-two-page18-bypass 1 None 33.37 /workspace/nlb-issue80-fix.9UtAagsi/out/pressure/1-wolfman-forest-wolfiness-two-page18-bypass
+instead wolfman-forest-wolfiness-zero-right 0 True 162.38 /workspace/nlb-issue80-fix.9UtAagsi/out/pressure/1-wolfman-forest-wolfiness-zero-right
+instead wolfman-forest-wolfiness-two-page18-bypass 0 True 180.91 /workspace/nlb-issue80-fix.9UtAagsi/out/pressure/2-wolfman-forest-wolfiness-two-page18-bypass
+instead wolfman-forest-wolfiness-zero-right 0 True 198.13 /workspace/nlb-issue80-fix.9UtAagsi/out/pressure/2-wolfman-forest-wolfiness-zero-right
+instead wolfman-guard-low-wolfiness-escape 0 True 255.14 /workspace/nlb-issue80-fix.9UtAagsi/out/pressure/2-wolfman-guard-low-wolfiness-escape
+Traceback (most recent call last):
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/suite.py", line 114, in <module>
+    attempts.extend(job.result() for job in pending)
+  File "/workspace/nlb-issue80-fix.9UtAagsi/work/suite.py", line 114, in <genexpr>
+    attempts.extend(job.result() for job in pending)
+                    ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/threading.py", line 355, in wait
+    waiter.acquire()
+KeyboardInterrupt

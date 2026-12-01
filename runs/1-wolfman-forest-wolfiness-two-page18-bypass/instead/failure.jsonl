@@ -1,0 +1,1 @@
+{"phase": "trace", "step": "robbery-final-portion", "time_s": 32.626810850000766, "type": "RuntimeError", "message": "advance: после щелчка 1 нет подтверждённой сцены INSTEAD", "cleanup_errors": []}
