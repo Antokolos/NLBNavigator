@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+if [[ "${1-} ${2-} ${3-}" == 'search --onlyvisible --pid' ]]; then
+    {
+        printf 'time=%s display=%s searched_pid=%s\n' "$(date -Is)" "$DISPLAY" "${4-}"
+        timeout 2s xprop -root _NET_CLIENT_LIST
+        tree=$(timeout 2s xwininfo -root -tree)
+        printf '%s\n' "$tree"
+        wid=$(awk '/"Am I a Monster\?"/ && /NLB-Instead-Route/{print $1;exit}' <<< "$tree")
+        if [[ "$wid" =~ ^0x[0-9a-f]+$ ]]; then
+            timeout 2s xprop -id "$wid" _NET_WM_PID WM_STATE _NET_WM_STATE WM_CLASS
+            timeout 2s xwininfo -id "$wid" -stats
+        fi
+    } >> "$NLB_WINDOW_DIAGNOSTIC/window-tree.log" 2>&1
+fi
+exec "$NLB_ENV/debian/usr/bin/xdotool" "$@"

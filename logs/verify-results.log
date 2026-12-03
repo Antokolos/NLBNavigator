@@ -1,0 +1,205 @@
+{
+  "head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+  "environment_key": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+  "pins": {
+    "wolfman": {
+      "sha": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "status": "",
+      "submodules": ""
+    },
+    "instead-am_i_a_monster_vn": {
+      "sha": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "status": "",
+      "submodules": ""
+    },
+    "instead": {
+      "sha": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "status": "",
+      "submodules": ""
+    }
+  },
+  "doctors": {
+    "setup-cold": {
+      "paths": "runs/doctor.3WvnljY7",
+      "private_bus": "unix:abstract=nlb-save-load-98ac872ca602400999cf30fb1ff05304",
+      "png_sha256": "2d4f961f3c69df0990fd82121bff2ff0f84300e9b87038a13d2afc73e5d42226",
+      "pid": 9049,
+      "reaped": {
+        "9049": 0,
+        "9061": 0,
+        "9050": 0
+      },
+      "seconds": 0.839
+    },
+    "setup-repeat": {
+      "paths": "runs/doctor.sxjGkVhl",
+      "private_bus": "unix:abstract=nlb-save-load-07f6b1cf94d94f729775f14012044cb6",
+      "png_sha256": "2d4f961f3c69df0990fd82121bff2ff0f84300e9b87038a13d2afc73e5d42226",
+      "pid": 9342,
+      "reaped": {
+        "9342": 0,
+        "9354": 0,
+        "9343": 0
+      },
+      "seconds": 0.578
+    },
+    "maintenance": {
+      "paths": "runs/doctor.XPzWmGFH",
+      "private_bus": "unix:abstract=nlb-save-load-7dff2dddd2154fc6a45f50bcb868c516",
+      "png_sha256": "2d4f961f3c69df0990fd82121bff2ff0f84300e9b87038a13d2afc73e5d42226",
+      "pid": 9615,
+      "reaped": {
+        "9615": 0,
+        "9616": 0,
+        "9627": 0
+      },
+      "seconds": 0.553
+    }
+  },
+  "player_sha256": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19",
+  "smoke_attempts": {
+    "smoke": {
+      "directory": "runs/task.Fyyo5cxp",
+      "codes": {
+        "instead": 1,
+        "nlbnavigator": 0
+      },
+      "compare": "not-run",
+      "sdl_report": {
+        "steps": [
+          "title",
+          "opening",
+          "opening-next-portion",
+          "opening-choices",
+          "jump-over-fence",
+          "robbery-final-portion",
+          "robbery-choices"
+        ],
+        "ok": true,
+        "errors": []
+      },
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.361306436999996,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "probes": 30,
+      "instead_player_exit": -9,
+      "processes": {
+        "instead": {
+          "pid": 10611,
+          "reaped": {
+            "10611": 1
+          },
+          "seconds": 16.681
+        },
+        "nlbnavigator": {
+          "pid": 10883,
+          "reaped": {
+            "10883": 0,
+            "10895": 0,
+            "10884": 0
+          },
+          "seconds": 24.697
+        },
+        "instead-inner": {
+          "pid": 10613,
+          "reaped": {
+            "10613": 1,
+            "10625": 0,
+            "10614": 0
+          },
+          "seconds": 16.528
+        }
+      }
+    },
+    "smoke-retry": {
+      "directory": "runs/task.8M4vLcmH",
+      "codes": {
+        "instead": 1,
+        "nlbnavigator": 0
+      },
+      "compare": "not-run",
+      "sdl_report": {
+        "steps": [
+          "title",
+          "opening",
+          "opening-next-portion",
+          "opening-choices",
+          "jump-over-fence",
+          "robbery-final-portion",
+          "robbery-choices"
+        ],
+        "ok": true,
+        "errors": []
+      },
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.32788504199999,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "probes": 30,
+      "instead_player_exit": -9,
+      "processes": {
+        "instead": {
+          "pid": 11146,
+          "reaped": {
+            "11146": 1
+          },
+          "seconds": 16.787
+        },
+        "nlbnavigator": {
+          "pid": 11222,
+          "reaped": {
+            "11222": 0,
+            "11234": 0,
+            "11223": 0
+          },
+          "seconds": 24.885
+        },
+        "instead-inner": {
+          "pid": 11148,
+          "reaped": {
+            "11148": 1,
+            "11160": 0,
+            "11149": 0
+          },
+          "seconds": 16.605
+        }
+      }
+    }
+  },
+  "lua": "runs/task.ysxFPjFH",
+  "build": "runs/task.G9MYYuaD/build",
+  "inventory_sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+  "exits": {
+    "activation": 0,
+    "build": 0,
+    "catalog": 0,
+    "ctest": 0,
+    "guards": 0,
+    "inventory-after-maintenance": 0,
+    "inventory-after-repeat": 0,
+    "inventory-after-retry": 0,
+    "inventory-after-setup": 0,
+    "inventory-final": 0,
+    "lua": 0,
+    "maintenance": 0,
+    "matrix-check": 0,
+    "negative-probes": 0,
+    "setup-cold": 0,
+    "setup-repeat": 0,
+    "static": 0,
+    "tracked-final": 0,
+    "unit": 0
+  },
+  "negative_count": 9,
+  "verified": true,
+  "tester_accepted": false
+}

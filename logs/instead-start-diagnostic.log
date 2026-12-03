@@ -1,0 +1,8 @@
+[ERROR] Не удалось найти окно INSTEAD
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: sending SIGTERM to process group 11314
+[INSTEAD] cleanup player: grace period expired; sending SIGKILL
+[INSTEAD] cleanup player: reaped after SIGKILL with status -9
+[INSTEAD] cleanup openbox: sending SIGTERM to process group 11306
+[INSTEAD] cleanup openbox: exited after SIGTERM with status 0
+[INSTEAD] cleanup: process logs closed

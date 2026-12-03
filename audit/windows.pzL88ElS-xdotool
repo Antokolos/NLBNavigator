@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+if [[ "${1-} ${2-} ${3-}" == 'search --onlyvisible --pid' ]]; then
+    {
+        printf 'time=%s display=%s searched_pid=%s\n' "$(date -Is)" "$DISPLAY" "${4-}"
+        timeout 2s xprop -root _NET_CLIENT_LIST
+        timeout 2s xwininfo -root -tree
+    } >> "$NLB_WINDOW_DIAGNOSTIC/window-tree.log" 2>&1
+fi
+exec "$NLB_ENV/debian/usr/bin/xdotool" "$@"

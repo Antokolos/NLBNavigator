@@ -1,0 +1,18 @@
+CPU 400000 100000
+Memory 34359738368
+5
+gcc	/usr/bin/gcc
+git	/usr/local/bin/git
+cmake	absent
+ninja	absent
+Xvfb	absent
+openbox	absent
+xprop	/usr/bin/xprop
+xauth	/usr/bin/xauth
+dbus-run-session	/usr/bin/dbus-run-session
+java	/usr/bin/java
+mvn	absent
+apt-get	/usr/local/bin/apt-get
+curl	/usr/bin/curl
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 3.12.14 13.0.0
+618c1f30d54d77b75d9b6710dbc0be0ac094e376

@@ -1,0 +1,43 @@
+Чистая оболочка, NLB_ENV отсутствует.
+Повторная активация идемпотентна для 11 переменных.
+NLB_ENV=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester
+NLB_ACTIVE_ROOT=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester
+NLB_CLOUD_PROFILE=tester
+NLB_JOBS=4
+gcc=/usr/bin/gcc
+g++=/usr/bin/g++
+cmake=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/bin/cmake
+ninja=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/bin/ninja
+ctest=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/bin/ctest
+python3=/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3
+pkg-config=/usr/bin/pkg-config
+sdl-instead=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/instead/bin/sdl-instead
+xauth=/usr/bin/xauth
+xwininfo=/usr/bin/xwininfo
+xdpyinfo=/usr/bin/xdpyinfo
+xprop=/usr/bin/xprop
+xdotool=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/bin/xdotool
+Xvfb=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/bin/Xvfb
+openbox=/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/bin/openbox
+dbus-daemon=/usr/bin/dbus-daemon
+dbus-run-session=/usr/bin/dbus-run-session
+import=/usr/bin/import
+java=/usr/bin/java
+mvn=absent
+gcc (Debian 14.2.0-19) 14.2.0
+g++ (Debian 14.2.0-19) 14.2.0
+cmake version 3.31.6
+1.12.1
+ctest version 3.31.6
+INSTEAD 3.5.2
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 3.12.14 13.0.0
+sdl3 3.4.18
+sdl3-mixer 3.2.4
+sdl3-image 3.2.4
+sdl3-ttf 3.2.2
+jdk absent in prefix
+maven absent in prefix
+debian/usr/bin/java absent in prefix
+debian/usr/bin/javac absent in prefix
+debian/usr/bin/mvn absent in prefix
+ready.json и manifest.json совпадают.

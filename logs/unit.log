@@ -1,0 +1,28 @@
+..........................................................................ss.........sssss.............................................[INSTEAD] starting step 1/1: title
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup: process logs closed
+..........baseline: failed
+corpse-baseline: failed
+ending: passed
+cycles: blocked
+a0-write: blocked
+a1-roundtrip: blocked
+b2-roundtrip: blocked
+b3-roundtrip: blocked
+missing-slot: blocked
+choices-live: blocked
+a0-restart: blocked
+resave: blocked
+a1-restart: blocked
+b2-restart: blocked
+b3-restart: blocked
+choices-restart-doctor: blocked
+choices-restart-corpse: blocked
+.............baseline: passed
+a0-write: failed
+a0-restart: blocked
+.............................................sssssssssss
+----------------------------------------------------------------------
+Ran 214 tests in 9.612s
+
+OK (skipped=18)

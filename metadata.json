@@ -1,0 +1,686 @@
+{
+  "verdict": "blocked_instead_window_discovery",
+  "tested_head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+  "main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "role": "Тестировщик",
+  "profile": "tester",
+  "ci": {
+    "id": 47173808762,
+    "head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "jobs": {
+      "Select routes": "success",
+      "Validate route definitions": "success",
+      "Build nlb_sdl": "skipped",
+      "Differential gate": "success",
+      "Achievement persistence": "skipped",
+      "matrix.id": "skipped",
+      "Report": "skipped"
+    }
+  },
+  "environment": {
+    "platform": "Debian trixie amd64",
+    "cpu_max": "400000 100000",
+    "memory_max": 34359738368,
+    "nproc": 5,
+    "setup_jobs": 4,
+    "cold_prefix": true,
+    "existing_cloud_container": true,
+    "additional_java_maven": false,
+    "network": {
+      "mode": "restricted",
+      "state": "enforced",
+      "permitted_and_used": [
+        "snapshot.debian.org",
+        "codeload.github.com",
+        "github.com"
+      ]
+    },
+    "versions": {
+      "SDL3": "3.4.18",
+      "SDL3_image": "3.2.4",
+      "SDL3_ttf": "3.2.2",
+      "SDL3_mixer": "3.2.4",
+      "INSTEAD": "3.5.2",
+      "Python": "3.12.14",
+      "Pillow": "13.0.0",
+      "CMake": "3.31.6",
+      "Ninja": "1.12.1"
+    }
+  },
+  "environment_key": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+  "pins": {
+    "wolfman": {
+      "sha": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "status": "",
+      "submodules": ""
+    },
+    "instead-am_i_a_monster_vn": {
+      "sha": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "status": "",
+      "submodules": ""
+    },
+    "instead": {
+      "sha": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "status": "",
+      "submodules": ""
+    }
+  },
+  "player_sha256": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19",
+  "inventory_sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+  "doctor": {
+    "setup-cold": {
+      "paths": "runs/doctor.3WvnljY7",
+      "private_bus": "unix:abstract=nlb-save-load-98ac872ca602400999cf30fb1ff05304",
+      "png_sha256": "2d4f961f3c69df0990fd82121bff2ff0f84300e9b87038a13d2afc73e5d42226",
+      "pid": 9049,
+      "reaped": {
+        "9049": 0,
+        "9061": 0,
+        "9050": 0
+      },
+      "seconds": 0.839
+    },
+    "setup-repeat": {
+      "paths": "runs/doctor.sxjGkVhl",
+      "private_bus": "unix:abstract=nlb-save-load-07f6b1cf94d94f729775f14012044cb6",
+      "png_sha256": "2d4f961f3c69df0990fd82121bff2ff0f84300e9b87038a13d2afc73e5d42226",
+      "pid": 9342,
+      "reaped": {
+        "9342": 0,
+        "9354": 0,
+        "9343": 0
+      },
+      "seconds": 0.578
+    },
+    "maintenance": {
+      "paths": "runs/doctor.XPzWmGFH",
+      "private_bus": "unix:abstract=nlb-save-load-7dff2dddd2154fc6a45f50bcb868c516",
+      "png_sha256": "2d4f961f3c69df0990fd82121bff2ff0f84300e9b87038a13d2afc73e5d42226",
+      "pid": 9615,
+      "reaped": {
+        "9615": 0,
+        "9616": 0,
+        "9627": 0
+      },
+      "seconds": 0.553
+    }
+  },
+  "window": {
+    "directory": "runs/window-properties.Unq1yeKZ",
+    "window_id": "0x400006",
+    "pid": 11751,
+    "title": "Am I a Monster?",
+    "map_state": "IsUnMapped",
+    "observations": 29
+  },
+  "smoke_attempts": {
+    "smoke": {
+      "directory": "runs/task.Fyyo5cxp",
+      "codes": {
+        "instead": 1,
+        "nlbnavigator": 0
+      },
+      "compare": "not-run",
+      "sdl_report": {
+        "steps": [
+          "title",
+          "opening",
+          "opening-next-portion",
+          "opening-choices",
+          "jump-over-fence",
+          "robbery-final-portion",
+          "robbery-choices"
+        ],
+        "ok": true,
+        "errors": []
+      },
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.361306436999996,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "probes": 30,
+      "instead_player_exit": -9,
+      "processes": {
+        "instead": {
+          "pid": 10611,
+          "reaped": {
+            "10611": 1
+          },
+          "seconds": 16.681
+        },
+        "nlbnavigator": {
+          "pid": 10883,
+          "reaped": {
+            "10883": 0,
+            "10895": 0,
+            "10884": 0
+          },
+          "seconds": 24.697
+        },
+        "instead-inner": {
+          "pid": 10613,
+          "reaped": {
+            "10613": 1,
+            "10625": 0,
+            "10614": 0
+          },
+          "seconds": 16.528
+        }
+      }
+    },
+    "smoke-retry": {
+      "directory": "runs/task.8M4vLcmH",
+      "codes": {
+        "instead": 1,
+        "nlbnavigator": 0
+      },
+      "compare": "not-run",
+      "sdl_report": {
+        "steps": [
+          "title",
+          "opening",
+          "opening-next-portion",
+          "opening-choices",
+          "jump-over-fence",
+          "robbery-final-portion",
+          "robbery-choices"
+        ],
+        "ok": true,
+        "errors": []
+      },
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.32788504199999,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "probes": 30,
+      "instead_player_exit": -9,
+      "processes": {
+        "instead": {
+          "pid": 11146,
+          "reaped": {
+            "11146": 1
+          },
+          "seconds": 16.787
+        },
+        "nlbnavigator": {
+          "pid": 11222,
+          "reaped": {
+            "11222": 0,
+            "11234": 0,
+            "11223": 0
+          },
+          "seconds": 24.885
+        },
+        "instead-inner": {
+          "pid": 11148,
+          "reaped": {
+            "11148": 1,
+            "11160": 0,
+            "11149": 0
+          },
+          "seconds": 16.605
+        }
+      }
+    }
+  },
+  "checks": {
+    "guards": {
+      "test": "guards",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "tools/cloud/tests/test_guards.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 1.291,
+      "utc": "2026-12-03T22:17:12.821340+00:00"
+    },
+    "negative-probes": {
+      "test": "negative-probes",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/guard-observer.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.121,
+      "utc": "2026-12-03T22:17:13.976217+00:00"
+    },
+    "static": {
+      "test": "static",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/static-checks.sh"
+      ],
+      "exit_code": 0,
+      "seconds": 0.142,
+      "utc": "2026-12-03T22:18:25.813385+00:00"
+    },
+    "setup-cold": {
+      "test": "setup-cold",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "tools/cloud/setup.sh",
+        "--profile",
+        "tester"
+      ],
+      "exit_code": 0,
+      "seconds": 121.69,
+      "utc": "2026-12-03T22:18:36.794879+00:00"
+    },
+    "inventory-after-setup": {
+      "test": "inventory-after-setup",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-inventory.py",
+        "after-setup"
+      ],
+      "exit_code": 0,
+      "seconds": 2.9,
+      "utc": "2026-12-03T22:19:02.824938+00:00"
+    },
+    "setup-repeat": {
+      "test": "setup-repeat",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "tools/cloud/setup.sh",
+        "--profile",
+        "tester"
+      ],
+      "exit_code": 0,
+      "seconds": 1.488,
+      "utc": "2026-12-03T22:19:04.344281+00:00"
+    },
+    "inventory-after-repeat": {
+      "test": "inventory-after-repeat",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-inventory.py",
+        "after-repeat"
+      ],
+      "exit_code": 0,
+      "seconds": 2.132,
+      "utc": "2026-12-03T22:19:06.505992+00:00"
+    },
+    "maintenance": {
+      "test": "maintenance",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "tools/cloud/maintenance.sh",
+        "--check",
+        "tester"
+      ],
+      "exit_code": 0,
+      "seconds": 1.476,
+      "utc": "2026-12-03T22:19:08.011674+00:00"
+    },
+    "inventory-after-maintenance": {
+      "test": "inventory-after-maintenance",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-inventory.py",
+        "after-maintenance"
+      ],
+      "exit_code": 0,
+      "seconds": 2.248,
+      "utc": "2026-12-03T22:19:10.290336+00:00"
+    },
+    "activation": {
+      "test": "activation",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/activation-check.sh"
+      ],
+      "exit_code": 0,
+      "seconds": 0.142,
+      "utc": "2026-12-03T22:19:10.462877+00:00"
+    },
+    "allocate-run": {
+      "test": "allocate-run",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "tools/cloud/maintenance.sh",
+        "--new-run"
+      ],
+      "exit_code": 0,
+      "seconds": 0.095,
+      "utc": "2026-12-03T22:19:10.587209+00:00"
+    },
+    "build": {
+      "test": "build",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "tools/cloud/build.sh",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/task.G9MYYuaD/build"
+      ],
+      "exit_code": 0,
+      "seconds": 46.088,
+      "utc": "2026-12-03T22:19:56.704438+00:00"
+    },
+    "ctest": {
+      "test": "ctest",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$NLB_CLOUD_ROOT/activate.sh\"; exec \"$@\"",
+        "_",
+        "ctest",
+        "--test-dir",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/task.G9MYYuaD/build",
+        "--output-on-failure"
+      ],
+      "exit_code": 0,
+      "seconds": 0.246,
+      "utc": "2026-12-03T22:19:56.983376+00:00"
+    },
+    "unit": {
+      "test": "unit",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$NLB_CLOUD_ROOT/activate.sh\"; exec \"$@\"",
+        "_",
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/differential",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "seconds": 9.874,
+      "utc": "2026-12-03T22:20:06.912191+00:00"
+    },
+    "lua": {
+      "test": "lua",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "tools/cloud/check-lua.sh"
+      ],
+      "exit_code": 0,
+      "seconds": 0.396,
+      "utc": "2026-12-03T22:20:07.343584+00:00"
+    },
+    "catalog": {
+      "test": "catalog",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$NLB_CLOUD_ROOT/activate.sh\"; exec \"$@\"",
+        "_",
+        "python3",
+        "-B",
+        "tests/differential/validate_catalog.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.101,
+      "utc": "2026-12-03T22:20:07.476459+00:00"
+    },
+    "matrix-check": {
+      "test": "matrix-check",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$NLB_CLOUD_ROOT/activate.sh\"; exec \"$@\"",
+        "_",
+        "python3",
+        "-B",
+        "tests/differential/check_wolfman_paired_save_load.py",
+        "--check",
+        "--output",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/task.G9MYYuaD/matrix-check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.195,
+      "utc": "2026-12-03T22:20:07.701653+00:00"
+    },
+    "smoke": {
+      "test": "smoke",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "tools/cloud/smoke.sh",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/task.G9MYYuaD/build/nlb_sdl"
+      ],
+      "exit_code": 1,
+      "seconds": 42.121,
+      "utc": "2026-12-03T22:20:49.851531+00:00"
+    },
+    "inventory-final": {
+      "test": "inventory-final",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-inventory.py",
+        "final"
+      ],
+      "exit_code": 0,
+      "seconds": 3.938,
+      "utc": "2026-12-03T22:20:53.830740+00:00"
+    },
+    "tracked-final": {
+      "test": "tracked-final",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "-c",
+        "git status --porcelain; test -z \"$(git --no-optional-locks status --porcelain)\"; git rev-parse HEAD; git diff --check b3102cf5dc771f062e8eed727d6b18c9dd85c28d..HEAD"
+      ],
+      "exit_code": 0,
+      "seconds": 0.022,
+      "utc": "2026-12-03T22:20:53.882732+00:00"
+    },
+    "smoke-retry": {
+      "test": "smoke-retry",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "tools/cloud/smoke.sh",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/task.G9MYYuaD/build/nlb_sdl"
+      ],
+      "exit_code": 1,
+      "seconds": 42.83,
+      "utc": "2026-12-03T22:23:06.291650+00:00"
+    },
+    "inventory-after-retry": {
+      "test": "inventory-after-retry",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-inventory.py",
+        "after-retry"
+      ],
+      "exit_code": 0,
+      "seconds": 3.068,
+      "utc": "2026-12-03T22:23:09.390850+00:00"
+    },
+    "instead-start-diagnostic": {
+      "test": "instead-start-diagnostic",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/diagnose-instead.sh",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/diagnostic.IUDUOvgg"
+      ],
+      "exit_code": 1,
+      "seconds": 18.32,
+      "utc": "2026-12-03T22:23:46.629628+00:00"
+    },
+    "verify-results": {
+      "test": "verify-results",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/verify-results.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.333,
+      "utc": "2026-12-03T22:23:54.592627+00:00"
+    },
+    "instead-window-diagnostic": {
+      "test": "instead-window-diagnostic",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/diagnose-window-tree.sh",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/windows.pzL88ElS"
+      ],
+      "exit_code": 1,
+      "seconds": 17.057,
+      "utc": "2026-12-03T22:24:41.027531+00:00"
+    },
+    "instead-window-properties": {
+      "test": "instead-window-properties",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "bash",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/diagnose-window-tree.sh",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/window-properties.Unq1yeKZ"
+      ],
+      "exit_code": 1,
+      "seconds": 17.362,
+      "utc": "2026-12-03T22:25:11.694672+00:00"
+    },
+    "inventory-after-diagnostics": {
+      "test": "inventory-after-diagnostics",
+      "argv": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/tester-shell.sh",
+        "python3",
+        "-B",
+        "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-inventory.py",
+        "after-diagnostics"
+      ],
+      "exit_code": 0,
+      "seconds": 2.415,
+      "utc": "2026-12-03T22:25:47.285499+00:00"
+    }
+  }
+}
