@@ -16,6 +16,7 @@ out=$(bash "$scripts/maintenance.sh" --new-run)
 "${common[@]}" separate "$nlb" "$out"
 printf 'NLB Maven: %s, SHA %s\n' "$out" "$ref"
 mkdir -m 700 -- "$out"/{source,home,m2,tmp,config,cache,state,data}
+mkdir -m 700 -p -- "$out"/prefs/{user,system}
 git --no-optional-locks -C "$nlb" archive --format=tar --prefix=nlb/ --output="$out/nlb.tar" "$ref"
 source_dir=$("${common[@]}" unpack "$out/nlb.tar" "$out/source")
 export HOME="$out/home" TMPDIR="$out/tmp" XDG_CONFIG_HOME="$out/config"
@@ -41,7 +42,9 @@ elif [[ -n "${HTTPS_PROXY:-}${https_proxy:-}" ]]; then
 fi
 proxy_opts=$(python3 -B "$scripts/maven-profile.py" "$out/settings.xml")
 unset JAVA_TOOL_OPTIONS JDK_JAVA_OPTIONS _JAVA_OPTIONS
-export MAVEN_OPTS="-Duser.home=$HOME -Djavax.net.ssl.trustStore=$out/cacerts $proxy_opts"
+# Surefire запускает отдельные JVM, которые не наследуют MAVEN_OPTS.
+export JAVA_TOOL_OPTIONS="-Duser.home=$HOME -Djava.io.tmpdir=$TMPDIR -Djava.util.prefs.userRoot=$out/prefs/user -Djava.util.prefs.systemRoot=$out/prefs/system"
+export MAVEN_OPTS="-Djavax.net.ssl.trustStore=$out/cacerts $proxy_opts"
 cd "$source_dir"
 rc=0
 "$MAVEN_HOME/bin/mvn" -s "$out/settings.xml" -B -ntp -C -U \
@@ -49,4 +52,7 @@ rc=0
     >"$out/maven.log" 2>&1 || rc=$?
 printf 'maven-package\t%s\n' "$rc" | tee -a "$out/exit-codes.tsv"
 printf 'Журнал Maven: %s\n' "$out/maven.log"
+(( rc == 0 )) || exit "$rc"
+python3 -B "$scripts/maven-profile.py" --verify-forks "$source_dir" "$out" >"$out/surefire-isolation.log" 2>&1 || rc=$?
+printf 'surefire-isolation\t%s\n' "$rc" | tee -a "$out/exit-codes.tsv"
 exit "$rc"

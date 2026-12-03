@@ -4,7 +4,7 @@ from pathlib import Path
 import re
 import sys
 from urllib.parse import urlsplit
-from xml.etree.ElementTree import Element, ElementTree, SubElement
+from xml.etree.ElementTree import Element, ElementTree, SubElement, parse
 
 
 def proxy_settings(target):
@@ -30,5 +30,25 @@ def proxy_settings(target):
         ElementTree(root).write(stream, encoding="utf-8", xml_declaration=True)
 
 
+def verify_forks(source, output):
+    expected = {"user.home": output / "home", "java.io.tmpdir": output / "tmp",
+                "java.util.prefs.userRoot": output / "prefs/user",
+                "java.util.prefs.systemRoot": output / "prefs/system"}
+    reports = sorted(source.glob("*/target/surefire-reports/TEST-*.xml"))
+    if not reports:
+        raise SystemExit("Нет отчётов Surefire для проверки изоляции")
+    for report in reports:
+        properties = {node.get("name"): node.get("value") for node in parse(report).findall("properties/property")}
+        for name, path in expected.items():
+            if properties.get(name) != str(path):
+                raise SystemExit(f"Изоляция JVM нарушена: {report.name}, {name}")
+    print(f"Отчётов Surefire с изолированными home, tmp и Preferences: {len(reports)}")
+
+
 if __name__ == "__main__":
-    proxy_settings(Path(sys.argv[1]))
+    if len(sys.argv) == 4 and sys.argv[1] == "--verify-forks":
+        verify_forks(Path(sys.argv[2]), Path(sys.argv[3]))
+    elif len(sys.argv) == 2:
+        proxy_settings(Path(sys.argv[1]))
+    else:
+        raise SystemExit("Укажите путь settings.xml или --verify-forks SOURCE RUN")
