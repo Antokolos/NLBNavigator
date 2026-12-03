@@ -22,21 +22,13 @@ export HOME="$out/home" TMPDIR="$out/tmp" XDG_CONFIG_HOME="$out/config"
 export XDG_CACHE_HOME="$out/cache" XDG_STATE_HOME="$out/state" XDG_DATA_HOME="$out/data"
 export NLB_TEST_BOOKS="$out/books"
 export GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null GIT_TERMINAL_PROMPT=0
-[[ ! -e "$NLB_TEST_BOOKS" && ! -L "$NLB_TEST_BOOKS" ]]
 set +e
-bash "$source_dir/tools/player-reference/fetch-books.sh" --with-media >"$out/books.log" 2>&1
+"${common[@]}" fetch-nlb-books "$NLB_TEST_BOOKS" "$source_dir/tools/player-reference/books.txt" \
+    >"$out/books.tsv" 2>"$out/books.log"
 rc=$?
 set -e
 printf 'fetch-books\t%s\n' "$rc" | tee "$out/exit-codes.tsv"
 (( rc == 0 )) || exit "$rc"
-while read -r name url book_sha rest; do
-    [[ -n "$name" && "$name" != \#* ]] || continue
-    [[ "$name" =~ ^[A-Za-z0-9_-]+$ && "$book_sha" =~ ^[a-f0-9]{40}$ ]]
-    "${common[@]}" path "$NLB_TEST_BOOKS/$name"
-    [[ "$(git --no-optional-locks -C "$NLB_TEST_BOOKS/$name" rev-parse HEAD)" == "$book_sha" ]]
-    printf '%s\t%s\n' "$name" "$book_sha"
-done < "$source_dir/tools/player-reference/books.txt" >"$out/books.tsv"
-
 cp -- "$JAVA_HOME/lib/security/cacerts" "$out/cacerts"
 if [[ -n "${CODEX_PROXY_CERT:-}" ]]; then
     [[ -r "$CODEX_PROXY_CERT" ]]

@@ -6,7 +6,7 @@ if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
 fi
 
 _nlb_activate() {
-    local root profile jobs sysroot
+    local root profile jobs sysroot python_home
     root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P) || return 1
     if [[ -n "${NLB_ACTIVE_ROOT:-}" ]]; then
         [[ "$NLB_ACTIVE_ROOT" == "$root" && "${NLB_ENV:-}" == "$root" ]] || {
@@ -31,12 +31,10 @@ _nlb_activate() {
         return 2
     fi
     profile=$(<"$root/profile")
-    local PYTHON_HOME
-    # Закреплённые значения поставляются вместе с этим префиксом.
-    source "$root/dependencies.lock" || return 1
-    jobs=$("$PYTHON_HOME/bin/python3" -B "$root/common.py" jobs) || return 2
+    python_home=$(sed -n 's/^PYTHON_HOME=//p' "$root/dependencies.lock") || return 1
+    jobs=$("$python_home/bin/python3" -B "$root/common.py" jobs) || return 2
     sysroot="$root/debian"
-    local tool_path="$PYTHON_HOME/bin:$root/instead/bin:$sysroot/usr/bin"
+    local tool_path="$python_home/bin:$root/instead/bin:$sysroot/usr/bin"
     case "$profile" in
         developer)
             export JAVA_HOME="$root/jdk" MAVEN_HOME="$root/maven"

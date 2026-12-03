@@ -18,6 +18,7 @@ for file in activate.sh dependencies.lock common.py; do
     [[ ! -L "$prefix/$file" ]] && cmp "$prefix/$file" "$scripts/$file" ||
         fail "установленная копия $file расходится с проверяемым рецептом"
 done
+[[ -f "$prefix/manifest.json" && ! -L "$prefix/manifest.json" ]] || fail 'нет обычного манифеста'
 if [[ "${_NLB_PREPARING:-}" != 1 ]]; then
     [[ -f "$prefix/ready.json" && ! -L "$prefix/ready.json" ]] || fail 'нет маркера готовности'
     cmp "$prefix/ready.json" "$prefix/manifest.json" || fail 'маркер и манифест расходятся'

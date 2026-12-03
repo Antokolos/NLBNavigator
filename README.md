@@ -17,7 +17,6 @@ NLBNavigator is a reader/player for NLB books (VN and STANDARD layouts). The rep
 нужно; какие маршруты запускать, решает `Select routes` (изменённые, а при правках плеера,
 раннера или каталога — все).
 
-Последний полный прогон всех 22 маршрутов — CI #214 (HEAD `9a58d748`), SUCCESS в INSTEAD,
-NLBNavigator и сравнении. Историческая справка: hospital-ветка PR #44 подтверждена CI #171,
-когда в каталоге было 16 маршрутов (48 отчётов); подробности и run/artifact IDs — в
-[`tests/differential/TESTING_PROGRESS.md`](tests/differential/TESTING_PROGRESS.md).
+Текущие результаты полного прогона и CI хранятся в
+[TESTING_PROGRESS.md](tests/differential/TESTING_PROGRESS.md). Для Codex Cloud
+см. [Linux-профиль среды](docs/cloud/CODEX_ENVIRONMENT.md).

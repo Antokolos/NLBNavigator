@@ -480,7 +480,20 @@ run ID `45060932721`, HEAD `9a58d748f65a80f1029f8c759e41d7d6af9d9309` — SUCCES
 На базе `0ebc446998d627cdfa2d9efa76f88393cd136f2f` лабораторная нагрузка
 воспроизвела тайм-аут `import` с кодом 124. Отдельная контролируемая пауза
 INSTEAD воспроизвела десять нажатий SDL и девять сцен `click` в Lua.
-Исторический тайм-аут `xwininfo` в CI 46390326571 требует отдельной
-диагностики. Артефакты сохраняют исходы успешных и неуспешных запусков.
+Исторический CI 46390326571 передал `xwininfo -id X`. Тот же аргумент
+воспроизвёл тайм-аут на отвечавшем Xvfb. Текущий раннер отклоняет
+некорректный ID заранее. Источник `X` в историческом выводе xdotool
+остаётся неизвестным. [Первичный журнал](https://github.com/Antokolos/NLBNavigator/blob/66e8a77cb2dfc4f6ba9f90b5c6f30553dc4878ae/runs/stdout.log). Артефакты сохраняют исходы успешных и неуспешных запусков.
 [Контрольные измерения](https://github.com/Antokolos/NLBNavigator/blob/9d11c403e8f01d5c0adaa1a2fb5d5a2c019c25c1/REVIEW_REPORT.md) ·
 [Первичные отказы](https://github.com/Antokolos/NLBNavigator/blob/aa29f05bc618beefec2a9c25634778f9f2a1a270/REVIEW_REPORT.md).
+
+
+### Слияние PR #81 и контрольная точка #28
+
+PR #81 слит в `main` `b3102cf5dc771f062e8eed727d6b18c9dd85c28d`. Принятый
+HEAD `1159bade80646125925e2239c3715ecf87a4b0e5` и merge-коммит имеют дерево
+`a26e9dd4026e08bff52e9c96f87c48fb5ad651a7`. Штатный post-merge CI прошёл
+28/28 заданий с первой попытки, включая 22 маршрута и достижения.
+Последняя полная локальная D1–D5 на принятом HEAD — 17 фаз, 16 сравнений.
+[Post-merge CI](https://github.com/Antokolos/NLBNavigator/actions/runs/46769654676) ·
+[Первичная матрица](https://github.com/Antokolos/NLBNavigator/blob/7f1d5cc89540cd747a2e957f6436fa45d3730593/REVIEW_REPORT.md).

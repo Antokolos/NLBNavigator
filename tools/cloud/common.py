@@ -184,7 +184,7 @@ def pinned_git(repo, *args, capture=False):
     env = dict(os.environ, GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL="/dev/null",
                GIT_TERMINAL_PROMPT="0", GIT_LFS_SKIP_SMUDGE="1")
     cmd = ["git", "--no-optional-locks", "-c", "core.hooksPath=/dev/null",
-           "-c", "protocol.file.allow=never", "-C", repo, *args]
+           "-c", "protocol.allow=never", "-c", "protocol.https.allow=always", "-C", repo, *args]
     result = run(cmd, env=env, text=True, stdout=subprocess.PIPE if capture else None)
     return result.stdout.strip() if capture else None
 
@@ -225,10 +225,40 @@ def fetch_data(root, marker):
     verify_data(root, marker)
 
 
+def fetch_nlb_books(root, book_list):
+    rows = []
+    for line in book_list.read_text().splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        name, url, ref, *_ = line.split()
+        if (not re.fullmatch(r"[A-Za-z0-9_-]+", name)
+                or not re.fullmatch(r"https://github\.com/nlbproject/[A-Za-z0-9_-]+(?:\.git)?", url)
+                or not re.fullmatch(r"[a-f0-9]{7,40}", ref)
+                or any(name == row[0] for row in rows)):
+            raise ValueError("Неожиданная запись списка книг NLB")
+        rows.append((name, url, ref))
+    if not rows:
+        raise ValueError("Пустой список книг NLB")
+    safe_path(root, absent=True).mkdir(mode=0o700)
+    for name, url, ref in rows:
+        checkout = safe_path(root / name, absent=True)
+        pinned_git(root, "clone", "-q", "--filter=blob:none", "--no-checkout", url, checkout)
+        commit = pinned_git(checkout, "rev-parse", "--verify", f"{ref}^{{commit}}", capture=True)
+        if not re.fullmatch(r"[a-f0-9]{40}", commit) or not commit.startswith(ref):
+            raise ValueError(f"Не совпал пин книги NLB {name}")
+        pinned_git(checkout, "checkout", "-q", "--detach", commit)
+        pinned_git(checkout, "submodule", "update", "--init", "--recursive", "--depth", "1")
+        modules = pinned_git(checkout, "submodule", "status", "--recursive", capture=True)
+        if (any(line.startswith(("-", "+", "U")) for line in modules.splitlines())
+                or pinned_git(checkout, "status", "--porcelain", capture=True)):
+            raise ValueError(f"Неверные подмодули или изменения: {name}")
+        print(f"{name}\t{commit}", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("path", "absent", "separate", "jobs", "recipe", "unpack",
-                                           "debs", "fetch-data", "verify-data"))
+                                           "debs", "fetch-data", "verify-data", "fetch-nlb-books"))
     parser.add_argument("args", nargs="*")
     cli = parser.parse_args()
     args = cli.args
@@ -244,6 +274,8 @@ def main():
         unpack(Path(args[0]), Path(args[1]))
     elif cli.action == "debs":
         extract_debs(Path(args[0]), args[1:])
+    elif cli.action == "fetch-nlb-books":
+        fetch_nlb_books(Path(args[0]), Path(args[1]))
     else:
         marker = json.loads(Path(args[1]).read_text())
         action = fetch_data if cli.action == "fetch-data" else verify_data

@@ -49,7 +49,7 @@ def window_manager(log):
                 wm.terminate()
             code = wm.wait(timeout=4)
             print(f"Openbox wait={code}", flush=True)
-            if code != 0:
+            if code != 0 and sys.exc_info()[0] is None:
                 raise RuntimeError(f"Неожиданный код Openbox: {code}")
 
 

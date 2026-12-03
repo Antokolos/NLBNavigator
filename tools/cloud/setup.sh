@@ -149,6 +149,11 @@ stage=нативные-зависимости
 export _NLB_PREPARING=1
 source "$prefix/activate.sh"
 (
+    build_profile=$(mktemp -d "$run_root/setup-build.XXXXXXXX")
+    mkdir -m 700 -- "$build_profile"/{home,config,cache,data,state,tmp}
+    export HOME="$build_profile/home" XDG_CONFIG_HOME="$build_profile/config"
+    export XDG_CACHE_HOME="$build_profile/cache" XDG_DATA_HOME="$build_profile/data"
+    export XDG_STATE_HOME="$build_profile/state" TMPDIR="$build_profile/tmp"
     export C_INCLUDE_PATH="$sysroot/usr/include:$sysroot/usr/include/x86_64-linux-gnu"
     export CPLUS_INCLUDE_PATH="$C_INCLUDE_PATH"
     export LIBRARY_PATH="$sysroot/usr/lib/x86_64-linux-gnu"
@@ -158,6 +163,7 @@ source "$prefix/activate.sh"
         local name=$1
         shift
         cmake -S "$prefix/src/$name" -B "$prefix/build/$name" -G Ninja \
+            -DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF -DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=OFF \
             -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$prefix/$name" "$@"
         cmake --build "$prefix/build/$name" --parallel "$jobs"
         cmake --install "$prefix/build/$name"
