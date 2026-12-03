@@ -1,0 +1,73 @@
+{
+  "tested_head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+  "main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "tester_failure_evidence": "cdee6fe38d32ce79fcc17a4553ace0d0dfff7991",
+  "environment": "Codex Developer, Debian trixie amd64, Xvfb 1920x1080x24 -noreset, SDL2 2.32.4+dfsg-1, Mesa 25.0.7-2+deb13u1",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead_export": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "instead_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "strict_runs": [
+    {
+      "run": "runs/task.4Ld6bgKC",
+      "name": "repro",
+      "seconds_visible": 0.526
+    },
+    {
+      "run": "runs/task.Akw98YYn",
+      "name": "developer-profile/opening",
+      "seconds_visible": 0.517
+    }
+  ],
+  "diagnostic_successes": [
+    {
+      "case": "default",
+      "run": "runs/probe-default.DqN36CgK",
+      "rc": 0,
+      "window_flags": "0x6",
+      "renderer": "opengl",
+      "seconds_sdl_create_window": 0.114,
+      "seconds_visible": 0.512,
+      "mapped_gl_mesa_paths": [
+        "/lib/x86_64-linux-gnu/libGLX_mesa.so.0",
+        "/lib/x86_64-linux-gnu/libGLdispatch.so.0",
+        "/lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so",
+        "/workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGL.so.1",
+        "/workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGLX.so.0"
+      ]
+    },
+    {
+      "case": "software-hint",
+      "run": "runs/probe-software-hint.MF9G0aW9",
+      "rc": 0,
+      "window_flags": "0x6",
+      "renderer": "software",
+      "seconds_sdl_create_window": 0.067,
+      "seconds_visible": 0.512,
+      "mapped_gl_mesa_paths": [
+        "/lib/x86_64-linux-gnu/libGLX_mesa.so.0",
+        "/lib/x86_64-linux-gnu/libGLdispatch.so.0",
+        "/lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so",
+        "/workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGL.so.1",
+        "/workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGLX.so.0"
+      ]
+    },
+    {
+      "case": "software-flag",
+      "run": "runs/probe-software-flag.He8DyemK",
+      "rc": 0,
+      "window_flags": "0x4",
+      "renderer": "software",
+      "seconds_sdl_create_window": 0.002,
+      "seconds_visible": 0.514,
+      "mapped_gl_mesa_paths": [
+        "/lib/x86_64-linux-gnu/libGLX_mesa.so.0",
+        "/lib/x86_64-linux-gnu/libGLdispatch.so.0",
+        "/lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so",
+        "/workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGL.so.1",
+        "/workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGLX.so.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+codex-cloud-desktop-refresh	20261118.2
+libglx-mesa0:amd64	25.0.7-2+deb13u1
+libsdl2-2.0-0:amd64	2.32.4+dfsg-1
+libx11-6:amd64	2:1.8.12-1
+libxcb1:amd64	1.17.0-2+b1
+mesa-libgallium:amd64	25.0.7-2+deb13u1
+cgroup cpu.max 200000 100000
+cgroup memory.max 8589934592

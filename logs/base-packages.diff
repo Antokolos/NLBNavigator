@@ -1,0 +1,10 @@
+--- Tester
++++ Developer
+@@ -27,6 +27,7 @@
+ chromium-common	156.0.8078.79-1~deb13u1	amd64
+ chromium-l10n	156.0.8078.79-1~deb13u1	all
+ chromium-sandbox	156.0.8078.79-1~deb13u1	amd64
++codex-cloud-desktop-refresh	20261118.2	amd64
+ comerr-dev:amd64	2.1-1.47.2-3+b12	amd64
+ coreutils	9.7-3	amd64
+ cpp	4:14.2.0-1	amd64
