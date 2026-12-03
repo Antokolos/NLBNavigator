@@ -7,6 +7,7 @@ repo=${NLB_REPO:-/workspace/NLBNavigator}
 prefix=${NLB_CLOUD_ROOT:-/workspace/nlb-cloud/v1}
 [[ $# == 1 ]] || { echo 'Укажите отсутствующий каталог сборки в рабочей области.' >&2; exit 2; }
 source "$prefix/activate.sh"
+jobs=$(python3 -B "$scripts/common.py" jobs)
 build=$1
 python3 -B "$scripts/common.py" path "$repo"
 python3 -B "$scripts/common.py" absent "$build"
@@ -26,10 +27,10 @@ syscm="$prefix/debian/usr/lib/x86_64-linux-gnu/cmake"
 cmake -S "$repo" -B "$build" -G Ninja -DCMAKE_BUILD_TYPE=Release \
     -DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF -DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=OFF \
     -DNLB_BUILD_APPS=ON -DNLB_WITH_SDL3=ON -DNLB_BUILD_TESTS=ON \
-    -DSDL3_DIR="$prefix/sdl/lib/cmake/SDL3" \
-    -DSDL3_image_DIR="$syscm/SDL3_image" -DSDL3_ttf_DIR="$syscm/SDL3_ttf" \
-    -DSDL3_mixer_DIR="$prefix/mixer/lib/cmake/SDL3_mixer"
-cmake --build "$build" --target nlb_main nlb_sdl nlb_save_portion_test --parallel "$NLB_JOBS"
+    -DSDL3_DIR:PATH="$prefix/sdl/lib/cmake/SDL3" \
+    -DSDL3_image_DIR:PATH="$syscm/SDL3_image" -DSDL3_ttf_DIR:PATH="$syscm/SDL3_ttf" \
+    -DSDL3_mixer_DIR:PATH="$prefix/mixer/lib/cmake/SDL3_mixer"
+cmake --build "$build" --target nlb_main nlb_sdl nlb_save_portion_test --parallel "$jobs"
 [[ "$(git --no-optional-locks -C "$repo" rev-parse HEAD)" == "$head" &&
    -z "$(git --no-optional-locks -C "$repo" status --porcelain)" ]]
 ldd "$build/nlb_sdl" | tee "$build/nlb-sdl-ldd.txt"
