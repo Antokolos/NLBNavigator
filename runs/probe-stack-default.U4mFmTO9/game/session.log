@@ -1,0 +1,87 @@
+SDL2-ENV SDL_VIDEODRIVER=x11
+SDL2-ENV SDL_RENDER_DRIVER=<unset>
+SDL2-ENV SDL_AUDIODRIVER=dummy
+SDL2-ENV SDL_VIDEO_X11_FORCE_EGL=<unset>
+SDL2-ENV SDL_VIDEO_X11_NET_WM_BYPASS_COMPOSITOR=<unset>
+SDL2-ENV SDL_VIDEO_X11_WMCLASS=NLB-Instead-Route
+SDL2-ENV LIBGL_ALWAYS_SOFTWARE=<unset>
+SDL2-ENV LIBGL_ALWAYS_INDIRECT=<unset>
+SDL2-ENV MESA_LOADER_DRIVER_OVERRIDE=<unset>
+SDL2-ENV GALLIUM_DRIVER=<unset>
+SDL2-ENV XDG_SESSION_TYPE=<unset>
+SDL2-ENV LP_NUM_THREADS=1
+SDL2-ENV OMP_NUM_THREADS=1
+SDL2-ENV XDG_CONFIG_HOME=<set>
+SDL2-ENV XDG_DATA_HOME=<set>
+SDL2-ENV XDG_CACHE_HOME=<set>
+SDL2-ENV XDG_RUNTIME_DIR=<set>
+SDL2-ENV XDG_CONFIG_DIRS=<set>
+SDL2-ENV XDG_DATA_DIRS=<set>
+SDL2-ENV LIBGL_DRIVERS_PATH=<unset>
+SDL2-ENV EGL_PLATFORM=<unset>
+SDL2-ENV __GLX_VENDOR_LIBRARY_NAME=<unset>
+SDL2-ENV MESA_GL_VERSION_OVERRIDE=<unset>
+Opening game: /workspace/nlb-pr82-window.yevBteEW/runs/probe-stack-default.U4mFmTO9/game/instead-game-overlay
+SDL2-PROBE 16894.986 pid=22448 SDL_Init enter
+SDL2-PROBE 16895.640 pid=22448 SDL_Init leave
+SDL2-INIT rc=0 flags=0x21 version=2.32.4 driver=x11
+Using own themes directory...
+SDL2-WINDOW flags=0x6 x=0 y=0 w=1920 h=1080
+SDL2-PROBE 16895.677 pid=22448 SDL_CreateWindow enter
+SDL2-PROBE 16896.429 pid=22448 SDL_CreateWindow leave
+SDL2-WINDOW xid=0x400006
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL2_mixer-2.0.so.0
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL2_image-2.0.so.0
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL2_ttf-2.0.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libX11.so.6
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libgbm.so.1
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb.so.1
+SDL2-LIB /lib/x86_64-linux-gnu/libX11-xcb.so.1
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGL.so.1
+SDL2-LIB /lib/x86_64-linux-gnu/libGLdispatch.so.0
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGLX.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libGLX_mesa.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-glx.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-shm.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-dri3.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-present.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-xfixes.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libLLVM.so.19.1
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-randr.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-sync.so.1
+SDL2-PROBE 16896.452 pid=22448 SDL_SetWindowDisplayMode enter
+SDL2-PROBE 16896.452 pid=22448 SDL_SetWindowDisplayMode leave
+SDL2-RENDER requested_flags=0xa hint=-
+SDL2-PROBE 16896.452 pid=22448 SDL_CreateRenderer enter
+SDL2-PROBE 16897.282 pid=22448 SDL_CreateRenderer leave
+SDL2-RENDER actual=opengl flags=0xa
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL2_mixer-2.0.so.0
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL2_image-2.0.so.0
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL2_ttf-2.0.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libX11.so.6
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libgbm.so.1
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb.so.1
+SDL2-LIB /lib/x86_64-linux-gnu/libX11-xcb.so.1
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGL.so.1
+SDL2-LIB /lib/x86_64-linux-gnu/libGLdispatch.so.0
+SDL2-LIB /workspace/nlb-cloud-pr82-review.vifdLbGe/tester/prefix/debian/usr/lib/x86_64-linux-gnu/libGLX.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libGLX_mesa.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-glx.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-shm.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-dri3.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-present.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-xfixes.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libLLVM.so.19.1
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-randr.so.0
+SDL2-LIB /lib/x86_64-linux-gnu/libxcb-sync.so.1
+Video mode: 1920x1080@32bpp (opengl)
+SDL2-PROBE 16897.358 pid=22448 SDL_RenderPresent enter
+SDL2-PROBE 16897.444 pid=22448 SDL_RenderPresent leave
+SDL2-PROBE 16897.529 pid=22448 SDL_RenderPresent enter
+SDL2-PROBE 16897.649 pid=22448 SDL_RenderPresent leave
+SDL2-PROBE 16898.214 pid=22448 SDL_RenderPresent enter
+SDL2-PROBE 16898.310 pid=22448 SDL_RenderPresent leave
