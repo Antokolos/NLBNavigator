@@ -1,0 +1,13 @@
+test_archive_path_and_link_types (test_guards.Guards.test_archive_path_and_link_types) ... ok
+test_maven_refuses_run_root_inside_checkout_before_creating_task (test_guards.Guards.test_maven_refuses_run_root_inside_checkout_before_creating_task) ... ok
+test_refuse_symlink_and_parent_traversal (test_guards.Guards.test_refuse_symlink_and_parent_traversal) ... ok
+test_reject_cpu_override_outside_affinity (test_guards.Guards.test_reject_cpu_override_outside_affinity) ... ok
+test_repository_and_full_git_sha (test_guards.Guards.test_repository_and_full_git_sha) ... ok
+test_wrappers_refuse_changed_activation_before_source (test_guards.Guards.test_wrappers_refuse_changed_activation_before_source) ... ok
+test_wrappers_refuse_invalid_ready_marker (test_guards.Guards.test_wrappers_refuse_invalid_ready_marker) ... ok
+test_wrappers_refuse_symlinked_prefix_and_marker (test_guards.Guards.test_wrappers_refuse_symlinked_prefix_and_marker) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.903s
+
+OK

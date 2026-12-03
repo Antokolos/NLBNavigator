@@ -1,0 +1,43 @@
+{
+  "tested_head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+  "previous_head": "dd97e63ac3b40dfd155e4b201d416eaefeb3fbff",
+  "base_main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "ue": "67f7de82bf8007c680908d98d0c8033517a52cde",
+  "previous_evidence": "e036c64ede133b8a1805cf4b5a42ca4f9fabaaad",
+  "profiles": {
+    "tester": "5960a1b08fca1c4ad21e66d163ce2cfc64ef4066e88ca8e8447489c056658e0f",
+    "developer": "1541a644c22aaf829b36248e5721c11bffbf17ca79d1a2db063f3774d8a115ef"
+  },
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "environment": {
+    "debian": "13.7 trixie amd64",
+    "gcc": "14.2.0",
+    "cmake": "3.31.6",
+    "ninja": "1.12.1",
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "sdl": "3.4.18",
+    "sdl_image": "3.2.4",
+    "sdl_ttf": "3.2.2",
+    "sdl_mixer": "3.2.4",
+    "instead": "3.5.2",
+    "corretto": "21.0.13.1+2-LTS",
+    "maven": "3.9.9",
+    "nlb_jobs_per_profile": 1
+  },
+  "full_maven_repeated": false,
+  "new_published_cloud_snapshot_tested": false
+}

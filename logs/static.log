@@ -1,0 +1,35 @@
+Bash: bash -n для каждого tools/cloud/*.sh
+0 tools/cloud/activate.sh
+0 tools/cloud/activation-guard.sh
+0 tools/cloud/build.sh
+0 tools/cloud/check-lua.sh
+0 tools/cloud/doctor.sh
+0 tools/cloud/maintenance.sh
+0 tools/cloud/nlb-maven.sh
+0 tools/cloud/setup.sh
+0 tools/cloud/smoke.sh
+Python: ast.parse для tools/cloud/**/*.py
+0 tools/cloud/check-x11.py
+0 tools/cloud/common.py
+0 tools/cloud/maven-profile.py
+0 tools/cloud/smoke.py
+0 tools/cloud/tests/test_guards.py
+0 tools/cloud/wolfman-pins.py
+0 git diff --check dd97e63..HEAD
+0 git diff --check origin/main...HEAD
+0 git diff --exit-code для защищённых путей
+618c1f30d54d77b75d9b6710dbc0be0ac094e376
+## infra/codex-cloud-profiles
+## work
+M	docs/cloud/CODEX_ENVIRONMENT.md
+A	tools/cloud/activation-guard.sh
+M	tools/cloud/build.sh
+M	tools/cloud/check-lua.sh
+M	tools/cloud/common.py
+M	tools/cloud/doctor.sh
+M	tools/cloud/nlb-maven.sh
+M	tools/cloud/profiles/developer.md
+M	tools/cloud/profiles/tester.md
+M	tools/cloud/setup.sh
+M	tools/cloud/smoke.sh
+M	tools/cloud/tests/test_guards.py

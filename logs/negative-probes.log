@@ -1,0 +1,9 @@
+test_wrappers_refuse_changed_activation_before_source (__main__.EvidenceGuards.test_wrappers_refuse_changed_activation_before_source) ... ok
+test_wrappers_refuse_symlinked_prefix_and_marker (__main__.EvidenceGuards.test_wrappers_refuse_symlinked_prefix_and_marker) ... ok
+test_wrappers_refuse_invalid_ready_marker (__main__.EvidenceGuards.test_wrappers_refuse_invalid_ready_marker) ... ok
+test_maven_refuses_run_root_inside_checkout_before_creating_task (__main__.EvidenceGuards.test_maven_refuses_run_root_inside_checkout_before_creating_task) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.742s
+
+OK
