@@ -10,20 +10,10 @@ repo=${NLB_REPO:-/workspace/NLBNavigator}
 root=${NLB_RUN_ROOT:-/workspace/nlb-cloud/runs}
 fail() { printf 'Doctor: %s\n' "$*" >&2; exit 1; }
 [[ $# == 0 ]] || fail 'Doctor вызывается без аргументов'
-"${common[@]}" path "$prefix"
-"${common[@]}" path "$root"
-"${common[@]}" path "$repo"
-"${common[@]}" separate "$root" "$prefix" "$repo"
-for file in activate.sh dependencies.lock common.py; do
-    [[ ! -L "$prefix/$file" ]] && cmp "$prefix/$file" "$scripts/$file" ||
-        fail "установленная копия $file расходится с проверяемым рецептом"
-done
-[[ -f "$prefix/manifest.json" && ! -L "$prefix/manifest.json" ]] || fail 'нет обычного манифеста'
-if [[ "${_NLB_PREPARING:-}" != 1 ]]; then
-    [[ -f "$prefix/ready.json" && ! -L "$prefix/ready.json" ]] || fail 'нет маркера готовности'
-    cmp "$prefix/ready.json" "$prefix/manifest.json" || fail 'маркер и манифест расходятся'
-fi
-source "$prefix/activate.sh"
+source "$scripts/activation-guard.sh"
+mode=ready-prefix
+if [[ "${_NLB_PREPARING:-}" == 1 ]]; then mode=staged-prefix; fi
+nlb_activate_verified "$mode" "$repo" "$prefix" "$root"
 out=$(mktemp -d "$root/doctor.XXXXXXXX")
 printf 'Диагностика: %s\n' "$out"
 export MAGICK_THREAD_LIMIT=2 PYTHONDONTWRITEBYTECODE=1 XDG_STATE_HOME="$out/state"

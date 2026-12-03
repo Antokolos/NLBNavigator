@@ -9,9 +9,8 @@ set -euo pipefail
 export NLB_REPO=/workspace/NLBNavigator
 export NLB_CLOUD_ROOT=/workspace/nlb-cloud/v1
 export NLB_RUN_ROOT=/workspace/nlb-cloud/runs
+export NLB_CLOUD_RECIPE_REF=APPROVED_FULL_SHA
 cd "$NLB_REPO"
-test -f "$NLB_CLOUD_ROOT/recipe-ref" && test ! -L "$NLB_CLOUD_ROOT/recipe-ref"
-export NLB_CLOUD_RECIPE_REF="$(cat "$NLB_CLOUD_ROOT/recipe-ref")"
 [[ "$NLB_CLOUD_RECIPE_REF" =~ ^[a-f0-9]{40}$ ]]
 git cat-file -e "$NLB_CLOUD_RECIPE_REF^{commit}"
 git diff --quiet "$NLB_CLOUD_RECIPE_REF" -- tools/cloud tests/differential/save_load_process.py

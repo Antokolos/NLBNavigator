@@ -112,7 +112,7 @@ def recipe(repo, ref, profile):
         raise ValueError("Пины текущего каталога расходятся с проверенной ревизией")
     files = {str(path.relative_to(repo)): digest(path)
              for path in sorted(SCRIPTS.iterdir())
-             if path.is_file() and path.suffix in {".py", ".sh", ".lock"}}
+             if path.is_file() and path.suffix in {".py", ".sh", ".lock", ".c"}}
     files[SUPERVISOR] = digest(repo / SUPERVISOR)
     marker = {"schema": 1, "profile": profile, "pins": pins, "recipe_files": files,
               "base": {"os_release": digest("/etc/os-release"),
@@ -120,6 +120,37 @@ def recipe(repo, ref, profile):
                        "glibc": os.confstr("CS_GNU_LIBC_VERSION"), "arch": os.uname().machine}}
     marker["key"] = hashlib.sha256(json.dumps(marker, sort_keys=True).encode()).hexdigest()
     return marker
+
+
+def verify_prefix(repo, prefix, run_root, *checkouts, preparing=False):
+    # Сначала отвергаем пересечение корней, в том числе с дополнительным checkout NLB.
+    roots = [safe_path(path) for path in (repo, prefix, run_root, *checkouts)]
+    if not all(path.is_dir() for path in roots):
+        raise ValueError("Для префикса, checkout и запусков нужны каталоги")
+    check_separation(*roots)
+    repo, prefix, *_ = roots
+    if not safe_path(prefix / "debian/usr").is_dir():
+        raise ValueError("Отсутствует локальное дерево Debian")
+
+    copies = ("activate.sh", "dependencies.lock", "common.py")
+    metadata = ("profile", "recipe-ref", "manifest.json")
+    markers = metadata if preparing else (*metadata, "ready.json")
+    for name in (*copies, *markers):
+        if not safe_path(prefix / name).is_file():
+            raise ValueError(f"Нужен обычный файл префикса: {name}")
+    for name in copies:
+        if (prefix / name).read_bytes() != (SCRIPTS / name).read_bytes():
+            raise ValueError(f"Установленная копия {name} расходится с проверяемым рецептом")
+
+    profile = (prefix / "profile").read_text().strip()
+    installed_ref = (prefix / "recipe-ref").read_text().strip()
+    if profile not in ("developer", "tester") or not re.fullmatch(r"[a-f0-9]{40}", installed_ref):
+        raise ValueError("Некорректный профиль или SHA в префиксе")
+    expected = recipe(repo, os.environ.get("NLB_CLOUD_RECIPE_REF") or installed_ref, profile)
+    if json.loads((prefix / "manifest.json").read_text()) != expected:
+        raise ValueError("Манифест не соответствует проверенному рецепту; используйте новый префикс")
+    if not preparing and json.loads((prefix / "ready.json").read_text()) != expected:
+        raise ValueError("Маркер готовности не соответствует проверенному рецепту")
 
 
 def validate_tar_member(member, root):
@@ -258,6 +289,7 @@ def fetch_nlb_books(root, book_list):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("path", "absent", "separate", "jobs", "recipe", "unpack",
+                                           "ready-prefix", "staged-prefix",
                                            "debs", "fetch-data", "verify-data", "fetch-nlb-books"))
     parser.add_argument("args", nargs="*")
     cli = parser.parse_args()
@@ -270,6 +302,8 @@ def main():
         print(jobs())
     elif cli.action == "recipe":
         print(json.dumps(recipe(Path(args[0]), args[1], args[2]), sort_keys=True, indent=2))
+    elif cli.action in ("ready-prefix", "staged-prefix"):
+        verify_prefix(*args, preparing=cli.action == "staged-prefix")
     elif cli.action == "unpack":
         unpack(Path(args[0]), Path(args[1]))
     elif cli.action == "debs":

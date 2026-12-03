@@ -3,7 +3,10 @@ set -euo pipefail
 umask 077
 scripts=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 repo=${NLB_REPO:-/workspace/NLBNavigator}
-source "${NLB_CLOUD_ROOT:-/workspace/nlb-cloud/v1}/activate.sh"
+prefix=${NLB_CLOUD_ROOT:-/workspace/nlb-cloud/v1}
+run_root=${NLB_RUN_ROOT:-/workspace/nlb-cloud/runs}
+source "$scripts/activation-guard.sh"
+nlb_activate_verified ready-prefix "$repo" "$prefix" "$run_root"
 out=$(bash "$scripts/maintenance.sh" --new-run)
 printf 'Lua lifecycle: %s\n' "$out"
 lib="$NLB_ENV/debian/usr/lib/x86_64-linux-gnu"

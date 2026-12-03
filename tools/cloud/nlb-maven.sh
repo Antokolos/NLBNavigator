@@ -6,14 +6,16 @@ scripts=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 [[ $# == 2 && "$2" =~ ^[a-f0-9]{40}$ ]] || { echo 'Укажите checkout NLB и полный SHA.' >&2; exit 2; }
 nlb=$1
 ref=$2
-source "${NLB_CLOUD_ROOT:-/workspace/nlb-cloud/v1}/activate.sh"
+repo=${NLB_REPO:-/workspace/NLBNavigator}
+prefix=${NLB_CLOUD_ROOT:-/workspace/nlb-cloud/v1}
+run_root=${NLB_RUN_ROOT:-/workspace/nlb-cloud/runs}
+source "$scripts/activation-guard.sh"
+nlb_activate_verified ready-prefix "$repo" "$prefix" "$run_root" "$nlb"
 [[ "$NLB_CLOUD_PROFILE" == developer ]] || { echo 'Нужен профиль Developer.' >&2; exit 2; }
 common=(python3 -B "$scripts/common.py")
-"${common[@]}" path "$nlb"
 [[ "$(git --no-optional-locks -C "$nlb" rev-parse --show-toplevel)" == "$nlb" &&
    "$(git --no-optional-locks -C "$nlb" rev-parse --verify "$ref^{commit}")" == "$ref" ]]
 out=$(bash "$scripts/maintenance.sh" --new-run)
-"${common[@]}" separate "$nlb" "$out"
 printf 'NLB Maven: %s, SHA %s\n' "$out" "$ref"
 mkdir -m 700 -- "$out"/{source,home,m2,tmp,config,cache,state,data}
 mkdir -m 700 -p -- "$out"/prefs/{user,system}

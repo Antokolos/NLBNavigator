@@ -147,7 +147,8 @@ fi
 
 stage=нативные-зависимости
 export _NLB_PREPARING=1
-source "$prefix/activate.sh"
+source "$scripts/activation-guard.sh"
+nlb_activate_verified staged-prefix "$repo" "$prefix" "$run_root"
 (
     build_profile=$(mktemp -d "$run_root/setup-build.XXXXXXXX")
     mkdir -m 700 -- "$build_profile"/{home,config,cache,data,state,tmp}

@@ -5,11 +5,12 @@ umask 077
 scripts=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 repo=${NLB_REPO:-/workspace/NLBNavigator}
 prefix=${NLB_CLOUD_ROOT:-/workspace/nlb-cloud/v1}
+run_root=${NLB_RUN_ROOT:-/workspace/nlb-cloud/runs}
 [[ $# == 1 ]] || { echo 'Укажите отсутствующий каталог сборки в рабочей области.' >&2; exit 2; }
-source "$prefix/activate.sh"
+source "$scripts/activation-guard.sh"
+nlb_activate_verified ready-prefix "$repo" "$prefix" "$run_root"
 jobs=$(python3 -B "$scripts/common.py" jobs)
 build=$1
-python3 -B "$scripts/common.py" path "$repo"
 python3 -B "$scripts/common.py" absent "$build"
 python3 -B "$scripts/common.py" separate "$repo" "$prefix" "$build"
 head=$(git --no-optional-locks -C "$repo" rev-parse HEAD)
