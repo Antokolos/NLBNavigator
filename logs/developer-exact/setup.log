@@ -1,0 +1,213 @@
+NLB Cloud: профиль developer, 2 задач сборки, рецепт 769a932677ad9f855398eda684bcdce75ac0fac3
+Get:1 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie InRelease [140 kB]
+Get:2 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 Packages [9679 kB]
+Fetched 9820 kB in 3s (3629 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+xauth is already the newest version (1:1.1.2-1.1).
+x11-utils is already the newest version (7.7+7).
+imagemagick is already the newest version (8:7.1.1.43+dfsg1-1+deb13u14).
+dbus is already the newest version (1.16.2-2).
+zlib1g-dev is already the newest version (1:1.3.dfsg+really1.3.1-1+deb13u1).
+The following additional packages will be installed:
+  cmake-data gir1.2-freedesktop-dev gir1.2-glib-2.0-dev gir1.2-ibus-1.0
+  girepository-tools icu-devtools libasound2-dev libblkid-dev libbz2-dev
+  libcap-dev libdbus-1-dev libdecor-0-dev libdeflate-dev libdrm-dev
+  libdrm-nouveau2 libdrm-radeon1 libffi-dev libflac-dev libfreetype6
+  libgbm-dev libgio-2.0-dev libgio-2.0-dev-bin libgirepository-2.0-0
+  libgles-dev libgles1 libgles2 libglib2.0-dev libglib2.0-dev-bin libglx-dev
+  libgraphite2-dev libharfbuzz-cairo0 libharfbuzz-dev libharfbuzz-icu0
+  libibus-1.0-5 libibus-1.0-dev libice-dev libicu-dev libid3tag0 libimlib2t64
+  libjbig-dev libjpeg-dev libjpeg62-turbo-dev liblerc-dev libluajit-5.1-2
+  libluajit-5.1-common liblzma-dev libmount-dev libmpg123-dev libobrender32v5
+  libobt2v5 libogg-dev libopus-dev libopusfile-dev libopusfile0 libout123-0t64
+  libpciaccess-dev libpipewire-0.3-dev libpng-dev libpulse-dev librhash1
+  libsamplerate0-dev libsdl2-image-2.0-0 libsdl2-mixer-2.0-0 libsdl2-ttf-2.0-0
+  libsdl3-0 libsdl3-dev libsdl3-image0 libsdl3-ttf0 libselinux1-dev
+  libsepol-dev libsharpyuv-dev libsm-dev libsndio-dev libsndio7.0
+  libspa-0.2-dev libspectre1 libsyn123-0t64 libsysprof-capture-4-dev
+  libsystemd-dev libtiff-dev libtiffxx6 libudev-dev libuv1t64 libvorbis-dev
+  libwayland-bin libwayland-dev libwebp-dev libwebpdecoder3 libxau-dev
+  libxcb1-dev libxdmcp-dev libxdo3 libxkbcommon-dev libxmp-dev libxmp4
+  libxrender-dev libxt-dev libxv-dev libxxf86vm-dev native-architecture
+  sgml-base uuid-dev x11proto-dev xml-core xorg-sgml-doctools xtrans-dev
+Suggested packages:
+  cmake-doc cmake-format elpa-cmake-mode libasound2-doc manpages-dev
+  freetype2-doc libglib2.0-doc libgdk-pixbuf2.0-bin libxml2-utils
+  libgraphite2-utils libice-doc icu-doc liblzma-doc pipewire-doc
+  libayatana-appindicator3-1 | libappindicator3-1 liburing2 libsm-doc sndiod
+  libwayland-doc libx11-doc libxcb-doc libxext-doc libxt-doc libxml2-dev tint2
+  openbox-gnome-session openbox-kde-session sgml-base-doc debhelper
+Recommended packages:
+  bzip2-doc libpng-tools obconf | obconf-qt scrot
+The following NEW packages will be installed:
+  cmake cmake-data gir1.2-freedesktop-dev gir1.2-glib-2.0-dev gir1.2-ibus-1.0
+  girepository-tools icu-devtools libasound2-dev libblkid-dev libbz2-dev
+  libcap-dev libdbus-1-dev libdecor-0-dev libdeflate-dev libdrm-dev
+  libdrm-nouveau2 libdrm-radeon1 libegl-dev libffi-dev libflac-dev
+  libfreetype-dev libgbm-dev libgio-2.0-dev libgio-2.0-dev-bin
+  libgirepository-2.0-0 libgl-dev libgles-dev libgles1 libgles2 libglib2.0-dev
+  libglib2.0-dev-bin libglx-dev libgraphite2-dev libharfbuzz-cairo0
+  libharfbuzz-dev libharfbuzz-icu0 libibus-1.0-5 libibus-1.0-dev libice-dev
+  libicu-dev libid3tag0 libimlib2t64 libjbig-dev libjpeg-dev
+  libjpeg62-turbo-dev liblerc-dev libluajit-5.1-2 libluajit-5.1-common
+  libluajit-5.1-dev liblzma-dev libmount-dev libmpg123-dev libobrender32v5
+  libobt2v5 libogg-dev libopus-dev libopusfile-dev libopusfile0 libout123-0t64
+  libpciaccess-dev libpipewire-0.3-dev libpng-dev libpulse-dev librhash1
+  libsamplerate0-dev libsdl2-dev libsdl2-image-2.0-0 libsdl2-image-dev
+  libsdl2-mixer-2.0-0 libsdl2-mixer-dev libsdl2-ttf-2.0-0 libsdl2-ttf-dev
+  libsdl3-0 libsdl3-dev libsdl3-image-dev libsdl3-image0 libsdl3-ttf-dev
+  libsdl3-ttf0 libselinux1-dev libsepol-dev libsharpyuv-dev libsm-dev
+  libsndio-dev libsndio7.0 libspa-0.2-dev libspectre1 libsyn123-0t64
+  libsysprof-capture-4-dev libsystemd-dev libtiff-dev libtiffxx6 libudev-dev
+  libuv1t64 libvorbis-dev libwayland-bin libwayland-dev libwebp-dev
+  libwebpdecoder3 libx11-dev libxau-dev libxcb1-dev libxcursor-dev
+  libxdmcp-dev libxdo3 libxext-dev libxfixes-dev libxi-dev libxinerama-dev
+  libxkbcommon-dev libxmp-dev libxmp4 libxrandr-dev libxrender-dev libxss-dev
+  libxt-dev libxv-dev libxxf86vm-dev native-architecture ninja-build openbox
+  sgml-base uuid-dev x11proto-dev xdotool xml-core xorg-sgml-doctools
+  xtrans-dev xvfb
+The following packages will be upgraded:
+  libfreetype6
+1 upgraded, 128 newly installed, 0 to remove and 21 not upgraded.
+Need to get 55.0 MB of archives.
+After this operation, 223 MB of additional disk space will be used.
+Get:1 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 cmake-data all 3.31.6-2 [2268 kB]
+Get:2 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 librhash1 amd64 1.4.5-1 [132 kB]
+Get:3 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libuv1t64 amd64 1.50.0-2 [154 kB]
+Get:4 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 cmake amd64 3.31.6-2 [12.0 MB]
+Get:5 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 gir1.2-glib-2.0-dev amd64 2.84.4-3~deb13u5 [918 kB]
+Get:6 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 gir1.2-freedesktop-dev amd64 1.84.0-1 [51.6 kB]
+Get:7 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libibus-1.0-5 amd64 1.5.32-2 [464 kB]
+Get:8 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 gir1.2-ibus-1.0 amd64 1.5.32-2 [372 kB]
+Get:9 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 native-architecture all 0.2.6 [2264 B]
+Get:10 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgirepository-2.0-0 amd64 2.84.4-3~deb13u5 [145 kB]
+Get:11 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 girepository-tools amd64 2.84.4-3~deb13u5 [152 kB]
+Get:12 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 icu-devtools amd64 76.1-4 [215 kB]
+Get:13 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libasound2-dev amd64 1.2.14-1+deb13u1 [120 kB]
+Get:14 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 uuid-dev amd64 2.41.5-0+deb13u1 [49.1 kB]
+Get:15 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libblkid-dev amd64 2.41.5-0+deb13u1 [209 kB]
+Get:16 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libbz2-dev amd64 1.0.8-6 [31.4 kB]
+Get:17 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libcap-dev amd64 1:2.75-10+deb13u1+b3 [546 kB]
+Get:18 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsystemd-dev amd64 257.13-1~deb13u1 [1359 kB]
+Get:19 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 sgml-base all 1.31+nmu1 [10.9 kB]
+Get:20 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xml-core all 0.19 [20.1 kB]
+Get:21 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdbus-1-dev amd64 1.16.2-2 [215 kB]
+Get:22 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libwayland-bin amd64 1.23.1-3 [21.7 kB]
+Get:23 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libffi-dev amd64 3.4.8-2 [61.1 kB]
+Get:24 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libwayland-dev amd64 1.23.1-3 [73.9 kB]
+Get:25 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdecor-0-dev amd64 0.2.2-2 [7580 B]
+Get:26 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdeflate-dev amd64 1.23-2 [55.9 kB]
+Get:27 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdrm-radeon1 amd64 2.4.124-2 [22.6 kB]
+Get:28 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdrm-nouveau2 amd64 2.4.124-2 [19.9 kB]
+Get:29 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libpciaccess-dev amd64 0.17-3+b3 [55.4 kB]
+Get:30 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdrm-dev amd64 2.4.124-2 [296 kB]
+Get:31 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xorg-sgml-doctools all 1:1.11-1.1 [22.1 kB]
+Get:32 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 x11proto-dev all 2024.1-1 [603 kB]
+Get:33 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxau-dev amd64 1:1.0.11-1 [23.6 kB]
+Get:34 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxdmcp-dev amd64 1:1.1.5-1 [44.3 kB]
+Get:35 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xtrans-dev all 1.4.0-1 [98.7 kB]
+Get:36 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxcb1-dev amd64 1.17.0-2+b1 [181 kB]
+Get:37 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libx11-dev amd64 2:1.8.12-1 [894 kB]
+Get:38 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libglx-dev amd64 1.7.0-1+b2 [15.8 kB]
+Get:39 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgl-dev amd64 1.7.0-1+b2 [101 kB]
+Get:40 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libegl-dev amd64 1.7.0-1+b2 [19.5 kB]
+Get:41 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libogg-dev amd64 1.3.5-3+b2 [200 kB]
+Get:42 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libflac-dev amd64 1.5.0+ds-2 [265 kB]
+Get:43 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libfreetype6 amd64 2.13.3+dfsg-1+deb13u2 [452 kB]
+Get:44 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libpng-dev amd64 1.6.48-1+deb13u6 [367 kB]
+Get:45 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libfreetype-dev amd64 2.13.3+dfsg-1+deb13u2 [623 kB]
+Get:46 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgbm-dev amd64 25.0.7-2+deb13u1 [23.8 kB]
+Get:47 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsepol-dev amd64 3.8.1-1 [373 kB]
+Get:48 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libselinux1-dev amd64 3.8.1-1 [169 kB]
+Get:49 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libmount-dev amd64 2.41.5-0+deb13u1 [30.7 kB]
+Get:50 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsysprof-capture-4-dev amd64 48.0-2 [49.9 kB]
+Get:51 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgio-2.0-dev amd64 2.84.4-3~deb13u5 [1692 kB]
+Get:52 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgio-2.0-dev-bin amd64 2.84.4-3~deb13u5 [169 kB]
+Get:53 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgles1 amd64 1.7.0-1+b2 [12.1 kB]
+Get:54 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgles2 amd64 1.7.0-1+b2 [17.3 kB]
+Get:55 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgles-dev amd64 1.7.0-1+b2 [50.8 kB]
+Get:56 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libglib2.0-dev-bin amd64 2.84.4-3~deb13u5 [56.9 kB]
+Get:57 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libglib2.0-dev amd64 2.84.4-3~deb13u5 [57.7 kB]
+Get:58 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgraphite2-dev amd64 1.3.14-2+deb13u1 [20.1 kB]
+Get:59 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libharfbuzz-cairo0 amd64 10.2.0-1+deb13u1 [45.6 kB]
+Get:60 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libharfbuzz-icu0 amd64 10.2.0-1+deb13u1 [15.5 kB]
+Get:61 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libicu-dev amd64 76.1-4 [10.8 MB]
+Get:62 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libharfbuzz-dev amd64 10.2.0-1+deb13u1 [145 kB]
+Get:63 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libibus-1.0-dev amd64 1.5.32-2 [493 kB]
+Get:64 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libice-dev amd64 2:1.1.1-1 [73.8 kB]
+Get:65 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libid3tag0 amd64 0.16.3-1 [35.0 kB]
+Get:66 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libspectre1 amd64 0.2.12-1+b2 [50.8 kB]
+Get:67 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libimlib2t64 amd64 1.12.4-2 [219 kB]
+Get:68 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libjbig-dev amd64 2.1-6.1+b2 [31.4 kB]
+Get:69 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libjpeg62-turbo-dev amd64 1:2.1.5-4 [292 kB]
+Get:70 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libjpeg-dev amd64 1:2.1.5-4 [72.2 kB]
+Get:71 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 liblerc-dev amd64 4.0.0+ds-5 [183 kB]
+Get:72 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libluajit-5.1-common all 2.1.0+openresty20250117-2 [53.3 kB]
+Get:73 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libluajit-5.1-2 amd64 2.1.0+openresty20250117-2 [265 kB]
+Get:74 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libluajit-5.1-dev amd64 2.1.0+openresty20250117-2 [284 kB]
+Get:75 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 liblzma-dev amd64 5.8.1-1+deb13u2 [348 kB]
+Get:76 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libout123-0t64 amd64 1.32.10-1+deb13u1 [30.5 kB]
+Get:77 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsyn123-0t64 amd64 1.32.10-1+deb13u1 [89.4 kB]
+Get:78 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libmpg123-dev amd64 1.32.10-1+deb13u1 [62.0 kB]
+Get:79 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libobt2v5 amd64 3.6.1-12+b2 [55.4 kB]
+Get:80 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libobrender32v5 amd64 3.6.1-12+b2 [66.4 kB]
+Get:81 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libopus-dev amd64 1.5.2-2 [2915 kB]
+Get:82 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libopusfile0 amd64 0.12-4+b3 [42.6 kB]
+Get:83 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libopusfile-dev amd64 0.12-4+b3 [63.0 kB]
+Get:84 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libspa-0.2-dev amd64 1.4.2-1 [119 kB]
+Get:85 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libpipewire-0.3-dev amd64 1.4.2-1 [73.6 kB]
+Get:86 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libpulse-dev amd64 17.0+dfsg1-2+b1 [90.6 kB]
+Get:87 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsamplerate0-dev amd64 0.2.2-4+b2 [62.9 kB]
+Get:88 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsndio7.0 amd64 1.10.0-0.1 [27.6 kB]
+Get:89 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsndio-dev amd64 1.10.0-0.1 [25.1 kB]
+Get:90 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libudev-dev amd64 257.13-1~deb13u1 [75.3 kB]
+Get:91 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxrender-dev amd64 1:0.9.12-1 [39.0 kB]
+Get:92 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxfixes-dev amd64 1:6.0.0-2+b4 [22.4 kB]
+Get:93 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxcursor-dev amd64 1:1.2.3-1 [51.2 kB]
+Get:94 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxext-dev amd64 2:1.3.4-1+b3 [104 kB]
+Get:95 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxi-dev amd64 2:1.8.2-1 [241 kB]
+Get:96 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxinerama-dev amd64 2:1.1.4-3+b4 [18.4 kB]
+Get:97 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxkbcommon-dev amd64 1.7.0-2 [53.6 kB]
+Get:98 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxrandr-dev amd64 2:1.5.4-1+b3 [44.4 kB]
+Get:99 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxss-dev amd64 1:1.2.3-1+b3 [22.7 kB]
+Get:100 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsm-dev amd64 2:1.2.6-1 [39.7 kB]
+Get:101 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxt-dev amd64 1:1.2.1-1.2+b2 [407 kB]
+Get:102 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxv-dev amd64 2:1.0.11-1.1+b3 [47.0 kB]
+Get:103 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxxf86vm-dev amd64 1:1.1.4-1+b4 [24.1 kB]
+Get:104 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-dev amd64 2.32.4+dfsg-1 [1100 kB]
+Get:105 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-image-2.0-0 amd64 2.8.8+dfsg-1+deb13u1 [67.9 kB]
+Get:106 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libwebpdecoder3 amd64 1.5.0-0.1 [208 kB]
+Get:107 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsharpyuv-dev amd64 1.5.0-0.1 [120 kB]
+Get:108 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libwebp-dev amd64 1.5.0-0.1 [450 kB]
+Get:109 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libtiffxx6 amd64 4.7.0-3+deb13u3 [164 kB]
+Get:110 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libtiff-dev amd64 4.7.0-3+deb13u3 [488 kB]
+Get:111 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-image-dev amd64 2.8.8+dfsg-1+deb13u1 [81.1 kB]
+Get:112 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxmp4 amd64 4.6.2-2 [319 kB]
+Get:113 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-mixer-2.0-0 amd64 2.8.1+dfsg-2 [82.5 kB]
+Get:114 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libvorbis-dev amd64 1.3.7-3 [325 kB]
+Get:115 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxmp-dev amd64 4.6.2-2 [106 kB]
+Get:116 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-mixer-dev amd64 2.8.1+dfsg-2 [124 kB]
+Get:117 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-ttf-2.0-0 amd64 2.24.0+dfsg-2 [36.2 kB]
+Get:118 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-ttf-dev amd64 2.24.0+dfsg-2 [56.4 kB]
+Get:119 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-0 amd64 3.2.10+ds-1 [916 kB]
+Get:120 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-dev amd64 3.2.10+ds-1 [1511 kB]
+Get:121 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-image0 amd64 3.2.4+ds-1+deb13u1 [65.3 kB]
+Get:122 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-image-dev amd64 3.2.4+ds-1+deb13u1 [18.7 kB]
+Get:123 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-ttf0 amd64 3.2.2+ds-1 [55.9 kB]
+Get:124 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-ttf-dev amd64 3.2.2+ds-1 [27.8 kB]
+Get:125 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxdo3 amd64 1:3.20160805.1-5.1 [31.0 kB]
+Get:126 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 ninja-build amd64 1.12.1-1 [142 kB]
+Get:127 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 openbox amd64 3.6.1-12+b2 [302 kB]
+Get:128 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xdotool amd64 1:3.20160805.1-5.1 [51.5 kB]
+Get:129 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xvfb amd64 2:21.1.16-1.3+deb13u4 [3199 kB]
+Fetched 55.0 MB in 30s (1849 kB/s)
+Download complete and in download only mode
+/workspace/nlb-common-env.q6HqmqZh/developer-04/src/sdl.r3nMR3Pb/archive.tar.gz: OK
+/workspace/nlb-common-env.q6HqmqZh/developer-04/src/mixer.owOgbXeG/archive.tar.gz: OK
+/workspace/nlb-common-env.q6HqmqZh/developer-04/src/instead.Cl9UNRkL/archive.tar.gz: OK
+/workspace/nlb-common-env.q6HqmqZh/developer-04/src/jdk.9V5D8X4i/archive.tar.gz: OK
+Terminated
+SETUP FAILED stage=java exit=143
+wall_seconds=343.850

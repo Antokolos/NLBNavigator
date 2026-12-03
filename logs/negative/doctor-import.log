@@ -1,0 +1,62 @@
+Диагностика: /workspace/nlb-common-env.q6HqmqZh/runs/doctor.Z3rrGbhg
+gcc /usr/bin/gcc
+g++ /usr/bin/g++
+cmake /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/bin/cmake
+ctest /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/bin/ctest
+ninja /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/bin/ninja
+python3 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3
+git /usr/local/bin/git
+pkg-config /usr/bin/pkg-config
+Xvfb /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/bin/Xvfb
+xvfb-run /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/bin/xvfb-run
+xauth /usr/bin/xauth
+xdotool /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/bin/xdotool
+openbox /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/bin/openbox
+xwininfo /usr/bin/xwininfo
+xdpyinfo /usr/bin/xdpyinfo
+xprop /usr/bin/xprop
+import /workspace/nlb-common-env.q6HqmqZh/work/x11-doctor-negative.KCwfGgcF/import
+sdl-instead /workspace/nlb-common-env.q6HqmqZh/developer-03/instead/bin/sdl-instead
+dbus-run-session /usr/bin/dbus-run-session
+dbus-daemon /usr/bin/dbus-daemon
+timeout /usr/bin/timeout
+gcc (Debian 14.2.0-19) 14.2.0
+g++ (Debian 14.2.0-19) 14.2.0
+cmake version 3.31.6
+1.12.1
+Python 3.12.14
+Pillow 13.0.0
+INSTEAD 3.5.2
+	libSDL2-2.0.so.0 => /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0 (0x00007f994841c000)
+	libSDL2_image-2.0.so.0 => /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/lib/x86_64-linux-gnu/libSDL2_image-2.0.so.0 (0x00007f99483cf000)
+	libSDL2_ttf-2.0.so.0 => /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/lib/x86_64-linux-gnu/libSDL2_ttf-2.0.so.0 (0x00007f99483ba000)
+	libSDL2_mixer-2.0.so.0 => /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/lib/x86_64-linux-gnu/libSDL2_mixer-2.0.so.0 (0x00007f99483f0000)
+	libluajit-5.1.so.2 => /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/lib/x86_64-linux-gnu/libluajit-5.1.so.2 (0x00007f99486fb000)
+OpenJDK Runtime Environment Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+javac 21.0.13.1
+Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+instead 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+instead-am_i_a_monster_vn 0db8d2c611faa596987baaf041763ef6c9282484
+wolfman 888b4b7a7a564693274f53341728ee9f3b4c2879
+Живой Openbox подтвердил EWMH
+1920 1080
+libSDL3.so.0 3.4.18 /workspace/nlb-common-env.q6HqmqZh/developer-03/sdl/lib/libSDL3.so.0.4.18
+libSDL3_image.so.0 3.2.4 /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/lib/x86_64-linux-gnu/libSDL3_image.so.0.2.4
+libSDL3_ttf.so.0 3.2.2 /workspace/nlb-common-env.q6HqmqZh/developer-03/debian/usr/lib/x86_64-linux-gnu/libSDL3_ttf.so.0.2.2
+libSDL3_mixer.so.0 3.2.4 /workspace/nlb-common-env.q6HqmqZh/developer-03/mixer/lib/libSDL3_mixer.so.0.2.4
+SDL_Init: x11 и dummy
+Openbox wait=0
+Контрольный отказ собственного вызова import
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tools/cloud/check-x11.py", line 117, in <module>
+    check(directory)
+  File "/workspace/NLBNavigator/tools/cloud/check-x11.py", line 102, in check
+    run(["timeout", "--kill-after=1s", "5s", "import", "-window", "root",
+  File "/workspace/NLBNavigator/tools/cloud/common.py", line 21, in run
+    return subprocess.run(list(map(str, command)), check=True, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['timeout', '--kill-after=1s', '5s', 'import', '-window', 'root', '-define', 'png:compression-level=1', '/workspace/nlb-common-env.q6HqmqZh/runs/doctor.Z3rrGbhg/x11.png']' returned non-zero exit status 17.
+Doctor: отказ X11, исходные данные /workspace/nlb-common-env.q6HqmqZh/runs/doctor.Z3rrGbhg/x11/process.json

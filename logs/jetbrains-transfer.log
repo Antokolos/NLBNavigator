@@ -1,0 +1,16 @@
+https://cache-redirector.jetbrains.com/intellij-dependencies/org/jetbrains/intellij/deps/asm-all/9.5.3/asm-all-9.5.3.pom exit=0
+HTTP/1.1 200
+HTTP/2 307
+redirect artifacts-caching-proxy.aws.intellij.net
+HTTP/1.1 200
+HTTP/2 200
+final 200 artifacts-caching-proxy.aws.intellij.net
+bytes 408 sha256 3cedcc2b165d3b0a61022e47589a845744feaab3bfbd5f4253276953217c2ca3
+https://cache-redirector.jetbrains.com/intellij-dependencies/org/jetbrains/intellij/deps/asm-all/9.5.3/asm-all-9.5.3.jar exit=0
+HTTP/1.1 200
+HTTP/2 307
+redirect artifacts-caching-proxy.aws.intellij.net
+HTTP/1.1 200
+HTTP/2 200
+final 200 artifacts-caching-proxy.aws.intellij.net
+bytes 373568 sha256 ee2763fcf9979a20790cb353a8cf7ad6a5dbacbc35a367ef68796734fa1b963f

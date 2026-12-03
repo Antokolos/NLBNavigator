@@ -1,0 +1,3 @@
+ОШИБКА среды: NLB_JOBS должен быть числом от 1 до 2
+SETUP FAILED stage=рецепт exit=1
+SETUP FAILED stage=рецепт exit=1

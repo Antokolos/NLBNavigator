@@ -1,0 +1,12 @@
+Контрольный отказ собственного вызова import
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tools/cloud/check-x11.py", line 117, in <module>
+    check(directory)
+  File "/workspace/NLBNavigator/tools/cloud/check-x11.py", line 102, in check
+    run(["timeout", "--kill-after=1s", "5s", "import", "-window", "root",
+  File "/workspace/NLBNavigator/tools/cloud/common.py", line 21, in run
+    return subprocess.run(list(map(str, command)), check=True, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['timeout', '--kill-after=1s', '5s', 'import', '-window', 'root', '-define', 'png:compression-level=1', '/workspace/nlb-common-env.q6HqmqZh/runs/doctor.Z3rrGbhg/x11.png']' returned non-zero exit status 17.

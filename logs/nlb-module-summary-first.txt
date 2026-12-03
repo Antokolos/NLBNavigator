@@ -1,0 +1,33 @@
+{
+  "git_sha": "c81a500a96c0389486ac9abe301297d44c676975",
+  "modules": {
+    "NLBL": {
+      "test_suites": 75,
+      "tests": 315,
+      "errors": 2,
+      "failures": 0,
+      "skipped": 0,
+      "artifacts": []
+    },
+    "NLBW": {
+      "test_suites": 0,
+      "tests": 0,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "artifacts": []
+    },
+    "NLBB": {
+      "test_suites": 0,
+      "tests": 0,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "artifacts": []
+    }
+  },
+  "exit_codes": {
+    "fetch-books": "0",
+    "maven-package": "1"
+  }
+}

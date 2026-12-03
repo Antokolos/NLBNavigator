@@ -1,0 +1,9 @@
+test_archive_path_and_link_types (test_guards.Guards.test_archive_path_and_link_types) ... ok
+test_refuse_symlink_and_parent_traversal (test_guards.Guards.test_refuse_symlink_and_parent_traversal) ... ok
+test_reject_cpu_override_outside_affinity (test_guards.Guards.test_reject_cpu_override_outside_affinity) ... ok
+test_repository_and_full_git_sha (test_guards.Guards.test_repository_and_full_git_sha) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK

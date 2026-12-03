@@ -1,0 +1,519 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] NLB                                                                [pom]
+[INFO] NLBL                                                               [jar]
+[INFO] NLBW                                                               [jar]
+[INFO] NLBB                                                               [jar]
+[INFO] 
+[INFO] ---------------------------< com.nlbhub:NLB >---------------------------
+[INFO] Building NLB 1.1.3-SNAPSHOT                                        [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --------------------------< com.nlbhub:NLBL >---------------------------
+[INFO] Building NLBL 1.1.3-SNAPSHOT                                       [2/4]
+[INFO]   from NLBL/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ NLBL ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] The encoding used to copy filtered properties files have not been set. This means that the same encoding will be used to copy filtered properties files as when copying other filtered resources. This might not be what you want! Run your build with --debug to see which files might be affected. Read more at https://maven.apache.org/plugins/maven-resources-plugin/examples/filtering-properties-files.html
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ NLBL ---
+[WARNING] *********************************************************************************************************************************************
+[WARNING] * Required filename-based automodules detected: [itextpdf-5.5.13.4.jar]. Please don't publish this project to a public artifact repository! *
+[WARNING] *********************************************************************************************************************************************
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 179 source files with javac [debug target 21 module-path] to target/classes
+[WARNING] /workspace/nlb-common-env.q6HqmqZh/runs/task.0wrky2FX/source/nlb/NLBL/src/main/java/name/fraser/neil/plaintext/diff_match_patch.java:[1834,30] deprecated item is not annotated with @Deprecated
+[INFO] /workspace/nlb-common-env.q6HqmqZh/runs/task.0wrky2FX/source/nlb/NLBL/src/main/java/com/nlbhub/nlb/util/BareBonesBrowserLaunch.java: /workspace/nlb-common-env.q6HqmqZh/runs/task.0wrky2FX/source/nlb/NLBL/src/main/java/com/nlbhub/nlb/util/BareBonesBrowserLaunch.java uses or overrides a deprecated API.
+[INFO] /workspace/nlb-common-env.q6HqmqZh/runs/task.0wrky2FX/source/nlb/NLBL/src/main/java/com/nlbhub/nlb/util/BareBonesBrowserLaunch.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ NLBL ---
+[INFO] Copying 108 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ NLBL ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 78 source files with javac [debug target 21 module-path] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ NLBL ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.nlbhub.nlb.api.NLBVersionTest
+2026-12-03 15:39:23,839 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlbversion4650433663371212728/old read in 1 ms (VCS repository opened in 0 ms): 0 pages, 0 objects, including internal modules; book cache is off
+2026-12-03 15:39:23,868 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlbversion6008855642003673899/book read in 1 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+2026-12-03 15:39:23,870 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlbversion6008855642003673899/book read in 1 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+2026-12-03 15:39:23,882 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlbversion6008855642003673899/book read in 10 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.381 s -- in com.nlbhub.nlb.api.NLBVersionTest
+[INFO] Running com.nlbhub.nlb.vcs.SaveAsGitTest
+2026-12-03 15:39:27,485 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/saveas-git17049770459195720339/original obtained in background in 4 ms
+2026-12-03 15:39:27,632 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/saveas-git14574722529548517040/clone obtained in background in 2 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.747 s -- in com.nlbhub.nlb.vcs.SaveAsGitTest
+[INFO] Running com.nlbhub.nlb.vcs.GitHistoryTest
+2026-12-03 15:39:27,817 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history11648840417271966407/mine obtained in background in 2 ms
+2026-12-03 15:39:27,956 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history4255821911892981882/mine obtained in background in 2 ms
+2026-12-03 15:39:28,017 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history13648133905327280382/mine obtained in background in 1 ms
+2026-12-03 15:39:28,088 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history1312820195704086446/mine obtained in background in 2 ms
+2026-12-03 15:39:28,137 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history1144745881125052169/mine obtained in background in 1 ms
+2026-12-03 15:39:28,186 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history6652477434525250403/alone obtained in background in 0 ms
+2026-12-03 15:39:28,416 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history9767738375477228934/mine obtained in background in 3 ms
+2026-12-03 15:39:28,467 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history6778275192643962095/mine obtained in background in 3 ms
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.805 s -- in com.nlbhub.nlb.vcs.GitHistoryTest
+[INFO] Running com.nlbhub.nlb.vcs.GitAdapterStatusTest
+2026-12-03 15:39:28,523 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/junit12512998137950970666/book obtained in background in 5 ms
+2026-12-03 15:39:28,547 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/junit12512998137950970666/book obtained in background in 13 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.nlbhub.nlb.vcs.GitAdapterStatusTest
+[INFO] Running com.nlbhub.nlb.vcs.GitAdapterSubmoduleTest
+2026-12-03 15:39:28,614 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/junit705433264428978705/book/modules/m obtained in background in 1 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.046 s -- in com.nlbhub.nlb.vcs.GitAdapterSubmoduleTest
+[INFO] Running com.nlbhub.nlb.vcs.BookMergeRulesTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.nlbhub.nlb.vcs.BookMergeRulesTest
+[INFO] Running com.nlbhub.nlb.vcs.GitCommitterTest
+2026-12-03 15:39:28,636 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-committer12870004913564189305 obtained in background in 1 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.nlbhub.nlb.vcs.GitCommitterTest
+[INFO] Running com.nlbhub.nlb.vcs.BookMergeLoadTest
+2026-12-03 15:39:29,434 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-merge-load7640222681995722033/mine obtained in background in 20 ms
+2026-12-03 15:39:29,640 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-merge-load7640222681995722033/mine read in 107 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.059 s -- in com.nlbhub.nlb.vcs.BookMergeLoadTest
+[INFO] Running com.nlbhub.nlb.vcs.GitSubmoduleWorkflowTest
+2026-12-03 15:39:29,841 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Detached HEAD of /tmp/junit16669441001426460344/a/modules/m switched to branch master (same commit)
+2026-12-03 15:39:29,843 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/junit16669441001426460344/a/modules/m obtained in background in 1 ms
+2026-12-03 15:39:29,869 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/junit16669441001426460344/a obtained in background in 8 ms
+2026-12-03 15:39:29,891 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Pushing module modules/m (branch master) before the book
+2026-12-03 15:39:29,926 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/junit16669441001426460344/b obtained in background in 2 ms
+2026-12-03 15:39:30,007 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Detached HEAD of /tmp/junit16669441001426460344/b/modules/m switched to branch master (same commit)
+2026-12-03 15:39:30,013 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/junit16669441001426460344/a obtained in background in 4 ms
+2026-12-03 15:39:30,033 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/junit16669441001426460344/b obtained in background in 2 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.343 s -- in com.nlbhub.nlb.vcs.GitSubmoduleWorkflowTest
+[INFO] Running com.nlbhub.nlb.vcs.secrets.RemoteCredentialsTest
+Dec 03, 2026 3:39:30 PM java.util.prefs.FileSystemPreferences$1 run
+WARNING: Couldn't create user preferences directory. User preferences are unusable.
+Dec 03, 2026 3:39:30 PM java.util.prefs.FileSystemPreferences$1 run
+WARNING: java.io.IOException: No such file or directory
+Dec 03, 2026 3:39:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+WARNING: Could not lock User prefs.  Unix error code 2.
+Dec 03, 2026 3:39:33 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+WARNING: Could not lock User prefs.  Unix error code 2.
+[ERROR] Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 3.125 s <<< FAILURE! -- in com.nlbhub.nlb.vcs.secrets.RemoteCredentialsTest
+[ERROR] com.nlbhub.nlb.vcs.secrets.RemoteCredentialsTest.serverAndSshAreRecognized -- Time elapsed: 1.573 s <<< ERROR!
+java.util.prefs.BackingStoreException: Couldn't get file lock.
+	at java.prefs/java.util.prefs.FileSystemPreferences.removeNode(FileSystemPreferences.java:708)
+	at com.nlbhub.nlb.vcs.secrets.RemoteCredentialsTest.tearDown(RemoteCredentialsTest.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.RunAfters.invokeMethod(RunAfters.java:46)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:33)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[ERROR] com.nlbhub.nlb.vcs.secrets.RemoteCredentialsTest.userAndSecretAreRememberedAndForgotten -- Time elapsed: 1.552 s <<< ERROR!
+java.util.prefs.BackingStoreException: Couldn't get file lock.
+	at java.prefs/java.util.prefs.FileSystemPreferences.removeNode(FileSystemPreferences.java:708)
+	at com.nlbhub.nlb.vcs.secrets.RemoteCredentialsTest.tearDown(RemoteCredentialsTest.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.RunAfters.invokeMethod(RunAfters.java:46)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:33)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] Running com.nlbhub.nlb.vcs.MergeIntegrityTest
+2026-12-03 15:39:34,161 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-integrity6066671307601321439/mine read in 19 ms (VCS repository opened in 1 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:39:34,165 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-integrity6066671307601321439/mine obtained in background in 23 ms
+2026-12-03 15:39:34,189 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-integrity6066671307601321439/mine obtained in background in 21 ms
+2026-12-03 15:39:34,412 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945 (deleted locally)
+2026-12-03 15:39:34,416 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945/modifications/3d777c00-81ac-55ab-bc96-2e3ef009694b (deleted locally) (needed by restored elements)
+2026-12-03 15:39:34,417 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945/modifications/d2eae0a8-bae4-553c-8434-34e39716827a (deleted locally) (needed by restored elements)
+2026-12-03 15:39:34,422 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/01f7c81a-02e3-5b97-93e1-1d55abbb06ec (deleted locally) (needed by restored elements)
+2026-12-03 15:39:34,426 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/3dbdf5e5-bc40-5783-b2e0-fef9c09ccd20 (deleted locally) (needed by restored elements)
+2026-12-03 15:39:34,430 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/85781872-a179-5603-accf-f5e85e0fab05 (deleted locally) (needed by restored elements)
+2026-12-03 15:39:34,470 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-integrity6066671307601321439/mine read in 9 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:39:35,297 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-integrity10308594671103194020/mine read in 11 ms (VCS repository opened in 1 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:39:35,301 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-integrity10308594671103194020/mine obtained in background in 15 ms
+2026-12-03 15:39:35,315 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-integrity10308594671103194020/mine obtained in background in 13 ms
+2026-12-03 15:39:35,493 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945 (deleted locally)
+2026-12-03 15:39:35,496 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945/modifications/3d777c00-81ac-55ab-bc96-2e3ef009694b (deleted locally) (needed by restored elements)
+2026-12-03 15:39:35,497 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945/modifications/d2eae0a8-bae4-553c-8434-34e39716827a (deleted locally) (needed by restored elements)
+2026-12-03 15:39:35,499 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/01f7c81a-02e3-5b97-93e1-1d55abbb06ec (deleted locally) (needed by restored elements)
+2026-12-03 15:39:35,502 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/3dbdf5e5-bc40-5783-b2e0-fef9c09ccd20 (deleted locally) (needed by restored elements)
+2026-12-03 15:39:35,505 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/85781872-a179-5603-accf-f5e85e0fab05 (deleted locally) (needed by restored elements)
+2026-12-03 15:39:35,572 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-integrity10308594671103194020/mine read in 20 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:39:36,274 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-integrity8713597070305323045/mine obtained in background in 12 ms
+2026-12-03 15:39:36,279 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-integrity8713597070305323045/mine read in 17 ms (VCS repository opened in 1 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:39:36,291 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-integrity8713597070305323045/mine obtained in background in 10 ms
+2026-12-03 15:39:36,485 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-integrity8713597070305323045/mine read in 12 ms (VCS repository opened in 0 ms): 9 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.312 s -- in com.nlbhub.nlb.vcs.MergeIntegrityTest
+[INFO] Running com.nlbhub.nlb.vcs.SshCredentialsProviderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.vcs.SshCredentialsProviderTest
+[INFO] Running com.nlbhub.nlb.vcs.GitCloneTest
+2026-12-03 15:39:36,665 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Detached HEAD of /tmp/nlb-clone6893941429591339726/work/book/modules/mid switched to branch master (same commit)
+2026-12-03 15:39:36,681 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Detached HEAD of /tmp/nlb-clone6893941429591339726/work/book/modules/mid/modules/leaf switched to branch master (same commit)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.157 s -- in com.nlbhub.nlb.vcs.GitCloneTest
+[INFO] Running com.nlbhub.nlb.vcs.GitPublishTest
+2026-12-03 15:39:37,072 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-publish15967657209658200062/work/my book obtained in background in 2 ms
+2026-12-03 15:39:37,083 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-publish17987594384296636706/work/my book obtained in background in 0 ms
+2026-12-03 15:39:37,131 [JGit-WorkQueue] ERROR org.eclipse.jgit.internal.storage.file.LockFile - Unlocking LockFile '/tmp/nlb-publish17987594384296636706/work/my book/.git/gc.log.lock' failed
+java.io.IOException: Could not delete file /tmp/nlb-publish17987594384296636706/work/my book/.git/gc.log.lock
+	at org.eclipse.jgit.util.FileUtils.handleDeleteException(FileUtils.java:233)
+	at org.eclipse.jgit.util.FileUtils.delete(FileUtils.java:195)
+	at org.eclipse.jgit.internal.storage.file.LockFile.unlock(LockFile.java:586)
+	at org.eclipse.jgit.internal.storage.file.GcLog.unlock(GcLog.java:110)
+	at org.eclipse.jgit.internal.storage.file.GC.lambda$0(GC.java:269)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.nio.file.NoSuchFileException: /tmp/nlb-publish17987594384296636706/work/my book/.git/gc.log.lock
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.implDelete(UnixFileSystemProvider.java:291)
+	at java.base/sun.nio.fs.AbstractFileSystemProvider.delete(AbstractFileSystemProvider.java:105)
+	at java.base/java.nio.file.Files.delete(Files.java:1153)
+	at org.eclipse.jgit.util.FileUtils.delete(FileUtils.java:192)
+	... 10 more
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.442 s -- in com.nlbhub.nlb.vcs.GitPublishTest
+[INFO] Running com.nlbhub.nlb.vcs.GitPullConflictTest
+2026-12-03 15:39:37,268 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict8169754163843857658/mine obtained in background in 1 ms
+2026-12-03 15:39:37,433 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict10208311478573081692/mine obtained in background in 4 ms
+2026-12-03 15:39:37,577 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict85822751866398503/mine obtained in background in 1 ms
+2026-12-03 15:39:37,702 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict1166628614990908381/mine obtained in background in 1 ms
+2026-12-03 15:39:37,879 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict15105310929015827896/mine obtained in background in 1 ms
+2026-12-03 15:39:38,002 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict7678837100869321535/mine obtained in background in 1 ms
+2026-12-03 15:39:38,018 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict7678837100869321535/mine obtained in background in 1 ms
+2026-12-03 15:39:38,029 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/p1/links/L0 (deleted on the server)
+2026-12-03 15:39:38,029 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: pages/p1/lnkorder corrected to match the existing links
+2026-12-03 15:39:38,162 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict14920049147487914544/mine obtained in background in 1 ms
+2026-12-03 15:39:38,181 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict14920049147487914544/mine obtained in background in 1 ms
+2026-12-03 15:39:38,193 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/p1/links/L0 (deleted on the server)
+2026-12-03 15:39:38,193 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: pages/p1/lnkorder corrected to match the existing links
+2026-12-03 15:39:38,341 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict6388249890490718998/mine obtained in background in 1 ms
+2026-12-03 15:39:38,364 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict6388249890490718998/mine obtained in background in 1 ms
+2026-12-03 15:39:38,503 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict6636735570950224173/mine obtained in background in 1 ms
+2026-12-03 15:39:38,658 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict8069042666174947354/mine obtained in background in 1 ms
+2026-12-03 15:39:38,775 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict18108935169851325222/mine obtained in background in 1 ms
+2026-12-03 15:39:38,903 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict14499132459531819577/mine obtained in background in 1 ms
+2026-12-03 15:39:38,924 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict14499132459531819577/mine obtained in background in 0 ms
+2026-12-03 15:39:39,038 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict13504696817879669548/mine obtained in background in 1 ms
+2026-12-03 15:39:39,192 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict7148406043853076570/mine obtained in background in 1 ms
+2026-12-03 15:39:39,317 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict1471341362004488470/mine obtained in background in 0 ms
+2026-12-03 15:39:39,466 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict9590808007023302742/mine obtained in background in 1 ms
+2026-12-03 15:39:39,629 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict18175006142063517400/mine obtained in background in 1 ms
+2026-12-03 15:39:39,739 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict8494461613200817076/mine obtained in background in 1 ms
+2026-12-03 15:39:39,844 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-conflict713884390979693587/mine obtained in background in 1 ms
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.721 s -- in com.nlbhub.nlb.vcs.GitPullConflictTest
+[INFO] Running com.nlbhub.nlb.player.AsmJsExportTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 s -- in com.nlbhub.nlb.player.AsmJsExportTest
+[INFO] Running com.nlbhub.nlb.player.ControlFlowExportTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.337 s -- in com.nlbhub.nlb.player.ControlFlowExportTest
+[INFO] Running com.nlbhub.nlb.player.AutoLinkExportTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.nlbhub.nlb.player.AutoLinkExportTest
+[INFO] Running com.nlbhub.nlb.player.UrqObjectsExportTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.109 s -- in com.nlbhub.nlb.player.UrqObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.SaveLoadTest
+Dec 03, 2026 3:40:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+WARNING: Could not lock User prefs.  Unix error code 2.
+Dec 03, 2026 3:40:01 PM java.util.prefs.FileSystemPreferences syncWorld
+WARNING: Couldn't flush user prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 44.14 s -- in com.nlbhub.nlb.player.SaveLoadTest
+[INFO] Running com.nlbhub.nlb.player.AuthorNotesTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.nlbhub.nlb.player.AuthorNotesTest
+[INFO] Running com.nlbhub.nlb.player.QspMarkupExportTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.nlbhub.nlb.player.QspMarkupExportTest
+[INFO] Running com.nlbhub.nlb.player.OnceUseLinkTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.nlbhub.nlb.player.OnceUseLinkTest
+[INFO] Running com.nlbhub.nlb.player.JsiqObjectsExportTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.080 s -- in com.nlbhub.nlb.player.JsiqObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.NeedsActionExportTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 s -- in com.nlbhub.nlb.player.NeedsActionExportTest
+[INFO] Running com.nlbhub.nlb.player.LinkKindTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.nlbhub.nlb.player.LinkKindTest
+[INFO] Running com.nlbhub.nlb.player.PlayerSessionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in com.nlbhub.nlb.player.PlayerSessionTest
+[INFO] Running com.nlbhub.nlb.player.RedrawLeaveExportTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in com.nlbhub.nlb.player.RedrawLeaveExportTest
+[INFO] Running com.nlbhub.nlb.player.JsiqTransitTextExportTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in com.nlbhub.nlb.player.JsiqTransitTextExportTest
+[INFO] Running com.nlbhub.nlb.player.SteadExportAutoVarTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.nlbhub.nlb.player.SteadExportAutoVarTest
+[INFO] Running com.nlbhub.nlb.player.AsmJsObjectsExportTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.nlbhub.nlb.player.AsmJsObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.ExpressionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 s -- in com.nlbhub.nlb.player.ExpressionTest
+[INFO] Running com.nlbhub.nlb.player.FrontierObjectImagesTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.972 s -- in com.nlbhub.nlb.player.FrontierObjectImagesTest
+[INFO] Running com.nlbhub.nlb.player.MediaExportTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.063 s -- in com.nlbhub.nlb.player.MediaExportTest
+[INFO] Running com.nlbhub.nlb.player.PageTimerExportTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.090 s -- in com.nlbhub.nlb.player.PageTimerExportTest
+[INFO] Running com.nlbhub.nlb.player.ContainersExportTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.063 s -- in com.nlbhub.nlb.player.ContainersExportTest
+[INFO] Running com.nlbhub.nlb.player.ListsTagsExportTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.nlbhub.nlb.player.ListsTagsExportTest
+[INFO] Running com.nlbhub.nlb.player.AltTextExportTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.045 s -- in com.nlbhub.nlb.player.AltTextExportTest
+[INFO] Running com.nlbhub.nlb.player.ClonesExportTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 s -- in com.nlbhub.nlb.player.ClonesExportTest
+[INFO] Running com.nlbhub.nlb.player.AsmAssignmentExportTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.nlbhub.nlb.player.AsmAssignmentExportTest
+[INFO] Running com.nlbhub.nlb.player.AsmObjectsExportTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.nlbhub.nlb.player.AsmObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.SteadExportValuesTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.nlbhub.nlb.player.SteadExportValuesTest
+[INFO] Running com.nlbhub.nlb.player.ExportProgressTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.nlbhub.nlb.player.ExportProgressTest
+[INFO] Running com.nlbhub.nlb.player.ExportObjectNamesAcrossModulesTest
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page c27228fb-755c-4158-9913-9579da5af974 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 77152ea2-2b0f-44b9-8834-3f30d029ee96 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 21244285-b216-4925-b6b2-a61f92946315 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 1f308222-4ca7-4214-8e09-a9a79fa1bbb9 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page c650a814-0d60-42fe-ad13-16b9058dd9c7 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 42ac8bd2-b272-4aa9-b393-459c87a34372 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page e5f509f4-e6ae-4a70-8e9b-3ae73c16ae14 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 262a53ab-e13b-489c-b241-a6ba92f41384 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page c595db2a-f796-4941-857f-67d45786dc1d has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 57788c02-8148-4c56-beb7-319434b56fff has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:30 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 14a79b46-7d83-40e2-ad92-6791558e1068 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 650392d8-6f1e-44ea-9626-e47bd386d446 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page c085b75b-9cbc-4916-b48e-6ac1679655f0 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page f00ddcf6-6f60-4222-8092-97719366344c has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page d3f23be7-4a9f-4613-9411-94799d9bc047 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page babe2e29-974b-4273-8056-4b817f6d793e has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page a48fca56-f9fc-43aa-a843-524fc72739fc has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+WARNING: Could not lock User prefs.  Unix error code 2.
+Dec 03, 2026 3:40:31 PM java.util.prefs.FileSystemPreferences syncWorld
+WARNING: Couldn't flush user prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 51a56932-dd2b-4316-b0e9-18170ab0b97f has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page b1b7f12a-575a-40f0-8b76-986c01455d59 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page dacd6b9d-481b-4a4b-9515-0f40c80ef77d has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page ccfdf314-de3a-4250-bfcf-7390e5705012 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 1cf49162-1f35-4fb8-822a-0cce934b7dbc has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:31 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 83774921-bb22-4006-a8ac-422d08ad9155 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:32 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 2628cfbe-d706-4ee8-91cf-04ec2da5d153 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 03, 2026 3:40:32 PM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page eee081f7-ae9e-421d-9358-416ce4f14dfc has empty text and non-empty image, and it is not leaf and not pure graphical page
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.840 s -- in com.nlbhub.nlb.player.ExportObjectNamesAcrossModulesTest
+[INFO] Running com.nlbhub.nlb.player.TextPortionsTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.player.TextPortionsTest
+[INFO] Running com.nlbhub.nlb.player.ReferenceWalkTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.26 s -- in com.nlbhub.nlb.player.ReferenceWalkTest
+[INFO] Running com.nlbhub.nlb.player.InventoryVisibilityExportTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 s -- in com.nlbhub.nlb.player.InventoryVisibilityExportTest
+[INFO] Running com.nlbhub.nlb.player.ReferenceDataTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.875 s -- in com.nlbhub.nlb.player.ReferenceDataTest
+[INFO] Running com.nlbhub.nlb.player.PlayerEngineTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.nlbhub.nlb.player.PlayerEngineTest
+[INFO] Running com.nlbhub.nlb.player.QspObjectsExportTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.nlbhub.nlb.player.QspObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.AsmExportTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.nlbhub.nlb.player.AsmExportTest
+[INFO] Running com.nlbhub.nlb.player.AchievementsExportTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s -- in com.nlbhub.nlb.player.AchievementsExportTest
+[INFO] Running com.nlbhub.nlb.player.ScreenModelReferenceTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.401 s -- in com.nlbhub.nlb.player.ScreenModelReferenceTest
+[INFO] Running com.nlbhub.nlb.player.UrqMarkupExportTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in com.nlbhub.nlb.player.UrqMarkupExportTest
+[INFO] Running com.nlbhub.nlb.util.BookPackTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.nlbhub.nlb.util.BookPackTest
+[INFO] Running com.nlbhub.nlb.util.BookCacheTest
+Dec 03, 2026 3:41:01 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+WARNING: Could not lock User prefs.  Unix error code 2.
+Dec 03, 2026 3:41:01 PM java.util.prefs.FileSystemPreferences syncWorld
+WARNING: Couldn't flush user prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-12-03 15:41:02,753 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit12418968747483261846/Frontier read in 456 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache is off
+2026-12-03 15:41:05,292 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit12418968747483261846/Frontier read in 580 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 0 files from cache, 26292 read from disk, directory scan 196 ms
+2026-12-03 15:41:07,667 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit12418968747483261846/Frontier read in 396 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 26292 files from cache, 0 read from disk, directory scan 175 ms
+2026-12-03 15:41:11,195 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit12418968747483261846/Frontier read in 568 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache is off
+2026-12-03 15:41:13,344 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit12418968747483261846/Frontier read in 483 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 26290 files from cache, 2 read from disk, directory scan 175 ms
+2026-12-03 15:41:15,231 [main] WARN  com.nlbhub.nlb.util.BookFiles - Book cache /tmp/junit12418968747483261846/cache/80e6739edc655fe73fe602f3.nlbcache is ignored: java.io.EOFException
+2026-12-03 15:41:15,569 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit12418968747483261846/Frontier read in 510 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 0 files from cache, 26292 read from disk, directory scan 166 ms
+2026-12-03 15:41:17,632 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit12418968747483261846/Frontier read in 362 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 26292 files from cache, 0 read from disk, directory scan 190 ms
+2026-12-03 15:41:23,718 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit7831382130499092797/bookU read in 9 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:41:23,954 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit7831382130499092797/bookU read in 42 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 0 files from cache, 471 read from disk, directory scan 14 ms
+2026-12-03 15:41:24,180 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit7831382130499092797/bookU read in 14 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 471 files from cache, 0 read from disk, directory scan 4 ms
+2026-12-03 15:41:24,262 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit7831382130499092797/bookU read in 7 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:41:24,327 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit7831382130499092797/bookU read in 7 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 470 files from cache, 2 read from disk, directory scan 3 ms
+2026-12-03 15:41:24,384 [main] WARN  com.nlbhub.nlb.util.BookFiles - Book cache /tmp/junit7831382130499092797/cache/a1be2e9bbf5fd7daed7c4482.nlbcache is ignored: java.io.EOFException
+2026-12-03 15:41:24,389 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit7831382130499092797/bookU read in 9 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 0 files from cache, 472 read from disk, directory scan 2 ms
+2026-12-03 15:41:24,439 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit7831382130499092797/bookU read in 6 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 472 files from cache, 0 read from disk, directory scan 3 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.67 s -- in com.nlbhub.nlb.util.BookCacheTest
+[INFO] Running com.nlbhub.nlb.util.ImageDownscalerTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.547 s -- in com.nlbhub.nlb.util.ImageDownscalerTest
+[INFO] Running com.nlbhub.nlb.util.MultiLangStringTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.util.MultiLangStringTest
+[INFO] Running com.nlbhub.nlb.domain.PasteStructureTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.nlbhub.nlb.domain.PasteStructureTest
+[INFO] Running com.nlbhub.nlb.domain.ExternalModuleEditTest
+2026-12-03 15:41:26,604 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-extmod6867805237798451090/main obtained in background in 30 ms
+2026-12-03 15:41:26,612 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-extmod6867805237798451090/main read in 38 ms (VCS repository opened in 1 ms): 50 pages, 35 objects, including internal modules; book cache is off
+2026-12-03 15:41:26,639 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-extmod6867805237798451090/main obtained in background in 25 ms
+2026-12-03 15:41:26,760 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-extmod6867805237798451090/main/modules/ext obtained in background in 16 ms
+2026-12-03 15:41:26,832 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - External module ext saved to /tmp/nlb-extmod6867805237798451090/main/modules/ext
+2026-12-03 15:41:27,154 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-extmod16136716420265447393/main read in 22 ms (VCS repository opened in 0 ms): 50 pages, 35 objects, including internal modules; book cache is off
+2026-12-03 15:41:27,185 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - External module ext saved to /tmp/nlb-extmod16136716420265447393/main/modules/ext
+2026-12-03 15:41:27,204 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-extmod16136716420265447393/main read in 18 ms (VCS repository opened in 0 ms): 48 pages, 35 objects, including internal modules; book cache is off
+2026-12-03 15:41:27,216 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-extmod16136716420265447393/main/modules/ext read in 11 ms (VCS repository opened in 0 ms): 19 pages, 14 objects, including internal modules; book cache is off
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.138 s -- in com.nlbhub.nlb.domain.ExternalModuleEditTest
+[INFO] Running com.nlbhub.nlb.domain.DefaultTextsNotSharedTest
+2026-12-03 15:41:27,249 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/default-texts7583094152665844493/bilingual read in 0 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.nlbhub.nlb.domain.DefaultTextsNotSharedTest
+[INFO] Running com.nlbhub.nlb.domain.ObjRefByNameTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.nlbhub.nlb.domain.ObjRefByNameTest
+[INFO] Running com.nlbhub.nlb.domain.BookHistoryFacadeTest
+2026-12-03 15:41:27,551 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history-book2080377660999318545/bookU obtained in background in 9 ms
+2026-12-03 15:41:27,552 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-history-book2080377660999318545/bookU read in 10 ms (VCS repository opened in 1 ms): 9 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:41:27,862 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-history-book2896993681321600295/bookU read in 8 ms (VCS repository opened in 4 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:41:27,866 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-history-book2896993681321600295/bookU obtained in background in 16 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.642 s -- in com.nlbhub.nlb.domain.BookHistoryFacadeTest
+[INFO] Running com.nlbhub.nlb.domain.BookFilePathsTest
+2026-12-03 15:41:27,918 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-common-env.q6HqmqZh/runs/task.0wrky2FX/books/bookU read in 8 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.nlbhub.nlb.domain.BookFilePathsTest
+[INFO] Running com.nlbhub.nlb.domain.ScreenLayoutTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.266 s -- in com.nlbhub.nlb.domain.ScreenLayoutTest
+[INFO] Running com.nlbhub.nlb.domain.SaveAsTest
+2026-12-03 15:41:28,534 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-saveas9589775945848370013/book read in 15 ms (VCS repository opened in 1 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:41:28,539 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-saveas9589775945848370013/book obtained in background in 20 ms
+2026-12-03 15:41:29,112 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-saveas9589775945848370013/copy read in 6 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.961 s -- in com.nlbhub.nlb.domain.SaveAsTest
+[INFO] Running com.nlbhub.nlb.domain.PasteExternalModificationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.nlbhub.nlb.domain.PasteExternalModificationTest
+[INFO] Running com.nlbhub.nlb.domain.DeletedObjLeavesModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.domain.DeletedObjLeavesModelTest
+[INFO] Running com.nlbhub.nlb.domain.MediaSidecarsTest
+2026-12-03 15:41:29,375 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/nlb-sidecars1939473248926639945 read in 7 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:41:29,378 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-sidecars1939473248926639945 obtained in background in 10 ms
+2026-12-03 15:41:29,396 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /tmp/nlb-sidecars1939473248926639945 obtained in background in 14 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.326 s -- in com.nlbhub.nlb.domain.MediaSidecarsTest
+[INFO] Running com.nlbhub.nlb.domain.SaveOnlyChangedTest
+Dec 03, 2026 3:41:31 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+WARNING: Could not lock User prefs.  Unix error code 2.
+Dec 03, 2026 3:41:31 PM java.util.prefs.FileSystemPreferences syncWorld
+WARNING: Couldn't flush user prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-12-03 15:41:36,102 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit13882032508450052837/Frontier read in 569 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache is off
+2026-12-03 15:41:38,498 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit13882032508450052837/Frontier read in 398 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache is off
+2026-12-03 15:41:41,524 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit1842494474862894050/bookU read in 10 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-03 15:41:41,554 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit1842494474862894050/bookU read in 7 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.09 s -- in com.nlbhub.nlb.domain.SaveOnlyChangedTest
+[INFO] Running com.nlbhub.nlb.domain.BookHistoryTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.nlbhub.nlb.domain.BookHistoryTest
+[INFO] Running com.nlbhub.nlb.domain.export.ChoiceScriptExpressionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.domain.export.ChoiceScriptExpressionTest
+[INFO] Running com.nlbhub.nlb.domain.export.ThemeScalerTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.588 s -- in com.nlbhub.nlb.domain.export.ThemeScalerTest
+[INFO] Running com.nlbhub.nlb.domain.ScreenSizeTest
+2026-12-03 15:41:42,202 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit10055563830892211960/book read in 0 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+2026-12-03 15:41:42,203 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /tmp/junit10055563830892211960/book read in 0 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.nlbhub.nlb.domain.ScreenSizeTest
+[INFO] Running com.nlbhub.nlb.domain.NestedObjectsMoveTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.nlbhub.nlb.domain.NestedObjectsMoveTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   RemoteCredentialsTest.tearDown:53 » BackingStore Couldn't get file lock.
+[ERROR]   RemoteCredentialsTest.tearDown:53 » BackingStore Couldn't get file lock.
+[INFO] 
+[ERROR] Tests run: 315, Failures: 0, Errors: 2, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for NLB 1.1.3-SNAPSHOT:
+[INFO] 
+[INFO] NLB ................................................ SUCCESS [  0.002 s]
+[INFO] NLBL ............................................... FAILURE [02:54 min]
+[INFO] NLBW ............................................... SKIPPED
+[INFO] NLBB ............................................... SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:54 min
+[INFO] Finished at: 2026-12-03T15:41:43+06:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project NLBL: 
+[ERROR] 
+[ERROR] Please refer to /workspace/nlb-common-env.q6HqmqZh/runs/task.0wrky2FX/source/nlb/NLBL/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :NLBL

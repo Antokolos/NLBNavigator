@@ -1,0 +1,26 @@
+Команды: bash -n для tools/cloud/*.sh и оригинального revision 2; Python ast.parse; git diff --check; git status; git diff --name-status
+Проверено Python файлов 6
+## infra/codex-cloud-profiles
+M	README.md
+A	docs/cloud/CODEX_ENVIRONMENT.md
+M	tests/differential/README.md
+M	tests/differential/TESTING_PROGRESS.md
+A	tools/cloud/activate.sh
+A	tools/cloud/build.sh
+A	tools/cloud/check-lua.sh
+A	tools/cloud/check-x11.py
+A	tools/cloud/common.py
+A	tools/cloud/dependencies.lock
+A	tools/cloud/doctor.sh
+A	tools/cloud/lua-run.c
+A	tools/cloud/maintenance.sh
+A	tools/cloud/maven-profile.py
+A	tools/cloud/nlb-maven.sh
+A	tools/cloud/profiles/developer.md
+A	tools/cloud/profiles/tester.md
+A	tools/cloud/setup.sh
+A	tools/cloud/smoke.py
+A	tools/cloud/smoke.sh
+A	tools/cloud/tests/test_guards.py
+A	tools/cloud/wolfman-pins.py
+## work

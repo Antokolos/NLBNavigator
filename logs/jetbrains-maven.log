@@ -1,0 +1,5 @@
+org.jetbrains.intellij.deps:asm-all:9.5.3 в новом maven.repo.local
+3cedcc2b165d3b0a61022e47589a845744feaab3bfbd5f4253276953217c2ca3  /workspace/nlb-common-env.q6HqmqZh/runs/task.O4jhEYY7/m2/org/jetbrains/intellij/deps/asm-all/9.5.3/asm-all-9.5.3.pom
+ee2763fcf9979a20790cb353a8cf7ad6a5dbacbc35a367ef68796734fa1b963f  /workspace/nlb-common-env.q6HqmqZh/runs/task.O4jhEYY7/m2/org/jetbrains/intellij/deps/asm-all/9.5.3/asm-all-9.5.3.jar
+asm-all-9.5.3.jar>jetbrains.3rdparty=
+asm-all-9.5.3.pom>jetbrains.3rdparty=

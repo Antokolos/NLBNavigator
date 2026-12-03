@@ -1,0 +1,1537 @@
+NLB Cloud: профиль developer, 2 задач сборки, рецепт 55f460a4116f9d3427c82a5bdb7e718d4443fbc1
+Get:1 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie InRelease [140 kB]
+Get:2 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 Packages [9679 kB]
+Fetched 9820 kB in 3s (3344 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+xauth is already the newest version (1:1.1.2-1.1).
+x11-utils is already the newest version (7.7+7).
+imagemagick is already the newest version (8:7.1.1.43+dfsg1-1+deb13u14).
+dbus is already the newest version (1.16.2-2).
+zlib1g-dev is already the newest version (1:1.3.dfsg+really1.3.1-1+deb13u1).
+The following additional packages will be installed:
+  cmake-data gir1.2-freedesktop-dev gir1.2-glib-2.0-dev gir1.2-ibus-1.0
+  girepository-tools icu-devtools libasound2-dev libblkid-dev libbz2-dev
+  libcap-dev libdbus-1-dev libdecor-0-dev libdeflate-dev libdrm-dev
+  libdrm-nouveau2 libdrm-radeon1 libffi-dev libflac-dev libfreetype6
+  libgbm-dev libgio-2.0-dev libgio-2.0-dev-bin libgirepository-2.0-0
+  libgles-dev libgles1 libgles2 libglib2.0-dev libglib2.0-dev-bin libglx-dev
+  libgraphite2-dev libharfbuzz-cairo0 libharfbuzz-dev libharfbuzz-icu0
+  libibus-1.0-5 libibus-1.0-dev libice-dev libicu-dev libid3tag0 libimlib2t64
+  libjbig-dev libjpeg-dev libjpeg62-turbo-dev liblerc-dev libluajit-5.1-2
+  libluajit-5.1-common liblzma-dev libmount-dev libmpg123-dev libobrender32v5
+  libobt2v5 libogg-dev libopus-dev libopusfile-dev libopusfile0 libout123-0t64
+  libpciaccess-dev libpipewire-0.3-dev libpng-dev libpulse-dev librhash1
+  libsamplerate0-dev libsdl2-image-2.0-0 libsdl2-mixer-2.0-0 libsdl2-ttf-2.0-0
+  libsdl3-0 libsdl3-dev libsdl3-image0 libsdl3-ttf0 libselinux1-dev
+  libsepol-dev libsharpyuv-dev libsm-dev libsndio-dev libsndio7.0
+  libspa-0.2-dev libspectre1 libsyn123-0t64 libsysprof-capture-4-dev
+  libsystemd-dev libtiff-dev libtiffxx6 libudev-dev libuv1t64 libvorbis-dev
+  libwayland-bin libwayland-dev libwebp-dev libwebpdecoder3 libxau-dev
+  libxcb1-dev libxdmcp-dev libxdo3 libxkbcommon-dev libxmp-dev libxmp4
+  libxrender-dev libxt-dev libxv-dev libxxf86vm-dev native-architecture
+  sgml-base uuid-dev x11proto-dev xml-core xorg-sgml-doctools xtrans-dev
+Suggested packages:
+  cmake-doc cmake-format elpa-cmake-mode libasound2-doc manpages-dev
+  freetype2-doc libglib2.0-doc libgdk-pixbuf2.0-bin libxml2-utils
+  libgraphite2-utils libice-doc icu-doc liblzma-doc pipewire-doc
+  libayatana-appindicator3-1 | libappindicator3-1 liburing2 libsm-doc sndiod
+  libwayland-doc libx11-doc libxcb-doc libxext-doc libxt-doc libxml2-dev tint2
+  openbox-gnome-session openbox-kde-session sgml-base-doc debhelper
+Recommended packages:
+  bzip2-doc libpng-tools obconf | obconf-qt scrot
+The following NEW packages will be installed:
+  cmake cmake-data gir1.2-freedesktop-dev gir1.2-glib-2.0-dev gir1.2-ibus-1.0
+  girepository-tools icu-devtools libasound2-dev libblkid-dev libbz2-dev
+  libcap-dev libdbus-1-dev libdecor-0-dev libdeflate-dev libdrm-dev
+  libdrm-nouveau2 libdrm-radeon1 libegl-dev libffi-dev libflac-dev
+  libfreetype-dev libgbm-dev libgio-2.0-dev libgio-2.0-dev-bin
+  libgirepository-2.0-0 libgl-dev libgles-dev libgles1 libgles2 libglib2.0-dev
+  libglib2.0-dev-bin libglx-dev libgraphite2-dev libharfbuzz-cairo0
+  libharfbuzz-dev libharfbuzz-icu0 libibus-1.0-5 libibus-1.0-dev libice-dev
+  libicu-dev libid3tag0 libimlib2t64 libjbig-dev libjpeg-dev
+  libjpeg62-turbo-dev liblerc-dev libluajit-5.1-2 libluajit-5.1-common
+  libluajit-5.1-dev liblzma-dev libmount-dev libmpg123-dev libobrender32v5
+  libobt2v5 libogg-dev libopus-dev libopusfile-dev libopusfile0 libout123-0t64
+  libpciaccess-dev libpipewire-0.3-dev libpng-dev libpulse-dev librhash1
+  libsamplerate0-dev libsdl2-dev libsdl2-image-2.0-0 libsdl2-image-dev
+  libsdl2-mixer-2.0-0 libsdl2-mixer-dev libsdl2-ttf-2.0-0 libsdl2-ttf-dev
+  libsdl3-0 libsdl3-dev libsdl3-image-dev libsdl3-image0 libsdl3-ttf-dev
+  libsdl3-ttf0 libselinux1-dev libsepol-dev libsharpyuv-dev libsm-dev
+  libsndio-dev libsndio7.0 libspa-0.2-dev libspectre1 libsyn123-0t64
+  libsysprof-capture-4-dev libsystemd-dev libtiff-dev libtiffxx6 libudev-dev
+  libuv1t64 libvorbis-dev libwayland-bin libwayland-dev libwebp-dev
+  libwebpdecoder3 libx11-dev libxau-dev libxcb1-dev libxcursor-dev
+  libxdmcp-dev libxdo3 libxext-dev libxfixes-dev libxi-dev libxinerama-dev
+  libxkbcommon-dev libxmp-dev libxmp4 libxrandr-dev libxrender-dev libxss-dev
+  libxt-dev libxv-dev libxxf86vm-dev native-architecture ninja-build openbox
+  sgml-base uuid-dev x11proto-dev xdotool xml-core xorg-sgml-doctools
+  xtrans-dev xvfb
+The following packages will be upgraded:
+  libfreetype6
+1 upgraded, 128 newly installed, 0 to remove and 21 not upgraded.
+Need to get 55.0 MB of archives.
+After this operation, 223 MB of additional disk space will be used.
+Get:1 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 cmake-data all 3.31.6-2 [2268 kB]
+Get:2 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 librhash1 amd64 1.4.5-1 [132 kB]
+Get:3 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libuv1t64 amd64 1.50.0-2 [154 kB]
+Get:4 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 cmake amd64 3.31.6-2 [12.0 MB]
+Get:5 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 gir1.2-glib-2.0-dev amd64 2.84.4-3~deb13u5 [918 kB]
+Get:6 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 gir1.2-freedesktop-dev amd64 1.84.0-1 [51.6 kB]
+Get:7 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libibus-1.0-5 amd64 1.5.32-2 [464 kB]
+Get:8 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 gir1.2-ibus-1.0 amd64 1.5.32-2 [372 kB]
+Get:9 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 native-architecture all 0.2.6 [2264 B]
+Get:10 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgirepository-2.0-0 amd64 2.84.4-3~deb13u5 [145 kB]
+Get:11 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 girepository-tools amd64 2.84.4-3~deb13u5 [152 kB]
+Get:12 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 icu-devtools amd64 76.1-4 [215 kB]
+Get:13 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libasound2-dev amd64 1.2.14-1+deb13u1 [120 kB]
+Get:14 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 uuid-dev amd64 2.41.5-0+deb13u1 [49.1 kB]
+Get:15 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libblkid-dev amd64 2.41.5-0+deb13u1 [209 kB]
+Get:16 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libbz2-dev amd64 1.0.8-6 [31.4 kB]
+Get:17 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libcap-dev amd64 1:2.75-10+deb13u1+b3 [546 kB]
+Get:18 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsystemd-dev amd64 257.13-1~deb13u1 [1359 kB]
+Get:19 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 sgml-base all 1.31+nmu1 [10.9 kB]
+Get:20 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xml-core all 0.19 [20.1 kB]
+Get:21 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdbus-1-dev amd64 1.16.2-2 [215 kB]
+Get:22 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libwayland-bin amd64 1.23.1-3 [21.7 kB]
+Get:23 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libffi-dev amd64 3.4.8-2 [61.1 kB]
+Get:24 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libwayland-dev amd64 1.23.1-3 [73.9 kB]
+Get:25 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdecor-0-dev amd64 0.2.2-2 [7580 B]
+Get:26 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdeflate-dev amd64 1.23-2 [55.9 kB]
+Get:27 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdrm-radeon1 amd64 2.4.124-2 [22.6 kB]
+Get:28 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdrm-nouveau2 amd64 2.4.124-2 [19.9 kB]
+Get:29 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libpciaccess-dev amd64 0.17-3+b3 [55.4 kB]
+Get:30 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libdrm-dev amd64 2.4.124-2 [296 kB]
+Get:31 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xorg-sgml-doctools all 1:1.11-1.1 [22.1 kB]
+Get:32 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 x11proto-dev all 2024.1-1 [603 kB]
+Get:33 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxau-dev amd64 1:1.0.11-1 [23.6 kB]
+Get:34 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxdmcp-dev amd64 1:1.1.5-1 [44.3 kB]
+Get:35 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xtrans-dev all 1.4.0-1 [98.7 kB]
+Get:36 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxcb1-dev amd64 1.17.0-2+b1 [181 kB]
+Get:37 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libx11-dev amd64 2:1.8.12-1 [894 kB]
+Get:38 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libglx-dev amd64 1.7.0-1+b2 [15.8 kB]
+Get:39 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgl-dev amd64 1.7.0-1+b2 [101 kB]
+Get:40 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libegl-dev amd64 1.7.0-1+b2 [19.5 kB]
+Get:41 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libogg-dev amd64 1.3.5-3+b2 [200 kB]
+Get:42 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libflac-dev amd64 1.5.0+ds-2 [265 kB]
+Get:43 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libfreetype6 amd64 2.13.3+dfsg-1+deb13u2 [452 kB]
+Get:44 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libpng-dev amd64 1.6.48-1+deb13u6 [367 kB]
+Get:45 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libfreetype-dev amd64 2.13.3+dfsg-1+deb13u2 [623 kB]
+Get:46 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgbm-dev amd64 25.0.7-2+deb13u1 [23.8 kB]
+Get:47 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsepol-dev amd64 3.8.1-1 [373 kB]
+Get:48 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libselinux1-dev amd64 3.8.1-1 [169 kB]
+Get:49 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libmount-dev amd64 2.41.5-0+deb13u1 [30.7 kB]
+Get:50 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsysprof-capture-4-dev amd64 48.0-2 [49.9 kB]
+Get:51 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgio-2.0-dev amd64 2.84.4-3~deb13u5 [1692 kB]
+Get:52 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgio-2.0-dev-bin amd64 2.84.4-3~deb13u5 [169 kB]
+Get:53 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgles1 amd64 1.7.0-1+b2 [12.1 kB]
+Get:54 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgles2 amd64 1.7.0-1+b2 [17.3 kB]
+Get:55 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgles-dev amd64 1.7.0-1+b2 [50.8 kB]
+Get:56 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libglib2.0-dev-bin amd64 2.84.4-3~deb13u5 [56.9 kB]
+Get:57 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libglib2.0-dev amd64 2.84.4-3~deb13u5 [57.7 kB]
+Get:58 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libgraphite2-dev amd64 1.3.14-2+deb13u1 [20.1 kB]
+Get:59 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libharfbuzz-cairo0 amd64 10.2.0-1+deb13u1 [45.6 kB]
+Get:60 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libharfbuzz-icu0 amd64 10.2.0-1+deb13u1 [15.5 kB]
+Get:61 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libicu-dev amd64 76.1-4 [10.8 MB]
+Get:62 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libharfbuzz-dev amd64 10.2.0-1+deb13u1 [145 kB]
+Get:63 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libibus-1.0-dev amd64 1.5.32-2 [493 kB]
+Get:64 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libice-dev amd64 2:1.1.1-1 [73.8 kB]
+Get:65 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libid3tag0 amd64 0.16.3-1 [35.0 kB]
+Get:66 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libspectre1 amd64 0.2.12-1+b2 [50.8 kB]
+Get:67 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libimlib2t64 amd64 1.12.4-2 [219 kB]
+Get:68 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libjbig-dev amd64 2.1-6.1+b2 [31.4 kB]
+Get:69 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libjpeg62-turbo-dev amd64 1:2.1.5-4 [292 kB]
+Get:70 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libjpeg-dev amd64 1:2.1.5-4 [72.2 kB]
+Get:71 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 liblerc-dev amd64 4.0.0+ds-5 [183 kB]
+Get:72 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libluajit-5.1-common all 2.1.0+openresty20250117-2 [53.3 kB]
+Get:73 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libluajit-5.1-2 amd64 2.1.0+openresty20250117-2 [265 kB]
+Get:74 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libluajit-5.1-dev amd64 2.1.0+openresty20250117-2 [284 kB]
+Get:75 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 liblzma-dev amd64 5.8.1-1+deb13u2 [348 kB]
+Get:76 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libout123-0t64 amd64 1.32.10-1+deb13u1 [30.5 kB]
+Get:77 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsyn123-0t64 amd64 1.32.10-1+deb13u1 [89.4 kB]
+Get:78 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libmpg123-dev amd64 1.32.10-1+deb13u1 [62.0 kB]
+Get:79 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libobt2v5 amd64 3.6.1-12+b2 [55.4 kB]
+Get:80 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libobrender32v5 amd64 3.6.1-12+b2 [66.4 kB]
+Get:81 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libopus-dev amd64 1.5.2-2 [2915 kB]
+Get:82 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libopusfile0 amd64 0.12-4+b3 [42.6 kB]
+Get:83 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libopusfile-dev amd64 0.12-4+b3 [63.0 kB]
+Get:84 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libspa-0.2-dev amd64 1.4.2-1 [119 kB]
+Get:85 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libpipewire-0.3-dev amd64 1.4.2-1 [73.6 kB]
+Get:86 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libpulse-dev amd64 17.0+dfsg1-2+b1 [90.6 kB]
+Get:87 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsamplerate0-dev amd64 0.2.2-4+b2 [62.9 kB]
+Get:88 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsndio7.0 amd64 1.10.0-0.1 [27.6 kB]
+Get:89 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsndio-dev amd64 1.10.0-0.1 [25.1 kB]
+Get:90 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libudev-dev amd64 257.13-1~deb13u1 [75.3 kB]
+Get:91 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxrender-dev amd64 1:0.9.12-1 [39.0 kB]
+Get:92 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxfixes-dev amd64 1:6.0.0-2+b4 [22.4 kB]
+Get:93 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxcursor-dev amd64 1:1.2.3-1 [51.2 kB]
+Get:94 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxext-dev amd64 2:1.3.4-1+b3 [104 kB]
+Get:95 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxi-dev amd64 2:1.8.2-1 [241 kB]
+Get:96 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxinerama-dev amd64 2:1.1.4-3+b4 [18.4 kB]
+Get:97 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxkbcommon-dev amd64 1.7.0-2 [53.6 kB]
+Get:98 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxrandr-dev amd64 2:1.5.4-1+b3 [44.4 kB]
+Get:99 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxss-dev amd64 1:1.2.3-1+b3 [22.7 kB]
+Get:100 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsm-dev amd64 2:1.2.6-1 [39.7 kB]
+Get:101 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxt-dev amd64 1:1.2.1-1.2+b2 [407 kB]
+Get:102 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxv-dev amd64 2:1.0.11-1.1+b3 [47.0 kB]
+Get:103 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxxf86vm-dev amd64 1:1.1.4-1+b4 [24.1 kB]
+Get:104 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-dev amd64 2.32.4+dfsg-1 [1100 kB]
+Get:105 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-image-2.0-0 amd64 2.8.8+dfsg-1+deb13u1 [67.9 kB]
+Get:106 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libwebpdecoder3 amd64 1.5.0-0.1 [208 kB]
+Get:107 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsharpyuv-dev amd64 1.5.0-0.1 [120 kB]
+Get:108 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libwebp-dev amd64 1.5.0-0.1 [450 kB]
+Get:109 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libtiffxx6 amd64 4.7.0-3+deb13u3 [164 kB]
+Get:110 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libtiff-dev amd64 4.7.0-3+deb13u3 [488 kB]
+Get:111 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-image-dev amd64 2.8.8+dfsg-1+deb13u1 [81.1 kB]
+Get:112 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxmp4 amd64 4.6.2-2 [319 kB]
+Get:113 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-mixer-2.0-0 amd64 2.8.1+dfsg-2 [82.5 kB]
+Get:114 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libvorbis-dev amd64 1.3.7-3 [325 kB]
+Get:115 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxmp-dev amd64 4.6.2-2 [106 kB]
+Get:116 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-mixer-dev amd64 2.8.1+dfsg-2 [124 kB]
+Get:117 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-ttf-2.0-0 amd64 2.24.0+dfsg-2 [36.2 kB]
+Get:118 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl2-ttf-dev amd64 2.24.0+dfsg-2 [56.4 kB]
+Get:119 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-0 amd64 3.2.10+ds-1 [916 kB]
+Get:120 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-dev amd64 3.2.10+ds-1 [1511 kB]
+Get:121 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-image0 amd64 3.2.4+ds-1+deb13u1 [65.3 kB]
+Get:122 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-image-dev amd64 3.2.4+ds-1+deb13u1 [18.7 kB]
+Get:123 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-ttf0 amd64 3.2.2+ds-1 [55.9 kB]
+Get:124 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libsdl3-ttf-dev amd64 3.2.2+ds-1 [27.8 kB]
+Get:125 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 libxdo3 amd64 1:3.20160805.1-5.1 [31.0 kB]
+Get:126 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 ninja-build amd64 1.12.1-1 [142 kB]
+Get:127 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 openbox amd64 3.6.1-12+b2 [302 kB]
+Get:128 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xdotool amd64 1:3.20160805.1-5.1 [51.5 kB]
+Get:129 https://snapshot.debian.org/archive/debian/20261123T000000Z trixie/main amd64 xvfb amd64 2:21.1.16-1.3+deb13u4 [3199 kB]
+Fetched 55.0 MB in 52s (1063 kB/s)
+Download complete and in download only mode
+/workspace/nlb-common-env.q6HqmqZh/developer-02/src/sdl.GlF1Y4HF/archive.tar.gz: OK
+/workspace/nlb-common-env.q6HqmqZh/developer-02/src/mixer.DM0zFwiT/archive.tar.gz: OK
+/workspace/nlb-common-env.q6HqmqZh/developer-02/src/instead.4HaB1Vh0/archive.tar.gz: OK
+/workspace/nlb-common-env.q6HqmqZh/developer-02/src/jdk.Sx6M3VvB/archive.tar.gz: OK
+/workspace/nlb-common-env.q6HqmqZh/developer-02/src/maven.GJ1kDD7D/archive.tar.gz: OK
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1")
+-- Detecting Target CPU Architecture
+-- Detecting Target CPU Architecture - X64
+-- Performing Test HAVE_GCC_WALL
+-- Performing Test HAVE_GCC_WALL - Success
+-- Performing Test HAVE_GCC_WUNDEF
+-- Performing Test HAVE_GCC_WUNDEF - Success
+-- Performing Test HAVE_GCC_WFLOAT_CONVERSION
+-- Performing Test HAVE_GCC_WFLOAT_CONVERSION - Success
+-- Performing Test HAVE_GCC_NO_STRICT_ALIASING
+-- Performing Test HAVE_GCC_NO_STRICT_ALIASING - Success
+-- Performing Test HAVE_GCC_WDOCUMENTATION
+-- Performing Test HAVE_GCC_WDOCUMENTATION - Failed
+-- Performing Test HAVE_GCC_WDOCUMENTATION_UNKNOWN_COMMAND
+-- Performing Test HAVE_GCC_WDOCUMENTATION_UNKNOWN_COMMAND - Failed
+-- Performing Test HAVE_GCC_COMMENT_BLOCK_COMMANDS
+-- Performing Test HAVE_GCC_COMMENT_BLOCK_COMMANDS - Failed
+-- Performing Test HAVE_CLANG_COMMENT_BLOCK_COMMANDS
+-- Performing Test HAVE_CLANG_COMMENT_BLOCK_COMMANDS - Failed
+-- Performing Test HAVE_GCC_WSHADOW
+-- Performing Test HAVE_GCC_WSHADOW - Success
+-- Performing Test HAVE_GCC_WUNUSED_LOCAL_TYPEDEFS
+-- Performing Test HAVE_GCC_WUNUSED_LOCAL_TYPEDEFS - Success
+-- Performing Test HAVE_GCC_WIMPLICIT_FALLTHROUGH
+-- Performing Test HAVE_GCC_WIMPLICIT_FALLTHROUGH - Success
+-- Performing Test COMPILER_SUPPORTS_FDIAGNOSTICS_COLOR_ALWAYS
+-- Performing Test COMPILER_SUPPORTS_FDIAGNOSTICS_COLOR_ALWAYS - Success
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test HAVE_WL_VERSION_SCRIPT
+-- Performing Test HAVE_WL_VERSION_SCRIPT - Success
+-- Performing Test COMPILER_SUPPORTS_GCC_ATOMICS
+-- Performing Test COMPILER_SUPPORTS_GCC_ATOMICS - Success
+-- Performing Test HAVE_GCC_FVISIBILITY
+-- Performing Test HAVE_GCC_FVISIBILITY - Success
+-- Performing Test LINKER_SUPPORTS_WL_NO_UNDEFINED
+-- Performing Test LINKER_SUPPORTS_WL_NO_UNDEFINED - Success
+-- Performing Test COMPILER_SUPPORTS_MMX
+-- Performing Test COMPILER_SUPPORTS_MMX - Success
+-- Performing Test COMPILER_SUPPORTS_SSE
+-- Performing Test COMPILER_SUPPORTS_SSE - Success
+-- Performing Test COMPILER_SUPPORTS_SSE2
+-- Performing Test COMPILER_SUPPORTS_SSE2 - Success
+-- Performing Test COMPILER_SUPPORTS_SSE3
+-- Performing Test COMPILER_SUPPORTS_SSE3 - Success
+-- Performing Test COMPILER_SUPPORTS_SSE4_1
+-- Performing Test COMPILER_SUPPORTS_SSE4_1 - Success
+-- Performing Test COMPILER_SUPPORTS_SSE4_2
+-- Performing Test COMPILER_SUPPORTS_SSE4_2 - Success
+-- Performing Test COMPILER_SUPPORTS_AVX
+-- Performing Test COMPILER_SUPPORTS_AVX - Success
+-- Performing Test COMPILER_SUPPORTS_AVX2
+-- Performing Test COMPILER_SUPPORTS_AVX2 - Success
+-- Performing Test COMPILER_SUPPORTS_AVX512F
+-- Performing Test COMPILER_SUPPORTS_AVX512F - Success
+-- Looking for alloca.h
+-- Looking for alloca.h - found
+-- Looking for float.h
+-- Looking for float.h - found
+-- Looking for iconv.h
+-- Looking for iconv.h - found
+-- Looking for inttypes.h
+-- Looking for inttypes.h - found
+-- Looking for limits.h
+-- Looking for limits.h - found
+-- Looking for malloc.h
+-- Looking for malloc.h - found
+-- Looking for math.h
+-- Looking for math.h - found
+-- Looking for memory.h
+-- Looking for memory.h - found
+-- Looking for signal.h
+-- Looking for signal.h - found
+-- Looking for stdarg.h
+-- Looking for stdarg.h - found
+-- Looking for stdbool.h
+-- Looking for stdbool.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stdio.h
+-- Looking for stdio.h - found
+-- Looking for stdlib.h
+-- Looking for stdlib.h - found
+-- Looking for string.h
+-- Looking for string.h - found
+-- Looking for strings.h
+-- Looking for strings.h - found
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for time.h
+-- Looking for time.h - found
+-- Looking for wchar.h
+-- Looking for wchar.h - found
+-- Looking for pow in m
+-- Looking for pow in m - found
+-- Looking for abs
+-- Looking for abs - found
+-- Looking for acos
+-- Looking for acos - found
+-- Looking for acosf
+-- Looking for acosf - found
+-- Looking for asin
+-- Looking for asin - found
+-- Looking for asinf
+-- Looking for asinf - found
+-- Looking for atan
+-- Looking for atan - found
+-- Looking for atan2
+-- Looking for atan2 - found
+-- Looking for atan2f
+-- Looking for atan2f - found
+-- Looking for atanf
+-- Looking for atanf - found
+-- Looking for atof
+-- Looking for atof - found
+-- Looking for atoi
+-- Looking for atoi - found
+-- Looking for bcopy
+-- Looking for bcopy - found
+-- Looking for ceil
+-- Looking for ceil - found
+-- Looking for ceilf
+-- Looking for ceilf - found
+-- Looking for copysign
+-- Looking for copysign - found
+-- Looking for copysignf
+-- Looking for copysignf - found
+-- Looking for cos
+-- Looking for cos - found
+-- Looking for cosf
+-- Looking for cosf - found
+-- Looking for _Exit
+-- Looking for _Exit - found
+-- Looking for exp
+-- Looking for exp - found
+-- Looking for expf
+-- Looking for expf - found
+-- Looking for fabs
+-- Looking for fabs - found
+-- Looking for fabsf
+-- Looking for fabsf - found
+-- Looking for floor
+-- Looking for floor - found
+-- Looking for floorf
+-- Looking for floorf - found
+-- Looking for fmod
+-- Looking for fmod - found
+-- Looking for fmodf
+-- Looking for fmodf - found
+-- Looking for fopen64
+-- Looking for fopen64 - found
+-- Looking for fseeko
+-- Looking for fseeko - found
+-- Looking for fseeko64
+-- Looking for fseeko64 - found
+-- Looking for getenv
+-- Looking for getenv - found
+-- Looking for _i64toa
+-- Looking for _i64toa - not found
+-- Looking for index
+-- Looking for index - found
+-- Looking for itoa
+-- Looking for itoa - not found
+-- Looking for log
+-- Looking for log - found
+-- Looking for log10
+-- Looking for log10 - found
+-- Looking for log10f
+-- Looking for log10f - found
+-- Looking for logf
+-- Looking for logf - found
+-- Looking for lround
+-- Looking for lround - found
+-- Looking for lroundf
+-- Looking for lroundf - found
+-- Looking for _ltoa
+-- Looking for _ltoa - not found
+-- Looking for malloc
+-- Looking for malloc - found
+-- Looking for memcmp
+-- Looking for memcmp - found
+-- Looking for memcpy
+-- Looking for memcpy - found
+-- Looking for memmove
+-- Looking for memmove - found
+-- Looking for memset
+-- Looking for memset - found
+-- Looking for modf
+-- Looking for modf - found
+-- Looking for modff
+-- Looking for modff - found
+-- Looking for pow
+-- Looking for pow - found
+-- Looking for powf
+-- Looking for powf - found
+-- Looking for putenv
+-- Looking for putenv - found
+-- Looking for rindex
+-- Looking for rindex - found
+-- Looking for round
+-- Looking for round - found
+-- Looking for roundf
+-- Looking for roundf - found
+-- Looking for scalbn
+-- Looking for scalbn - found
+-- Looking for scalbnf
+-- Looking for scalbnf - found
+-- Looking for setenv
+-- Looking for setenv - found
+-- Looking for sin
+-- Looking for sin - found
+-- Looking for sinf
+-- Looking for sinf - found
+-- Looking for sqr
+-- Looking for sqr - not found
+-- Looking for sqrt
+-- Looking for sqrt - found
+-- Looking for sqrtf
+-- Looking for sqrtf - found
+-- Looking for sscanf
+-- Looking for sscanf - found
+-- Looking for strchr
+-- Looking for strchr - found
+-- Looking for strcmp
+-- Looking for strcmp - found
+-- Looking for strlcat
+-- Looking for strlcat - found
+-- Looking for strlcpy
+-- Looking for strlcpy - found
+-- Looking for strlen
+-- Looking for strlen - found
+-- Looking for strncmp
+-- Looking for strncmp - found
+-- Looking for strnlen
+-- Looking for strnlen - found
+-- Looking for strpbrk
+-- Looking for strpbrk - found
+-- Looking for strrchr
+-- Looking for strrchr - found
+-- Looking for strstr
+-- Looking for strstr - found
+-- Looking for strnstr
+-- Looking for strnstr - not found
+-- Looking for strtod
+-- Looking for strtod - found
+-- Looking for strtok_r
+-- Looking for strtok_r - found
+-- Looking for strtol
+-- Looking for strtol - found
+-- Looking for strtoll
+-- Looking for strtoll - found
+-- Looking for strtoul
+-- Looking for strtoul - found
+-- Looking for strtoull
+-- Looking for strtoull - found
+-- Looking for tan
+-- Looking for tan - found
+-- Looking for tanf
+-- Looking for tanf - found
+-- Looking for trunc
+-- Looking for trunc - found
+-- Looking for truncf
+-- Looking for truncf - found
+-- Looking for unsetenv
+-- Looking for unsetenv - found
+-- Looking for vsnprintf
+-- Looking for vsnprintf - found
+-- Looking for vsscanf
+-- Looking for vsscanf - found
+-- Looking for wcsnlen
+-- Looking for wcsnlen - found
+-- Looking for wcscmp
+-- Looking for wcscmp - found
+-- Looking for wcsdup
+-- Looking for wcsdup - found
+-- Looking for wcslcat
+-- Looking for wcslcat - found
+-- Looking for wcslcpy
+-- Looking for wcslcpy - found
+-- Looking for wcslen
+-- Looking for wcslen - found
+-- Looking for wcsncmp
+-- Looking for wcsncmp - found
+-- Looking for wcsstr
+-- Looking for wcsstr - found
+-- Looking for wcstol
+-- Looking for wcstol - found
+-- Looking for strcasestr
+-- Looking for strcasestr - found
+-- Performing Test LIBC_HAS_ISINF
+-- Performing Test LIBC_HAS_ISINF - Success
+-- Performing Test LIBC_ISINF_HANDLES_FLOAT
+-- Performing Test LIBC_ISINF_HANDLES_FLOAT - Success
+-- Performing Test LIBC_HAS_ISINFF
+-- Performing Test LIBC_HAS_ISINFF - Success
+-- Performing Test LIBC_HAS_ISNAN
+-- Performing Test LIBC_HAS_ISNAN - Success
+-- Performing Test LIBC_ISNAN_HANDLES_FLOAT
+-- Performing Test LIBC_ISNAN_HANDLES_FLOAT - Success
+-- Performing Test LIBC_HAS_ISNANF
+-- Performing Test LIBC_HAS_ISNANF - Success
+-- Looking for fdatasync
+-- Looking for fdatasync - found
+-- Looking for gethostname
+-- Looking for gethostname - found
+-- Looking for getpagesize
+-- Looking for getpagesize - found
+-- Looking for getresgid
+-- Looking for getresgid - found
+-- Looking for getresuid
+-- Looking for getresuid - found
+-- Looking for sigaction
+-- Looking for sigaction - found
+-- Looking for sigtimedwait
+-- Looking for sigtimedwait - found
+-- Looking for setjmp
+-- Looking for setjmp - found
+-- Looking for nanosleep
+-- Looking for nanosleep - found
+-- Looking for gmtime_r
+-- Looking for gmtime_r - found
+-- Looking for localtime_r
+-- Looking for localtime_r - found
+-- Looking for nl_langinfo
+-- Looking for nl_langinfo - found
+-- Looking for sysconf
+-- Looking for sysconf - found
+-- Looking for sysctlbyname
+-- Looking for sysctlbyname - not found
+-- Looking for getauxval
+-- Looking for getauxval - found
+-- Looking for elf_aux_info
+-- Looking for elf_aux_info - not found
+-- Looking for ppoll
+-- Looking for ppoll - found
+-- Looking for memfd_create
+-- Looking for memfd_create - found
+-- Looking for posix_fallocate
+-- Looking for posix_fallocate - found
+-- Looking for posix_spawn_file_actions_addchdir
+-- Looking for posix_spawn_file_actions_addchdir - not found
+-- Looking for posix_spawn_file_actions_addchdir_np
+-- Looking for posix_spawn_file_actions_addchdir_np - found
+-- Performing Test ICONV_IN_LIBC
+-- Performing Test ICONV_IN_LIBC - Success
+-- Performing Test ICONV_IN_LIBICONV
+-- Performing Test ICONV_IN_LIBICONV - Failed
+-- Performing Test HAVE_SA_SIGACTION
+-- Performing Test HAVE_SA_SIGACTION - Success
+-- Performing Test HAVE_ST_MTIM
+-- Performing Test HAVE_ST_MTIM - Success
+-- Looking for dlopen
+-- Looking for dlopen - found
+-- Performing Test HAVE_O_CLOEXEC
+-- Performing Test HAVE_O_CLOEXEC - Success
+-- Performing Test COMPILER_SUPPORTS_ELFNOTES
+-- Performing Test COMPILER_SUPPORTS_ELFNOTES - Success
+-- Checking for module 'jack'
+--   Package 'jack', required by 'virtual:world', not found
+-- Found X11: /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/include
+-- Looking for XOpenDisplay in /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libX11.so;/workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libXext.so
+-- Looking for XOpenDisplay in /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libX11.so;/workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- dynamic libX11 -> libX11.so.6
+-- dynamic libXext -> libXext.so.6
+-- dynamic libXcursor -> libXcursor.so.1
+-- dynamic libXi -> libXi.so.6
+-- dynamic libXfixes -> libXfixes.so.3
+-- dynamic libXrandr -> libXrandr.so.2
+-- dynamic libXrender -> libXrender.so.1
+-- dynamic libXss -> libXss.so.1
+-- Looking for shmat
+-- Looking for shmat - found
+-- Performing Test HAVE_XGENERICEVENT
+-- Performing Test HAVE_XGENERICEVENT - Success
+-- Looking for X11/XKBlib.h
+-- Looking for X11/XKBlib.h - found
+-- Performing Test HAVE_XINPUT2_SCROLLINFO
+-- Performing Test HAVE_XINPUT2_SCROLLINFO - Success
+-- Performing Test HAVE_XINPUT2_MULTITOUCH
+-- Performing Test HAVE_XINPUT2_MULTITOUCH - Success
+-- Performing Test HAVE_XINPUT2_GESTURE
+-- Performing Test HAVE_XINPUT2_GESTURE - Success
+-- Performing Test HAVE_XFIXES_H
+-- Performing Test HAVE_XFIXES_H - Success
+-- Checking for module 'fribidi'
+--   Package 'fribidi', required by 'virtual:world', not found
+-- Checking for module 'libthai'
+--   Package 'libthai', required by 'virtual:world', not found
+-- Found OpenGL: /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libGL.so
+-- Performing Test HAVE_OPENGL_EGL
+-- Performing Test HAVE_OPENGL_EGL - Success
+-- Performing Test HAVE_OPENGL_GLX
+-- Performing Test HAVE_OPENGL_GLX - Success
+-- Performing Test HAVE_OPENGL
+-- Performing Test HAVE_OPENGL - Success
+-- Performing Test HAVE_OPENGLES_V1
+-- Performing Test HAVE_OPENGLES_V1 - Success
+-- Performing Test HAVE_OPENGLES_V2
+-- Performing Test HAVE_OPENGLES_V2 - Success
+-- Performing Test HAVE_LINUX_INPUT_H
+-- Performing Test HAVE_LINUX_INPUT_H - Success
+-- Performing Test HAVE_INPUT_KD
+-- Performing Test HAVE_INPUT_KD - Success
+-- Performing Test HAVE_LINUX_VIDEODEV2_H
+-- Performing Test HAVE_LINUX_VIDEODEV2_H - Success
+-- Looking for libudev.h
+-- Looking for libudev.h - found
+-- dynamic libudev -> libudev.so.1
+-- Looking for sys/inotify.h
+-- Looking for sys/inotify.h - found
+-- Looking for inotify_init
+-- Looking for inotify_init - found
+-- Looking for inotify_init1
+-- Looking for inotify_init1 - found
+-- Checking for one of the modules 'dbus-1;dbus'
+-- Checking for one of the modules 'liburing-ffi'
+-- Checking for module 'libusb-1.0>=1.0.16'
+--   Package 'libusb-1.0', required by 'virtual:world', not found
+-- Could NOT find LibUSB (missing: LibUSB_LIBRARY LibUSB_INCLUDE_PATH) (found version "LibUSB_VERSION-NOTFOUND")
+-- Performing Test HAVE_PTHREADS
+-- Performing Test HAVE_PTHREADS - Success
+-- Performing Test HAVE_RECURSIVE_MUTEXES
+-- Performing Test HAVE_RECURSIVE_MUTEXES - Success
+-- Performing Test HAVE_PTHREADS_SEM
+-- Performing Test HAVE_PTHREADS_SEM - Success
+-- Performing Test COMPILER_HAS_SEM_TIMEDWAIT
+-- Performing Test COMPILER_HAS_SEM_TIMEDWAIT - Success
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Looking for pthread_np.h
+-- Looking for pthread_np.h - not found
+-- Performing Test HAVE_PTHREAD_SETNAME_NP
+-- Performing Test HAVE_PTHREAD_SETNAME_NP - Success
+-- Looking for clock_gettime in c
+-- Looking for clock_gettime in c - found
+-- Performing Test HAVE_ENABLE_NEW_DTAGS
+-- Performing Test HAVE_ENABLE_NEW_DTAGS - Success
+-- Performing Test HAVE_POSIX_SPAWN
+-- Performing Test HAVE_POSIX_SPAWN - Success
+-- Looking for vfork
+-- Looking for vfork - found
+-- 
+-- SDL3 was configured with the following options:
+-- 
+-- Platform: Linux-6.18.64
+-- 64-bit:   TRUE
+-- Compiler: /usr/bin/cc
+-- Revision: SDL-3.4.18-HEAD-HASH-NOTFOUND
+-- Vendor:   
+-- 
+-- Subsystems:
+--   Audio:    ON
+--   Video:    ON
+--   GPU:      ON
+--   Render:   ON
+--   Camera:   ON
+--   Joystick: ON
+--   Haptic:   ON
+--   Hidapi:   ON
+--   Power:    ON
+--   Sensor:   ON
+--   Dialog:   ON
+--   Tray:     ON
+-- 
+-- Options:
+--   SDL_ALSA                    (Wanted: OFF): OFF
+--   SDL_ALSA_SHARED             (Wanted: OFF): OFF
+--   SDL_ALTIVEC                 (Wanted: OFF): OFF
+--   SDL_ARMNEON                 (Wanted: OFF): OFF
+--   SDL_ASAN                    (Wanted: OFF): OFF
+--   SDL_ASSEMBLY                (Wanted: ON): ON
+--   SDL_ASSERTIONS              (Wanted: auto): auto
+--   SDL_AVX                     (Wanted: ON): ON
+--   SDL_AVX2                    (Wanted: ON): ON
+--   SDL_AVX512F                 (Wanted: ON): ON
+--   SDL_BACKGROUNDING_SIGNAL    (Wanted: OFF): OFF
+--   SDL_CCACHE                  (Wanted: OFF): OFF
+--   SDL_CLANG_TIDY              (Wanted: OFF): OFF
+--   SDL_CLOCK_GETTIME           (Wanted: ON): ON
+--   SDL_COCOA                   (Wanted: OFF): OFF
+--   SDL_DBUS                    (Wanted: ON): ON
+--   SDL_DEPS_SHARED             (Wanted: ON): OFF
+--   SDL_DIRECTX                 (Wanted: OFF): OFF
+--   SDL_DISKAUDIO               (Wanted: ON): ON
+--   SDL_DLOPEN_NOTES            (Wanted: ON): ON
+--   SDL_DUMMYAUDIO              (Wanted: ON): ON
+--   SDL_DUMMYCAMERA             (Wanted: ON): ON
+--   SDL_DUMMYVIDEO              (Wanted: ON): ON
+--   SDL_EXAMPLES                (Wanted: OFF): OFF
+--   SDL_EXAMPLES_LINK_SHARED    (Wanted: ON): OFF
+--   SDL_FOREGROUNDING_SIGNAL    (Wanted: OFF): OFF
+--   SDL_FRIBIDI                 (Wanted: ON): OFF
+--   SDL_FRIBIDI_SHARED          (Wanted: ON): OFF
+--   SDL_GCC_ATOMICS             (Wanted: ON): ON
+--   SDL_HIDAPI                  (Wanted: ON): ON
+--   SDL_HIDAPI_JOYSTICK         (Wanted: ON): ON
+--   SDL_HIDAPI_LIBUSB           (Wanted: ON): OFF
+--   SDL_HIDAPI_LIBUSB_SHARED    (Wanted: ON): OFF
+--   SDL_IBUS                    (Wanted: OFF): OFF
+--   SDL_INSTALL                 (Wanted: ON): OFF
+--   SDL_INSTALL_TESTS           (Wanted: OFF): OFF
+--   SDL_JACK                    (Wanted: ON): OFF
+--   SDL_JACK_SHARED             (Wanted: ON): OFF
+--   SDL_KMSDRM                  (Wanted: OFF): OFF
+--   SDL_KMSDRM_SHARED           (Wanted: OFF): OFF
+--   SDL_LASX                    (Wanted: OFF): OFF
+--   SDL_LIBC                    (Wanted: ON): ON
+--   SDL_LIBICONV                (Wanted: OFF): OFF
+--   SDL_LIBTHAI                 (Wanted: ON): OFF
+--   SDL_LIBTHAI_SHARED          (Wanted: ON): OFF
+--   SDL_LIBUDEV                 (Wanted: ON): ON
+--   SDL_LIBURING                (Wanted: ON): OFF
+--   SDL_LSX                     (Wanted: OFF): OFF
+--   SDL_METAL                   (Wanted: OFF): OFF
+--   SDL_MMX                     (Wanted: ON): ON
+--   SDL_OFFSCREEN               (Wanted: ON): ON
+--   SDL_OPENGL                  (Wanted: ON): ON
+--   SDL_OPENGLES                (Wanted: ON): ON
+--   SDL_OPENVR                  (Wanted: OFF): OFF
+--   SDL_OSS                     (Wanted: OFF): OFF
+--   SDL_PIPEWIRE                (Wanted: OFF): OFF
+--   SDL_PIPEWIRE_SHARED         (Wanted: OFF): OFF
+--   SDL_PTHREADS                (Wanted: ON): ON
+--   SDL_PTHREADS_SEM            (Wanted: ON): ON
+--   SDL_PULSEAUDIO              (Wanted: OFF): OFF
+--   SDL_PULSEAUDIO_SHARED       (Wanted: OFF): OFF
+--   SDL_RENDER_D3D              (Wanted: OFF): OFF
+--   SDL_RENDER_D3D11            (Wanted: OFF): OFF
+--   SDL_RENDER_D3D12            (Wanted: OFF): OFF
+--   SDL_RENDER_GPU              (Wanted: ON): ON
+--   SDL_RENDER_METAL            (Wanted: OFF): OFF
+--   SDL_RENDER_VULKAN           (Wanted: ON): ON
+--   SDL_ROCKCHIP                (Wanted: OFF): OFF
+--   SDL_RPATH                   (Wanted: ON): ON
+--   SDL_RPI                     (Wanted: OFF): OFF
+--   SDL_SNDIO                   (Wanted: OFF): OFF
+--   SDL_SNDIO_SHARED            (Wanted: OFF): OFF
+--   SDL_SSE                     (Wanted: ON): ON
+--   SDL_SSE2                    (Wanted: ON): ON
+--   SDL_SSE3                    (Wanted: ON): ON
+--   SDL_SSE4_1                  (Wanted: ON): ON
+--   SDL_SSE4_2                  (Wanted: ON): ON
+--   SDL_SYSTEM_ICONV            (Wanted: ON): ON
+--   SDL_TESTS                   (Wanted: OFF): OFF
+--   SDL_TESTS_LINK_SHARED       (Wanted: ON): OFF
+--   SDL_UNINSTALL               (Wanted: ON): ON
+--   SDL_VIRTUAL_JOYSTICK        (Wanted: ON): ON
+--   SDL_VIVANTE                 (Wanted: OFF): OFF
+--   SDL_VULKAN                  (Wanted: ON): ON
+--   SDL_WASAPI                  (Wanted: OFF): OFF
+--   SDL_WAYLAND                 (Wanted: OFF): OFF
+--   SDL_WAYLAND_LIBDECOR        (Wanted: OFF): OFF
+--   SDL_WAYLAND_LIBDECOR_SHARED (Wanted: OFF): OFF
+--   SDL_WAYLAND_SHARED          (Wanted: OFF): OFF
+--   SDL_X11                     (Wanted: ON): ON
+--   SDL_X11_SHARED              (Wanted: ON): ON
+--   SDL_X11_XCURSOR             (Wanted: ON): ON
+--   SDL_X11_XDBE                (Wanted: ON): ON
+--   SDL_X11_XFIXES              (Wanted: ON): ON
+--   SDL_X11_XINPUT              (Wanted: ON): ON
+--   SDL_X11_XRANDR              (Wanted: ON): ON
+--   SDL_X11_XSCRNSAVER          (Wanted: ON): ON
+--   SDL_X11_XSHAPE              (Wanted: ON): ON
+--   SDL_X11_XSYNC               (Wanted: ON): ON
+--   SDL_X11_XTEST               (Wanted: OFF): OFF
+--   SDL_XINPUT                  (Wanted: OFF): OFF
+-- 
+--  Build Shared Library: ON
+--  Build Static Library: OFF
+-- 
+-- Enabled backends:
+--   Video drivers: dummy offscreen x11(dynamic)
+--   X11 libraries: xcursor xdbe xfixes xinput2 xrandr xscrnsaver xshape xsync
+--   Render drivers: gpu ogl ogl_es2 vulkan
+--   GPU drivers: vulkan
+--   Audio drivers: disk dummy
+--   Joystick drivers: hidapi linux virtual
+--   Camera drivers: dummy v4l2
+-- 
+-- If something was not detected, although the libraries
+-- were installed, then make sure you have set the
+-- CMAKE_C_FLAGS and CMAKE_PREFIX_PATH CMake variables correctly.
+-- 
+-- Configuring done (15.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/nlb-common-env.q6HqmqZh/developer-02/build/sdl
+[0/2] Re-checking globbed directories...
+[1/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/e_atan2.c.o
+[2/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/e_exp.c.o
+[3/278] Building C object CMakeFiles/SDL3-shared.dir/cmake_pch.h.gch
+[4/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/e_fmod.c.o
+[5/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/e_log.c.o
+[6/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/e_log10.c.o
+[7/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/e_pow.c.o
+[8/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/e_rem_pio2.c.o
+[9/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/e_sqrt.c.o
+[10/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/k_cos.c.o
+[11/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/k_rem_pio2.c.o
+[12/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/k_sin.c.o
+[13/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/k_tan.c.o
+[14/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_atan.c.o
+[15/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_copysign.c.o
+[16/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_cos.c.o
+[17/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_fabs.c.o
+[18/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_floor.c.o
+[19/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_isinf.c.o
+[20/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_isinff.c.o
+[21/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_isnan.c.o
+[22/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_isnanf.c.o
+[23/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_modf.c.o
+[24/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_scalbn.c.o
+[25/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_sin.c.o
+[26/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL.c.o
+[27/278] Building C object CMakeFiles/SDL_uclibc.dir/src/libm/s_tan.c.o
+[28/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_error.c.o
+[29/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_assert.c.o
+[30/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_guid.c.o
+[31/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_hashtable.c.o
+[32/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_hints.c.o
+[33/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_list.c.o
+[34/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_log.c.o
+[35/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_properties.c.o
+[36/278] Building C object CMakeFiles/SDL3-shared.dir/src/atomic/SDL_atomic.c.o
+[37/278] Building C object CMakeFiles/SDL3-shared.dir/src/SDL_utils.c.o
+[38/278] Building C object CMakeFiles/SDL3-shared.dir/src/atomic/SDL_spinlock.c.o
+[39/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/SDL_audio.c.o
+[40/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/SDL_audiodev.c.o
+[41/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/SDL_audioqueue.c.o
+[42/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/SDL_audioresample.c.o
+[43/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/SDL_audiocvt.c.o
+[44/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/SDL_mixer.c.o
+[45/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/SDL_audiotypecvt.c.o
+[46/278] Building C object CMakeFiles/SDL3-shared.dir/src/camera/SDL_camera.c.o
+[47/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/SDL_wave.c.o
+[48/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/SDL_core_unsupported.c.o
+[49/278] Building C object CMakeFiles/SDL3-shared.dir/src/cpuinfo/SDL_cpuinfo.c.o
+[50/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_categories.c.o
+[51/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_clipboardevents.c.o
+[52/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_displayevents.c.o
+[53/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_dropevents.c.o
+[54/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_events.c.o
+[55/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_eventwatch.c.o
+[56/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_keyboard.c.o
+[57/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_keymap.c.o
+[58/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_keysym_to_keycode.c.o
+[59/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_keysym_to_scancode.c.o
+[60/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_mouse.c.o
+[61/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_pen.c.o
+[62/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_quit.c.o
+[63/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_scancode_tables.c.o
+[64/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_touch.c.o
+[65/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/SDL_windowevents.c.o
+[66/278] Building C object CMakeFiles/SDL3-shared.dir/src/events/imKStoUCS.c.o
+[67/278] Building C object CMakeFiles/SDL3-shared.dir/src/filesystem/SDL_filesystem.c.o
+[68/278] Building C object CMakeFiles/SDL3-shared.dir/src/gpu/SDL_gpu.c.o
+[69/278] Building C object CMakeFiles/SDL3-shared.dir/src/haptic/SDL_haptic.c.o
+[70/278] Building C object CMakeFiles/SDL3-shared.dir/src/dynapi/SDL_dynapi.c.o
+[71/278] Building C object CMakeFiles/SDL3-shared.dir/src/io/SDL_asyncio.c.o
+[72/278] Building C object CMakeFiles/SDL3-shared.dir/src/hidapi/SDL_hidapi.c.o
+[73/278] Building C object CMakeFiles/SDL3-shared.dir/src/io/SDL_iostream.c.o
+[74/278] Building C object CMakeFiles/SDL3-shared.dir/src/io/generic/SDL_asyncio_generic.c.o
+[75/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/SDL_gamepad.c.o
+[76/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/SDL_steam_virtual_gamepad.c.o
+[77/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/controller_type.c.o
+[78/278] Building C object CMakeFiles/SDL3-shared.dir/src/locale/SDL_locale.c.o
+[79/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/SDL_joystick.c.o
+[80/278] Building C object CMakeFiles/SDL3-shared.dir/src/main/SDL_main_callbacks.c.o
+[81/278] Building C object CMakeFiles/SDL3-shared.dir/src/misc/SDL_libusb.c.o
+[82/278] Building C object CMakeFiles/SDL3-shared.dir/src/main/SDL_runapp.c.o
+[83/278] Building C object CMakeFiles/SDL3-shared.dir/src/misc/SDL_url.c.o
+[84/278] Building C object CMakeFiles/SDL3-shared.dir/src/power/SDL_power.c.o
+[85/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/SDL_render_unsupported.c.o
+[86/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/SDL_yuv_sw.c.o
+[87/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/direct3d/SDL_render_d3d.c.o
+[88/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/direct3d/SDL_shaders_d3d.c.o
+[89/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/direct3d11/SDL_render_d3d11.c.o
+[90/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/direct3d11/SDL_shaders_d3d11.c.o
+[91/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/direct3d12/SDL_render_d3d12.c.o
+[92/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/direct3d12/SDL_shaders_d3d12.c.o
+[93/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/gpu/SDL_pipeline_gpu.c.o
+[94/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/gpu/SDL_render_gpu.c.o
+[95/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/gpu/SDL_shaders_gpu.c.o
+[96/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/ngage/SDL_render_ngage.c.o
+[97/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/opengl/SDL_render_gl.c.o
+[98/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/opengl/SDL_shaders_gl.c.o
+[99/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/SDL_render.c.o
+[100/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/opengles2/SDL_shaders_gles2.c.o
+[101/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/ps2/SDL_render_ps2.c.o
+[102/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/psp/SDL_render_psp.c.o
+[103/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/opengles2/SDL_render_gles2.c.o
+[104/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/software/SDL_blendfillrect.c.o
+[105/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/software/SDL_blendpoint.c.o
+[106/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/software/SDL_drawline.c.o
+[107/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/software/SDL_drawpoint.c.o
+[108/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/software/SDL_blendline.c.o
+[109/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/software/SDL_render_sw.c.o
+[110/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/vitagxm/SDL_render_vita_gxm.c.o
+[111/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/vitagxm/SDL_render_vita_gxm_memory.c.o
+[112/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/vitagxm/SDL_render_vita_gxm_tools.c.o
+[113/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/software/SDL_triangle.c.o
+[114/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/vulkan/SDL_shaders_vulkan.c.o
+[115/278] Building C object CMakeFiles/SDL3-shared.dir/src/sensor/SDL_sensor.c.o
+[116/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_crc16.c.o
+[117/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_crc32.c.o
+[118/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_getenv.c.o
+[119/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_iconv.c.o
+[120/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_malloc.c.o
+[121/278] Building C object CMakeFiles/SDL3-shared.dir/src/render/vulkan/SDL_render_vulkan.c.o
+[122/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_memcpy.c.o
+[123/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_memmove.c.o
+[124/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_mslibc.c.o
+[125/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_memset.c.o
+[126/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_murmur3.c.o
+[127/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_random.c.o
+[128/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_stdlib.c.o
+[129/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_qsort.c.o
+[130/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_strtokr.c.o
+[131/278] Building C object CMakeFiles/SDL3-shared.dir/src/storage/SDL_storage.c.o
+[132/278] Building C object CMakeFiles/SDL3-shared.dir/src/stdlib/SDL_string.c.o
+[133/278] Building C object CMakeFiles/SDL3-shared.dir/src/thread/SDL_thread.c.o
+[134/278] Building C object CMakeFiles/SDL3-shared.dir/src/time/SDL_time.c.o
+[135/278] Building C object CMakeFiles/SDL3-shared.dir/src/timer/SDL_timer.c.o
+[136/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_blit.c.o
+[137/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_RLEaccel.c.o
+[138/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_blit_0.c.o
+[139/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_blit_1.c.o
+[140/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_blit_A.c.o
+[141/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_blit_N.c.o
+[142/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_blit_copy.c.o
+[143/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_blit_slow.c.o
+[144/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_bmp.c.o
+[145/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_clipboard.c.o
+[146/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_egl.c.o
+[147/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_fillrect.c.o
+[148/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_pixels.c.o
+[149/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_rect.c.o
+[150/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_rotate.c.o
+[151/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_stb.c.o
+[152/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_stretch.c.o
+[153/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_surface.c.o
+[154/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_blit_auto.c.o
+[155/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_video_unsupported.c.o
+[156/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_vulkan_utils.c.o
+[157/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_video.c.o
+[158/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/yuv2rgb/yuv_rgb_lsx.c.o
+[159/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/yuv2rgb/yuv_rgb_sse.c.o
+[160/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/yuv2rgb/yuv_rgb_std.c.o
+[161/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/dummy/SDL_dummyaudio.c.o
+[162/278] Building C object CMakeFiles/SDL3-shared.dir/src/audio/disk/SDL_diskaudio.c.o
+[163/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/SDL_yuv.c.o
+[164/278] Building C object CMakeFiles/SDL3-shared.dir/src/camera/dummy/SDL_camera_dummy.c.o
+[165/278] Building C object CMakeFiles/SDL3-shared.dir/src/loadso/dlopen/SDL_sysloadso.c.o
+[166/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/dummy/SDL_nullevents.c.o
+[167/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/dummy/SDL_nullframebuffer.c.o
+[168/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/dummy/SDL_nullvideo.c.o
+[169/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/virtual/SDL_virtualjoystick.c.o
+[170/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11clipboard.c.o
+[171/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11dyn.c.o
+[172/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11framebuffer.c.o
+[173/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11events.c.o
+[174/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11messagebox.c.o
+[175/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11keyboard.c.o
+[176/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11modes.c.o
+[177/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11mouse.c.o
+[178/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11opengles.c.o
+[179/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11opengl.c.o
+[180/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11pen.c.o
+[181/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11settings.c.o
+[182/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11shape.c.o
+[183/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11touch.c.o
+[184/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11video.c.o
+[185/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11toolkit.c.o
+[186/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11vulkan.c.o
+[187/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11xfixes.c.o
+[188/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11window.c.o
+[189/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11xinput2.c.o
+[190/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11xsync.c.o
+[191/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/SDL_x11xtest.c.o
+[192/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/edid-parse.c.o
+[193/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/x11/xsettings-client.c.o
+[194/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/unix/SDL_appid.c.o
+[195/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/unix/SDL_fribidi.c.o
+[196/278] Building C object CMakeFiles/SDL3-shared.dir/src/tray/unix/SDL_tray.c.o
+[197/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/unix/SDL_libthai.c.o
+[198/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/unix/SDL_gtk.c.o
+[199/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/unix/SDL_poll.c.o
+[200/278] Building C object CMakeFiles/SDL3-shared.dir/src/camera/v4l2/SDL_camera_v4l2.c.o
+[201/278] Building C object CMakeFiles/SDL3-shared.dir/src/haptic/linux/SDL_syshaptic.c.o
+[202/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_system_theme.c.o
+[203/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_progressbar.c.o
+[204/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_dbus.c.o
+[205/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_ime.c.o
+[206/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_udev.c.o
+[207/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_fcitx.c.o
+[208/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_evdev.c.o
+[209/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_evdev_kbd.c.o
+[210/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_evdev_capabilities.c.o
+[211/278] Building C object CMakeFiles/SDL3-shared.dir/src/core/linux/SDL_threadprio.c.o
+[212/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_combined.c.o
+[213/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_8bitdo.c.o
+[214/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_gamecube.c.o
+[215/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_flydigi.c.o
+[216/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_lg4ff.c.o
+[217/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_luna.c.o
+[218/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_gip.c.o
+[219/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_ps3.c.o
+[220/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_ps4.c.o
+[221/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_ps5.c.o
+[222/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_rumble.c.o
+[223/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_shield.c.o
+[224/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_stadia.c.o
+[225/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_sinput.c.o
+[226/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_steam_hori.c.o
+[227/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_steam_triton.c.o
+[228/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_steam.c.o
+[229/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_steamdeck.c.o
+[230/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_switch2.c.o
+[231/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_wii.c.o
+[232/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_xbox360.c.o
+[233/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_switch.c.o
+[234/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_xbox360w.c.o
+[235/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_zuiki.c.o
+[236/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapi_xboxone.c.o
+[237/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_report_descriptor.c.o
+[238/278] Building C object CMakeFiles/SDL3-shared.dir/src/haptic/hidapi/SDL_hidapihaptic.c.o
+[239/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/hidapi/SDL_hidapijoystick.c.o
+[240/278] Building C object CMakeFiles/SDL3-shared.dir/src/haptic/hidapi/SDL_hidapihaptic_lg4ff.c.o
+[241/278] Building C object CMakeFiles/SDL3-shared.dir/src/thread/pthread/SDL_systhread.c.o
+[242/278] Building C object CMakeFiles/SDL3-shared.dir/src/thread/pthread/SDL_sysmutex.c.o
+[243/278] Building C object CMakeFiles/SDL3-shared.dir/src/thread/pthread/SDL_syscond.c.o
+[244/278] Building C object CMakeFiles/SDL3-shared.dir/src/thread/pthread/SDL_sysrwlock.c.o
+[245/278] Building C object CMakeFiles/SDL3-shared.dir/src/joystick/linux/SDL_sysjoystick.c.o
+[246/278] Building C object CMakeFiles/SDL3-shared.dir/src/thread/pthread/SDL_systls.c.o
+[247/278] Building C object CMakeFiles/SDL3-shared.dir/src/misc/unix/SDL_sysurl.c.o
+[248/278] Building C object CMakeFiles/SDL3-shared.dir/src/thread/pthread/SDL_syssem.c.o
+[249/278] Building C object CMakeFiles/SDL3-shared.dir/src/locale/unix/SDL_syslocale.c.o
+[250/278] Building C object CMakeFiles/SDL3-shared.dir/src/filesystem/unix/SDL_sysfilesystem.c.o
+[251/278] Building C object CMakeFiles/SDL3-shared.dir/src/power/linux/SDL_syspower.c.o
+[252/278] Building C object CMakeFiles/SDL3-shared.dir/src/storage/generic/SDL_genericstorage.c.o
+[253/278] Building C object CMakeFiles/SDL3-shared.dir/src/storage/steam/SDL_steamstorage.c.o
+[254/278] Building C object CMakeFiles/SDL3-shared.dir/src/time/unix/SDL_systime.c.o
+[255/278] Building C object CMakeFiles/SDL3-shared.dir/src/filesystem/posix/SDL_sysfsops.c.o
+[256/278] Building C object CMakeFiles/SDL3-shared.dir/src/timer/unix/SDL_systimer.c.o
+[257/278] Building C object CMakeFiles/SDL3-shared.dir/src/dialog/SDL_dialog.c.o
+[258/278] Building C object CMakeFiles/SDL3-shared.dir/src/dialog/unix/SDL_unixdialog.c.o
+[259/278] Building C object CMakeFiles/SDL3-shared.dir/src/dialog/SDL_dialog_utils.c.o
+[260/278] Building C object CMakeFiles/SDL3-shared.dir/src/dialog/unix/SDL_zenitydialog.c.o
+[261/278] Building C object CMakeFiles/SDL3-shared.dir/src/dialog/unix/SDL_portaldialog.c.o
+[262/278] Building C object CMakeFiles/SDL3-shared.dir/src/dialog/unix/SDL_zenitymessagebox.c.o
+[263/278] Building C object CMakeFiles/SDL3-shared.dir/src/process/SDL_process.c.o
+[264/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/offscreen/SDL_offscreenevents.c.o
+[265/278] Building C object CMakeFiles/SDL3-shared.dir/src/process/posix/SDL_posixprocess.c.o
+[266/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/offscreen/SDL_offscreenframebuffer.c.o
+[267/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/offscreen/SDL_offscreenopengles.c.o
+[268/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/offscreen/SDL_offscreenvideo.c.o
+[269/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/offscreen/SDL_offscreenwindow.c.o
+[270/278] Building C object CMakeFiles/SDL3-shared.dir/src/video/offscreen/SDL_offscreenvulkan.c.o
+[271/278] Building C object CMakeFiles/SDL3-shared.dir/src/tray/SDL_tray_utils.c.o
+[272/278] Building C object CMakeFiles/SDL3-shared.dir/src/sensor/dummy/SDL_dummysensor.c.o
+[273/278] Building C object CMakeFiles/SDL3-shared.dir/src/main/generic/SDL_sysmain_callbacks.c.o
+[274/278] Linking C static library libSDL_uclibc.a
+[275/278] Building C object CMakeFiles/SDL3-shared.dir/src/gpu/vulkan/SDL_gpu_vulkan.c.o
+[276/278] Linking C shared library libSDL3.so.0.4.18
+[277/278] Creating library symlink libSDL3.so.0 libSDL3.so
+-- Install configuration: "Release"
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/pkgconfig/sdl3.pc
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/libSDL3.so.0.4.18
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/libSDL3.so.0
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/libSDL3.so
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/cmake/SDL3/SDL3headersTargets.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/cmake/SDL3/SDL3sharedTargets.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/cmake/SDL3/SDL3sharedTargets-release.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/cmake/SDL3/SDL3Config.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/cmake/SDL3/SDL3ConfigVersion.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_assert.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_asyncio.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_atomic.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_audio.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_begin_code.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_bits.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_blendmode.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_camera.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_clipboard.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_close_code.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_copying.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_cpuinfo.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_dialog.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_dlopennote.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_egl.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_endian.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_error.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_events.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_filesystem.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_gamepad.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_gpu.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_guid.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_haptic.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_hidapi.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_hints.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_init.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_intrin.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_iostream.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_joystick.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_keyboard.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_keycode.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_loadso.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_locale.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_log.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_main.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_main_impl.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_messagebox.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_metal.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_misc.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_mouse.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_mutex.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_oldnames.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_opengl.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_opengl_glext.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_opengles.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_opengles2.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_opengles2_gl2.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_opengles2_gl2ext.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_opengles2_gl2platform.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_opengles2_khrplatform.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_pen.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_pixels.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_platform.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_platform_defines.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_power.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_process.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_properties.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_rect.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_render.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_scancode.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_sensor.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_stdinc.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_storage.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_surface.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_system.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_thread.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_time.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_timer.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_touch.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_tray.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_version.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_video.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_vulkan.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/include/SDL3/SDL_revision.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/share/licenses/SDL3/LICENSE.txt
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring SDL3_mixer 3.2.4
+-- Detecting Target CPU Architecture
+-- Detecting Target CPU Architecture - X64
+-- Performing Test LINKER_SUPPORTS_VERSION_SCRIPT
+-- Performing Test LINKER_SUPPORTS_VERSION_SCRIPT - Success
+-- Performing Test HAVE_WL_NO_UNDEFINED
+-- Performing Test HAVE_WL_NO_UNDEFINED - Success
+-- SDL3_mixer backends:
+-- - enabled:  vorbis_stb wave aiff voc au
+-- - disabled: opus vorbis_tremor vorbis_vorbisfile flac_libflac flac_drflac gme mod_xmp mp3_drmp3 mp3_mpg123 midi_fluidsynth midi_timidity wavpack
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/nlb-common-env.q6HqmqZh/developer-02/build/mixer
+[1/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/SDL_mixer_metadata_tags.c.o
+[2/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/SDL_mixer_spatialization.c.o
+[3/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/SDL_mixer.c.o
+[4/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_au.c.o
+[5/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_drflac.c.o
+[6/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_drmp3.c.o
+[7/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_aiff.c.o
+[8/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_flac.c.o
+[9/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_fluidsynth.c.o
+[10/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_gme.c.o
+[11/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_mpg123.c.o
+[12/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_opus.c.o
+[13/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_raw.c.o
+[14/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_sinewave.c.o
+[15/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_timidity.c.o
+[16/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_voc.c.o
+[17/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_vorbis.c.o
+[18/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_wav.c.o
+[19/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_wavpack.c.o
+[20/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_xmp.c.o
+[21/23] Building C object CMakeFiles/SDL3_mixer-shared.dir/src/decoder_stb_vorbis.c.o
+[22/23] Linking C shared library libSDL3_mixer.so.0.2.4
+[23/23] Creating library symlink libSDL3_mixer.so.0 libSDL3_mixer.so
+-- Install configuration: "Release"
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/libSDL3_mixer.so.0.2.4
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/libSDL3_mixer.so.0
+-- Set non-toolchain portion of runtime path of "/workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/libSDL3_mixer.so.0.2.4" to ""
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/libSDL3_mixer.so
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/include/SDL3_mixer/SDL_mixer.h
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/SDL3_mixerConfig.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/SDL3_mixerConfigVersion.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/PkgConfigHelper.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/FindFLAC.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/FindFluidSynth.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/Findgme.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/Findlibxmp.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/Findlibxmp-lite.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/FindOgg.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/FindOpus.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/FindOpusFile.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/Findmpg123.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/FindVorbis.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/Findtremor.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/Findwavpack.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/SDL3_mixer-shared-targets.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/cmake/SDL3_mixer/SDL3_mixer-shared-targets-release.cmake
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/pkgconfig/sdl3-mixer.pc
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/share/licenses/SDL3_mixer/LICENSE.txt
+CMake Warning (dev) at CMakeLists.txt:1 (PROJECT):
+  cmake_minimum_required() should be called prior to this top-level project()
+  call.  Please see the cmake-commands(7) manual for usage documentation of
+  both commands.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Deprecation Warning at CMakeLists.txt:3 (CMAKE_MINIMUM_REQUIRED):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+CMake Warning at doc/CMakeLists.txt:21 (MESSAGE):
+  This distribution lacks some documentation files:
+  stead3-ru.pdf;modules3-ru.pdf;stead3-en.pdf;instead.txt.  These may be
+  generated (network access and additional tools required, see doc/makepdfs),
+  or you may use instead source tarball from sourceforge which has these
+  files included
+
+
+-- Performing Test WEXTRA_FLAG_SUPPORTED
+-- Performing Test WEXTRA_FLAG_SUPPORTED - Success
+-- Performing Test WNO_UNUSED_PARAMETER_FLAG_SUPPORTED
+-- Performing Test WNO_UNUSED_PARAMETER_FLAG_SUPPORTED - Success
+-- Found LuaJIT: /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libluajit-5.1.so;/usr/lib/x86_64-linux-gnu/libm.so (found version "2.1.1737090214")
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3.1")
+-- Found SDL2: -I/workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/include/SDL2, /usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0
+-- Found SDL2_mixer: -I/workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/include/SDL2, /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL2_mixer.so
+-- Found SDL2_image: -I/workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/include/SDL2, /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL2_image.so
+-- Found SDL2_ttf: -I/workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/include/SDL2, /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL2_ttf.so
+-- Found Iconv: -I/usr/include, library not needed
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/nlb-common-env.q6HqmqZh/developer-02/build/instead
+[1/30] Building C object src/CMakeFiles/sdl-instead.dir/SDL_gfxBlitFunc.c.o
+[2/30] Building C object src/CMakeFiles/sdl-instead.dir/SDL_gif.c.o
+[3/30] Building C object src/CMakeFiles/sdl-instead.dir/config.c.o
+[4/30] Building C object src/CMakeFiles/sdl-instead.dir/SDL_rotozoom.c.o
+[5/30] Building C object src/CMakeFiles/sdl-instead.dir/game.c.o
+[6/30] Building C object src/CMakeFiles/sdl-instead.dir/input.c.o
+[7/30] Building C object src/CMakeFiles/sdl-instead.dir/noise1234.c.o
+[8/30] Building C object src/CMakeFiles/sdl-instead.dir/ioapi.c.o
+[9/30] Building C object src/CMakeFiles/sdl-instead.dir/main.c.o
+[10/30] Building C object src/CMakeFiles/sdl-instead.dir/menu.c.o
+[11/30] Building C object src/CMakeFiles/sdl-instead.dir/graphics.c.o
+[12/30] Building C object src/CMakeFiles/sdl-instead.dir/sound.c.o
+[13/30] Building C object src/CMakeFiles/sdl-instead.dir/themes.c.o
+[14/30] Building C object src/CMakeFiles/sdl-instead.dir/unpack.c.o
+[15/30] Building C object src/CMakeFiles/sdl-instead.dir/utils.c.o
+[16/30] Building C object src/CMakeFiles/sdl-instead.dir/unzip.c.o
+[17/30] Building C object src/CMakeFiles/sdl-instead.dir/instead_bits.c.o
+[18/30] Building C object src/CMakeFiles/sdl-instead.dir/instead_timer.c.o
+[19/30] Building C object src/CMakeFiles/sdl-instead.dir/instead_sound.c.o
+[20/30] Building C object src/CMakeFiles/sdl-instead.dir/instead_paths.c.o
+[21/30] Building C object src/CMakeFiles/sdl-instead.dir/instead/instead.c.o
+[22/30] Building C object src/CMakeFiles/sdl-instead.dir/instead/util.c.o
+[23/30] Building C object src/CMakeFiles/sdl-instead.dir/instead/list.c.o
+[24/30] Building C object src/CMakeFiles/sdl-instead.dir/instead/cache.c.o
+[25/30] Building C object src/CMakeFiles/sdl-instead.dir/instead_sprites.c.o
+[26/30] Building C object src/CMakeFiles/sdl-instead.dir/instead/tinymt32.c.o
+[27/30] Building C object src/CMakeFiles/sdl-instead.dir/instead/lfs.c.o
+[28/30] Building C object src/CMakeFiles/sdl-instead.dir/unix.c.o
+[29/30] Building C object src/CMakeFiles/sdl-instead.dir/instead/idf.c.o
+[30/30] Linking C executable src/sdl-instead
+-- Install configuration: "Release"
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/applications/instead.desktop
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/man/man6/instead.6
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/de.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/tutorial.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/instead.ogg
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-nl.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/fr.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-de.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-en.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-uk.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-fr.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-es.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/instead.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/it.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-pt.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-it.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/ru.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/br.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/nl.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main3.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/uk.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/es.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/gb.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/games/tutorial/main-ru.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/pixmaps/sdl_instead.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/pixmaps/sdl_instead.ico
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/pixmaps/sdl_instead.svg
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/pixmaps/sdl_instead_1.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/cs.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/de.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/en.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/es.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/fr.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/it.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/nl.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/pt.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/ru.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/lang/uk.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/bin/sdl-instead
+-- Symlink: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/bin/instead -> sdl-instead
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/click.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/counters.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/dash.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/dbg.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/dlg.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/events.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/finger.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/format.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/hideinv.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/hotkeys.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/input.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/kbd.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/nolife.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/nouse.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/object.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/para.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/pixels.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/prefs.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/proxymenu.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/quotes.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/snapshots.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/sound.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/sprites.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/stead.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/theme.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/timer.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/vars.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/walk.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/wroom.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/xact.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/ext/gui.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/ext/paths.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/ext/sound.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/ext/sprites.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead2/ext/timer.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/click.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/dbg-ru.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/dbg.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/declare.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/dlg.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/events.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/finger.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/fmt.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/keys.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/noinv.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/nolife.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/prefs.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/snapshots.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/snd.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/sprite.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/stdlib.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/stead.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/theme.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/timer.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/ext/gui.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/ext/paths.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/ext/sandbox.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/ext/sound.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/ext/sprites.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/stead/stead3/ext/timer.lua
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/arctic
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/arctic/menu.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/arctic/theme.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/arctic/cursor.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/arctic/aup.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/arctic/bg.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/arctic/cursor-use.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/arctic/adown.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/bluesteel
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/bluesteel/uparrow.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/bluesteel/menu.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/bluesteel/theme.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/bluesteel/cursor.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/bluesteel/bg.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/bluesteel/downarrow.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/bluesteel/cursor-use.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/book
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/book/theme.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/book/book.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/clearlooks
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/clearlooks/menu.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/clearlooks/theme.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/clearlooks/bg.jpg
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/clearlooks/cursor.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/clearlooks/aup.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/clearlooks/cursor-use.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/clearlooks/adown.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/menu.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/click.wav
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/theme.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/use.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/sans-b.ttf
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/sans.ttf
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/cursor.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/aup.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/click.ogg
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/sans-bi.ttf
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/bg.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/cursor-use.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/adown.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/default/sans-i.ttf
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/fantasy
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/fantasy/up.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/fantasy/menu.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/fantasy/theme.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/fantasy/down.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/fantasy/bg.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/wide
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/wide/theme.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/wide/bg.png
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/mobile
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/mobile/theme.ini
+-- Installing: /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/share/instead/themes/mobile/bg.png
+instead 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+instead-am_i_a_monster_vn 0db8d2c611faa596987baaf041763ef6c9282484
+wolfman 888b4b7a7a564693274f53341728ee9f3b4c2879
+Диагностика: /workspace/nlb-common-env.q6HqmqZh/runs/doctor.RWbsrQMI
+gcc /usr/bin/gcc
+g++ /usr/bin/g++
+cmake /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/bin/cmake
+ctest /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/bin/ctest
+ninja /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/bin/ninja
+python3 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3
+git /usr/local/bin/git
+pkg-config /usr/bin/pkg-config
+Xvfb /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/bin/Xvfb
+xvfb-run /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/bin/xvfb-run
+xauth /usr/bin/xauth
+xdotool /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/bin/xdotool
+openbox /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/bin/openbox
+xwininfo /usr/bin/xwininfo
+xdpyinfo /usr/bin/xdpyinfo
+xprop /usr/bin/xprop
+import /usr/bin/import
+sdl-instead /workspace/nlb-common-env.q6HqmqZh/developer-02/instead/bin/sdl-instead
+dbus-run-session /usr/bin/dbus-run-session
+dbus-daemon /usr/bin/dbus-daemon
+timeout /usr/bin/timeout
+gcc (Debian 14.2.0-19) 14.2.0
+g++ (Debian 14.2.0-19) 14.2.0
+cmake version 3.31.6
+1.12.1
+Python 3.12.14
+Pillow 13.0.0
+INSTEAD 3.5.2
+	libSDL2-2.0.so.0 => /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0 (0x00007fce853d9000)
+	libSDL2_image-2.0.so.0 => /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL2_image-2.0.so.0 (0x00007fce8538c000)
+	libSDL2_ttf-2.0.so.0 => /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL2_ttf-2.0.so.0 (0x00007fce85377000)
+	libSDL2_mixer-2.0.so.0 => /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL2_mixer-2.0.so.0 (0x00007fce853ad000)
+	libluajit-5.1.so.2 => /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libluajit-5.1.so.2 (0x00007fce856b8000)
+OpenJDK Runtime Environment Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+javac 21.0.13.1
+Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+instead 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+instead-am_i_a_monster_vn 0db8d2c611faa596987baaf041763ef6c9282484
+wolfman 888b4b7a7a564693274f53341728ee9f3b4c2879
+Живой Openbox подтвердил EWMH
+1920 1080
+libSDL3.so.0 3.4.18 /workspace/nlb-common-env.q6HqmqZh/developer-02/sdl/lib/libSDL3.so.0.4.18
+libSDL3_image.so.0 3.2.4 /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL3_image.so.0.2.4
+libSDL3_ttf.so.0 3.2.2 /workspace/nlb-common-env.q6HqmqZh/developer-02/debian/usr/lib/x86_64-linux-gnu/libSDL3_ttf.so.0.2.2
+libSDL3_mixer.so.0 3.2.4 /workspace/nlb-common-env.q6HqmqZh/developer-02/mixer/lib/libSDL3_mixer.so.0.2.4
+SDL_Init: x11 и dummy
+PNG: 1920x1080, verify и load
+Openbox wait=0
+Doctor: exit=0, потомки завершились, результаты /workspace/nlb-common-env.q6HqmqZh/runs/doctor.RWbsrQMI
+Готов developer: source /workspace/nlb-common-env.q6HqmqZh/developer-02/activate.sh
+seconds=377.376

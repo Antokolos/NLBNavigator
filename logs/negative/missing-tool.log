@@ -1,0 +1,4 @@
+Диагностика: /workspace/nlb-common-env.q6HqmqZh/runs/doctor.sc93oZDp
+gcc /usr/bin/gcc
+g++ /usr/bin/g++
+Doctor: нет cmake

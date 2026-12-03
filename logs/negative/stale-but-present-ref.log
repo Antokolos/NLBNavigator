@@ -1,0 +1,3 @@
+ОШИБКА среды: Command '['git', '--no-optional-locks', '-C', '/workspace/NLBNavigator', 'diff', '--quiet', '693b495ccfed675c044c0652f5afc2878cc6a6c8', 'HEAD', '--', 'tools/cloud', 'tests/differential/save_load_process.py']' returned non-zero exit status 1.
+SETUP FAILED stage=рецепт exit=1
+SETUP FAILED stage=рецепт exit=1

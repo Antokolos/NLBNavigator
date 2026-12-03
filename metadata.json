@@ -1,0 +1,45 @@
+{
+  "tested_nlbnavigator_head": "dd97e63ac3b40dfd155e4b201d416eaefeb3fbff",
+  "nlbnavigator_main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "nlb_head": "c81a500a96c0389486ac9abe301297d44c676975",
+  "original_setup_sha256": "f678eaa8d1b5510ef80eaf7d9122ca5c0ca5abe39436257bdfdb30a4e88afa76",
+  "task_sha256": "2215551993558e37d1c7bfa720638408439467cf00ca8f3bca5fe5c336c83de0",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead_export": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "environment": {
+    "os": "Debian 13.7 trixie amd64",
+    "cpu_quota": 2,
+    "memory_bytes": 8589934592,
+    "gcc": "14.2.0",
+    "cmake": "3.31.6",
+    "ninja": "1.12.1",
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "instead": "3.5.2",
+    "sdl": "3.4.18",
+    "mixer": "3.2.4",
+    "image": "3.2.4",
+    "ttf": "3.2.2",
+    "java": "Corretto 21.0.13.1.2",
+    "maven": "3.9.9",
+    "mode": "Чистые отдельные префиксы на текущем базовом образе"
+  },
+  "configured_cloud_changed": false,
+  "profiles": {
+    "developer": {
+      "prefix_id": "developer-06",
+      "setup_timing_log": "logs/developer-verified/setup.log"
+    },
+    "tester": {
+      "prefix_id": "tester-01",
+      "setup_timing_log": "logs/tester-exact/setup.log"
+    }
+  },
+  "sanitization": [
+    "ANSI-форматирование",
+    "исключены полные профили, конфиги с привязками, кеши, игровые ресурсы и бинарники"
+  ]
+}

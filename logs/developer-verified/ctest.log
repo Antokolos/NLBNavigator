@@ -1,0 +1,45 @@
+Internal ctest changing into directory: /workspace/nlb-common-env.q6HqmqZh/runs/task.1Q7hFVm1/build
+Test project /workspace/nlb-common-env.q6HqmqZh/runs/task.1Q7hFVm1/build
+      Start  1: save_portion.advance_save
+ 1/19 Test  #1: save_portion.advance_save .............   Passed    0.01 sec
+      Start  2: save_portion.load_save
+ 2/19 Test  #2: save_portion.load_save ................   Passed    0.01 sec
+      Start  3: save_portion.snapshot
+ 3/19 Test  #3: save_portion.snapshot .................   Passed    0.01 sec
+      Start  4: save_portion.restart
+ 4/19 Test  #4: save_portion.restart ..................   Passed    0.01 sec
+      Start  5: save_portion.failed_load
+ 5/19 Test  #5: save_portion.failed_load ..............   Passed    0.02 sec
+      Start  6: save_portion.legacy
+ 6/19 Test  #6: save_portion.legacy ...................   Passed    0.03 sec
+      Start  7: save_portion.invalid
+ 7/19 Test  #7: save_portion.invalid ..................   Passed    0.02 sec
+      Start  8: save_portion.clamp
+ 8/19 Test  #8: save_portion.clamp ....................   Passed    0.02 sec
+      Start  9: save_portion.standard
+ 9/19 Test  #9: save_portion.standard .................   Passed    0.01 sec
+      Start 10: save_portion.timer
+10/19 Test #10: save_portion.timer ....................   Passed    0.02 sec
+      Start 11: save_portion.choices_menu
+11/19 Test #11: save_portion.choices_menu .............   Passed    0.02 sec
+      Start 12: save_portion.choices_restore
+12/19 Test #12: save_portion.choices_restore ..........   Passed    0.03 sec
+      Start 13: save_portion.choices_errors
+13/19 Test #13: save_portion.choices_errors ...........   Passed    0.02 sec
+      Start 14: save_portion.choices_lifecycle
+14/19 Test #14: save_portion.choices_lifecycle ........   Passed    0.02 sec
+      Start 15: save_portion.choices_invalid
+15/19 Test #15: save_portion.choices_invalid ..........   Passed    0.02 sec
+      Start 16: save_portion.choices_eligibility
+16/19 Test #16: save_portion.choices_eligibility ......   Passed    0.17 sec
+      Start 17: save_portion.ending_restore
+17/19 Test #17: save_portion.ending_restore ...........   Passed    0.02 sec
+      Start 18: save_portion.choices_failed_pending
+18/19 Test #18: save_portion.choices_failed_pending ...   Passed    0.03 sec
+      Start 19: save_portion.portion_failed_pending
+19/19 Test #19: save_portion.portion_failed_pending ...   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 19
+
+Total Test time (real) =   0.54 sec
+wall_seconds=0.568

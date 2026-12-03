@@ -1,0 +1,52 @@
+{
+  "git_sha": "c81a500a96c0389486ac9abe301297d44c676975",
+  "modules": {
+    "NLBL": {
+      "test_suites": 75,
+      "tests": 315,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "artifacts": [
+        {
+          "file": "NLBL-1.1.3-SNAPSHOT.jar",
+          "bytes": 924198,
+          "sha256": "e054a344e973fa086630701db7d300f6b737000f5a498af90eecbf4dd846969b"
+        }
+      ]
+    },
+    "NLBW": {
+      "test_suites": 4,
+      "tests": 21,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "artifacts": [
+        {
+          "file": "NLBW-1.1.3-SNAPSHOT.jar",
+          "bytes": 5749091,
+          "sha256": "a223ab43d5fad4ca24ac977f3413f47d5f5547bcc9136eb0b92f3b35b5c94a88"
+        }
+      ]
+    },
+    "NLBB": {
+      "test_suites": 0,
+      "tests": 0,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "artifacts": [
+        {
+          "file": "NLBB-1.1.3-SNAPSHOT.jar",
+          "bytes": 471689,
+          "sha256": "bffc02c2d4516a01ea2876838df5f945462534242048f0e240a1bb77adc640e0"
+        }
+      ]
+    }
+  },
+  "exit_codes": {
+    "fetch-books": "0",
+    "maven-package": "0",
+    "surefire-isolation": "0"
+  }
+}

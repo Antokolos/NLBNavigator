@@ -1,0 +1,6 @@
+fatal: ambiguous argument '0000000000000000000000000000000000000001^{commit}': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+ОШИБКА среды: Command '['git', '--no-optional-locks', '-C', '/workspace/NLBNavigator', 'rev-parse', '0000000000000000000000000000000000000001^{commit}']' returned non-zero exit status 128.
+SETUP FAILED stage=рецепт exit=1
+SETUP FAILED stage=рецепт exit=1
