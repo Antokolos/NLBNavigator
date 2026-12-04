@@ -1,0 +1,10 @@
+Попытка SDL B: /workspace/nlb-pr82-sdl-ab.PsDyXKj9/work/runs/task.4gzuGjUA
+instead 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+instead-am_i_a_monster_vn 0db8d2c611faa596987baaf041763ef6c9282484
+wolfman 888b4b7a7a564693274f53341728ee9f3b4c2879
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/nlb-pr82-sdl-ab.PsDyXKj9/work/runs/task.4gzuGjUA/diagnostic-copy/tools/cloud/check-x11.py /workspace/nlb-pr82-sdl-ab.PsDyXKj9/work/runs/task.4gzuGjUA /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/nlb-pr82-sdl-ab.PsDyXKj9/work/runs/task.4gzuGjUA/diagnostic-copy/tests/differential/run_route.py --route /workspace/NLBNavigator/tests/differential/routes/wolfman-opening.json --runtime nlbnavigator --timeout 180 --player /workspace/nlb-pr82-openbox-fix.WH2oEQCU/runs/task.j4jkUU74/build/nlb_sdl --book /workspace/nlb-cloud-pr82-review.vifdLbGe/developer/prefix/test-data/wolfman --theme /workspace/nlb-cloud-pr82-review.vifdLbGe/developer/prefix/test-data/instead-am_i_a_monster_vn/themes/default --base-theme /workspace/nlb-cloud-pr82-review.vifdLbGe/developer/prefix/test-data/instead/themes/default --output /workspace/nlb-pr82-sdl-ab.PsDyXKj9/work/runs/task.4gzuGjUA/nlbnavigator
+nlbnavigator: exit=0, clean=True, leftover=False
+instead 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+instead-am_i_a_monster_vn 0db8d2c611faa596987baaf041763ef6c9282484
+wolfman 888b4b7a7a564693274f53341728ee9f3b4c2879
+wolfman-opening: семь строгих шагов, ok=true, errors=[]

@@ -1,0 +1,93 @@
+{
+  "pr": 82,
+  "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+  "main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "ue": "67f7de82bf8007c680908d98d0c8033517a52cde",
+  "tester_evidence": "ed5dfa56eec9903d00437821593ff6debbf438c1",
+  "tester_series_executed": false,
+  "ci": {
+    "number": 283,
+    "id": 47305856936,
+    "jobs_success": 28,
+    "attempt": 1
+  },
+  "diagnostic_run": "runs/task.4gzuGjUA",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "developer_prefix_key": "1541a644c22aaf829b36248e5721c11bffbf17ca79d1a2db063f3774d8a115ef",
+  "versions": {
+    "Python": "3.12.14",
+    "Openbox": "3.6.1-12+b2",
+    "Xvfb": "2:21.1.16-1.3+deb13u4",
+    "SDL3": "3.4.18",
+    "SDL3_image": "3.2.4",
+    "SDL3_ttf": "3.2.2",
+    "SDL3_mixer": "3.2.4"
+  },
+  "test_b": {
+    "shell": 0,
+    "supervisor": 0,
+    "route_steps": 7,
+    "ok": true,
+    "errors": [],
+    "clean": true,
+    "leftover": false,
+    "openbox_started_to_ready_ms": 115.423147,
+    "ready_to_player_ms": 55.854696,
+    "marker_bytes": 0,
+    "profile_mode": "0700",
+    "player_sha256": "8604dc2b3325bf992b935bb66ec2e903dc1d9c64fb995abe8735af4eb183dcb2"
+  },
+  "tester_versions_reported": {
+    "Python": "3.12.14",
+    "Pillow": "13.0.0",
+    "INSTEAD": "3.5.2",
+    "cmake": "3.31.6",
+    "Ninja": "1.12.1",
+    "Openbox": "3.6.1-12+b2",
+    "Xvfb": "2:21.1.16-1.3+deb13u4",
+    "SDL3": "3.4.18",
+    "SDL3_image": "3.2.4",
+    "SDL3_ttf": "3.2.2",
+    "SDL3_mixer": "3.2.4"
+  },
+  "patches": {
+    "run-route-timeout.diff": "f96af71ef2f6d3d6099eb3380fa84fbd7d3acfa59074724e0adc94d4ebf39a33",
+    "check-x11-startup.diff": "e80d67dd942a352857b65a2fce7f8baf9d501954e280f1a1ab6d4d4d45e6f0f3"
+  },
+  "synthetic_timeout": {
+    "original_exit": 1,
+    "diagnostic_exit": 1,
+    "saved_bytes": 32,
+    "synthetic_timeout_seconds": 1
+  },
+  "timing": {
+    "player_timeout_seconds": 180,
+    "outer_timeout_seconds": 195,
+    "openbox_timeout_seconds": 8,
+    "display_resolution": "1920x1080x24",
+    "xvfb_noreset": true,
+    "private_dbus": true
+  },
+  "synthetic_observer": {
+    "before_exit": 1,
+    "after_exit": 0,
+    "before_task": "task.Swj6PEn1",
+    "after_task": "task.s0BYGfE4",
+    "missing_children_errno": 2,
+    "bounded_ps_used_only_for_enoent": true,
+    "map_state": "IsViewable"
+  }
+}

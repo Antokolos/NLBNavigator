@@ -1,0 +1,49 @@
+SDL 3.4.18: src/render/SDL_render.c 955–986
+bool SDL_CreateWindowAndRenderer(const char *title, int width, int height, SDL_WindowFlags window_flags, SDL_Window **window, SDL_Renderer **renderer)
+{
+    CHECK_PARAM(!window) {
+        return SDL_InvalidParamError("window");
+    }
+
+    CHECK_PARAM(!renderer) {
+        return SDL_InvalidParamError("renderer");
+    }
+
+    // Hide the window so if the renderer recreates it, we don't get a visual flash on screen
+    bool hidden = (window_flags & SDL_WINDOW_HIDDEN) != 0;
+    window_flags |= SDL_WINDOW_HIDDEN;
+    *window = SDL_CreateWindow(title, width, height, window_flags);
+    if (!*window) {
+        *renderer = NULL;
+        return false;
+    }
+
+    *renderer = SDL_CreateRenderer(*window, NULL);
+    if (!*renderer) {
+        SDL_DestroyWindow(*window);
+        *window = NULL;
+        return false;
+    }
+
+    if (!hidden) {
+        SDL_ShowWindow(*window);
+    }
+
+    return true;
+}
+
+SDL 3.4.18: src/video/x11/SDL_x11window.c 1559–1572
+     * wm specific. There isn't much we can do here */
+    (void)bActivate;
+
+    if (!X11_IsWindowMapped(_this, window)) {
+        X11_XMapRaised(display, data->xwindow);
+        /* Blocking wait for "MapNotify" event.
+         * We use X11_XIfEvent because pXWindowEvent takes a mask rather than a type,
+         * and XCheckTypedWindowEvent doesn't block */
+        if (!(window->flags & SDL_WINDOW_EXTERNAL) && X11_IsDisplayOk(display)) {
+            X11_XIfEvent(display, &event, &isMapNotify, (XPointer)&data->xwindow);
+        }
+        X11_XFlush(display);
+        set_position = data->pending_position ||
+                       (!(window->flags & SDL_WINDOW_BORDERLESS) && !window->undefined_x && !window->undefined_y);
