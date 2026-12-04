@@ -1,0 +1,48 @@
+--- a/tests/differential/instead_x11.py
++++ b/tests/differential/instead_x11.py
+@@ -123,14 +123,14 @@
+     return window
+ 
+ 
+-def wait_openbox(process, command, timeout=5):
++def wait_openbox(process, command, timeout=5, *, startup_marker=None):
+     deadline = time.monotonic() + timeout
+     while True:
+         if process.poll() is not None:
+             raise RuntimeError(f"Openbox завершился при запуске с кодом {process.returncode}")
+         window = openbox_window(command, require_openbox=True)
+-        if window:
++        if window and (startup_marker is None or startup_marker.is_file()):
+             return window
+         if time.monotonic() >= deadline:
+-            raise RuntimeError("Openbox не опубликовал готовность на X11")
++            raise RuntimeError("Openbox не подтвердил завершение запуска на X11")
+         time.sleep(0.05)
+--- a/tests/differential/run_route.py
++++ b/tests/differential/run_route.py
+@@ -6,6 +6,7 @@
+ import json
+ import os
+ import re
++import shlex
+ import shutil
+ import signal
+ import subprocess
+@@ -1760,11 +1761,15 @@
+             # тестовом профиле. Иначе Lua уже публикует новую сцену, пока окно
+             # ещё показывает прежнюю и не принимает ввод во время перехода.
+             (isolated_appdata / "insteadrc").write_text("fading = 0\n", encoding="utf-8")
+-            command = ["openbox", "--sm-disable", "--config-file", str(config)]
++            startup_marker = isolated_home / ".openbox-started"
++            startup_command = shlex.join(["touch", "--", str(startup_marker)])
++            command = ["openbox", "--sm-disable", "--config-file", str(config),
++                       "--startup", startup_command]
+             wm = subprocess.Popen(command, stdout=openbox_log, stderr=subprocess.STDOUT, env=env,
+                                   start_new_session=True)
+             diagnostics.event("started", argv=command, pid=wm.pid)
+-            diagnostics.event("ready", window_id=wait_openbox(wm, run_command))
++            diagnostics.event("ready", window_id=wait_openbox(
++                wm, run_command, startup_marker=startup_marker))
+         diagnostics.phase = "player_start"
+         command = [
+                 binary, "-nosound", "-noautosave",

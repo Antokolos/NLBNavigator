@@ -1,0 +1,27 @@
+{
+  "tested_head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+  "main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "ue": "67f7de82bf8007c680908d98d0c8033517a52cde",
+  "tester_evidence": "2a82334a38bc2fbd6cc64430b162e3c7c5e2e6ec",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "runtime_openbox": "3.6.1-12+b2",
+  "source_openbox": "3.6.1-12",
+  "runtime_xvfb": "21.1.16-1.3+deb13u4",
+  "python": "3.12.14",
+  "local_probe": "readiness-unit.Wvxc7cXE",
+  "tester_delay_experiment_run": false,
+  "local_game_run": false
+}

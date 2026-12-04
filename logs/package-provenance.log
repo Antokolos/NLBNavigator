@@ -1,0 +1,7 @@
+Source: openbox (3.6.1-12)
+Version: 3.6.1-12+b2
+0 cmp: бинарный пакет из Debian совпал с архивом префикса
+openbox_3.6.1.orig.tar.gz: OK
+openbox_3.6.1-12.debian.tar.xz: OK
+1c5ab30037a750464d08c2a78b1cd93fcaeb5947e99d4838535a63e52fcdf3f2  openbox.dsc
+2250f7758694066d67b622b9612e942a9c0a06edb92c72bb948928320f891853  openbox-verification.deb

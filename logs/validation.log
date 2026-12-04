@@ -1,0 +1,7 @@
+bash -n 0 openbox-observer.sh
+bash -n 0 run-ab-case.sh
+git apply --check 0 diagnostic-delay
+git apply --check 0 candidate-openbox-startup
+patching file tests/differential/run_route.py
+0 runner --help из проверенной распакованной копии
+0 git diff --check

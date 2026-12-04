@@ -1,0 +1,12 @@
+WM-OBS 2483.998344 event-process-hook xid=0x0 serial=0 value=0 loop=0
+WM-OBS 2484.001411 xqueue-listen xid=0x0 serial=0 value=0 loop=0
+WM-OBS 2484.002679 main-loop-enter xid=0x0 serial=0 value=0 loop=1
+WM-OBS 2484.098223 MapRequest-read-from-Xlib xid=0x400020 serial=1170 value=0 loop=1
+WM-OBS 2484.098232 MapRequest-dispatch-enter xid=0x400020 serial=1170 value=0 loop=1
+WM-OBS 2484.099964 XReparentWindow-client xid=0x400020 serial=2097523 value=0 loop=1
+WM-OBS 2484.114622 XMapWindow-from-WM xid=0x400020 serial=4194336 value=0 loop=1
+WM-OBS 2484.114637 XMapWindow-from-WM xid=0x200173 serial=4194336 value=0 loop=1
+WM-OBS 2484.115343 MapRequest-dispatch-leave xid=0x400020 serial=1170 value=0 loop=1
+WM-OBS 2484.131991 main-loop-leave xid=0x0 serial=0 value=0 loop=0
+WM-OBS 2484.132361 XSync-discard xid=0x0 serial=0 value=1 loop=0
+WM-OBS 2484.132744 XSync-discard xid=0x0 serial=0 value=1 loop=0

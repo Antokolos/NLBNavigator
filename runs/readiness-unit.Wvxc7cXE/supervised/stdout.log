@@ -1,0 +1,6 @@
+{"event": "ewmh", "monotonic": 2483.998051425, "elapsed": 0.07365563800021846, "xid": "0x20011f", "startup_present": false}
+{"event": "startup", "monotonic": 2484.012855334, "elapsed": 0.0884596670002793, "pid": 2491}
+{"event": "managed-viewable", "monotonic": 2484.122450874, "elapsed": 0.1980552070003796, "xid": "0x400020"}
+{"event": "client-wait", "monotonic": 2484.123764802, "elapsed": 0.19936899499998617, "exit": -15}
+{"event": "removed", "monotonic": 2484.131935022, "elapsed": 0.20753924500013454, "xid": "0x400020"}
+{"event": "openbox-wait", "monotonic": 2484.134285058, "elapsed": 0.2098892710000655, "exit": 0}
