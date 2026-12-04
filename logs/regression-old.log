@@ -1,0 +1,33 @@
+test_player_waits_past_ewmh_until_openbox_startup_marker (test_instead_x11.CaptureTests.test_player_waits_past_ewmh_until_openbox_startup_marker) ... [INSTEAD] cleanup: begin
+[INSTEAD] cleanup: process logs closed
+FAIL
+
+======================================================================
+FAIL: test_player_waits_past_ewmh_until_openbox_startup_marker (test_instead_x11.CaptureTests.test_player_waits_past_ewmh_until_openbox_startup_marker)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tests/differential/test_instead_x11.py", line 173, in test_player_waits_past_ewmh_until_openbox_startup_marker
+    run_route.run_instead(runner, {"steps": []}, output)
+  File "/workspace/NLBNavigator/tests/differential/run_route.py", line 1674, in run_instead
+    return _run_instead(args, route, output_dir, diagnostics)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/NLBNavigator/tests/differential/run_route.py", line 1776, in _run_instead
+    player = subprocess.Popen(
+             ^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1204, in _execute_mock_call
+    result = effect(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/NLBNavigator/tests/differential/test_instead_x11.py", line 163, in spawn
+    self.assertTrue(marker.is_file(), "Игра запущена после EWMH без startup-маркера Openbox")
+AssertionError: False is not true : Игра запущена после EWMH без startup-маркера Openbox
+
+----------------------------------------------------------------------
+Ran 1 test in 0.010s
+
+FAILED (failures=1)

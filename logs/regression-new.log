@@ -1,0 +1,16 @@
+test_player_waits_past_ewmh_until_openbox_startup_marker (test_instead_x11.CaptureTests.test_player_waits_past_ewmh_until_openbox_startup_marker) ... [INSTEAD] cleanup: begin
+[INSTEAD] cleanup: process logs closed
+ok
+test_detects_process_exit_after_checking_ewmh_and_marker (test_instead_x11.OpenboxReadinessTests.test_detects_process_exit_after_checking_ewmh_and_marker) ... ok
+test_does_not_start_second_xprop_after_deadline (test_instead_x11.OpenboxReadinessTests.test_does_not_start_second_xprop_after_deadline) ... ok
+test_refuses_stale_marker_and_dangling_symlink_before_launch (test_instead_x11.OpenboxReadinessTests.test_refuses_stale_marker_and_dangling_symlink_before_launch) ... ok
+test_rejects_symlink_created_during_startup (test_instead_x11.OpenboxReadinessTests.test_rejects_symlink_created_during_startup) ... ok
+test_reports_missing_ewmh_when_marker_arrives_first (test_instead_x11.OpenboxReadinessTests.test_reports_missing_ewmh_when_marker_arrives_first) ... ok
+test_reports_missing_startup_marker_when_ewmh_is_ready (test_instead_x11.OpenboxReadinessTests.test_reports_missing_startup_marker_when_ewmh_is_ready) ... ok
+test_second_xprop_uses_remaining_shared_deadline (test_instead_x11.OpenboxReadinessTests.test_second_xprop_uses_remaining_shared_deadline) ... ok
+test_startup_command_quotes_path_as_one_argument (test_instead_x11.OpenboxReadinessTests.test_startup_command_quotes_path_as_one_argument) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK
