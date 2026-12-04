@@ -1,0 +1,9 @@
+AGENTS.md совпадает с main
+CLAUDE.md совпадает с main
+069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19  /workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/nlb_sdl
+{
+  "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+  "repo": "/workspace/pr82-final-63e0153.r5OEBwIW/checkout",
+  "environment": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+  "player_sha256": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19"
+}

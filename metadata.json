@@ -1,0 +1,208 @@
+{
+  "tested_head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+  "main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "ue": "67f7de82bf8007c680908d98d0c8033517a52cde",
+  "protocol_evidence_sha": "cb199d73f3fb86b1132bb8e30524db02d5222470",
+  "original_tester_evidence_sha": "ed5dfa56eec9903d00437821593ff6debbf438c1",
+  "same_tester_container": true,
+  "github": {
+    "pr": {
+      "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+      "base": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+      "draft": true,
+      "state": "open"
+    },
+    "ci": {
+      "run": 283,
+      "attempt": 1,
+      "success": 28,
+      "url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47305856936"
+    }
+  },
+  "build_manifest": {
+    "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+    "repo": "/workspace/pr82-final-63e0153.r5OEBwIW/checkout",
+    "environment": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+    "player_sha256": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19"
+  },
+  "shared_inputs": {
+    "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+    "prefix_key": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+    "protected_before": {
+      "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/ready.json": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7",
+      "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/manifest.json": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7",
+      "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/nlb_sdl": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19",
+      "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/build-manifest.json": "3367fef3a1360b0b7c479006a1dafa9491df17230d8f6e1c37efc5023f71b9e7"
+    },
+    "pins": {
+      "instead": {
+        "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+        "repository": "instead-hub/instead"
+      },
+      "instead-am_i_a_monster_vn": {
+        "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+        "repository": "nlbproject/instead-am_i_a_monster_vn"
+      },
+      "wolfman": {
+        "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+        "repository": "nlbproject/wolfman"
+      }
+    },
+    "route_sha256": "a30ced32f51d249054126b5993f2530d7c7dd98eb7f24fec067f4557a8492352",
+    "original_files": {
+      "tools/cloud/check-x11.py": "bfb5276cb2aed1e869d36f8fa649f532e87c7304d496fc967325e24f4cfb1b60",
+      "tools/cloud/common.py": "2c7dd896a3f2e76d354f962e598a741d15cd0c24eea7de2356f72c5d8d13d283",
+      "tools/cloud/dependencies.lock": "0c6dc190c2b0039496f34864ff09915580349aa8b48a1ff7b5b282d74bca8592",
+      "tests/differential/run_route.py": "001011c5e3c784a78d3d6638a215e8a32c666b547613cde0d03b528a576e44de",
+      "tests/differential/instead_x11.py": "ed5fbb9805f4432e41a4ea1b917bddc55e6c394f44349a421483c9411c2f0a67",
+      "tests/differential/route_validation.py": "2af3567f215a5845a321f57859fdc68cb8cd1d6e52fd645b5907ceb8c928b1ed",
+      "tools/check_state_log.py": "9f1e475fec1706e1ad17e07f67b46d12bc9e415b36115e1e888d45adb77d0473"
+    },
+    "runner_copy": "caa39c0415b5eedb93ccb642900cebb10760a827c91d32bd2983c38f67b5bb23",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "<RUN>/diagnostic-copy/tools/cloud/check-x11.py",
+      "<RUN>",
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "<RUN>/diagnostic-copy/tests/differential/run_route.py",
+      "--route",
+      "/workspace/pr82-final-63e0153.r5OEBwIW/checkout/tests/differential/routes/wolfman-opening.json",
+      "--runtime",
+      "nlbnavigator",
+      "--timeout",
+      "180",
+      "--player",
+      "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/nlb_sdl",
+      "--book",
+      "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/wolfman",
+      "--theme",
+      "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/instead-am_i_a_monster_vn/themes/default",
+      "--base-theme",
+      "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/instead/themes/default",
+      "--output",
+      "<RUN>/nlbnavigator"
+    ]
+  },
+  "cases": {
+    "A1": {
+      "relative_run": "runs/task.fJniv2yl",
+      "exit": 0,
+      "strict": true,
+      "started_utc": "2026-12-04T18:48:46.753741057Z",
+      "finished_utc": "2026-12-04T18:49:12.886849985Z",
+      "process": {
+        "exit": 0,
+        "pid": 3221,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "3221": 0,
+          "3233": 0,
+          "3222": 0
+        },
+        "seconds": 24.494
+      },
+      "steps": [
+        "title",
+        "opening",
+        "opening-next-portion",
+        "opening-choices",
+        "jump-over-fence",
+        "robbery-final-portion",
+        "robbery-choices"
+      ],
+      "ok": true,
+      "errors": [],
+      "observation_exit": null,
+      "observation_age_s": null,
+      "state_log_at_end": true,
+      "x11_session": {
+        "runner_pid": 3243,
+        "player": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/nlb_sdl",
+        "display": ":199",
+        "xauthority": "/workspace/pr82-sdl-ab-63e0153.QG01KoiT/runs/task.fJniv2yl/logs/nlbnavigator/profile/tmp/xvfb-run.qWPYDx/Xauthority",
+        "launch_ns": 2078132546175
+      },
+      "openbox_startup": null,
+      "check_x11_sha256": "bfb5276cb2aed1e869d36f8fa649f532e87c7304d496fc967325e24f4cfb1b60",
+      "runner_log_bytes": 1777,
+      "runner_log_sha256": "ad7fd73265a6f7a552c8a2091fccf7141d0a314ebd539309084e072e97008979",
+      "runner_log_readable_copy": null,
+      "observation_triggered": false
+    },
+    "B1": {
+      "relative_run": "runs/task.6saE0rvD",
+      "exit": 0,
+      "strict": true,
+      "started_utc": "2026-12-04T18:49:34.715980510Z",
+      "finished_utc": "2026-12-04T18:50:00.927177030Z",
+      "process": {
+        "exit": 0,
+        "pid": 3646,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "3646": 0,
+          "3647": 0,
+          "3659": 0
+        },
+        "seconds": 24.91
+      },
+      "steps": [
+        "title",
+        "opening",
+        "opening-next-portion",
+        "opening-choices",
+        "jump-over-fence",
+        "robbery-final-portion",
+        "robbery-choices"
+      ],
+      "ok": true,
+      "errors": [],
+      "observation_exit": null,
+      "observation_age_s": null,
+      "state_log_at_end": true,
+      "x11_session": {
+        "runner_pid": 3710,
+        "player": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/nlb_sdl",
+        "display": ":199",
+        "xauthority": "/workspace/pr82-sdl-ab-63e0153.QG01KoiT/runs/task.6saE0rvD/logs/nlbnavigator/profile/tmp/xvfb-run.aCHrT8/Xauthority",
+        "launch_ns": 2125927732297
+      },
+      "openbox_startup": {
+        "pid": 3676,
+        "window": "0x20011f",
+        "marker": "/workspace/pr82-sdl-ab-63e0153.QG01KoiT/runs/task.6saE0rvD/logs/nlbnavigator/profile/.openbox-started",
+        "started_ns": 2125420910023,
+        "ready_ns": 2125822600830
+      },
+      "check_x11_sha256": "cf9daa90e29bbbe71d32cb05b4afd52f369b4eab88873a17fb9457066e38f164",
+      "runner_log_bytes": 1777,
+      "runner_log_sha256": "22398ef41b8a32eec085b3e6d9a12da3b61d1fe2917a1ebe3dafffd1a5b748fa",
+      "runner_log_readable_copy": null,
+      "observation_triggered": false
+    }
+  },
+  "series_order": [
+    "A1",
+    "B1"
+  ],
+  "runtime_scope": "Диагностический SDL-этап wolfman-opening",
+  "tool_versions": {
+    "Python": "3.12.14",
+    "Openbox": "3.6.1-12+b2",
+    "Xvfb": "2:21.1.16-1.3+deb13u4",
+    "SDL3": "3.4.18"
+  },
+  "prefix_inventory_sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115"
+}

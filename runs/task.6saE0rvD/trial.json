@@ -1,0 +1,75 @@
+{
+  "variant": "B",
+  "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "prefix_key": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+  "protected_before": {
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/ready.json": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/manifest.json": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7",
+    "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/nlb_sdl": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19",
+    "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/build-manifest.json": "3367fef3a1360b0b7c479006a1dafa9491df17230d8f6e1c37efc5023f71b9e7"
+  },
+  "original_files": {
+    "tools/cloud/check-x11.py": "bfb5276cb2aed1e869d36f8fa649f532e87c7304d496fc967325e24f4cfb1b60",
+    "tools/cloud/common.py": "2c7dd896a3f2e76d354f962e598a741d15cd0c24eea7de2356f72c5d8d13d283",
+    "tools/cloud/dependencies.lock": "0c6dc190c2b0039496f34864ff09915580349aa8b48a1ff7b5b282d74bca8592",
+    "tests/differential/run_route.py": "001011c5e3c784a78d3d6638a215e8a32c666b547613cde0d03b528a576e44de",
+    "tests/differential/instead_x11.py": "ed5fbb9805f4432e41a4ea1b917bddc55e6c394f44349a421483c9411c2f0a67",
+    "tests/differential/route_validation.py": "2af3567f215a5845a321f57859fdc68cb8cd1d6e52fd645b5907ceb8c928b1ed",
+    "tools/check_state_log.py": "9f1e475fec1706e1ad17e07f67b46d12bc9e415b36115e1e888d45adb77d0473"
+  },
+  "diagnostic_files": {
+    "tools/cloud/check-x11.py": "cf9daa90e29bbbe71d32cb05b4afd52f369b4eab88873a17fb9457066e38f164",
+    "tools/cloud/common.py": "2c7dd896a3f2e76d354f962e598a741d15cd0c24eea7de2356f72c5d8d13d283",
+    "tools/cloud/dependencies.lock": "0c6dc190c2b0039496f34864ff09915580349aa8b48a1ff7b5b282d74bca8592",
+    "tests/differential/run_route.py": "caa39c0415b5eedb93ccb642900cebb10760a827c91d32bd2983c38f67b5bb23",
+    "tests/differential/instead_x11.py": "ed5fbb9805f4432e41a4ea1b917bddc55e6c394f44349a421483c9411c2f0a67",
+    "tests/differential/route_validation.py": "2af3567f215a5845a321f57859fdc68cb8cd1d6e52fd645b5907ceb8c928b1ed",
+    "tools/check_state_log.py": "9f1e475fec1706e1ad17e07f67b46d12bc9e415b36115e1e888d45adb77d0473"
+  },
+  "diffs": {
+    "run-route-timeout.diff": "f96af71ef2f6d3d6099eb3380fa84fbd7d3acfa59074724e0adc94d4ebf39a33",
+    "check-x11-startup.diff": "e80d67dd942a352857b65a2fce7f8baf9d501954e280f1a1ab6d4d4d45e6f0f3"
+  },
+  "route_sha256": "a30ced32f51d249054126b5993f2530d7c7dd98eb7f24fec067f4557a8492352",
+  "cwd": "/workspace/pr82-final-63e0153.r5OEBwIW/checkout",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/pr82-sdl-ab-63e0153.QG01KoiT/runs/task.6saE0rvD/diagnostic-copy/tools/cloud/check-x11.py",
+    "/workspace/pr82-sdl-ab-63e0153.QG01KoiT/runs/task.6saE0rvD",
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/pr82-sdl-ab-63e0153.QG01KoiT/runs/task.6saE0rvD/diagnostic-copy/tests/differential/run_route.py",
+    "--route",
+    "/workspace/pr82-final-63e0153.r5OEBwIW/checkout/tests/differential/routes/wolfman-opening.json",
+    "--runtime",
+    "nlbnavigator",
+    "--timeout",
+    "180",
+    "--player",
+    "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.A8oFrgCq/build/nlb_sdl",
+    "--book",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/wolfman",
+    "--theme",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/instead-am_i_a_monster_vn/themes/default",
+    "--base-theme",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/instead/themes/default",
+    "--output",
+    "/workspace/pr82-sdl-ab-63e0153.QG01KoiT/runs/task.6saE0rvD/nlbnavigator"
+  ],
+  "supervisor_s": 195,
+  "player_s": 180,
+  "display_start": 199
+}

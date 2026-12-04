@@ -1,0 +1,5 @@
+e80d67dd942a352857b65a2fce7f8baf9d501954e280f1a1ab6d4d4d45e6f0f3  ./diagnostic/check-x11-startup.diff
+0208728588aacba9512bca984e93c3fb832ca5f769899db5e2d8d8dc163465ea  ./diagnostic/observe-sdl.py
+f96af71ef2f6d3d6099eb3380fa84fbd7d3acfa59074724e0adc94d4ebf39a33  ./diagnostic/run-route-timeout.diff
+cccc1ad3126f1880cc1ded4826f8f7f8568641f8842fa2eef33b359376f39ac7  ./diagnostic/run-sdl-ab.py
+3bc00e9b78a958675bb9195ab355329dcfef6db6ceb30b27ee9111a342e0025e  ./diagnostic/run-sdl-ab.sh

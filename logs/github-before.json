@@ -1,0 +1,14 @@
+{
+  "pr": {
+    "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+    "base": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+    "draft": true,
+    "state": "open"
+  },
+  "ci": {
+    "run": 283,
+    "attempt": 1,
+    "success": 28,
+    "url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47305856936"
+  }
+}

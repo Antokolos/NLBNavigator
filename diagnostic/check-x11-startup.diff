@@ -1,0 +1,66 @@
+diff --git a/tools/cloud/check-x11.py b/tools/cloud/check-x11.py
+--- a/tools/cloud/check-x11.py
++++ b/tools/cloud/check-x11.py
+@@ -1,6 +1,7 @@
+ """Команда внутри отдельного Xvfb. Openbox принадлежит только этому запуску."""
+ from contextlib import contextmanager
+ import ctypes
++import json
+ import os
+ from pathlib import Path
+ import re
+@@ -26,24 +27,38 @@
+         stream.write(original.replace("</applications>", (
+             '<application class="*"><decor>no</decor><maximized>yes</maximized></application>'
+             "</applications>")))
++    # Используем те же проверки, что и Linux-раннер INSTEAD.
++    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tests/differential"))
++    from instead_x11 import openbox_command, run_command, wait_openbox
++
++    home = Path(os.environ["HOME"])
++    if home.resolve(strict=True) != home or home.stat().st_uid != os.getuid() or home.stat().st_mode & 0o077:
++        raise RuntimeError("Нужен новый приватный профиль Openbox")
++    marker = home / ".openbox-started"
++    command = openbox_command(config, marker)
++    root_property = None
++
++    def xprop(argv, timeout):
++        nonlocal root_property
++        result = run_command(argv, timeout)
++        if argv[1] == "-root":
++            root_property = result.stdout
++        else:
++            (log / "xprop.txt").write_text(root_property + "\n" + result.stdout + "\n")
++        return result
++
+     with (log / "openbox.log").open("xb") as stream:
+-        wm = subprocess.Popen(["openbox", "--sm-disable", "--config-file", config],
+-                              stdout=stream, stderr=subprocess.STDOUT)
++        started_ns = time.monotonic_ns()
++        wm = subprocess.Popen(command, stdout=stream, stderr=subprocess.STDOUT)
+         try:
+-            deadline = time.monotonic() + 8
+-            while time.monotonic() < deadline and wm.poll() is None:
+-                result = output(["xprop", "-root", "_NET_SUPPORTING_WM_CHECK"])
+-                match = re.search(r"window id # (0x[0-9a-f]+)", result)
+-                if match:
+-                    properties = output(["xprop", "-id", match[1],
+-                                         "_NET_SUPPORTING_WM_CHECK", "_NET_WM_NAME"])
+-                    (log / "xprop.txt").write_text(result + "\n" + properties + "\n")
+-                    if match[1] in properties and '"Openbox"' in properties:
+-                        print("Живой Openbox подтвердил EWMH", flush=True)
+-                        yield
+-                        return
+-                time.sleep(0.15)
+-            raise RuntimeError("Openbox не подтвердил EWMH")
++            window = wait_openbox(wm, xprop, startup_marker=marker, timeout=8)
++            with (log / "openbox-startup.json").open("x", encoding="utf-8") as diagnostics:
++                json.dump({"pid": wm.pid, "window": window, "marker": str(marker),
++                           "started_ns": started_ns, "ready_ns": time.monotonic_ns()},
++                          diagnostics, ensure_ascii=False)
++                diagnostics.write("\n")
++            print("Живой Openbox подтвердил EWMH и startup-маркер", flush=True)
++            yield
+         finally:
+             if wm.poll() is None:
+                 wm.terminate()

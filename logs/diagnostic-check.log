@@ -1,0 +1,5 @@
+./diagnostic/check-x11-startup.diff: OK
+./diagnostic/observe-sdl.py: OK
+./diagnostic/run-route-timeout.diff: OK
+./diagnostic/run-sdl-ab.py: OK
+./diagnostic/run-sdl-ab.sh: OK
