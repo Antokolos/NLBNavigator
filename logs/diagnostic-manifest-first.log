@@ -1,0 +1,1 @@
+exit=1: первый фильтр ожидал diagnostic/, а в manifest указан ./diagnostic/; файлы ещё не были скачаны.

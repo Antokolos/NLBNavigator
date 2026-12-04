@@ -1,0 +1,6 @@
+65d11b3568a66c7c1baf3be9d1d9fcafde9e9f5f584cc9c3cde7a3139f488108  ./diagnostic/candidate-openbox-startup.diff
+030fb16f40e2b133144d60e429a620bd9ba4c34ad692d597e0b9fa68ace6217a  ./diagnostic/diagnostic-delay.diff
+9a3dc869e94d16d897e872176706d57a8c6eb444d3783114ada0478dcbdb9518  ./diagnostic/local-check.py
+cdba6ad560a937a31e85c7130c3a30db0af06e9be4b9e4e552f948058a5d26b4  ./diagnostic/observe-openbox.c
+c560fa66c70f0d56b5d76872148bf3399dcf5bc59d760240431f55c9fc1c84ba  ./diagnostic/openbox-observer.sh
+864bef37802792f14225e55828b2c7bd68bb1cebad7634dc73c59dd24840ebde  ./diagnostic/run-ab-case.sh

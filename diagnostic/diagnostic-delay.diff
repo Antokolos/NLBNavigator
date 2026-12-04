@@ -1,0 +1,13 @@
+--- a/tests/differential/run_route.py
++++ b/tests/differential/run_route.py
+@@ -1765,6 +1765,10 @@
+                                   start_new_session=True)
+             diagnostics.event("started", argv=command, pid=wm.pid)
+             diagnostics.event("ready", window_id=wait_openbox(wm, run_command))
++            if os.environ.get("NLB_DIAG_OPENBOX_DELAY") == "0.75":
++                diagnostics.event("diagnostic_delay_begin", seconds=0.75)
++                time.sleep(0.75)
++                diagnostics.event("diagnostic_delay_end")
+         diagnostics.phase = "player_start"
+         command = [
+                 binary, "-nosound", "-noautosave",

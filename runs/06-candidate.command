@@ -1,0 +1,1 @@
+env -u BASH_ENV -u LD_PRELOAD -u NLB_DIAG_OPENBOX_DELAY -u NLB_DIAG_WM_OBSERVER bash --noprofile --norc /workspace/pr82-tester-ab.ixO2WGZQ/clean-shell.sh /workspace/pr82-openbox-ab.XZTknqex/private-06-candidate bash /workspace/pr82-openbox-ab.XZTknqex/run-candidate-v2.sh 

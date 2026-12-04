@@ -1,0 +1,31 @@
+{
+  "build_manifest": {
+    "head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+    "repo": "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/checkout",
+    "environment": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+    "player_sha256": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19"
+  },
+  "key": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+  "prefix": "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "binary_checksums": {
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/task.G9MYYuaD/build/nlb_sdl": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/instead/bin/sdl-instead": "3b7fcf37ab7d14a215c8b6d9e356f5740eb6ca3d2bcdf89fb69a466066eace79",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/ready.json": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/manifest.json": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7"
+  },
+  "prefix_inventory_sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115"
+}

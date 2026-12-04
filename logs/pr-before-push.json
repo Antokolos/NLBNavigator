@@ -1,0 +1,8 @@
+{
+  "number": 82,
+  "state": "open",
+  "draft": true,
+  "head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+  "base": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "head_ref": "infra/codex-cloud-profiles"
+}

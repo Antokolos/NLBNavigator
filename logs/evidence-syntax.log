@@ -1,0 +1,12 @@
+bash -n audit/clean-shell.sh
+exit=0
+bash -n audit/run-candidate-v2.sh
+exit=0
+bash -n audit/run-candidate.sh
+exit=0
+bash -n audit/run-case.sh
+exit=0
+bash -n diagnostic/openbox-observer.sh
+exit=0
+bash -n diagnostic/run-ab-case.sh
+exit=0

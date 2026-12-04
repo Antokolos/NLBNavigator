@@ -1,0 +1,6 @@
+./diagnostic/candidate-openbox-startup.diff: OK
+./diagnostic/diagnostic-delay.diff: OK
+./diagnostic/local-check.py: OK
+./diagnostic/observe-openbox.c: OK
+./diagnostic/openbox-observer.sh: OK
+./diagnostic/run-ab-case.sh: OK

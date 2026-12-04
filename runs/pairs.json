@@ -1,0 +1,51 @@
+{
+  "pairs": {
+    "01-A": {
+      "exit": 1,
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.230212656999356,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "report": {},
+      "path": "runs/openbox-A.jPQtzxmz"
+    },
+    "02-B": {
+      "exit": 0,
+      "failure": null,
+      "report": {
+        "steps": 7,
+        "ok": true,
+        "errors": []
+      },
+      "path": "runs/openbox-B.agclfAtJ"
+    },
+    "03-B": {
+      "exit": 0,
+      "failure": null,
+      "report": {
+        "steps": 7,
+        "ok": true,
+        "errors": []
+      },
+      "path": "runs/openbox-B.8irU4GVG"
+    },
+    "04-A": {
+      "exit": 1,
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.416839489999802,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "report": {},
+      "path": "runs/openbox-A.SZCvxGGr"
+    }
+  },
+  "test_candidate": true
+}
