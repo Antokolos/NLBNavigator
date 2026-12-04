@@ -7,7 +7,7 @@
 - Debian trixie amd64. APT читает подписанный снимок `20261123T000000Z` и локальный статус базового образа. `apt-get --download-only` и `dpkg-deb -x` работают в префиксе. Манифесты `base-packages.tsv` и `debian-packages.tsv` фиксируют обе части разрешения зависимостей.
 - Обёртка опирается на базовый образ Codex с GCC/G++, Git, HTTPS, Debian keyring и проверенным Python `3.12.14` с Pillow `13.0.0`. Если закреплённого интерпретатора или Pillow по пути из `dependencies.lock` нет, Setup сообщает об ошибке. Системный Python может иметь другую версию и рассматривается отдельно.
 - `dependencies.lock` фиксирует SDL3 `3.4.18`, mixer `3.2.4`, INSTEAD `3.5.2` и их SHA‑512. Image `3.2.4`, ttf `3.2.2`, SDL2 и LuaJIT приходят из Debian. INSTEAD собран из `85c0244fb04fb0359135bc45165b2d2d02d22d53`. Java-слой использует [Corretto 21.0.13.1.2](https://github.com/corretto/corretto-21/releases/tag/21.0.13.1.2) и Apache Maven `3.9.9`. Их хеши проверяются до извлечения.
-- Рецепт использует Xvfb, Openbox, x11-utils, xauth, xdotool, ImageMagick и D-Bus. Изолированный Doctor проверяет живой Openbox и EWMH, четыре реальные SDL3-библиотеки, SDL_Init с `x11` и `dummy`, полный PNG 1920×1080 и reaping потомков. Dummy подтверждает только запуск этого аудиодрайвера.
+- Рецепт использует Xvfb, Openbox, x11-utils, xauth, xdotool, ImageMagick и D-Bus. Doctor и SDL smoke подтверждают живой Openbox, EWMH и новый файл `--startup` в приватном профиле за общий срок до 8 секунд. Doctor проверяет четыре реальные SDL3-библиотеки, SDL_Init с `x11` и `dummy`, полный PNG 1920×1080 и reaping потомков. Dummy подтверждает только запуск этого аудиодрайвера.
 - Активация предпочтёт локальные SDL3 и mixer в pkg-config. Свежая конфигурация CMake получает четыре явных `SDL3*_DIR`, после сборки проверяется результат `ldd`. CI сохраняет свой отдельный профиль vcpkg.
 - `NLB_ENV` и `NLB_CLOUD_ROOT` определяются установленным `activate.sh`. Повторный `source` этого файла сохраняет PATH. При другом активном префиксе нужна новая оболочка. `NLB_JOBS` вычисляется по CPU affinity и квоте cgroup v2, допустимо положительное переопределение в пределах квоты. Сборочные include/lib/sysroot-переменные передаются только сборке зависимостей. Профили GUI, CMake и Maven принадлежат отдельным дочерним процессам.
 
@@ -26,8 +26,9 @@ export NLB_CLOUD_RECIPE_REF=APPROVED_FULL_SHA
 cd "$NLB_REPO"
 [[ "$NLB_CLOUD_RECIPE_REF" =~ ^[a-f0-9]{40}$ ]]
 git cat-file -e "$NLB_CLOUD_RECIPE_REF^{commit}"
-git diff --quiet "$NLB_CLOUD_RECIPE_REF" -- tools/cloud tests/differential/save_load_process.py
-test -z "$(git --no-optional-locks status --porcelain -- tools/cloud tests/differential/catalog.json tests/differential/save_load_process.py)"
+recipe_paths=(tools/cloud tests/differential/save_load_process.py tests/differential/instead_x11.py)
+git diff --quiet "$NLB_CLOUD_RECIPE_REF" -- "${recipe_paths[@]}"
+test -z "$(git --no-optional-locks status --porcelain -- "${recipe_paths[@]}" tests/differential/catalog.json)"
 exec bash tools/cloud/setup.sh --profile developer
 ```
 
@@ -37,7 +38,7 @@ exec bash tools/cloud/setup.sh --profile developer
 
 ## Повторное использование и размещение
 
-Ключ `ready.json` учитывает профиль, содержимое рецепта, проверенный наблюдатель, пины и ABI базового образа. `recipe_files` включает файлы `.sh`, `.py`, `.lock` и `.c` верхнего уровня `tools/cloud/` (в том числе `lua-run.c`) и `tests/differential/save_load_process.py`. Пины входят в ключ отдельным полем. Документация профилей и тесты обвязки сверяются с проверенным Git ref, их содержимое в ключ установки не входит.
+Ключ `ready.json` учитывает профиль, содержимое рецепта, проверенные модули наблюдения и X11, пины и ABI базового образа. `recipe_files` включает файлы `.sh`, `.py`, `.lock` и `.c` верхнего уровня `tools/cloud/` (в том числе `lua-run.c`), `tests/differential/save_load_process.py` и `tests/differential/instead_x11.py`. Оба модуля защищены проверками рабочего дерева и соответствия проверенному Git ref. Пины входят в ключ отдельным полем. Документация профилей и тесты обвязки сверяются с проверенным Git ref, их содержимое в ключ установки не входит.
 
 Повторный Setup с совпавшим ключом запускает Doctor. `maintenance.sh --check developer` или `--check tester` выполняет ту же проверку без переустановки. Doctor, `build.sh`, `smoke.sh`, `check-lua.sh` и `nlb-maven.sh` до активации проверяют канонические корни, владельца и границы монтирования, манифест и маркер готовности, а также установленные копии `activate.sh`, `common.py` и `dependencies.lock`. Во время подготовки Setup и Doctor сверяют локальный манифест до создания атомарного `ready.json`. Doctor пишет диагностику под `NLB_RUN_ROOT`, вне установки. Отказ оставляет журнал и неполный префикс для диагностики.
 
@@ -47,7 +48,7 @@ exec bash tools/cloud/setup.sh --profile developer
 
 ## Свежая сборка и локальная приёмка
 
-После проверки профиля активируйте `$NLB_CLOUD_ROOT/activate.sh` из чистого Bash. Сборку и smoke запускайте последовательно. `build.sh` требует чистый checkout и новый build, пишет SHA, хеш плеера и ключ среды. `smoke.sh` использует штатный runner и проверяет происхождение бинарника и семь шагов каждого отчёта. Для INSTEAD используется `--isolated-x11 --timeout 360` без вложенного Xvfb. SDL проверяется на своём Xvfb с Openbox и dummy audio. Compare получает тот же `--route` и запускается после двух выходов `0`.
+После проверки профиля активируйте `$NLB_CLOUD_ROOT/activate.sh` из чистого Bash. Сборку и smoke запускайте последовательно. `build.sh` требует чистый checkout и новый build, пишет SHA, хеш плеера и ключ среды. `smoke.sh` использует штатный runner и проверяет происхождение бинарника и семь шагов каждого отчёта. Для INSTEAD используется `--isolated-x11 --timeout 360` без вложенного Xvfb. SDL проверяется на своём Xvfb с Openbox и dummy audio. При тайм-ауте SDL доступный вывод остаётся в `nlbnavigator/runner.log`, а прогон завершается ошибкой. Compare получает тот же `--route` и запускается после двух выходов `0`.
 
 ```bash
 run=$(bash tools/cloud/maintenance.sh --new-run)

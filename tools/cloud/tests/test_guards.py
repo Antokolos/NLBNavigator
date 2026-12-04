@@ -1,5 +1,6 @@
 """Предохранители Setup без изменения готовых префиксов и без сети."""
 import importlib.util
+from io import BytesIO
 import json
 import os
 from pathlib import Path
@@ -145,6 +146,40 @@ class Guards(unittest.TestCase):
         result = self.invoke("check-lua.sh", [], prefix, runs)
         self.assert_rejected(result, "Маркер готовности не соответствует проверенному рецепту")
         self.assertEqual(list(runs.iterdir()), [])
+
+    def test_recipe_rejects_changed_x11_helper(self):
+        repo = self.root / "changed-x11"
+        repo.mkdir()
+        helper = "tests/differential/instead_x11.py"
+        content = common.run(["git", "-C", self.repo, "archive", self.head, "tools/cloud",
+                              common.CATALOG, common.SUPERVISOR, helper], stdout=subprocess.PIPE).stdout
+        with tarfile.open(fileobj=BytesIO(content)) as archive:
+            archive.extractall(repo, filter="data")
+        env = dict(os.environ, GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL="/dev/null")
+        git = ["git", "-C", repo, "-c", "user.name=Тест", "-c", "user.email=test@example.invalid"]
+        common.run([*git, "init", "-q", "--template="], env=env)
+        common.run([*git, "add", "."], env=env)
+        common.run([*git, "commit", "-qm", "Проверенный рецепт"], env=env)
+        ref = common.git(repo, "rev-parse", "HEAD")
+        path = repo / helper
+
+        with patch.object(common, "SCRIPTS", repo / "tools/cloud"):
+            manifest = common.recipe(repo, ref, "tester")
+            with path.open("a", encoding="utf-8") as stream:
+                stream.write("\n# Изменение вне проверенного ref\n")
+            with self.subTest("Рабочее дерево"), self.assertRaisesRegex(ValueError, "входы изменены"):
+                common.recipe(repo, ref, "tester")
+            common.run([*git, "add", helper], env=env)
+            common.run([*git, "commit", "-qm", "Изменённый модуль X11"], env=env)
+            with self.subTest("Чистый HEAD с изменённым модулем"):
+                with self.assertRaises(subprocess.CalledProcessError) as rejected:
+                    common.recipe(repo, ref, "tester")
+                self.assertEqual(rejected.exception.returncode, 1)
+            new_head = common.git(repo, "rev-parse", "HEAD")
+            changed = common.recipe(repo, new_head, "tester")
+        self.assertEqual(changed["recipe_files"][helper], common.digest(path))
+        self.assertNotEqual(manifest["recipe_files"][helper], changed["recipe_files"][helper])
+        self.assertNotEqual(manifest["key"], changed["key"])
 
     def test_maven_refuses_run_root_inside_checkout_before_creating_task(self):
         prefix, _ = self.prefix_fixture("maven-overlap")

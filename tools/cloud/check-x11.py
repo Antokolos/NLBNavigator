@@ -6,11 +6,13 @@ from pathlib import Path
 import re
 import subprocess
 import sys
-import time
 
 from PIL import Image
 
-from common import lock, output, run
+from common import lock, output, run, safe_path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tests/differential"))
+from instead_x11 import openbox_command, run_command, wait_openbox
 
 
 @contextmanager
@@ -18,7 +20,13 @@ def window_manager(log):
     if not os.environ.get("DBUS_SESSION_BUS_ADDRESS"):
         raise RuntimeError("Отсутствует частная сессия D-Bus")
     root = Path(os.environ["NLB_ENV"])
-    config = Path(os.environ["XDG_CONFIG_HOME"]) / "openbox.xml"
+    home = safe_path(Path(os.environ["HOME"]))
+    config_dir = safe_path(Path(os.environ["XDG_CONFIG_HOME"]))
+    if home == log or not home.is_relative_to(log) or home.stat().st_mode & 0o077 or config_dir != home / "config":
+        raise RuntimeError("Нужен приватный профиль Openbox текущего запуска")
+    config = config_dir / "openbox.xml"
+    marker = home / ".openbox-started"
+    command = openbox_command(config, marker)
     original = (root / "debian/etc/xdg/openbox/rc.xml").read_text()
     if original.count("</applications>") != 1:
         raise RuntimeError("Не найдена секция приложений Openbox")
@@ -26,24 +34,23 @@ def window_manager(log):
         stream.write(original.replace("</applications>", (
             '<application class="*"><decor>no</decor><maximized>yes</maximized></application>'
             "</applications>")))
+    root_property = ""
+
+    def xprop(argv, timeout):
+        nonlocal root_property
+        result = run_command(argv, timeout)
+        if argv[1] == "-root":
+            root_property = result.stdout.strip()
+        else:
+            (log / "xprop.txt").write_text(root_property + "\n" + result.stdout.strip() + "\n")
+        return result
+
     with (log / "openbox.log").open("xb") as stream:
-        wm = subprocess.Popen(["openbox", "--sm-disable", "--config-file", config],
-                              stdout=stream, stderr=subprocess.STDOUT)
+        wm = subprocess.Popen(command, stdout=stream, stderr=subprocess.STDOUT)
         try:
-            deadline = time.monotonic() + 8
-            while time.monotonic() < deadline and wm.poll() is None:
-                result = output(["xprop", "-root", "_NET_SUPPORTING_WM_CHECK"])
-                match = re.search(r"window id # (0x[0-9a-f]+)", result)
-                if match:
-                    properties = output(["xprop", "-id", match[1],
-                                         "_NET_SUPPORTING_WM_CHECK", "_NET_WM_NAME"])
-                    (log / "xprop.txt").write_text(result + "\n" + properties + "\n")
-                    if match[1] in properties and '"Openbox"' in properties:
-                        print("Живой Openbox подтвердил EWMH", flush=True)
-                        yield
-                        return
-                time.sleep(0.15)
-            raise RuntimeError("Openbox не подтвердил EWMH")
+            wait_openbox(wm, xprop, startup_marker=marker, timeout=8)
+            print("Живой Openbox подтвердил EWMH и startup-маркер", flush=True)
+            yield
         finally:
             if wm.poll() is None:
                 wm.terminate()

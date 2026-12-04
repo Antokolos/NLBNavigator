@@ -14,7 +14,10 @@ WORKSPACE = Path("/workspace")
 SCRIPTS = Path(__file__).resolve().parent
 CATALOG = "tests/differential/catalog.json"
 SUPERVISOR = "tests/differential/save_load_process.py"
-RECIPE_PATHS = ("tools/cloud", CATALOG, SUPERVISOR)
+X11_HELPER = "tests/differential/instead_x11.py"
+RECIPE_MODULES = (SUPERVISOR, X11_HELPER)
+RECIPE_CONTENT_PATHS = ("tools/cloud", *RECIPE_MODULES)
+RECIPE_PATHS = (*RECIPE_CONTENT_PATHS, CATALOG)
 
 
 def run(command, **kwargs):
@@ -103,7 +106,7 @@ def recipe(repo, ref, profile):
     if status:
         raise ValueError("Рабочие файлы рецепта или его входы изменены")
     run(["git", "--no-optional-locks", "-C", repo, "diff", "--quiet", ref, "HEAD", "--",
-         "tools/cloud", SUPERVISOR])
+         *RECIPE_CONTENT_PATHS])
     loader = importlib.util.spec_from_file_location("wolfman_pins", SCRIPTS / "wolfman-pins.py")
     module = importlib.util.module_from_spec(loader)
     loader.loader.exec_module(module)
@@ -113,7 +116,7 @@ def recipe(repo, ref, profile):
     files = {str(path.relative_to(repo)): digest(path)
              for path in sorted(SCRIPTS.iterdir())
              if path.is_file() and path.suffix in {".py", ".sh", ".lock", ".c"}}
-    files[SUPERVISOR] = digest(repo / SUPERVISOR)
+    files.update({path: digest(repo / path) for path in RECIPE_MODULES})
     marker = {"schema": 1, "profile": profile, "pins": pins, "recipe_files": files,
               "base": {"os_release": digest("/etc/os-release"),
                        "dpkg_status": digest("/var/lib/dpkg/status"),

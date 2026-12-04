@@ -819,11 +819,21 @@ def run_nlbnavigator(args, route, output_dir):
         destination = safe_seed_path(isolated_home, relative)
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, destination)
-    completed = subprocess.run(
-        command, cwd=Path.cwd(), env=environment, stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace",
-        timeout=args.timeout
-    )
+    try:
+        completed = subprocess.run(
+            command, cwd=Path.cwd(), env=environment, stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace",
+            timeout=args.timeout
+        )
+    except subprocess.TimeoutExpired as error:
+        try:
+            if isinstance(error.stdout, bytes):
+                runner_log.write_bytes(error.stdout)
+            elif error.stdout is not None:
+                runner_log.write_text(error.stdout, encoding="utf-8")
+        except OSError as log_error:
+            print(f"[SDL] Не удалось сохранить частичный вывод: {log_error}", file=sys.stderr)
+        raise
     runner_log.write_text(completed.stdout, encoding="utf-8")
     print(completed.stdout, end="")
     # невыполненная команда — с шагом маршрута и причиной (иначе — только код возврата 2)

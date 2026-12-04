@@ -13,8 +13,9 @@ export NLB_CLOUD_RECIPE_REF=APPROVED_FULL_SHA
 cd "$NLB_REPO"
 [[ "$NLB_CLOUD_RECIPE_REF" =~ ^[a-f0-9]{40}$ ]]
 git cat-file -e "$NLB_CLOUD_RECIPE_REF^{commit}"
-git diff --quiet "$NLB_CLOUD_RECIPE_REF" -- tools/cloud tests/differential/save_load_process.py
-test -z "$(git --no-optional-locks status --porcelain -- tools/cloud tests/differential/catalog.json tests/differential/save_load_process.py)"
+recipe_paths=(tools/cloud tests/differential/save_load_process.py tests/differential/instead_x11.py)
+git diff --quiet "$NLB_CLOUD_RECIPE_REF" -- "${recipe_paths[@]}"
+test -z "$(git --no-optional-locks status --porcelain -- "${recipe_paths[@]}" tests/differential/catalog.json)"
 bash tools/cloud/maintenance.sh --check tester
 source "$NLB_CLOUD_ROOT/activate.sh"
 ```

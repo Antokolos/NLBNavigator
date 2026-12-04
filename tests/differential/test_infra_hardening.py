@@ -73,6 +73,30 @@ class SeedHomeTest(unittest.TestCase):
                         run_route.safe_seed_path(directory, value)
 
 
+class SdlTimeoutTest(unittest.TestCase):
+    def test_partial_output_preserves_the_original_timeout(self):
+        for output in (b"stdout\nstderr with invalid UTF-8: \xff", "Текст\n", None):
+            with self.subTest(output=output), tempfile.TemporaryDirectory() as directory:
+                target = Path(directory)
+                args = SimpleNamespace(player=sys.executable, book=target, theme=target, base_theme=target,
+                                       player_arg=None, seed_home=None, timeout=180)
+                error = subprocess.TimeoutExpired([sys.executable], args.timeout, output=output)
+                route = {"window": {"width": 1920, "height": 1080}}
+                with mock.patch.object(run_route, "script_for_nlbnavigator", return_value=("", {}, 0)), \
+                     mock.patch.object(run_route.subprocess, "run", side_effect=error), \
+                     self.assertRaises(subprocess.TimeoutExpired) as caught:
+                    run_route.run_nlbnavigator(args, route, target)
+                self.assertIs(caught.exception, error)
+                log = target / "runner.log"
+                if output is None:
+                    self.assertFalse(log.exists())
+                elif isinstance(output, bytes):
+                    self.assertEqual(log.read_bytes(), output)
+                else:
+                    self.assertEqual(log.read_text(encoding="utf-8"), output)
+                self.assertFalse((target / "route-report.json").exists())
+
+
 class InsteadOverlayTest(unittest.TestCase):
     def test_existing_overlay_with_symlink_remains_untouched(self):
         with tempfile.TemporaryDirectory() as directory:
