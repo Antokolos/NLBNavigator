@@ -2,15 +2,17 @@ import hashlib
 from importlib.util import find_spec
 import json
 from pathlib import Path
+import shlex
 import subprocess
 import sys
 import tempfile
 from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 import run_route
-from instead_x11 import CURRENT_DIAGNOSTICS, Diagnostics, check_bounds, openbox_window, run_command
+from instead_x11 import (CURRENT_DIAGNOSTICS, Diagnostics, check_bounds, openbox_command,
+                         openbox_window, run_command, wait_openbox)
 
 
 def event(seq, kind="scene", command="click true,1,960,540"):
@@ -142,6 +144,37 @@ class CaptureTests(unittest.TestCase):
         self.assertEqual((entry["rc"], entry["timeout_s"], entry["stdout"], entry["stderr"]),
                          (None, 7, "out", "err"))
 
+    def test_player_waits_past_ewmh_until_openbox_startup_marker(self):
+        game = self.directory / "game"
+        game.mkdir()
+        (game / "main.lua").touch()
+        (game / "module_ru.lua").touch()
+        theme = self.directory / "theme"
+        theme.mkdir()
+        (theme / "theme.ini").touch()
+        output = self.directory / "output"
+        runner = SimpleNamespace(game=game, base_theme=theme, instead_seed_save=None,
+                                 instead_binary=sys.executable)
+        marker = output / "instead-home" / ".openbox-started"
+        wm = SimpleNamespace(pid=123, returncode=None, poll=lambda: None)
+        started = RuntimeError("Проверочный запуск игры")
+
+        def spawn(argv, *, cwd=None, **kwargs):
+            if cwd is None:
+                return wm
+            self.assertTrue(marker.is_file(), "Игра запущена после EWMH без startup-маркера Openbox")
+            self.assertEqual(marker.parent.stat().st_mode & 0o777, 0o700)
+            raise started
+
+        with patch("run_route.subprocess.Popen", side_effect=spawn), \
+             patch("run_route.root_window", return_value=(1920, 1080)), \
+             patch("run_route.openbox_window", return_value=None), \
+             patch("instead_x11.openbox_window", return_value="0x2"), \
+             patch("instead_x11.time.sleep", side_effect=lambda _: marker.touch(exist_ok=False)), \
+             patch("run_route.stop_process_group"), self.assertRaises(RuntimeError) as caught:
+            run_route.run_instead(runner, {"steps": []}, output)
+        self.assertIs(caught.exception, started)
+
     def test_failure_retains_raw_tsv_when_cleanup_fails(self):
         game = self.directory / "game"
         game.mkdir()
@@ -185,6 +218,100 @@ class CaptureTests(unittest.TestCase):
         self.assertEqual((failure["phase"], failure["step"], failure["message"]),
                          ("capture", "title", str(primary)))
         self.assertEqual(failure["cleanup_errors"], ["player: вторичный отказ"])
+
+
+@unittest.skipIf(sys.platform == "win32", "Проверки Linux/X11")
+class OpenboxReadinessTests(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory(prefix="Openbox 'профиль' ")
+        self.addCleanup(directory.cleanup)
+        self.home = Path(directory.name)
+        self.marker = self.home / ".openbox-started"
+        self.config = self.home / "openbox.xml"
+        self.process = SimpleNamespace(returncode=17, poll=Mock(return_value=None))
+        self.now = 0.0
+        clock = patch("instead_x11.time", SimpleNamespace(monotonic=lambda: self.now,
+                                                          sleep=self.advance))
+        clock.start()
+        self.addCleanup(clock.stop)
+
+    def advance(self, seconds):
+        self.now += seconds
+
+    def test_startup_command_quotes_path_as_one_argument(self):
+        command = openbox_command(self.config, self.marker)
+        self.assertEqual(command[:-1], ["openbox", "--sm-disable", "--config-file", str(self.config),
+                                        "--startup"])
+        startup = shlex.split(command[-1])
+        self.assertEqual(startup, ["touch", "--", str(self.marker)])
+        self.assertFalse(self.marker.exists())
+        subprocess.run(startup, check=True)
+        self.assertTrue(self.marker.is_file())
+
+    def test_refuses_stale_marker_and_dangling_symlink_before_launch(self):
+        self.marker.touch()
+        with self.assertRaisesRegex(RuntimeError, "Startup-маркер Openbox уже существует"):
+            openbox_command(self.config, self.marker)
+        self.marker.unlink()
+        target = self.home / "missing"
+        self.marker.symlink_to(target)
+        with self.assertRaisesRegex(RuntimeError, "Startup-маркер Openbox уже существует"):
+            openbox_command(self.config, self.marker)
+        self.assertFalse(target.exists())
+
+    def test_rejects_symlink_created_during_startup(self):
+        target = self.home / "target"
+        target.touch()
+        self.marker.symlink_to(target)
+        with patch("instead_x11.openbox_window", return_value="0x2"), \
+             self.assertRaisesRegex(RuntimeError, "Некорректный startup-маркер"):
+            wait_openbox(self.process, Mock(), startup_marker=self.marker)
+
+    def test_reports_missing_ewmh_when_marker_arrives_first(self):
+        self.marker.touch()
+        with patch("instead_x11.openbox_window", return_value=None), \
+             self.assertRaisesRegex(RuntimeError, "не опубликовал EWMH-маркер"):
+            wait_openbox(self.process, Mock(), startup_marker=self.marker, timeout=0.125)
+        self.assertEqual(self.now, 0.125)
+
+    def test_reports_missing_startup_marker_when_ewmh_is_ready(self):
+        with patch("instead_x11.openbox_window", return_value="0x2"), \
+             self.assertRaisesRegex(RuntimeError, "не создал startup-маркер"):
+            wait_openbox(self.process, Mock(), startup_marker=self.marker, timeout=0.125)
+        self.assertEqual(self.now, 0.125)
+
+    def test_detects_process_exit_after_checking_ewmh_and_marker(self):
+        self.marker.touch()
+        self.process.poll.side_effect = [None, 17]
+        with patch("instead_x11.openbox_window", return_value="0x2"), \
+             self.assertRaisesRegex(RuntimeError, "Openbox завершился при запуске с кодом 17"):
+            wait_openbox(self.process, Mock(), startup_marker=self.marker)
+
+    def test_second_xprop_uses_remaining_shared_deadline(self):
+        budgets = []
+
+        def command(argv, timeout):
+            budgets.append(timeout)
+            if argv[1] == "-root":
+                self.advance(2.75)
+                return subprocess.CompletedProcess(argv, 0, "window id # 0x2", "")
+            self.advance(timeout)
+            raise subprocess.TimeoutExpired(argv, timeout)
+
+        with self.assertRaisesRegex(RuntimeError, "EWMH-маркер: истёк срок команды X11"):
+            wait_openbox(self.process, command, startup_marker=self.marker)
+        self.assertEqual(budgets, [3, 2.25])
+        self.assertEqual(self.now, 5)
+
+    def test_does_not_start_second_xprop_after_deadline(self):
+        def command(argv, timeout):
+            self.advance(5)
+            return subprocess.CompletedProcess(argv, 0, "window id # 0x2", "")
+
+        probe = Mock(side_effect=command)
+        with self.assertRaisesRegex(RuntimeError, "истёк срок команды X11"):
+            wait_openbox(self.process, probe, startup_marker=self.marker)
+        probe.assert_called_once_with(["xprop", "-root", "_NET_SUPPORTING_WM_CHECK"], 3)
 
 
 class AdvanceTests(unittest.TestCase):

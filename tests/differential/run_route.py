@@ -16,7 +16,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from instead_x11 import (CURRENT_DIAGNOSTICS, OPENBOX_CONFIG, WINDOW_CLASS, Diagnostics,
-                         check_bounds, command_output, geometry, openbox_window,
+                         check_bounds, command_output, geometry, openbox_command, openbox_window,
                          require_command, root_window, run_command, wait_openbox)
 from route_validation import expand_prefix, validate_route
 
@@ -819,11 +819,21 @@ def run_nlbnavigator(args, route, output_dir):
         destination = safe_seed_path(isolated_home, relative)
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, destination)
-    completed = subprocess.run(
-        command, cwd=Path.cwd(), env=environment, stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace",
-        timeout=args.timeout
-    )
+    try:
+        completed = subprocess.run(
+            command, cwd=Path.cwd(), env=environment, stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace",
+            timeout=args.timeout
+        )
+    except subprocess.TimeoutExpired as error:
+        try:
+            if isinstance(error.stdout, bytes):
+                runner_log.write_bytes(error.stdout)
+            elif error.stdout is not None:
+                runner_log.write_text(error.stdout, encoding="utf-8")
+        except OSError as log_error:
+            print(f"[SDL] Не удалось сохранить частичный вывод: {log_error}", file=sys.stderr)
+        raise
     runner_log.write_text(completed.stdout, encoding="utf-8")
     print(completed.stdout, end="")
     # невыполненная команда — с шагом маршрута и причиной (иначе — только код возврата 2)
@@ -1691,8 +1701,8 @@ def _run_instead(args, route, output_dir, diagnostics):
     overlay = output_dir / "instead-game-overlay"
     isolated_appdata = output_dir / "instead-appdata"
     isolated_home = output_dir / "instead-home"
-    for path in (isolated_appdata, isolated_home):
-        path.mkdir()
+    isolated_appdata.mkdir()
+    isolated_home.mkdir(mode=0o777 if IS_WINDOWS else 0o700)
     for name in (".config", ".local/share", ".cache"):
         (isolated_home / name).mkdir(parents=True, exist_ok=True)
     if args.instead_seed_save:
@@ -1760,11 +1770,13 @@ def _run_instead(args, route, output_dir, diagnostics):
             # тестовом профиле. Иначе Lua уже публикует новую сцену, пока окно
             # ещё показывает прежнюю и не принимает ввод во время перехода.
             (isolated_appdata / "insteadrc").write_text("fading = 0\n", encoding="utf-8")
-            command = ["openbox", "--sm-disable", "--config-file", str(config)]
+            startup_marker = isolated_home / ".openbox-started"
+            command = openbox_command(config, startup_marker)
             wm = subprocess.Popen(command, stdout=openbox_log, stderr=subprocess.STDOUT, env=env,
                                   start_new_session=True)
             diagnostics.event("started", argv=command, pid=wm.pid)
-            diagnostics.event("ready", window_id=wait_openbox(wm, run_command))
+            window_id = wait_openbox(wm, run_command, startup_marker=startup_marker)
+            diagnostics.event("ready", window_id=window_id, startup_marker=str(startup_marker))
         diagnostics.phase = "player_start"
         command = [
                 binary, "-nosound", "-noautosave",

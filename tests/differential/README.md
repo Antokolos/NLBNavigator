@@ -1,5 +1,7 @@
 # Сравнительное тестирование INSTEAD и NLBNavigator
 
+Для локального запуска в Codex Cloud см. [Linux-профили и входную проверку](../../docs/cloud/CODEX_ENVIRONMENT.md).
+
 Распределение ролей и ответственности участников приведено в [таблице ролей](TESTING_PROGRESS.md#участники-и-роли).
 
 Цель каталога — воспроизводимо проходить одну и ту же книгу в двух реализациях и
@@ -48,6 +50,13 @@ python3 tests/differential/run_route.py \
   --base-theme test-data/instead/themes/default \
   --output test-results/instead
 ~~~
+
+Linux-раннер запускает INSTEAD, когда живой Openbox подтвердил EWMH и создал
+маркер через `--startup` в новом приватном `instead-home`. Общий срок
+готовности Openbox — пять секунд, а команды проверки используют оставшееся
+время. При отказе в `x11-diagnostics.jsonl` и `failure.jsonl` остаётся фаза
+`openbox_ready`. Успешный `openbox_ready` содержит путь маркера. Обнаружение
+видимого окна игры и проверка `render_ready` идут отдельными фазами.
 
 Перед запуском проверить согласованность каталога и pinned refs:
 
