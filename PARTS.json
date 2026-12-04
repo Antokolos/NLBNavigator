@@ -1,0 +1,14 @@
+[
+  {
+    "original": "stack.oM3w28h7/runs/probe-stack-default.IX7OCtwN/poll-stack.txt",
+    "parts": [
+      "stack.oM3w28h7/runs/probe-stack-default.IX7OCtwN/poll-stack.txt.part-001.txt",
+      "stack.oM3w28h7/runs/probe-stack-default.IX7OCtwN/poll-stack.txt.part-002.txt",
+      "stack.oM3w28h7/runs/probe-stack-default.IX7OCtwN/poll-stack.txt.part-003.txt",
+      "stack.oM3w28h7/runs/probe-stack-default.IX7OCtwN/poll-stack.txt.part-004.txt",
+      "stack.oM3w28h7/runs/probe-stack-default.IX7OCtwN/poll-stack.txt.part-005.txt",
+      "stack.oM3w28h7/runs/probe-stack-default.IX7OCtwN/poll-stack.txt.part-006.txt"
+    ],
+    "sha256": "48e8de1abde5083e04f96a0940589d0fd945f91a914d2d9223c023eccdf0af44"
+  }
+]

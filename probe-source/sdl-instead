@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+flags=()
+case "$NLB_SDL_PROBE_MODE" in
+    default | stack-default) ;;
+    software-hint) export SDL_RENDER_DRIVER=software ;;
+    software-flag) flags=(-software) ;;
+    *) exit 2 ;;
+esac
+for key in SDL_VIDEODRIVER SDL_RENDER_DRIVER SDL_AUDIODRIVER SDL_VIDEO_X11_FORCE_EGL SDL_VIDEO_X11_NET_WM_BYPASS_COMPOSITOR SDL_VIDEO_X11_WMCLASS LIBGL_ALWAYS_SOFTWARE LIBGL_ALWAYS_INDIRECT MESA_LOADER_DRIVER_OVERRIDE GALLIUM_DRIVER XDG_SESSION_TYPE LP_NUM_THREADS OMP_NUM_THREADS; do
+    value=${!key-<unset>}
+    if [[ "$value" =~ ^[a-zA-Z0-9_.+-]{1,48}$ || "$value" == '<unset>' ]]; then
+        printf 'SDL2-ENV %s=%s\n' "$key" "$value" >&2
+    else
+        printf 'SDL2-ENV %s=<set>\n' "$key" >&2
+    fi
+done
+for key in XDG_CONFIG_HOME XDG_DATA_HOME XDG_CACHE_HOME XDG_RUNTIME_DIR XDG_CONFIG_DIRS XDG_DATA_DIRS LIBGL_DRIVERS_PATH EGL_PLATFORM __GLX_VENDOR_LIBRARY_NAME MESA_GL_VERSION_OVERRIDE; do
+    if [[ -v "$key" ]]; then printf 'SDL2-ENV %s=<set>\n' "$key" >&2; else printf 'SDL2-ENV %s=<unset>\n' "$key" >&2; fi
+done
+if [[ "$NLB_SDL_PROBE_MODE" == stack-default ]]; then
+    exec strace -D -k -tt -T -e trace=poll,ppoll -o "$NLB_SDL_PROBE_STACK_TRACE" \
+        -E "LD_PRELOAD=$NLB_SDL_PROBE_LIBRARY" "$NLB_SDL_PROBE_ENGINE" "$@"
+fi
+export LD_PRELOAD="$NLB_SDL_PROBE_LIBRARY"
+exec "$NLB_SDL_PROBE_ENGINE" "${flags[@]}" "$@"

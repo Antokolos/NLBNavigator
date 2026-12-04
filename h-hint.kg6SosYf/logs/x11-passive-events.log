@@ -1,0 +1,151 @@
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x400002, (0,0), width 32, height 32
+border_width 0, override NO
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x400002
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x400006, (0,0), width 1920, height 1080
+border_width 0, override NO
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x200161, (0,0), width 1, height 1
+border_width 0, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x200162, (0,0), width 1, height 1
+border_width 0, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x200163, (0,0), width 1, height 1
+border_width 0, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x200164, (0,0), width 1, height 1
+border_width 0, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200161, (0,0), width 1, height 1,
+    border_width 0, above 0x0, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200162, (0,0), width 1, height 1,
+    border_width 0, above 0x200161, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200163, (0,0), width 1, height 1,
+    border_width 0, above 0x200162, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200164, (0,0), width 1, height 1,
+    border_width 0, above 0x200163, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x200165, (0,0), width 1, height 1
+border_width 0, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200165, (0,0), width 1, height 1,
+    border_width 1, above 0x400006, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200165, (0,0), width 1, height 1,
+    border_width 1, above 0x200164, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x200168, (0,0), width 1, height 1
+border_width 1, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200168, (0,0), width 1, height 1,
+    border_width 1, above 0x200165, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x20016c, (0,0), width 1, height 1
+border_width 0, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016c, (0,0), width 1, height 1,
+    border_width 1, above 0x400006, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016c, (0,0), width 1, height 1,
+    border_width 1, above 0x200168, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x20016e, (0,0), width 1, height 1
+border_width 0, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016e, (0,0), width 1, height 1,
+    border_width 1, above 0x400006, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016e, (0,0), width 1, height 1,
+    border_width 1, above 0x0, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x20016f, (0,0), width 1, height 1
+border_width 0, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016f, (0,0), width 1, height 1,
+    border_width 1, above 0x400006, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016f, (0,0), width 1, height 1,
+    border_width 1, above 0x20016c, override YES
+
+CreateNotify event, serial 18, synthetic NO, window 0x21f,
+    parent 0x21f, window 0x200171, (0,0), width 1, height 1
+border_width 0, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200171, (0,0), width 1, height 1,
+    border_width 1, above 0x400006, override YES
+
+ConfigureNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200171, (0,0), width 1, height 1,
+    border_width 1, above 0x20016f, override YES
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x400006
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200171
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016f
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016e
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20016c
+
+UnmapNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20011f, from_configure NO
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x20011f
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200165
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200168
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200161
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200162
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200163
+
+DestroyNotify event, serial 18, synthetic NO, window 0x21f,
+    event 0x21f, window 0x200164
+X connection to :99 broken (explicit kill or server shutdown).

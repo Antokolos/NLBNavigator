@@ -1,0 +1,12 @@
+instead 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+instead-am_i_a_monster_vn 0db8d2c611faa596987baaf041763ef6c9282484
+wolfman 888b4b7a7a564693274f53341728ee9f3b4c2879
+software-flag exit=1 /workspace/pr82-tester-ab.ixO2WGZQ/b-flag.sr77kEID/runs/probe-software-flag.UOktJZN3
+[ERROR] Не удалось найти окно INSTEAD
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: sending SIGTERM to process group 1540
+[INSTEAD] cleanup player: grace period expired; sending SIGKILL
+[INSTEAD] cleanup player: reaped after SIGKILL with status -9
+[INSTEAD] cleanup openbox: sending SIGTERM to process group 1534
+[INSTEAD] cleanup openbox: exited after SIGTERM with status 0
+[INSTEAD] cleanup: process logs closed

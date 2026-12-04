@@ -1,0 +1,405 @@
+{
+  "build_manifest": {
+    "head": "618c1f30d54d77b75d9b6710dbc0be0ac094e376",
+    "repo": "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/checkout",
+    "environment": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+    "player_sha256": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19"
+  },
+  "prefix": "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester",
+  "key": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "binary_checksums": {
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/runs/task.G9MYYuaD/build/nlb_sdl": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/instead/bin/sdl-instead": "3b7fcf37ab7d14a215c8b6d9e356f5740eb6ca3d2bcdf89fb69a466066eace79",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/ready.json": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7",
+    "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/manifest.json": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7"
+  },
+  "a0": {
+    "path": "a0/runs/task.6sAkvR05",
+    "codes": {
+      "instead": "1",
+      "nlbnavigator": "0"
+    },
+    "outer_exit": 1,
+    "compare": "not-run",
+    "SDL_steps": 7,
+    "failure": {
+      "phase": "window_discovery",
+      "step": null,
+      "time_s": 16.198532775000004,
+      "type": "RuntimeError",
+      "message": "Не удалось найти окно INSTEAD",
+      "cleanup_errors": []
+    }
+  },
+  "cases": [
+    {
+      "mode": "default",
+      "directory": "a-default.DFWKlBSz",
+      "exit_code": 1,
+      "seconds": 17.168,
+      "path": "a-default.DFWKlBSz/runs/probe-default.OGUdI6yN",
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.239967261000004,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "process": {
+        "exit": 1,
+        "pid": 1197,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "1197": 1,
+          "1209": 0,
+          "1198": 0
+        },
+        "seconds": 16.402
+      },
+      "player_pid": 1221,
+      "game_windows": [
+        "0x400006"
+      ],
+      "visuals": [
+        "0x1f2"
+      ],
+      "map_states": [
+        "IsUnMapped"
+      ],
+      "create_window": [
+        "SDL2-PROBE 192.060 pid=1221 SDL_CreateWindow enter"
+      ],
+      "flags": "SDL2-WINDOW flags=0x6 x=0 y=0 w=1920 h=1080",
+      "renderer": null,
+      "first_present": null,
+      "libraries": {
+        "/usr/lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so": "5597543f11c2ef62bc95b0237a8a81339aed87e225d82ae2c6570f8973b1cee5",
+        "/usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0": "9abdae7df51fef149a1d343ae6f1c6c8e4afb8984b9fa0ef540a3d1010f19072",
+        "/usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0": "6b9525981881bb388b8726c8862d2ac5c2484e81328738d924415692d873018c",
+        "/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0": "890baeef03fd73560a2fde85ebe9fb49ca3e90686923c5ee22101b28ec8ee7aa",
+        "/usr/lib/x86_64-linux-gnu/libGL.so.1.7.0": "b01915dfedf03be4710d3184bc62a3364880fc950043742fd5e07659b409ef1e",
+        "/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f"
+      }
+    },
+    {
+      "mode": "software-flag",
+      "directory": "b-flag.sr77kEID",
+      "exit_code": 1,
+      "seconds": 17.169,
+      "path": "b-flag.sr77kEID/runs/probe-software-flag.UOktJZN3",
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.231214730000005,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "process": {
+        "exit": 1,
+        "pid": 1516,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "1516": 1,
+          "1528": 0,
+          "1517": 0
+        },
+        "seconds": 16.448
+      },
+      "player_pid": 1540,
+      "game_windows": [
+        "0x400002"
+      ],
+      "visuals": [
+        "0x22"
+      ],
+      "map_states": [
+        "IsUnMapped"
+      ],
+      "create_window": [
+        "SDL2-PROBE 231.638 pid=1540 SDL_CreateWindow enter"
+      ],
+      "flags": "SDL2-WINDOW flags=0x4 x=0 y=0 w=1920 h=1080",
+      "renderer": null,
+      "first_present": null,
+      "libraries": {
+        "/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f"
+      }
+    },
+    {
+      "mode": "software-hint",
+      "directory": "h-hint.kg6SosYf",
+      "exit_code": 1,
+      "seconds": 16.98,
+      "path": "h-hint.kg6SosYf/runs/probe-software-hint.NWMEf6p5",
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.22478073999997,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "process": {
+        "exit": 1,
+        "pid": 1807,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "1807": 1,
+          "1819": 0,
+          "1808": 0
+        },
+        "seconds": 16.37
+      },
+      "player_pid": 1831,
+      "game_windows": [
+        "0x400006"
+      ],
+      "visuals": [
+        "0x1f2"
+      ],
+      "map_states": [
+        "IsUnMapped"
+      ],
+      "create_window": [
+        "SDL2-PROBE 248.622 pid=1831 SDL_CreateWindow enter"
+      ],
+      "flags": "SDL2-WINDOW flags=0x6 x=0 y=0 w=1920 h=1080",
+      "renderer": null,
+      "first_present": null,
+      "libraries": {
+        "/usr/lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so": "5597543f11c2ef62bc95b0237a8a81339aed87e225d82ae2c6570f8973b1cee5",
+        "/usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0": "9abdae7df51fef149a1d343ae6f1c6c8e4afb8984b9fa0ef540a3d1010f19072",
+        "/usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0": "6b9525981881bb388b8726c8862d2ac5c2484e81328738d924415692d873018c",
+        "/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0": "890baeef03fd73560a2fde85ebe9fb49ca3e90686923c5ee22101b28ec8ee7aa",
+        "/usr/lib/x86_64-linux-gnu/libGL.so.1.7.0": "b01915dfedf03be4710d3184bc62a3364880fc950043742fd5e07659b409ef1e",
+        "/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f"
+      }
+    },
+    {
+      "mode": "stack-default",
+      "directory": "stack.oM3w28h7",
+      "exit_code": 1,
+      "seconds": 10.843,
+      "path": "stack.oM3w28h7/runs/probe-stack-default.IX7OCtwN",
+      "failure": {
+        "phase": "render_ready",
+        "step": "title",
+        "time_s": 10.123202537999987,
+        "type": "RuntimeError",
+        "message": "INSTEAD не завершил отрисовку сцены seq=0",
+        "cleanup_errors": []
+      },
+      "process": {
+        "exit": 1,
+        "pid": 2122,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "2122": 1,
+          "2151": -9,
+          "2134": 0,
+          "2123": 0
+        },
+        "seconds": 10.249
+      },
+      "player_pid": 2146,
+      "game_windows": [
+        "0x600006"
+      ],
+      "visuals": [
+        "0x1f2"
+      ],
+      "map_states": [
+        "IsViewable"
+      ],
+      "create_window": [
+        "SDL2-PROBE 266.516 pid=2146 SDL_CreateWindow enter",
+        "SDL2-PROBE 267.250 pid=2146 SDL_CreateWindow leave"
+      ],
+      "flags": "SDL2-WINDOW flags=0x6 x=0 y=0 w=1920 h=1080",
+      "renderer": "SDL2-RENDER actual=opengl flags=0xa",
+      "first_present": "SDL2-PROBE 268.347 pid=2146 SDL_RenderPresent leave",
+      "libraries": {
+        "/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f",
+        "/usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0": "6b9525981881bb388b8726c8862d2ac5c2484e81328738d924415692d873018c",
+        "/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0": "890baeef03fd73560a2fde85ebe9fb49ca3e90686923c5ee22101b28ec8ee7aa",
+        "/usr/lib/x86_64-linux-gnu/libGL.so.1.7.0": "b01915dfedf03be4710d3184bc62a3364880fc950043742fd5e07659b409ef1e",
+        "/usr/lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so": "5597543f11c2ef62bc95b0237a8a81339aed87e225d82ae2c6570f8973b1cee5",
+        "/usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0": "9abdae7df51fef149a1d343ae6f1c6c8e4afb8984b9fa0ef540a3d1010f19072"
+      }
+    },
+    {
+      "mode": "control-old",
+      "directory": "control.UAm4F12w",
+      "exit_code": 1,
+      "seconds": 16.569,
+      "path": "control.UAm4F12w/runs/control",
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.242468317000032,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "process": {
+        "exit": 1,
+        "pid": 2226,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "2226": 1,
+          "2238": 0,
+          "2227": 0
+        },
+        "seconds": 16.391
+      },
+      "player_pid": 2250,
+      "game_windows": [
+        "0x400006"
+      ],
+      "visuals": [
+        "0x1f2"
+      ],
+      "map_states": [
+        "IsUnMapped"
+      ],
+      "create_window": [],
+      "flags": null,
+      "renderer": null,
+      "first_present": null,
+      "libraries": {
+        "/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f",
+        "/usr/lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so": "5597543f11c2ef62bc95b0237a8a81339aed87e225d82ae2c6570f8973b1cee5",
+        "/usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0": "9abdae7df51fef149a1d343ae6f1c6c8e4afb8984b9fa0ef540a3d1010f19072",
+        "/usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0": "6b9525981881bb388b8726c8862d2ac5c2484e81328738d924415692d873018c",
+        "/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0": "890baeef03fd73560a2fde85ebe9fb49ca3e90686923c5ee22101b28ec8ee7aa",
+        "/usr/lib/x86_64-linux-gnu/libGL.so.1.7.0": "b01915dfedf03be4710d3184bc62a3364880fc950043742fd5e07659b409ef1e"
+      }
+    },
+    {
+      "mode": "default",
+      "directory": "wire-default.9ecUVcJ6",
+      "exit_code": 1,
+      "seconds": 17.08,
+      "path": "wire-default.9ecUVcJ6/runs/probe-default.ZNJydSW1",
+      "failure": {
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 16.22959327199999,
+        "type": "RuntimeError",
+        "message": "Не удалось найти окно INSTEAD",
+        "cleanup_errors": []
+      },
+      "process": {
+        "exit": 1,
+        "pid": 2949,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "2949": 1,
+          "2977": -15,
+          "2961": 0,
+          "2950": 0
+        },
+        "seconds": 16.44
+      },
+      "player_pid": 2973,
+      "game_windows": [
+        "0xa00006"
+      ],
+      "visuals": [
+        "0x1f2"
+      ],
+      "map_states": [
+        "IsUnMapped"
+      ],
+      "create_window": [
+        "SDL2-PROBE 379.863 pid=2973 SDL_CreateWindow enter"
+      ],
+      "flags": "SDL2-WINDOW flags=0x6 x=0 y=0 w=1920 h=1080",
+      "renderer": null,
+      "first_present": null,
+      "libraries": {
+        "/usr/lib/x86_64-linux-gnu/libgallium-25.0.7-2+deb13u1.so": "5597543f11c2ef62bc95b0237a8a81339aed87e225d82ae2c6570f8973b1cee5",
+        "/usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0": "9abdae7df51fef149a1d343ae6f1c6c8e4afb8984b9fa0ef540a3d1010f19072",
+        "/usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0": "6b9525981881bb388b8726c8862d2ac5c2484e81328738d924415692d873018c",
+        "/usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0": "890baeef03fd73560a2fde85ebe9fb49ca3e90686923c5ee22101b28ec8ee7aa",
+        "/usr/lib/x86_64-linux-gnu/libGL.so.1.7.0": "b01915dfedf03be4710d3184bc62a3364880fc950043742fd5e07659b409ef1e",
+        "/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f"
+      }
+    }
+  ],
+  "wire": {
+    "log": "wire-default.9ecUVcJ6/logs/x11-wire.log",
+    "window": "0xa00006",
+    "records": [
+      "request opcode=1 client=0xa00000 seq=126 server_ms=379986 window=0xa00006",
+      "request opcode=12 client=0xa00000 seq=164 server_ms=379986 window=0xa00006",
+      "request opcode=8 client=0xa00000 seq=165 server_ms=379986 window=0xa00006",
+      "delivered type=20 recipient=0x200000 seq=815 server_ms=379986 event=0x21f window=0xa00006"
+    ]
+  },
+  "prefix_inventory_sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+  "developer_protocol": "a8624828c1beab8a5ef830ea62b9dcb7653b02f2",
+  "previous_evidence": "cdee6fe38d32ce79fcc17a4553ace0d0dfff7991",
+  "comparison": {
+    "reversed_runs_required": false,
+    "classification": "default, software-flag, software-hint blocked in SDL_CreateWindow"
+  },
+  "verdict": "ordinary_smoke_reproducibly_blocked_at_window_discovery",
+  "main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "draft_pr": 82,
+  "same_previously_failing_container": true,
+  "code_changed": false,
+  "gl_override_selected_as_fix": false
+}

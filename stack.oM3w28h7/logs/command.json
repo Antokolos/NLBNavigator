@@ -1,0 +1,15 @@
+[
+  "env",
+  "-u",
+  "BASH_ENV",
+  "bash",
+  "--noprofile",
+  "--norc",
+  "/workspace/pr82-tester-ab.ixO2WGZQ/clean-shell.sh",
+  "/workspace/pr82-tester-ab.ixO2WGZQ/stack.oM3w28h7",
+  "bash",
+  "/workspace/pr82-tester-ab.ixO2WGZQ/stack.oM3w28h7/run-probe.sh",
+  "stack-default",
+  "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/checkout",
+  "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester"
+]

@@ -1,0 +1,1 @@
+gcc -std=gnu11 -Wall -Wextra -Werror -shared -fPIC -I/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/include/SDL2 -I/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/include -I/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/debian/usr/include/x86_64-linux-gnu sdl2-observe.c -o sdl2-observe.so -ldl

@@ -1,0 +1,13 @@
+[
+  "env",
+  "-u",
+  "BASH_ENV",
+  "bash",
+  "--noprofile",
+  "--norc",
+  "/workspace/pr82-tester-ab.ixO2WGZQ/clean-shell.sh",
+  "/workspace/pr82-tester-ab.ixO2WGZQ/control.UAm4F12w",
+  "bash",
+  "/workspace/pr82-tester-ab.ixO2WGZQ/control-old.sh",
+  "/workspace/pr82-tester-ab.ixO2WGZQ/control.UAm4F12w/runs/control"
+]

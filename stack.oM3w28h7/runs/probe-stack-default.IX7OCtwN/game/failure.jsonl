@@ -1,0 +1,1 @@
+{"phase": "render_ready", "step": "title", "time_s": 10.123202537999987, "type": "RuntimeError", "message": "INSTEAD не завершил отрисовку сцены seq=0", "cleanup_errors": []}
