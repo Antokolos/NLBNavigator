@@ -1,5 +1,5 @@
 f88d668f20047882f39704a40b49250316720ada6a9cbeeb017f510b7263ef10  ./HANDOFF.md
-589ad2d3b4bd60213b9f92745e7a05e493a6914398034247a7ec0802a7d81045  ./REVIEW_REPORT.md
+6c6e247713bd8702b33aedb6b1dc56f4a57c60120374fc6d0bd19062f10c2d4f  ./REVIEW_REPORT.md
 9b4b4c2487c0b76d86caaada21e37472bcd6d9c33e9ece447d4c712d5ba841d6  ./logs/build-root.txt
 21ff91573b18a7bd380230ece26f7a1842bc3453a2c321182847594b09790f54  ./logs/build.command
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/build.exit
@@ -7,6 +7,8 @@ c20280952cd90fc6047cc5d060bd857bb8e1e5392bd327ee776fab904d2b1f79  ./logs/build.l
 584181e44e245a3b8241f6b6e1fb947b6047511b61c4c4d9fd3355aee8fc3afd  ./logs/catalog.command
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/catalog.exit
 c6563c329aedf425a43381352cdaadbaab677b985f0b868e4d8eecafbd3a8fdc  ./logs/catalog.log
+bbd906bc37129053652f9ad1c6d9ec013082c3724fc46d9381cd175f3801f951  ./logs/ci-final-jobs.json
+5f48895ecf42ce18b1e95bbf0fc52443b1e37bdaac3fa795805c7606aa19739b  ./logs/ci-final-run.json
 325611668b9684f52ec00410a57541e5cc020e6b21b0b65db5246b84794e6a14  ./logs/ci-jobs.json
 ea51ad90860c6e2dd1a7b1febd626d385e9edb6ed07e0589967c68e6a3f20f5c  ./logs/ci-run.json
 13b11a2a3bdcdf9985761e23b8b0be72581d139567b36c511df12a6adc78749c  ./logs/ci-select.command
@@ -47,7 +49,7 @@ b432a0cda3d748099a804cc8e8ffcbfdfe21024f86ffaa92d483ba9e5015d0aa  ./logs/python.
 4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865  ./logs/regression-old.exit
 040a806b822fe8902959984936c3207a6929e7c2d3898afa0b32e8a640ec1dd6  ./logs/regression-old.log
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/sequence.exit
-f453ae42d9ee262291a94939e9c6be1937ea48deaede668b35cad9e37beb7ea3  ./metadata.json
+4683546f37c4f976aab05ed7c0d54acf47e296cd0e789da3ba37cdef943ac527  ./metadata.json
 19f6dd68be54f3d4bbdb61857a081add387b17aedc70cf7e759ef65f371cfb1f  ./runs/doctor.bW6QNPkj/instead-ldd.txt
 36e68867ce939b2464649670eb1b3f9759d1a99e7326dac3c79d0942e01f5d65  ./runs/doctor.bW6QNPkj/instead-version.txt
 6f748c3cd02a858c087697c3afac639205c62b7b206558bd40d1bcbd98165a5c  ./runs/doctor.bW6QNPkj/openbox.log

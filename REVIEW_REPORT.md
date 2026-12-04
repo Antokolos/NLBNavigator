@@ -38,6 +38,6 @@ PYTHONPATH=tests/differential python3 -m unittest -v \
 
 ## Штатный CI и передача
 
-При публикации локальных доказательств штатный запуск на точном SHA имел статус `queued`, попытка 1. Список заданий содержит все 22 ID каталога и `Achievement persistence`. Актуальный результат доступен в GitHub Actions. [Штатный CI](https://github.com/Antokolos/NLBNavigator/actions/runs/47305856936) · [Снимок статуса](logs/ci-run.json) · [Список заданий](logs/ci-jobs.json)
+Штатный запуск на точном SHA завершился со статусом `success`, попытка 1, успешно 28/28 заданий. Все 22 ID каталога совпали с именами заданий, успешно 22/22. `Achievement persistence` — `success`. [Запуск GitHub Actions](https://github.com/Antokolos/NLBNavigator/actions/runs/47305856936) · [Итоговый статус](logs/ci-final-run.json) · [Все задания CI](logs/ci-final-jobs.json) · [Снимок при первой публикации](logs/ci-run.json)
 
 Независимая приёмка остаётся у Tester в том же ранее отказавшем контейнере. Нужны свежая сборка на точном SHA и два штатных парных `wolfman-opening` в новых профилях. [Handoff](HANDOFF.md)
