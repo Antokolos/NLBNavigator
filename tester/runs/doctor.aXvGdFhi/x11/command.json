@@ -1,0 +1,16 @@
+[
+  "dbus-run-session",
+  "--config-file=/workspace/nlb-pr82-final.1DhjkeNw/tester/runs/doctor.aXvGdFhi/x11/session-bus.conf",
+  "--",
+  "xvfb-run",
+  "-a",
+  "-n",
+  "199",
+  "-e",
+  "/workspace/nlb-pr82-final.1DhjkeNw/tester/runs/doctor.aXvGdFhi/x11/xvfb.log",
+  "-s",
+  "-screen 0 1920x1080x24 -noreset",
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/NLBNavigator/tools/cloud/check-x11.py",
+  "/workspace/nlb-pr82-final.1DhjkeNw/tester/runs/doctor.aXvGdFhi"
+]

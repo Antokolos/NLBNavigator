@@ -1,0 +1,19 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/NLBNavigator/tests/differential/run_route.py",
+  "--route",
+  "/workspace/NLBNavigator/tests/differential/routes/wolfman-opening.json",
+  "--runtime",
+  "instead",
+  "--isolated-x11",
+  "--timeout",
+  "360",
+  "--instead-binary",
+  "/workspace/nlb-pr82-final.1DhjkeNw/developer/prefix/instead/bin/sdl-instead",
+  "--game",
+  "/workspace/nlb-pr82-final.1DhjkeNw/developer/prefix/test-data/instead-am_i_a_monster_vn",
+  "--base-theme",
+  "/workspace/nlb-pr82-final.1DhjkeNw/developer/prefix/test-data/instead/themes/default",
+  "--output",
+  "/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cS82oXv6/instead"
+]

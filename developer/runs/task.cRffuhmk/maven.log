@@ -1,0 +1,644 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/home -Djava.io.tmpdir=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp -Djava.util.prefs.userRoot=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/prefs/user -Djava.util.prefs.systemRoot=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/prefs/system
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] NLB                                                                [pom]
+[INFO] NLBL                                                               [jar]
+[INFO] NLBW                                                               [jar]
+[INFO] NLBB                                                               [jar]
+[INFO] 
+[INFO] ---------------------------< com.nlbhub:NLB >---------------------------
+[INFO] Building NLB 1.1.3-SNAPSHOT                                        [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --------------------------< com.nlbhub:NLBL >---------------------------
+[INFO] Building NLBL 1.1.3-SNAPSHOT                                       [2/4]
+[INFO]   from NLBL/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ NLBL ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] The encoding used to copy filtered properties files have not been set. This means that the same encoding will be used to copy filtered properties files as when copying other filtered resources. This might not be what you want! Run your build with --debug to see which files might be affected. Read more at https://maven.apache.org/plugins/maven-resources-plugin/examples/filtering-properties-files.html
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ NLBL ---
+[WARNING] *********************************************************************************************************************************************
+[WARNING] * Required filename-based automodules detected: [itextpdf-5.5.13.4.jar]. Please don't publish this project to a public artifact repository! *
+[WARNING] *********************************************************************************************************************************************
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 179 source files with javac [debug target 21 module-path] to target/classes
+[WARNING] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBL/src/main/java/name/fraser/neil/plaintext/diff_match_patch.java:[1834,30] deprecated item is not annotated with @Deprecated
+[INFO] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBL/src/main/java/com/nlbhub/nlb/util/BareBonesBrowserLaunch.java: /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBL/src/main/java/com/nlbhub/nlb/util/BareBonesBrowserLaunch.java uses or overrides a deprecated API.
+[INFO] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBL/src/main/java/com/nlbhub/nlb/util/BareBonesBrowserLaunch.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ NLBL ---
+[INFO] Copying 108 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ NLBL ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 78 source files with javac [debug target 21 module-path] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ NLBL ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/home -Djava.io.tmpdir=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp -Djava.util.prefs.userRoot=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/prefs/user -Djava.util.prefs.systemRoot=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/prefs/system
+[INFO] Running com.nlbhub.nlb.api.NLBVersionTest
+2026-12-05 01:17:15,239 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlbversion13661347078055282990/old read in 1 ms (VCS repository opened in 0 ms): 0 pages, 0 objects, including internal modules; book cache is off
+2026-12-05 01:17:15,265 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlbversion6998176315334243917/book read in 2 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+2026-12-05 01:17:15,267 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlbversion6998176315334243917/book read in 1 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+2026-12-05 01:17:15,269 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlbversion6998176315334243917/book read in 1 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.516 s -- in com.nlbhub.nlb.api.NLBVersionTest
+[INFO] Running com.nlbhub.nlb.vcs.SaveAsGitTest
+2026-12-05 01:17:18,872 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/saveas-git7077383401439902576/original obtained in background in 6 ms
+2026-12-05 01:17:18,958 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/saveas-git12941766537193457368/clone obtained in background in 4 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.699 s -- in com.nlbhub.nlb.vcs.SaveAsGitTest
+[INFO] Running com.nlbhub.nlb.vcs.GitHistoryTest
+2026-12-05 01:17:19,180 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history6474974852805746594/mine obtained in background in 4 ms
+2026-12-05 01:17:19,343 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history13024900101760871185/mine obtained in background in 4 ms
+2026-12-05 01:17:19,420 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history6435664661947508649/mine obtained in background in 5 ms
+2026-12-05 01:17:19,467 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history13212693177197646465/mine obtained in background in 2 ms
+2026-12-05 01:17:19,514 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history14055013669853560622/mine obtained in background in 1 ms
+2026-12-05 01:17:19,549 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history17435669167163100699/alone obtained in background in 0 ms
+2026-12-05 01:17:19,747 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history14853846448046560128/mine obtained in background in 4 ms
+2026-12-05 01:17:19,786 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history3656816664879606603/mine obtained in background in 1 ms
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.793 s -- in com.nlbhub.nlb.vcs.GitHistoryTest
+[INFO] Running com.nlbhub.nlb.vcs.GitAdapterStatusTest
+2026-12-05 01:17:19,813 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit10280798647253686605/book obtained in background in 1 ms
+2026-12-05 01:17:19,821 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit10280798647253686605/book obtained in background in 1 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.nlbhub.nlb.vcs.GitAdapterStatusTest
+[INFO] Running com.nlbhub.nlb.vcs.GitAdapterSubmoduleTest
+2026-12-05 01:17:19,864 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit6521356793942514543/book/modules/m obtained in background in 1 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in com.nlbhub.nlb.vcs.GitAdapterSubmoduleTest
+[INFO] Running com.nlbhub.nlb.vcs.BookMergeRulesTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.nlbhub.nlb.vcs.BookMergeRulesTest
+[INFO] Running com.nlbhub.nlb.vcs.GitCommitterTest
+2026-12-05 01:17:19,894 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-committer6147834403184192332 obtained in background in 2 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s -- in com.nlbhub.nlb.vcs.GitCommitterTest
+[INFO] Running com.nlbhub.nlb.vcs.BookMergeLoadTest
+2026-12-05 01:17:20,572 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-merge-load14088236360933989361/mine obtained in background in 27 ms
+2026-12-05 01:17:20,686 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-merge-load14088236360933989361/mine read in 25 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.824 s -- in com.nlbhub.nlb.vcs.BookMergeLoadTest
+[INFO] Running com.nlbhub.nlb.vcs.GitSubmoduleWorkflowTest
+2026-12-05 01:17:20,918 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Detached HEAD of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit2843172250759823210/a/modules/m switched to branch master (same commit)
+2026-12-05 01:17:20,920 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit2843172250759823210/a/modules/m obtained in background in 1 ms
+2026-12-05 01:17:20,928 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit2843172250759823210/a obtained in background in 2 ms
+2026-12-05 01:17:20,936 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Pushing module modules/m (branch master) before the book
+2026-12-05 01:17:20,958 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit2843172250759823210/b obtained in background in 2 ms
+2026-12-05 01:17:21,003 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Detached HEAD of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit2843172250759823210/b/modules/m switched to branch master (same commit)
+2026-12-05 01:17:21,023 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit2843172250759823210/a obtained in background in 16 ms
+2026-12-05 01:17:21,043 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit2843172250759823210/b obtained in background in 2 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.304 s -- in com.nlbhub.nlb.vcs.GitSubmoduleWorkflowTest
+[INFO] Running com.nlbhub.nlb.vcs.secrets.RemoteCredentialsTest
+Dec 05, 2026 1:17:21 AM java.util.prefs.FileSystemPreferences$1 run
+INFO: Created user preferences directory.
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.nlbhub.nlb.vcs.secrets.RemoteCredentialsTest
+[INFO] Running com.nlbhub.nlb.vcs.MergeIntegrityTest
+2026-12-05 01:17:21,752 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity11918598480683547285/mine read in 23 ms (VCS repository opened in 1 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:17:21,755 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity11918598480683547285/mine obtained in background in 26 ms
+2026-12-05 01:17:21,769 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity11918598480683547285/mine obtained in background in 12 ms
+2026-12-05 01:17:21,970 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945 (deleted locally)
+2026-12-05 01:17:21,973 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945/modifications/3d777c00-81ac-55ab-bc96-2e3ef009694b (deleted locally) (needed by restored elements)
+2026-12-05 01:17:21,974 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945/modifications/d2eae0a8-bae4-553c-8434-34e39716827a (deleted locally) (needed by restored elements)
+2026-12-05 01:17:21,976 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/01f7c81a-02e3-5b97-93e1-1d55abbb06ec (deleted locally) (needed by restored elements)
+2026-12-05 01:17:21,979 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/3dbdf5e5-bc40-5783-b2e0-fef9c09ccd20 (deleted locally) (needed by restored elements)
+2026-12-05 01:17:21,982 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/85781872-a179-5603-accf-f5e85e0fab05 (deleted locally) (needed by restored elements)
+2026-12-05 01:17:22,024 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity11918598480683547285/mine read in 9 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:17:22,604 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity4496062920926420179/mine read in 14 ms (VCS repository opened in 1 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:17:22,610 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity4496062920926420179/mine obtained in background in 20 ms
+2026-12-05 01:17:22,631 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity4496062920926420179/mine obtained in background in 19 ms
+2026-12-05 01:17:22,801 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945 (deleted locally)
+2026-12-05 01:17:22,805 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945/modifications/3d777c00-81ac-55ab-bc96-2e3ef009694b (deleted locally) (needed by restored elements)
+2026-12-05 01:17:22,806 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/67d07b3b-152e-5d39-8c7e-d73c0fbd1945/modifications/d2eae0a8-bae4-553c-8434-34e39716827a (deleted locally) (needed by restored elements)
+2026-12-05 01:17:22,815 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/01f7c81a-02e3-5b97-93e1-1d55abbb06ec (deleted locally) (needed by restored elements)
+2026-12-05 01:17:22,820 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/3dbdf5e5-bc40-5783-b2e0-fef9c09ccd20 (deleted locally) (needed by restored elements)
+2026-12-05 01:17:22,828 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored vars/85781872-a179-5603-accf-f5e85e0fab05 (deleted locally) (needed by restored elements)
+2026-12-05 01:17:22,867 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity4496062920926420179/mine read in 12 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:17:23,622 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity11965400026599682502/mine obtained in background in 41 ms
+2026-12-05 01:17:23,626 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity11965400026599682502/mine read in 46 ms (VCS repository opened in 4 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:17:23,645 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity11965400026599682502/mine obtained in background in 17 ms
+2026-12-05 01:17:23,869 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-integrity11965400026599682502/mine read in 13 ms (VCS repository opened in 0 ms): 9 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.835 s -- in com.nlbhub.nlb.vcs.MergeIntegrityTest
+[INFO] Running com.nlbhub.nlb.vcs.SshCredentialsProviderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.vcs.SshCredentialsProviderTest
+[INFO] Running com.nlbhub.nlb.vcs.GitCloneTest
+2026-12-05 01:17:24,090 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Detached HEAD of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-clone17643380401656143132/work/book/modules/mid switched to branch master (same commit)
+2026-12-05 01:17:24,109 [main] INFO  com.nlbhub.nlb.vcs.GitSubmodules - Detached HEAD of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-clone17643380401656143132/work/book/modules/mid/modules/leaf switched to branch master (same commit)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.179 s -- in com.nlbhub.nlb.vcs.GitCloneTest
+[INFO] Running com.nlbhub.nlb.vcs.GitPublishTest
+2026-12-05 01:17:24,579 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-publish6821192842679093533/work/my book obtained in background in 1 ms
+2026-12-05 01:17:24,590 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-publish8622005690454537823/work/my book obtained in background in 0 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.517 s -- in com.nlbhub.nlb.vcs.GitPublishTest
+[INFO] Running com.nlbhub.nlb.vcs.GitPullConflictTest
+2026-12-05 01:17:24,768 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict10309898735910622359/mine obtained in background in 2 ms
+2026-12-05 01:17:24,923 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict16326716581460695564/mine obtained in background in 2 ms
+2026-12-05 01:17:25,042 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict2705457482544110311/mine obtained in background in 1 ms
+2026-12-05 01:17:25,147 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict14151681466740368911/mine obtained in background in 1 ms
+2026-12-05 01:17:25,401 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict6258969613768322311/mine obtained in background in 1 ms
+2026-12-05 01:17:25,544 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict18270739862132652401/mine obtained in background in 1 ms
+2026-12-05 01:17:25,564 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict18270739862132652401/mine obtained in background in 1 ms
+2026-12-05 01:17:25,577 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/p1/links/L0 (deleted on the server)
+2026-12-05 01:17:25,578 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: pages/p1/lnkorder corrected to match the existing links
+2026-12-05 01:17:25,690 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict16643143266629464335/mine obtained in background in 1 ms
+2026-12-05 01:17:25,710 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict16643143266629464335/mine obtained in background in 1 ms
+2026-12-05 01:17:25,722 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: restored pages/p1/links/L0 (deleted on the server)
+2026-12-05 01:17:25,723 [main] INFO  com.nlbhub.nlb.vcs.GitAdapter - Merge: pages/p1/lnkorder corrected to match the existing links
+2026-12-05 01:17:25,824 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict16666254443714944341/mine obtained in background in 1 ms
+2026-12-05 01:17:25,846 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict16666254443714944341/mine obtained in background in 1 ms
+2026-12-05 01:17:25,955 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict14528542337275255316/mine obtained in background in 1 ms
+2026-12-05 01:17:26,085 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict2185602401470405877/mine obtained in background in 0 ms
+2026-12-05 01:17:26,186 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict5173170886102074282/mine obtained in background in 1 ms
+2026-12-05 01:17:26,369 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict11698259984562685454/mine obtained in background in 1 ms
+2026-12-05 01:17:26,392 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict11698259984562685454/mine obtained in background in 1 ms
+2026-12-05 01:17:26,519 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict16486893880614007412/mine obtained in background in 1 ms
+2026-12-05 01:17:26,634 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict3725259039771389569/mine obtained in background in 1 ms
+2026-12-05 01:17:26,769 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict1815734493788545687/mine obtained in background in 1 ms
+2026-12-05 01:17:26,902 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict7127426255718417206/mine obtained in background in 1 ms
+2026-12-05 01:17:27,031 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict1804144468038620283/mine obtained in background in 2 ms
+2026-12-05 01:17:27,124 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict15139363677652388172/mine obtained in background in 0 ms
+2026-12-05 01:17:27,240 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-conflict10106004333662336166/mine obtained in background in 1 ms
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.626 s -- in com.nlbhub.nlb.vcs.GitPullConflictTest
+[INFO] Running com.nlbhub.nlb.player.AsmJsExportTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.054 s -- in com.nlbhub.nlb.player.AsmJsExportTest
+[INFO] Running com.nlbhub.nlb.player.ControlFlowExportTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.386 s -- in com.nlbhub.nlb.player.ControlFlowExportTest
+[INFO] Running com.nlbhub.nlb.player.AutoLinkExportTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in com.nlbhub.nlb.player.AutoLinkExportTest
+[INFO] Running com.nlbhub.nlb.player.UrqObjectsExportTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 s -- in com.nlbhub.nlb.player.UrqObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.SaveLoadTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 46.49 s -- in com.nlbhub.nlb.player.SaveLoadTest
+[INFO] Running com.nlbhub.nlb.player.AuthorNotesTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.nlbhub.nlb.player.AuthorNotesTest
+[INFO] Running com.nlbhub.nlb.player.QspMarkupExportTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.nlbhub.nlb.player.QspMarkupExportTest
+[INFO] Running com.nlbhub.nlb.player.OnceUseLinkTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.nlbhub.nlb.player.OnceUseLinkTest
+[INFO] Running com.nlbhub.nlb.player.JsiqObjectsExportTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 s -- in com.nlbhub.nlb.player.JsiqObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.NeedsActionExportTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in com.nlbhub.nlb.player.NeedsActionExportTest
+[INFO] Running com.nlbhub.nlb.player.LinkKindTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.nlbhub.nlb.player.LinkKindTest
+[INFO] Running com.nlbhub.nlb.player.PlayerSessionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.nlbhub.nlb.player.PlayerSessionTest
+[INFO] Running com.nlbhub.nlb.player.RedrawLeaveExportTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in com.nlbhub.nlb.player.RedrawLeaveExportTest
+[INFO] Running com.nlbhub.nlb.player.JsiqTransitTextExportTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s -- in com.nlbhub.nlb.player.JsiqTransitTextExportTest
+[INFO] Running com.nlbhub.nlb.player.SteadExportAutoVarTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.player.SteadExportAutoVarTest
+[INFO] Running com.nlbhub.nlb.player.AsmJsObjectsExportTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.nlbhub.nlb.player.AsmJsObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.ExpressionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.player.ExpressionTest
+[INFO] Running com.nlbhub.nlb.player.FrontierObjectImagesTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.519 s -- in com.nlbhub.nlb.player.FrontierObjectImagesTest
+[INFO] Running com.nlbhub.nlb.player.MediaExportTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s -- in com.nlbhub.nlb.player.MediaExportTest
+[INFO] Running com.nlbhub.nlb.player.PageTimerExportTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in com.nlbhub.nlb.player.PageTimerExportTest
+[INFO] Running com.nlbhub.nlb.player.ContainersExportTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 s -- in com.nlbhub.nlb.player.ContainersExportTest
+[INFO] Running com.nlbhub.nlb.player.ListsTagsExportTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in com.nlbhub.nlb.player.ListsTagsExportTest
+[INFO] Running com.nlbhub.nlb.player.AltTextExportTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.040 s -- in com.nlbhub.nlb.player.AltTextExportTest
+[INFO] Running com.nlbhub.nlb.player.ClonesExportTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in com.nlbhub.nlb.player.ClonesExportTest
+[INFO] Running com.nlbhub.nlb.player.AsmAssignmentExportTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.nlbhub.nlb.player.AsmAssignmentExportTest
+[INFO] Running com.nlbhub.nlb.player.AsmObjectsExportTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.nlbhub.nlb.player.AsmObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.SteadExportValuesTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.player.SteadExportValuesTest
+[INFO] Running com.nlbhub.nlb.player.ExportProgressTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.nlbhub.nlb.player.ExportProgressTest
+[INFO] Running com.nlbhub.nlb.player.ExportObjectNamesAcrossModulesTest
+Dec 05, 2026 1:18:20 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page c27228fb-755c-4158-9913-9579da5af974 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:20 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 77152ea2-2b0f-44b9-8834-3f30d029ee96 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:20 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 21244285-b216-4925-b6b2-a61f92946315 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 1f308222-4ca7-4214-8e09-a9a79fa1bbb9 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page c650a814-0d60-42fe-ad13-16b9058dd9c7 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 42ac8bd2-b272-4aa9-b393-459c87a34372 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page e5f509f4-e6ae-4a70-8e9b-3ae73c16ae14 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 262a53ab-e13b-489c-b241-a6ba92f41384 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page c595db2a-f796-4941-857f-67d45786dc1d has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 57788c02-8148-4c56-beb7-319434b56fff has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 14a79b46-7d83-40e2-ad92-6791558e1068 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 650392d8-6f1e-44ea-9626-e47bd386d446 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page c085b75b-9cbc-4916-b48e-6ac1679655f0 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page f00ddcf6-6f60-4222-8092-97719366344c has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page d3f23be7-4a9f-4613-9411-94799d9bc047 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page babe2e29-974b-4273-8056-4b817f6d793e has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:21 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page a48fca56-f9fc-43aa-a843-524fc72739fc has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:22 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 51a56932-dd2b-4316-b0e9-18170ab0b97f has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:22 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page b1b7f12a-575a-40f0-8b76-986c01455d59 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:22 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page dacd6b9d-481b-4a4b-9515-0f40c80ef77d has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:22 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page ccfdf314-de3a-4250-bfcf-7390e5705012 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:22 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 1cf49162-1f35-4fb8-822a-0cce934b7dbc has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:22 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 83774921-bb22-4006-a8ac-422d08ad9155 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:22 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page 2628cfbe-d706-4ee8-91cf-04ec2da5d153 has empty text and non-empty image, and it is not leaf and not pure graphical page
+Dec 05, 2026 1:18:22 AM com.nlbhub.nlb.domain.export.ExportManager createPageBuildingBlocks
+WARNING: Page eee081f7-ae9e-421d-9358-416ce4f14dfc has empty text and non-empty image, and it is not leaf and not pure graphical page
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.948 s -- in com.nlbhub.nlb.player.ExportObjectNamesAcrossModulesTest
+[INFO] Running com.nlbhub.nlb.player.TextPortionsTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.player.TextPortionsTest
+[INFO] Running com.nlbhub.nlb.player.ReferenceWalkTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.94 s -- in com.nlbhub.nlb.player.ReferenceWalkTest
+[INFO] Running com.nlbhub.nlb.player.InventoryVisibilityExportTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.nlbhub.nlb.player.InventoryVisibilityExportTest
+[INFO] Running com.nlbhub.nlb.player.ReferenceDataTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.849 s -- in com.nlbhub.nlb.player.ReferenceDataTest
+[INFO] Running com.nlbhub.nlb.player.PlayerEngineTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.nlbhub.nlb.player.PlayerEngineTest
+[INFO] Running com.nlbhub.nlb.player.QspObjectsExportTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.nlbhub.nlb.player.QspObjectsExportTest
+[INFO] Running com.nlbhub.nlb.player.AsmExportTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.nlbhub.nlb.player.AsmExportTest
+[INFO] Running com.nlbhub.nlb.player.AchievementsExportTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in com.nlbhub.nlb.player.AchievementsExportTest
+[INFO] Running com.nlbhub.nlb.player.ScreenModelReferenceTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.74 s -- in com.nlbhub.nlb.player.ScreenModelReferenceTest
+[INFO] Running com.nlbhub.nlb.player.UrqMarkupExportTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in com.nlbhub.nlb.player.UrqMarkupExportTest
+[INFO] Running com.nlbhub.nlb.util.BookPackTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.nlbhub.nlb.util.BookPackTest
+[INFO] Running com.nlbhub.nlb.util.BookCacheTest
+2026-12-05 01:18:56,679 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit15433066010884361968/Frontier read in 594 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache is off
+2026-12-05 01:18:59,961 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit15433066010884361968/Frontier read in 756 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 0 files from cache, 26292 read from disk, directory scan 300 ms
+2026-12-05 01:19:02,760 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit15433066010884361968/Frontier read in 432 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 26292 files from cache, 0 read from disk, directory scan 222 ms
+2026-12-05 01:19:07,102 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit15433066010884361968/Frontier read in 575 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache is off
+2026-12-05 01:19:09,736 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit15433066010884361968/Frontier read in 500 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 26290 files from cache, 2 read from disk, directory scan 215 ms
+2026-12-05 01:19:12,321 [main] WARN  com.nlbhub.nlb.util.BookFiles - Book cache /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit15433066010884361968/cache/4b0cfbe79aec25438c85367d.nlbcache is ignored: java.io.EOFException
+2026-12-05 01:19:12,694 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit15433066010884361968/Frontier read in 596 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 0 files from cache, 26292 read from disk, directory scan 216 ms
+2026-12-05 01:19:15,531 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit15433066010884361968/Frontier read in 412 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache: 26292 files from cache, 0 read from disk, directory scan 227 ms
+2026-12-05 01:19:22,896 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit13373379106970519412/bookU read in 22 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:19:22,987 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit13373379106970519412/bookU read in 14 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 0 files from cache, 471 read from disk, directory scan 3 ms
+2026-12-05 01:19:23,060 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit13373379106970519412/bookU read in 7 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 471 files from cache, 0 read from disk, directory scan 4 ms
+2026-12-05 01:19:23,131 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit13373379106970519412/bookU read in 8 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:19:23,184 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit13373379106970519412/bookU read in 7 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 470 files from cache, 2 read from disk, directory scan 4 ms
+2026-12-05 01:19:23,226 [main] WARN  com.nlbhub.nlb.util.BookFiles - Book cache /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit13373379106970519412/cache/02d975d3dad5e558f4e82a82.nlbcache is ignored: java.io.EOFException
+2026-12-05 01:19:23,234 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit13373379106970519412/bookU read in 12 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 0 files from cache, 472 read from disk, directory scan 3 ms
+2026-12-05 01:19:23,310 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit13373379106970519412/bookU read in 7 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache: 472 files from cache, 0 read from disk, directory scan 3 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 30.22 s -- in com.nlbhub.nlb.util.BookCacheTest
+[INFO] Running com.nlbhub.nlb.util.ImageDownscalerTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.673 s -- in com.nlbhub.nlb.util.ImageDownscalerTest
+[INFO] Running com.nlbhub.nlb.util.MultiLangStringTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.util.MultiLangStringTest
+[INFO] Running com.nlbhub.nlb.domain.PasteStructureTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.nlbhub.nlb.domain.PasteStructureTest
+[INFO] Running com.nlbhub.nlb.domain.ExternalModuleEditTest
+2026-12-05 01:19:25,560 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod10436086629246654109/main obtained in background in 36 ms
+2026-12-05 01:19:25,572 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod10436086629246654109/main read in 45 ms (VCS repository opened in 6 ms): 50 pages, 35 objects, including internal modules; book cache is off
+2026-12-05 01:19:25,598 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod10436086629246654109/main obtained in background in 23 ms
+2026-12-05 01:19:25,731 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod10436086629246654109/main/modules/ext obtained in background in 22 ms
+2026-12-05 01:19:25,839 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - External module ext saved to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod10436086629246654109/main/modules/ext
+2026-12-05 01:19:26,153 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod16807565183459729920/main read in 27 ms (VCS repository opened in 0 ms): 50 pages, 35 objects, including internal modules; book cache is off
+2026-12-05 01:19:26,190 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - External module ext saved to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod16807565183459729920/main/modules/ext
+2026-12-05 01:19:26,210 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod16807565183459729920/main read in 19 ms (VCS repository opened in 0 ms): 48 pages, 35 objects, including internal modules; book cache is off
+2026-12-05 01:19:26,224 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-extmod16807565183459729920/main/modules/ext read in 13 ms (VCS repository opened in 0 ms): 19 pages, 14 objects, including internal modules; book cache is off
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.045 s -- in com.nlbhub.nlb.domain.ExternalModuleEditTest
+[INFO] Running com.nlbhub.nlb.domain.DefaultTextsNotSharedTest
+2026-12-05 01:19:26,261 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/default-texts6886127819377807371/bilingual read in 0 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.nlbhub.nlb.domain.DefaultTextsNotSharedTest
+[INFO] Running com.nlbhub.nlb.domain.ObjRefByNameTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.nlbhub.nlb.domain.ObjRefByNameTest
+[INFO] Running com.nlbhub.nlb.domain.BookHistoryFacadeTest
+2026-12-05 01:19:26,510 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history-book17548824372105357523/bookU read in 8 ms (VCS repository opened in 0 ms): 9 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:19:26,517 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history-book17548824372105357523/bookU obtained in background in 15 ms
+2026-12-05 01:19:26,742 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history-book14993120862079852393/bookU read in 8 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:19:26,747 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-history-book14993120862079852393/bookU obtained in background in 13 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.535 s -- in com.nlbhub.nlb.domain.BookHistoryFacadeTest
+[INFO] Running com.nlbhub.nlb.domain.BookFilePathsTest
+2026-12-05 01:19:26,825 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/books/bookU read in 9 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.nlbhub.nlb.domain.BookFilePathsTest
+[INFO] Running com.nlbhub.nlb.domain.ScreenLayoutTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.332 s -- in com.nlbhub.nlb.domain.ScreenLayoutTest
+[INFO] Running com.nlbhub.nlb.domain.SaveAsTest
+2026-12-05 01:19:27,518 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-saveas3336457787168950204/book obtained in background in 14 ms
+2026-12-05 01:19:27,520 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-saveas3336457787168950204/book read in 16 ms (VCS repository opened in 1 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:19:28,157 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-saveas3336457787168950204/copy read in 9 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.028 s -- in com.nlbhub.nlb.domain.SaveAsTest
+[INFO] Running com.nlbhub.nlb.domain.PasteExternalModificationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.nlbhub.nlb.domain.PasteExternalModificationTest
+[INFO] Running com.nlbhub.nlb.domain.DeletedObjLeavesModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.nlbhub.nlb.domain.DeletedObjLeavesModelTest
+[INFO] Running com.nlbhub.nlb.domain.MediaSidecarsTest
+2026-12-05 01:19:28,421 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-sidecars15987293903324220923 read in 10 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:19:28,422 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-sidecars15987293903324220923 obtained in background in 11 ms
+2026-12-05 01:19:28,438 [git-status] INFO  com.nlbhub.nlb.vcs.GitAdapter - Git status of /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/nlb-sidecars15987293903324220923 obtained in background in 12 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.338 s -- in com.nlbhub.nlb.domain.MediaSidecarsTest
+[INFO] Running com.nlbhub.nlb.domain.SaveOnlyChangedTest
+2026-12-05 01:19:35,797 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit6121266058074328885/Frontier read in 714 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache is off
+2026-12-05 01:19:38,690 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit6121266058074328885/Frontier read in 587 ms (VCS repository opened in 0 ms): 638 pages, 151 objects, including internal modules; book cache is off
+2026-12-05 01:19:42,075 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit11735488013245244581/bookU read in 30 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+2026-12-05 01:19:42,112 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit11735488013245244581/bookU read in 7 ms (VCS repository opened in 0 ms): 10 pages, 7 objects, including internal modules; book cache is off
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.60 s -- in com.nlbhub.nlb.domain.SaveOnlyChangedTest
+[INFO] Running com.nlbhub.nlb.domain.BookHistoryTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.domain.BookHistoryTest
+[INFO] Running com.nlbhub.nlb.domain.export.ChoiceScriptExpressionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.nlbhub.nlb.domain.export.ChoiceScriptExpressionTest
+[INFO] Running com.nlbhub.nlb.domain.export.ThemeScalerTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.593 s -- in com.nlbhub.nlb.domain.export.ThemeScalerTest
+[INFO] Running com.nlbhub.nlb.domain.ScreenSizeTest
+2026-12-05 01:19:42,777 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit5513966767877692119/book read in 0 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+2026-12-05 01:19:42,777 [main] INFO  com.nlbhub.nlb.domain.NonLinearBookFacade - Book /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp/junit5513966767877692119/book read in 0 ms (VCS repository opened in 0 ms): 1 pages, 0 objects, including internal modules; book cache is off
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.nlbhub.nlb.domain.ScreenSizeTest
+[INFO] Running com.nlbhub.nlb.domain.NestedObjectsMoveTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.nlbhub.nlb.domain.NestedObjectsMoveTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 315, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ NLBL ---
+[INFO] Building jar: /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBL/target/NLBL-1.1.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --------------------------< com.nlbhub:NLBW >---------------------------
+[INFO] Building NLBW 1.1.3-SNAPSHOT                                       [3/4]
+[INFO]   from NLBW/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ NLBW ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 14 resources from res/instead/themes/default to target/classes/com/nlbhub/nlb/web/player/theme/base
+[INFO] Copying 42 resources from res/vnstead/themes/default to target/classes/com/nlbhub/nlb/web/player/theme/game
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ NLBW ---
+[WARNING] *********************************************************************************************************************************************
+[WARNING] * Required filename-based automodules detected: [itextpdf-5.5.13.4.jar]. Please don't publish this project to a public artifact repository! *
+[WARNING] *********************************************************************************************************************************************
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 14 source files with javac [debug target 21 module-path] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ NLBW ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ NLBW ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug target 21 module-path] to target/test-classes
+[INFO] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBW/src/test/java/com/nlbhub/nlb/web/player/PlayerServletTest.java: Some input files use or override a deprecated API.
+[INFO] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBW/src/test/java/com/nlbhub/nlb/web/player/PlayerServletTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ NLBW ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Duser.home=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/home -Djava.io.tmpdir=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/tmp -Djava.util.prefs.userRoot=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/prefs/user -Djava.util.prefs.systemRoot=/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/prefs/system
+[INFO] Running com.nlbhub.nlb.web.player.ScreenThemeTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.209 s -- in com.nlbhub.nlb.web.player.ScreenThemeTest
+[INFO] Running com.nlbhub.nlb.web.player.PlayerServletTest
+2026-12-05 01:19:54,260 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:54,304 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@53251a66{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@6853425f{STARTED}}
+2026-12-05 01:19:54,309 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@53251a66{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@6853425f{STARTED}}
+2026-12-05 01:19:54,317 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@45a37759{HTTP/1.1, (http/1.1)}{localhost:34549}
+2026-12-05 01:19:54,320 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@239105a8{STARTING}[12.0.12,sto=0] @1449ms
+2026-12-05 01:19:54,742 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@239105a8{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:54,745 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@45a37759{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:54,747 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@53251a66{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@6853425f{STOPPED}}
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.992 s -- in com.nlbhub.nlb.web.player.PlayerServletTest
+[INFO] Running com.nlbhub.nlb.web.preview.ExportPreviewServletTest
+2026-12-05 01:19:54,771 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:54,780 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@7b420819{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@7a1a14a4{STARTED}}
+2026-12-05 01:19:54,781 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@7b420819{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@7a1a14a4{STARTED}}
+2026-12-05 01:19:54,783 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@265adfad{HTTP/1.1, (http/1.1)}{localhost:41941}
+2026-12-05 01:19:54,784 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@60856961{STARTING}[12.0.12,sto=0] @1913ms
+2026-12-05 01:19:55,090 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@60856961{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,094 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@265adfad{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,094 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@7b420819{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@7a1a14a4{STOPPED}}
+2026-12-05 01:19:55,164 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,212 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@5bf0fe62{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@1e097d59{STARTED}}
+2026-12-05 01:19:55,215 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@5bf0fe62{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@1e097d59{STARTED}}
+2026-12-05 01:19:55,218 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@673be18f{HTTP/1.1, (http/1.1)}{localhost:38437}
+2026-12-05 01:19:55,219 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@3899782c{STARTING}[12.0.12,sto=0] @2349ms
+2026-12-05 01:19:55,318 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@3899782c{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,319 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@673be18f{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,319 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@5bf0fe62{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@1e097d59{STOPPED}}
+2026-12-05 01:19:55,337 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,340 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@63fbfaeb{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@602e0143{STARTED}}
+2026-12-05 01:19:55,340 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@63fbfaeb{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@602e0143{STARTED}}
+2026-12-05 01:19:55,341 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@2c07545f{HTTP/1.1, (http/1.1)}{localhost:43663}
+2026-12-05 01:19:55,341 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@77128536{STARTING}[12.0.12,sto=0] @2470ms
+2026-12-05 01:19:55,352 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@77128536{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,352 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@2c07545f{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,353 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@63fbfaeb{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@602e0143{STOPPED}}
+2026-12-05 01:19:55,370 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,372 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@45312be2{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@7fb95505{STARTED}}
+2026-12-05 01:19:55,373 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@45312be2{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@7fb95505{STARTED}}
+2026-12-05 01:19:55,374 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@49f4f2b4{HTTP/1.1, (http/1.1)}{localhost:44315}
+2026-12-05 01:19:55,374 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@c94fd30{STARTING}[12.0.12,sto=0] @2503ms
+2026-12-05 01:19:55,397 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@c94fd30{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,397 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@49f4f2b4{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,398 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@45312be2{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@7fb95505{STOPPED}}
+2026-12-05 01:19:55,416 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,419 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@64c63c79{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@31c7528f{STARTED}}
+2026-12-05 01:19:55,419 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@64c63c79{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@31c7528f{STARTED}}
+2026-12-05 01:19:55,420 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@2b76ff4e{HTTP/1.1, (http/1.1)}{localhost:44023}
+2026-12-05 01:19:55,420 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@2bd08376{STARTING}[12.0.12,sto=0] @2549ms
+2026-12-05 01:19:55,431 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@2bd08376{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,432 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@2b76ff4e{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,432 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@64c63c79{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@31c7528f{STOPPED}}
+2026-12-05 01:19:55,450 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,452 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@5bf8fa12{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@29ca3d04{STARTED}}
+2026-12-05 01:19:55,453 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@5bf8fa12{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@29ca3d04{STARTED}}
+2026-12-05 01:19:55,453 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@b2c5e07{HTTP/1.1, (http/1.1)}{localhost:43367}
+2026-12-05 01:19:55,453 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@6bffbc6d{STARTING}[12.0.12,sto=0] @2583ms
+2026-12-05 01:19:55,469 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@6bffbc6d{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,469 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@b2c5e07{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,470 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@5bf8fa12{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@29ca3d04{STOPPED}}
+2026-12-05 01:19:55,489 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,491 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@65a15628{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@2e6a5539{STARTED}}
+2026-12-05 01:19:55,491 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@65a15628{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@2e6a5539{STARTED}}
+2026-12-05 01:19:55,492 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@3fc9504b{HTTP/1.1, (http/1.1)}{localhost:37343}
+2026-12-05 01:19:55,492 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@6b88ca8c{STARTING}[12.0.12,sto=0] @2622ms
+2026-12-05 01:19:55,508 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@6b88ca8c{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,508 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@3fc9504b{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,509 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@65a15628{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@2e6a5539{STOPPED}}
+2026-12-05 01:19:55,521 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,523 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@31dadd46{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@4ed5eb72{STARTED}}
+2026-12-05 01:19:55,523 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@31dadd46{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@4ed5eb72{STARTED}}
+2026-12-05 01:19:55,524 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@12f9af83{HTTP/1.1, (http/1.1)}{localhost:37879}
+2026-12-05 01:19:55,524 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@1c481ff2{STARTING}[12.0.12,sto=0] @2653ms
+2026-12-05 01:19:55,526 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@1c481ff2{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,527 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@12f9af83{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,527 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@31dadd46{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@4ed5eb72{STOPPED}}
+2026-12-05 01:19:55,543 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,545 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@a87f8ec{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@5443d039{STARTED}}
+2026-12-05 01:19:55,545 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@a87f8ec{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@5443d039{STARTED}}
+2026-12-05 01:19:55,545 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@63787180{HTTP/1.1, (http/1.1)}{localhost:43995}
+2026-12-05 01:19:55,545 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@6bca7e0d{STARTING}[12.0.12,sto=0] @2675ms
+2026-12-05 01:19:55,560 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@6bca7e0d{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,562 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@63787180{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,562 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@a87f8ec{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@5443d039{STOPPED}}
+2026-12-05 01:19:55,577 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.0.12; built: 2024-07-25T21:58:37.668Z; git: cc6f1b74db755fed228b50701ad967aeaa68e83f; jvm 21.0.13.1+2-LTS
+2026-12-05 01:19:55,579 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@535779e4{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@53fd0d10{STARTED}}
+2026-12-05 01:19:55,579 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Started oeje10s.ServletContextHandler@535779e4{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@53fd0d10{STARTED}}
+2026-12-05 01:19:55,580 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@6c0d9d86{HTTP/1.1, (http/1.1)}{localhost:37267}
+2026-12-05 01:19:55,580 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@39655d3e{STARTING}[12.0.12,sto=0] @2709ms
+2026-12-05 01:19:55,595 [main] INFO  org.eclipse.jetty.server.Server - Stopped oejs.Server@39655d3e{STOPPING}[12.0.12,sto=0]
+2026-12-05 01:19:55,596 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@6c0d9d86{HTTP/1.1, (http/1.1)}{localhost:0}
+2026-12-05 01:19:55,596 [main] INFO  org.eclipse.jetty.ee10.servlet.ServletContextHandler - Stopped oeje10s.ServletContextHandler@535779e4{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@53fd0d10{STOPPED}}
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.844 s -- in com.nlbhub.nlb.web.preview.ExportPreviewServletTest
+[INFO] Running com.nlbhub.nlb.web.preview.TarTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.nlbhub.nlb.web.preview.TarTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ NLBW ---
+[INFO] Building jar: /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBW/target/NLBW-1.1.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --------------------------< com.nlbhub:NLBB >---------------------------
+[INFO] Building NLBB 1.1.3-SNAPSHOT                                       [4/4]
+[INFO]   from NLBB/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- moditect:1.2.2.Final:add-module-info (generate-module-info) @ NLBB ---
+[INFO] Running jdeps --generate-module-info /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect --multi-release=9 --ignore-missing-deps /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/itextpdf/itextpdf/5.5.13.4/itextpdf-5.5.13.4.jar
+Warning: --ignore-missing-deps specified. Missing dependencies from itextpdf are ignored
+writing to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/itextpdf/versions/9/module-info.java
+[INFO] Created module descriptor at /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/generated-sources/itextpdf/module-info.java
+[INFO] Running jdeps --generate-module-info /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect --add-modules com.googlecode.javaewah,org.slf4j,org.apache.commons.codec --module-path /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/googlecode/javaewah/JavaEWAH/1.2.3/JavaEWAH-1.2.3.jar:/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/commons-codec/commons-codec/1.17.0/commons-codec-1.17.0.jar --multi-release=9 --ignore-missing-deps /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jgit/org.eclipse.jgit/6.10.1.202505221210-r/org.eclipse.jgit-6.10.1.202505221210-r.jar
+writing to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/org.eclipse.jgit/versions/9/module-info.java
+[INFO] Created module descriptor at /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/generated-sources/org.eclipse.jgit/module-info.java
+[INFO] Running jdeps --generate-module-info /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect --add-modules org.slf4j,reload4j --module-path /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/ch/qos/reload4j/reload4j/1.2.22/reload4j-1.2.22.jar --multi-release=9 --ignore-missing-deps /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/slf4j/slf4j-reload4j/2.0.16/slf4j-reload4j-2.0.16.jar
+writing to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/slf4j.reload4j/versions/9/module-info.java
+[INFO] Created module descriptor at /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/generated-sources/slf4j.reload4j/module-info.java
+[INFO] Running jdeps --generate-module-info /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect --multi-release=9 --ignore-missing-deps /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/mozilla/rhino/1.7.15.1/rhino-1.7.15.1.jar
+writing to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/org.mozilla.rhino/versions/9/module-info.java
+[INFO] Created module descriptor at /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/generated-sources/org.mozilla.rhino/module-info.java
+[INFO] Running jdeps --generate-module-info /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect --multi-release=9 --ignore-missing-deps /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/piccolo2d/piccolo2d-core/3.0.1/piccolo2d-core-3.0.1.jar
+writing to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/piccolo2d.core/versions/9/module-info.java
+[INFO] Created module descriptor at /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/generated-sources/piccolo2d.core/module-info.java
+[INFO] Running jdeps --generate-module-info /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect --add-modules piccolo2d.core --module-path /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/modules/piccolo2d-core-3.0.1.jar --multi-release=9 --ignore-missing-deps /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/piccolo2d/piccolo2d-extras/3.0.1/piccolo2d-extras-3.0.1.jar
+writing to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/piccolo2d.extras/versions/9/module-info.java
+[INFO] Created module descriptor at /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/generated-sources/piccolo2d.extras/module-info.java
+[INFO] Running jdeps --generate-module-info /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect --add-modules filters,swing.worker --module-path /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/jhlabs/filters/2.0.235/filters-2.0.235.jar:/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/swinglabs/swing-worker/1.1/swing-worker-1.1.jar --multi-release=9 --ignore-missing-deps /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/swinglabs/swingx/1.6.1/swingx-1.6.1.jar
+writing to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/swingx/versions/9/module-info.java
+[INFO] Created module descriptor at /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/moditect/generated-sources/swingx/module-info.java
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ NLBB ---
+[INFO] Copying 54 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ NLBB ---
+[WARNING] *********************************************************************************************************************************************************************************************************************
+[WARNING] * Required filename-based automodules detected: [piccolo2d-core-3.0.1.jar, piccolo2d-extras-3.0.1.jar, swingx-1.6.1.jar, itextpdf-5.5.13.4.jar]. Please don't publish this project to a public artifact repository! *
+[WARNING] *********************************************************************************************************************************************************************************************************************
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 47 source files with javac [debug target 21 module-path] to target/classes
+[INFO] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/src/main/java/com/nlbhub/nlb/builder/view/GraphEditor.java: /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/src/main/java/com/nlbhub/nlb/builder/view/GraphEditor.java uses or overrides a deprecated API.
+[INFO] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/src/main/java/com/nlbhub/nlb/builder/view/GraphEditor.java: Recompile with -Xlint:deprecation for details.
+[INFO] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/src/main/java/com/nlbhub/nlb/builder/form/DialogBookProperties.java: Some input files use unchecked or unsafe operations.
+[INFO] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/src/main/java/com/nlbhub/nlb/builder/form/DialogBookProperties.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- antrun:3.1.0:run (default) @ NLBB ---
+[INFO] Executing tasks
+[WARNING]    [javac2] /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/antrun/build-main.xml:8: warning: 'includeantruntime' was not set, defaulting to build.sysclasspath=last; set to false for repeatable builds
+[INFO]    [javac2] Added @NotNull assertions to 2 files
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ NLBB ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ NLBB ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ NLBB ---
+[INFO] 
+[INFO] --- dependency:3.7.1:copy-dependencies (src-dependencies) @ NLBB ---
+[INFO] Copying artifact 'com.jetbrains.intellij.java:java-gui-forms-rt:jar:241.15989.150:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/jetbrains/intellij/java/java-gui-forms-rt/241.15989.150/java-gui-forms-rt-241.15989.150.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/java-gui-forms-rt-241.15989.150.jar
+[INFO] Copying artifact 'com.jetbrains.intellij.java:java-compiler-ant-tasks:jar:241.15989.150:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/jetbrains/intellij/java/java-compiler-ant-tasks/241.15989.150/java-compiler-ant-tasks-241.15989.150.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/java-compiler-ant-tasks-241.15989.150.jar
+[INFO] Copying artifact 'com.jhlabs:filters:jar:2.0.235:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/jhlabs/filters/2.0.235/filters-2.0.235.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/filters-2.0.235.jar
+[INFO] Copying artifact 'org.swinglabs:swing-worker:jar:1.1:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/swinglabs/swing-worker/1.1/swing-worker-1.1.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/swing-worker-1.1.jar
+[INFO] Copying artifact 'com.nlbhub:NLBL:jar:1.1.3-SNAPSHOT:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBL/target/NLBL-1.1.3-SNAPSHOT.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/NLBL-1.1.3-SNAPSHOT.jar
+[INFO] Copying artifact 'org.openjdk.nashorn:nashorn-core:jar:15.4:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/nashorn-core-15.4.jar
+[INFO] Copying artifact 'org.ow2.asm:asm:jar:7.3.1:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/ow2/asm/asm/7.3.1/asm-7.3.1.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/asm-7.3.1.jar
+[INFO] Copying artifact 'org.ow2.asm:asm-commons:jar:7.3.1:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/ow2/asm/asm-commons/7.3.1/asm-commons-7.3.1.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/asm-commons-7.3.1.jar
+[INFO] Copying artifact 'org.ow2.asm:asm-analysis:jar:7.3.1:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/ow2/asm/asm-analysis/7.3.1/asm-analysis-7.3.1.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/asm-analysis-7.3.1.jar
+[INFO] Copying artifact 'org.ow2.asm:asm-tree:jar:7.3.1:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/ow2/asm/asm-tree/7.3.1/asm-tree-7.3.1.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/asm-tree-7.3.1.jar
+[INFO] Copying artifact 'org.ow2.asm:asm-util:jar:7.3.1:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/ow2/asm/asm-util/7.3.1/asm-util-7.3.1.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/asm-util-7.3.1.jar
+[INFO] Copying artifact 'org.jetbrains:annotations:jar:24.0.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/jetbrains/annotations/24.0.0/annotations-24.0.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/annotations-24.0.0.jar
+[INFO] Copying artifact 'junit:junit:jar:4.13.2:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/junit/junit/4.13.2/junit-4.13.2.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/junit-4.13.2.jar
+[INFO] Copying artifact 'org.hamcrest:hamcrest-core:jar:1.3:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/hamcrest-core-1.3.jar
+[INFO] Copying artifact 'com.googlecode.javaewah:JavaEWAH:jar:1.2.3:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/googlecode/javaewah/JavaEWAH/1.2.3/JavaEWAH-1.2.3.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/JavaEWAH-1.2.3.jar
+[INFO] Copying artifact 'commons-codec:commons-codec:jar:1.17.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/commons-codec/commons-codec/1.17.0/commons-codec-1.17.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/commons-codec-1.17.0.jar
+[INFO] Copying artifact 'org.slf4j:slf4j-api:jar:2.0.16:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/slf4j-api-2.0.16.jar
+[INFO] Copying artifact 'net.java.dev.jna:jna:jar:5.14.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jna-5.14.0.jar
+[INFO] Copying artifact 'org.eclipse.jgit:org.eclipse.jgit.ssh.apache:jar:6.10.1.202505221210-r:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jgit/org.eclipse.jgit.ssh.apache/6.10.1.202505221210-r/org.eclipse.jgit.ssh.apache-6.10.1.202505221210-r.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/org.eclipse.jgit.ssh.apache-6.10.1.202505221210-r.jar
+[INFO] Copying artifact 'org.apache.sshd:sshd-osgi:jar:2.14.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/apache/sshd/sshd-osgi/2.14.0/sshd-osgi-2.14.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/sshd-osgi-2.14.0.jar
+[INFO] Copying artifact 'org.slf4j:jcl-over-slf4j:jar:1.7.36:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/slf4j/jcl-over-slf4j/1.7.36/jcl-over-slf4j-1.7.36.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jcl-over-slf4j-1.7.36.jar
+[INFO] Copying artifact 'org.apache.sshd:sshd-sftp:jar:2.14.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/apache/sshd/sshd-sftp/2.14.0/sshd-sftp-2.14.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/sshd-sftp-2.14.0.jar
+[INFO] Copying artifact 'net.i2p.crypto:eddsa:jar:0.3.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/net/i2p/crypto/eddsa/0.3.0/eddsa-0.3.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/eddsa-0.3.0.jar
+[INFO] Copying artifact 'org.eclipse.jgit:org.eclipse.jgit.ssh.apache.agent:jar:6.10.1.202505221210-r:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jgit/org.eclipse.jgit.ssh.apache.agent/6.10.1.202505221210-r/org.eclipse.jgit.ssh.apache.agent-6.10.1.202505221210-r.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/org.eclipse.jgit.ssh.apache.agent-6.10.1.202505221210-r.jar
+[INFO] Copying artifact 'net.java.dev.jna:jna-platform:jar:5.14.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jna-platform-5.14.0.jar
+[INFO] Copying artifact 'ch.qos.reload4j:reload4j:jar:1.2.22:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/ch/qos/reload4j/reload4j/1.2.22/reload4j-1.2.22.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/reload4j-1.2.22.jar
+[INFO] Copying artifact 'com.fasterxml.jackson.core:jackson-databind:jar:2.18.11:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/fasterxml/jackson/core/jackson-databind/2.18.11/jackson-databind-2.18.11.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jackson-databind-2.18.11.jar
+[INFO] Copying artifact 'com.fasterxml.jackson.core:jackson-annotations:jar:2.18.11:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/fasterxml/jackson/core/jackson-annotations/2.18.11/jackson-annotations-2.18.11.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jackson-annotations-2.18.11.jar
+[INFO] Copying artifact 'com.fasterxml.jackson.core:jackson-core:jar:2.18.11:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/fasterxml/jackson/core/jackson-core/2.18.11/jackson-core-2.18.11.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jackson-core-2.18.11.jar
+[INFO] Copying artifact 'jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.0/jakarta.xml.bind-api-4.0.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jakarta.xml.bind-api-4.0.0.jar
+[INFO] Copying artifact 'jakarta.activation:jakarta.activation-api:jar:2.1.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/jakarta/activation/jakarta.activation-api/2.1.0/jakarta.activation-api-2.1.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jakarta.activation-api-2.1.0.jar
+[INFO] Copying artifact 'org.glassfish.jaxb:jaxb-runtime:jar:4.0.5:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jaxb-runtime-4.0.5.jar
+[INFO] Copying artifact 'org.glassfish.jaxb:jaxb-core:jar:4.0.5:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jaxb-core-4.0.5.jar
+[INFO] Copying artifact 'org.glassfish.jaxb:txw2:jar:4.0.5:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/txw2-4.0.5.jar
+[INFO] Copying artifact 'com.sun.istack:istack-commons-runtime:jar:4.1.2:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/istack-commons-runtime-4.1.2.jar
+[INFO] Copying artifact 'com.nlbhub:NLBW:jar:1.1.3-SNAPSHOT:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBW/target/NLBW-1.1.3-SNAPSHOT.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/NLBW-1.1.3-SNAPSHOT.jar
+[INFO] Copying artifact 'org.eclipse.jetty:jetty-session:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/jetty-session/12.0.12/jetty-session-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-session-12.0.12.jar
+[INFO] Copying artifact 'org.eclipse.jetty:jetty-server:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/jetty-server/12.0.12/jetty-server-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-server-12.0.12.jar
+[INFO] Copying artifact 'org.eclipse.jetty:jetty-http:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/jetty-http/12.0.12/jetty-http-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-http-12.0.12.jar
+[INFO] Copying artifact 'org.eclipse.jetty:jetty-io:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/jetty-io/12.0.12/jetty-io-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-io-12.0.12.jar
+[INFO] Copying artifact 'org.eclipse.jetty:jetty-xml:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/jetty-xml/12.0.12/jetty-xml-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-xml-12.0.12.jar
+[INFO] Copying artifact 'org.eclipse.jetty:jetty-util:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/jetty-util/12.0.12/jetty-util-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-util-12.0.12.jar
+[INFO] Copying artifact 'org.eclipse.jetty.ee10:jetty-ee10-servlet:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/ee10/jetty-ee10-servlet/12.0.12/jetty-ee10-servlet-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-ee10-servlet-12.0.12.jar
+[INFO] Copying artifact 'jakarta.servlet:jakarta.servlet-api:jar:6.0.0:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jakarta.servlet-api-6.0.0.jar
+[INFO] Copying artifact 'org.eclipse.jetty:jetty-security:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/jetty-security/12.0.12/jetty-security-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-security-12.0.12.jar
+[INFO] Copying artifact 'org.eclipse.jetty:jetty-ee:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/jetty-ee/12.0.12/jetty-ee-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-ee-12.0.12.jar
+[INFO] Copying artifact 'org.eclipse.jetty.ee10:jetty-ee10-webapp:jar:12.0.12:compile' (/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/m2/org/eclipse/jetty/ee10/jetty-ee10-webapp/12.0.12/jetty-ee10-webapp-12.0.12.jar) to /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/lib/jetty-ee10-webapp-12.0.12.jar
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ NLBB ---
+[INFO] Building jar: /workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cRffuhmk/source/nlb/NLBB/target/NLBB-1.1.3-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for NLB 1.1.3-SNAPSHOT:
+[INFO] 
+[INFO] NLB ................................................ SUCCESS [  0.002 s]
+[INFO] NLBL ............................................... SUCCESS [03:15 min]
+[INFO] NLBW ............................................... SUCCESS [  8.536 s]
+[INFO] NLBB ............................................... SUCCESS [01:04 min]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  04:28 min
+[INFO] Finished at: 2026-12-05T01:21:00+06:00
+[INFO] ------------------------------------------------------------------------

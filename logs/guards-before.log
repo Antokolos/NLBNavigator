@@ -1,0 +1,36 @@
+test_recipe_rejects_changed_x11_helper (tools.cloud.tests.test_guards.Guards.test_recipe_rejects_changed_x11_helper) ... 
+  test_recipe_rejects_changed_x11_helper (tools.cloud.tests.test_guards.Guards.test_recipe_rejects_changed_x11_helper) [Рабочее дерево] ... FAIL
+  test_recipe_rejects_changed_x11_helper (tools.cloud.tests.test_guards.Guards.test_recipe_rejects_changed_x11_helper) [Чистый HEAD с изменённым модулем] ... FAIL
+test_recipe_rejects_changed_x11_helper (tools.cloud.tests.test_guards.Guards.test_recipe_rejects_changed_x11_helper) ... ERROR
+
+======================================================================
+ERROR: test_recipe_rejects_changed_x11_helper (tools.cloud.tests.test_guards.Guards.test_recipe_rejects_changed_x11_helper)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tools/cloud/tests/test_guards.py", line 180, in test_recipe_rejects_changed_x11_helper
+    self.assertEqual(changed["recipe_files"][helper], common.digest(path))
+                     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'tests/differential/instead_x11.py'
+
+======================================================================
+FAIL: test_recipe_rejects_changed_x11_helper (tools.cloud.tests.test_guards.Guards.test_recipe_rejects_changed_x11_helper) [Рабочее дерево]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tools/cloud/tests/test_guards.py", line 170, in test_recipe_rejects_changed_x11_helper
+    with self.subTest("Рабочее дерево"), self.assertRaisesRegex(ValueError, "входы изменены"):
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_recipe_rejects_changed_x11_helper (tools.cloud.tests.test_guards.Guards.test_recipe_rejects_changed_x11_helper) [Чистый HEAD с изменённым модулем]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tools/cloud/tests/test_guards.py", line 175, in test_recipe_rejects_changed_x11_helper
+    with self.assertRaises(subprocess.CalledProcessError) as rejected:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CalledProcessError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.113s
+
+FAILED (failures=2, errors=1)

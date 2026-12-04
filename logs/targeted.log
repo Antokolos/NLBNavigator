@@ -1,0 +1,7 @@
+test_recipe_rejects_changed_x11_helper (tools.cloud.tests.test_guards.Guards.test_recipe_rejects_changed_x11_helper) ... ok
+test_partial_output_preserves_the_original_timeout (tests.differential.test_infra_hardening.SdlTimeoutTest.test_partial_output_preserves_the_original_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.101s
+
+OK

@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/NLBNavigator/tests/differential/run_route.py",
+  "--route",
+  "/workspace/NLBNavigator/tests/differential/routes/wolfman-opening.json",
+  "--runtime",
+  "compare",
+  "--output",
+  "/workspace/nlb-pr82-final.1DhjkeNw/developer/runs/task.cS82oXv6"
+]

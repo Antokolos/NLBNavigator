@@ -1,0 +1,38 @@
+test_partial_output_preserves_the_original_timeout (tests.differential.test_infra_hardening.SdlTimeoutTest.test_partial_output_preserves_the_original_timeout) ... 
+  test_partial_output_preserves_the_original_timeout (tests.differential.test_infra_hardening.SdlTimeoutTest.test_partial_output_preserves_the_original_timeout) (output=b'stdout\nstderr with invalid UTF-8: \xff') ... ERROR
+  test_partial_output_preserves_the_original_timeout (tests.differential.test_infra_hardening.SdlTimeoutTest.test_partial_output_preserves_the_original_timeout) (output='Текст\n') ... ERROR
+
+======================================================================
+ERROR: test_partial_output_preserves_the_original_timeout (tests.differential.test_infra_hardening.SdlTimeoutTest.test_partial_output_preserves_the_original_timeout) (output=b'stdout\nstderr with invalid UTF-8: \xff')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tests/differential/test_infra_hardening.py", line 94, in test_partial_output_preserves_the_original_timeout
+    self.assertEqual(log.read_bytes(), output)
+                     ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/nlb-pr82-final.1DhjkeNw/tmp/tmpnrm58ba5/runner.log'
+
+======================================================================
+ERROR: test_partial_output_preserves_the_original_timeout (tests.differential.test_infra_hardening.SdlTimeoutTest.test_partial_output_preserves_the_original_timeout) (output='Текст\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tests/differential/test_infra_hardening.py", line 96, in test_partial_output_preserves_the_original_timeout
+    self.assertEqual(log.read_text(encoding="utf-8"), output)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/nlb-pr82-final.1DhjkeNw/tmp/tmpcjzfxjml/runner.log'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+FAILED (errors=2)
