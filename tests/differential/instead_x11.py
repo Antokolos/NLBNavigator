@@ -3,6 +3,8 @@
 from contextvars import ContextVar
 import json
 import re
+import shlex
+import stat
 import subprocess
 import sys
 import time
@@ -123,14 +125,63 @@ def openbox_window(command, *, require_openbox=False):
     return window
 
 
-def wait_openbox(process, command, timeout=5):
+def openbox_command(config, startup_marker):
+    try:
+        startup_marker.lstat()
+    except FileNotFoundError:
+        pass
+    else:
+        raise RuntimeError(f"Startup-маркер Openbox уже существует: {startup_marker}")
+    # Openbox разбирает значение --startup как отдельную команду через GLib.
+    startup_command = shlex.join(["touch", "--", str(startup_marker.absolute())])
+    return ["openbox", "--sm-disable", "--config-file", str(config), "--startup", startup_command]
+
+
+def wait_openbox(process, command, *, startup_marker, timeout=5):
     deadline = time.monotonic() + timeout
-    while True:
+    window = None
+
+    def check_process():
         if process.poll() is not None:
             raise RuntimeError(f"Openbox завершился при запуске с кодом {process.returncode}")
-        window = openbox_window(command, require_openbox=True)
+
+    def bounded_command(argv, command_timeout):
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            raise subprocess.TimeoutExpired(argv, 0)
+        return command(argv, min(command_timeout, remaining))
+
+    while time.monotonic() < deadline:
+        check_process()
+        try:
+            window = openbox_window(bounded_command, require_openbox=True)
+        except subprocess.TimeoutExpired as error:
+            check_process()
+            raise RuntimeError("Openbox не подтвердил EWMH-маркер: истёк срок команды X11") from error
+        except (OSError, RuntimeError):
+            check_process()
+            raise
+        startup_ready = False
         if window:
+            try:
+                mode = startup_marker.lstat().st_mode
+            except FileNotFoundError:
+                pass
+            else:
+                if not stat.S_ISREG(mode):
+                    raise RuntimeError(f"Некорректный startup-маркер Openbox: {startup_marker}")
+                startup_ready = True
+        check_process()
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            break
+        if startup_ready:
             return window
-        if time.monotonic() >= deadline:
-            raise RuntimeError("Openbox не опубликовал готовность на X11")
-        time.sleep(0.05)
+        time.sleep(min(0.05, remaining))
+
+    check_process()
+    if window:
+        if startup_ready:
+            raise RuntimeError("Openbox подтвердил готовность после истечения срока")
+        raise RuntimeError("Openbox подтвердил EWMH, но не создал startup-маркер в срок")
+    raise RuntimeError("Openbox не опубликовал EWMH-маркер в срок")
