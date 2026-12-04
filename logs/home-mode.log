@@ -1,0 +1,5 @@
+05-smoke-first instead/instead-home mode=0700
+05-smoke-first nlbnavigator/nlbnavigator-home mode=0700
+06-smoke-second instead/instead-home mode=0700
+06-smoke-second nlbnavigator/nlbnavigator-home mode=0700
+Проверка режимов exit=0

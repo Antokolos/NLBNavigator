@@ -1,0 +1,150 @@
+{
+  "head_sha": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+  "run_number": 283,
+  "run_attempt": 1,
+  "status": "completed",
+  "conclusion": "success",
+  "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47305856936",
+  "jobs": [
+    {
+      "name": "Select routes",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Validate route definitions",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Build nlb_sdl",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Achievement persistence",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-opening",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-one-rowan-ending34",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-two-left",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-police-hospital-corpse",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-guard-high-wolves-attack",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-zero-page18-bypass",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-zero-right",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-one-kalina-ending34",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-guard-high-wolves-talk-ending38",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-two-page18-bypass",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-zero-page25-bypass",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-guard-high-wolves-talk",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-two-page24-bypass",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-two-right",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-zero-left",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-eat-robber",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-police-hospital-doctor",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-chase-robber",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-police-hospital-corpse-ending41",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-guard-low-wolfiness-escape",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "wolfman-forest-wolfiness-three-ending37",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Report",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Differential gate",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ]
+}

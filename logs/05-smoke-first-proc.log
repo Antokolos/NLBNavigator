@@ -1,0 +1,8 @@
+2026-12-04T10:07:00.621386+00:00 Снимок /proc во время штатного ожидания.
+pid 16592
+State:	S (sleeping)
+PPid:	16591
+Threads:	4
+wchan 0
+PermissionError /proc/16592/maps errno= 13
+state-log exists: False

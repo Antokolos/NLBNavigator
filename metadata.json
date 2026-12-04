@@ -1,0 +1,594 @@
+{
+  "recorded_at": "2026-12-04T10:10:50.870878+00:00",
+  "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+  "main": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+  "ue": "67f7de82bf8007c680908d98d0c8033517a52cde",
+  "developer_handoff": "46f042b8bb76f35a66b297daf9cab9471caef848",
+  "previous_ab": "b6a1f2038652d8178a317986b3ad930c229d63f3",
+  "container": "тот же экземпляр Tester, что и в предыдущем A/B",
+  "pr": {
+    "state": "open",
+    "draft": true,
+    "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+    "base": "b3102cf5dc771f062e8eed727d6b18c9dd85c28d",
+    "head_ref": "infra/codex-cloud-profiles"
+  },
+  "ci_run": {
+    "head_sha": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+    "run_number": 283,
+    "run_attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47305856936",
+    "jobs": [
+      {
+        "name": "Select routes",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Validate route definitions",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Build nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Achievement persistence",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-opening",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-one-rowan-ending34",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-two-left",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-police-hospital-corpse",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-guard-high-wolves-attack",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-zero-page18-bypass",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-zero-right",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-one-kalina-ending34",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-guard-high-wolves-talk-ending38",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-two-page18-bypass",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-zero-page25-bypass",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-guard-high-wolves-talk",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-two-page24-bypass",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-two-right",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-zero-left",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-eat-robber",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-police-hospital-doctor",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-chase-robber",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-police-hospital-corpse-ending41",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-guard-low-wolfiness-escape",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "wolfman-forest-wolfiness-three-ending37",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Report",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Differential gate",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "build": {
+    "manifest": {
+      "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+      "repo": "/workspace/pr82-final-63e0153.r5OEBwIW/checkout",
+      "environment": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+      "player_sha256": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19"
+    },
+    "binary_sha256": {
+      "nlb_main": "d060d963ab56968f1554dd7a950066756650a9834017735ad88d330f02f618cd",
+      "nlb_sdl": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19",
+      "nlb_save_portion_test": "a96fb95d8e2b412455b5cb04ab1fbf586c04862dd3101ea07e3b8aa645c9e119"
+    },
+    "ready_and_manifest_sha256": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7",
+    "instead_binary_sha256": "3b7fcf37ab7d14a215c8b6d9e356f5740eb6ca3d2bcdf89fb69a466066eace79",
+    "pins": {
+      "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "instead-am_i_a_monster_vn": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "instead": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+    }
+  },
+  "versions": {
+    "Python": "3.12.14",
+    "Pillow": "13.0.0",
+    "INSTEAD": "3.5.2",
+    "cmake": "3.31.6",
+    "Ninja": "1.12.1",
+    "Openbox": "3.6.1-12+b2",
+    "Xvfb": "2:21.1.16-1.3+deb13u4",
+    "SDL3": "3.4.18",
+    "SDL3_image": "3.2.4",
+    "SDL3_ttf": "3.2.2",
+    "SDL3_mixer": "3.2.4"
+  },
+  "inventory": {
+    "files": {
+      "after-setup": {
+        "parts": [
+          "after-setup-01.jsonl",
+          "after-setup-02.jsonl",
+          "after-setup-03.jsonl",
+          "after-setup-04.jsonl",
+          "after-setup-05.jsonl",
+          "after-setup-06.jsonl",
+          "after-setup-07.jsonl"
+        ],
+        "bytes": 4305455,
+        "sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+        "records": 16806
+      },
+      "after-acceptance": {
+        "parts": [
+          "after-acceptance-01.jsonl",
+          "after-acceptance-02.jsonl",
+          "after-acceptance-03.jsonl",
+          "after-acceptance-04.jsonl",
+          "after-acceptance-05.jsonl",
+          "after-acceptance-06.jsonl",
+          "after-acceptance-07.jsonl"
+        ],
+        "bytes": 4305455,
+        "sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+        "records": 16806
+      }
+    },
+    "description": "Объединять части в указанном порядке без добавления переводов строк."
+  },
+  "run_exit_codes": {
+    "01-maintenance": 0,
+    "02-new-build-run": 0,
+    "03-build": 0,
+    "04-build-provenance": 0,
+    "05-check-first": 1,
+    "05-smoke-first": 1,
+    "06-check-second": 0,
+    "06-smoke-second": 0,
+    "07-openbox-tests": 0,
+    "08-static": 0
+  },
+  "smoke": {
+    "05-smoke-first": {
+      "label": "05-smoke-first",
+      "smoke_exit": 1,
+      "checks": {
+        "instead_report": {
+          "ok": true,
+          "errors": [],
+          "steps": [
+            "title",
+            "opening",
+            "opening-next-portion",
+            "opening-choices",
+            "jump-over-fence",
+            "robbery-final-portion",
+            "robbery-choices"
+          ]
+        },
+        "cleanup_instead": {
+          "exit": 0,
+          "pid": 16421,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16421": 0
+          },
+          "seconds": 23.91
+        },
+        "cleanup_nlbnavigator": {
+          "exit": 1,
+          "pid": 16569,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16569": 1,
+            "16570": 0,
+            "16581": 0
+          },
+          "seconds": 180.695
+        },
+        "cleanup_instead_inner": {
+          "exit": 0,
+          "pid": 16423,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16423": 0,
+            "16424": 0,
+            "16435": 0
+          },
+          "seconds": 23.739
+        },
+        "instead_tsv": 30978,
+        "x11": {
+          "openbox_started": {
+            "kind": "started",
+            "phase": "openbox_ready",
+            "step": null,
+            "time_s": 0.014264592999097658,
+            "argv": [
+              "openbox",
+              "--sm-disable",
+              "--config-file",
+              "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.config/openbox-route.xml",
+              "--startup",
+              "touch -- /workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.openbox-started"
+            ],
+            "pid": 16441
+          },
+          "openbox_ready": {
+            "kind": "ready",
+            "phase": "openbox_ready",
+            "step": null,
+            "time_s": 0.4091390159992443,
+            "window_id": "0x20011f",
+            "startup_marker": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.openbox-started"
+          },
+          "player_start": {
+            "kind": "started",
+            "phase": "player_start",
+            "step": null,
+            "time_s": 0.4094523459989432,
+            "argv": [
+              "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/instead/bin/sdl-instead",
+              "-nosound",
+              "-noautosave",
+              "-appdata",
+              "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-appdata",
+              "-themespath",
+              "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/instead/themes",
+              "-theme",
+              "default",
+              "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-game-overlay"
+            ],
+            "pid": 16460
+          },
+          "window_discovery": {
+            "kind": "ready",
+            "phase": "window_discovery",
+            "step": null,
+            "time_s": 0.9267715269998007,
+            "window_id": "4194310",
+            "pid": 16460
+          },
+          "title_render_ack": {
+            "kind": "render_ack",
+            "phase": "render_ready",
+            "step": "title",
+            "time_s": 2.9402957940001215,
+            "seq": 4,
+            "seconds": 0.000812070999018033
+          }
+        },
+        "profile": {
+          "home": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home",
+          "home_mode": "0700",
+          "marker": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.openbox-started",
+          "marker_regular": true,
+          "marker_bytes": 0,
+          "marker_mode": "0o600"
+        }
+      },
+      "errors": {
+        "smoke_exit": "AssertionError: smoke.sh exit=1",
+        "three_codes": "AssertionError: exit-codes.tsv=[['instead', '0'], ['nlbnavigator', '1']]",
+        "nlbnavigator_report": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/nlbnavigator/route-report.json'",
+        "compare_report": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/comparison-report.json'",
+        "cleanup_compare": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/logs/compare/process.json'",
+        "nlbnavigator_jsonl": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/nlbnavigator/state-log.jsonl'"
+      },
+      "run": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK",
+      "codes": {
+        "instead": 0,
+        "nlbnavigator": 1
+      },
+      "checks_passed": false
+    },
+    "06-smoke-second": {
+      "label": "06-smoke-second",
+      "smoke_exit": 0,
+      "checks": {
+        "smoke_exit": null,
+        "three_codes": null,
+        "instead_report": {
+          "ok": true,
+          "errors": [],
+          "steps": [
+            "title",
+            "opening",
+            "opening-next-portion",
+            "opening-choices",
+            "jump-over-fence",
+            "robbery-final-portion",
+            "robbery-choices"
+          ]
+        },
+        "nlbnavigator_report": {
+          "ok": true,
+          "errors": [],
+          "steps": [
+            "title",
+            "opening",
+            "opening-next-portion",
+            "opening-choices",
+            "jump-over-fence",
+            "robbery-final-portion",
+            "robbery-choices"
+          ]
+        },
+        "compare_report": {
+          "ok": true,
+          "errors": [],
+          "steps": [
+            "title",
+            "opening",
+            "opening-next-portion",
+            "opening-choices",
+            "jump-over-fence",
+            "robbery-final-portion",
+            "robbery-choices"
+          ]
+        },
+        "cleanup_instead": {
+          "exit": 0,
+          "pid": 17314,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17314": 0
+          },
+          "seconds": 23.872
+        },
+        "cleanup_nlbnavigator": {
+          "exit": 0,
+          "pid": 17489,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17489": 0,
+            "17501": 0,
+            "17490": 0
+          },
+          "seconds": 24.273
+        },
+        "cleanup_compare": {
+          "exit": 0,
+          "pid": 17557,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17557": 0
+          },
+          "seconds": 11.46
+        },
+        "cleanup_instead_inner": {
+          "exit": 0,
+          "pid": 17316,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17316": 0,
+            "17328": 0,
+            "17317": 0
+          },
+          "seconds": 23.708
+        },
+        "instead_tsv": 30978,
+        "nlbnavigator_jsonl": 202150,
+        "x11": {
+          "openbox_started": {
+            "kind": "started",
+            "phase": "openbox_ready",
+            "step": null,
+            "time_s": 0.00999880299968936,
+            "argv": [
+              "openbox",
+              "--sm-disable",
+              "--config-file",
+              "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.config/openbox-route.xml",
+              "--startup",
+              "touch -- /workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.openbox-started"
+            ],
+            "pid": 17334
+          },
+          "openbox_ready": {
+            "kind": "ready",
+            "phase": "openbox_ready",
+            "step": null,
+            "time_s": 0.40465831399887975,
+            "window_id": "0x20011f",
+            "startup_marker": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.openbox-started"
+          },
+          "player_start": {
+            "kind": "started",
+            "phase": "player_start",
+            "step": null,
+            "time_s": 0.40505777999896964,
+            "argv": [
+              "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/instead/bin/sdl-instead",
+              "-nosound",
+              "-noautosave",
+              "-appdata",
+              "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-appdata",
+              "-themespath",
+              "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/instead/themes",
+              "-theme",
+              "default",
+              "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-game-overlay"
+            ],
+            "pid": 17353
+          },
+          "window_discovery": {
+            "kind": "ready",
+            "phase": "window_discovery",
+            "step": null,
+            "time_s": 0.926522190000469,
+            "window_id": "4194310",
+            "pid": 17353
+          },
+          "title_render_ack": {
+            "kind": "render_ack",
+            "phase": "render_ready",
+            "step": "title",
+            "time_s": 2.935994624000159,
+            "seq": 4,
+            "seconds": 0.000450655999884475
+          }
+        },
+        "profile": {
+          "home": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home",
+          "home_mode": "0700",
+          "marker": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.openbox-started",
+          "marker_regular": true,
+          "marker_bytes": 0,
+          "marker_mode": "0o600"
+        },
+        "distinct_run": true
+      },
+      "errors": {},
+      "run": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh",
+      "codes": {
+        "instead": 0,
+        "nlbnavigator": 0,
+        "compare": 0
+      },
+      "checks_passed": true
+    }
+  },
+  "command_policy": {
+    "clean_shell": true,
+    "diagnostic_delay": false,
+    "ld_preload": false,
+    "software_renderer_forced": false,
+    "automatic_retries": false
+  }
+}

@@ -1,0 +1,1 @@
+test -x /usr/bin/time exit=1

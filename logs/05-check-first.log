@@ -1,0 +1,12 @@
+05-smoke-first: smoke=1, codes={'instead': 0, 'nlbnavigator': 1}, проверено=7, ошибок=6
+smoke_exit AssertionError: smoke.sh exit=1
+three_codes AssertionError: exit-codes.tsv=[['instead', '0'], ['nlbnavigator', '1']]
+nlbnavigator_report FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/nlbnavigator/route-report.json'
+compare_report FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/comparison-report.json'
+cleanup_compare FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/logs/compare/process.json'
+nlbnavigator_jsonl FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/nlbnavigator/state-log.jsonl'
+openbox_started 0.014264592999097658 {}
+openbox_ready 0.4091390159992443 {'startup_marker': '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.openbox-started', 'window_id': '0x20011f'}
+player_start 0.4094523459989432 {}
+window_discovery 0.9267715269998007 {'window_id': '4194310'}
+title_render_ack 2.9402957940001215 {'seq': 4}

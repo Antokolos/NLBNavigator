@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/pr82-final-63e0153.r5OEBwIW/checkout/tests/differential/run_route.py",
+  "--route",
+  "/workspace/pr82-final-63e0153.r5OEBwIW/checkout/tests/differential/routes/wolfman-opening.json",
+  "--runtime",
+  "compare",
+  "--output",
+  "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh"
+]

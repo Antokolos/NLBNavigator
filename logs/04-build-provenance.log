@@ -1,0 +1,20 @@
+{
+  "manifest": {
+    "head": "63e01535f7e9bf8e8a8fe0c5ac7a67cad61d5c4b",
+    "repo": "/workspace/pr82-final-63e0153.r5OEBwIW/checkout",
+    "environment": "90b19b4ed67563608c4e9c62eaa1ce63600c3076f08c7e8143fbb4cf0474b24a",
+    "player_sha256": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19"
+  },
+  "binary_sha256": {
+    "nlb_main": "d060d963ab56968f1554dd7a950066756650a9834017735ad88d330f02f618cd",
+    "nlb_sdl": "069d23eaea2b69c13fb5861f859bd3ba482187e4aecc34892d1c0481251e5e19",
+    "nlb_save_portion_test": "a96fb95d8e2b412455b5cb04ab1fbf586c04862dd3101ea07e3b8aa645c9e119"
+  },
+  "ready_and_manifest_sha256": "0585ae02079e10bddacff2fd4d1bfb26bb809079cf57d79a8663a4de276f6fd7",
+  "instead_binary_sha256": "3b7fcf37ab7d14a215c8b6d9e356f5740eb6ca3d2bcdf89fb69a466066eace79",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead-am_i_a_monster_vn": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "instead": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  }
+}

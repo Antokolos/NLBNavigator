@@ -1,0 +1,33 @@
+{
+  "files": {
+    "after-setup": {
+      "parts": [
+        "after-setup-01.jsonl",
+        "after-setup-02.jsonl",
+        "after-setup-03.jsonl",
+        "after-setup-04.jsonl",
+        "after-setup-05.jsonl",
+        "after-setup-06.jsonl",
+        "after-setup-07.jsonl"
+      ],
+      "bytes": 4305455,
+      "sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+      "records": 16806
+    },
+    "after-acceptance": {
+      "parts": [
+        "after-acceptance-01.jsonl",
+        "after-acceptance-02.jsonl",
+        "after-acceptance-03.jsonl",
+        "after-acceptance-04.jsonl",
+        "after-acceptance-05.jsonl",
+        "after-acceptance-06.jsonl",
+        "after-acceptance-07.jsonl"
+      ],
+      "bytes": 4305455,
+      "sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+      "records": 16806
+    }
+  },
+  "description": "Объединять части в указанном порядке без добавления переводов строк."
+}

@@ -1,0 +1,6 @@
+06-smoke-second: smoke=0, codes={'instead': 0, 'nlbnavigator': 0, 'compare': 0}, проверено=14, ошибок=0
+openbox_started 0.00999880299968936 {}
+openbox_ready 0.40465831399887975 {'startup_marker': '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.openbox-started', 'window_id': '0x20011f'}
+player_start 0.40505777999896964 {}
+window_discovery 0.926522190000469 {'window_id': '4194310'}
+title_render_ack 2.935994624000159 {'seq': 4}

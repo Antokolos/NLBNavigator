@@ -1,0 +1,190 @@
+{
+  "label": "06-smoke-second",
+  "smoke_exit": 0,
+  "checks": {
+    "smoke_exit": null,
+    "three_codes": null,
+    "instead_report": {
+      "ok": true,
+      "errors": [],
+      "steps": [
+        "title",
+        "opening",
+        "opening-next-portion",
+        "opening-choices",
+        "jump-over-fence",
+        "robbery-final-portion",
+        "robbery-choices"
+      ]
+    },
+    "nlbnavigator_report": {
+      "ok": true,
+      "errors": [],
+      "steps": [
+        "title",
+        "opening",
+        "opening-next-portion",
+        "opening-choices",
+        "jump-over-fence",
+        "robbery-final-portion",
+        "robbery-choices"
+      ]
+    },
+    "compare_report": {
+      "ok": true,
+      "errors": [],
+      "steps": [
+        "title",
+        "opening",
+        "opening-next-portion",
+        "opening-choices",
+        "jump-over-fence",
+        "robbery-final-portion",
+        "robbery-choices"
+      ]
+    },
+    "cleanup_instead": {
+      "exit": 0,
+      "pid": 17314,
+      "timed_out": false,
+      "cancelled": false,
+      "cancel_signal": null,
+      "supervisor_error": null,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "17314": 0
+      },
+      "seconds": 23.872
+    },
+    "cleanup_nlbnavigator": {
+      "exit": 0,
+      "pid": 17489,
+      "timed_out": false,
+      "cancelled": false,
+      "cancel_signal": null,
+      "supervisor_error": null,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "17489": 0,
+        "17501": 0,
+        "17490": 0
+      },
+      "seconds": 24.273
+    },
+    "cleanup_compare": {
+      "exit": 0,
+      "pid": 17557,
+      "timed_out": false,
+      "cancelled": false,
+      "cancel_signal": null,
+      "supervisor_error": null,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "17557": 0
+      },
+      "seconds": 11.46
+    },
+    "cleanup_instead_inner": {
+      "exit": 0,
+      "pid": 17316,
+      "timed_out": false,
+      "cancelled": false,
+      "cancel_signal": null,
+      "supervisor_error": null,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "17316": 0,
+        "17328": 0,
+        "17317": 0
+      },
+      "seconds": 23.708
+    },
+    "instead_tsv": 30978,
+    "nlbnavigator_jsonl": 202150,
+    "x11": {
+      "openbox_started": {
+        "kind": "started",
+        "phase": "openbox_ready",
+        "step": null,
+        "time_s": 0.00999880299968936,
+        "argv": [
+          "openbox",
+          "--sm-disable",
+          "--config-file",
+          "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.config/openbox-route.xml",
+          "--startup",
+          "touch -- /workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.openbox-started"
+        ],
+        "pid": 17334
+      },
+      "openbox_ready": {
+        "kind": "ready",
+        "phase": "openbox_ready",
+        "step": null,
+        "time_s": 0.40465831399887975,
+        "window_id": "0x20011f",
+        "startup_marker": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.openbox-started"
+      },
+      "player_start": {
+        "kind": "started",
+        "phase": "player_start",
+        "step": null,
+        "time_s": 0.40505777999896964,
+        "argv": [
+          "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/instead/bin/sdl-instead",
+          "-nosound",
+          "-noautosave",
+          "-appdata",
+          "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-appdata",
+          "-themespath",
+          "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/instead/themes",
+          "-theme",
+          "default",
+          "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-game-overlay"
+        ],
+        "pid": 17353
+      },
+      "window_discovery": {
+        "kind": "ready",
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 0.926522190000469,
+        "window_id": "4194310",
+        "pid": 17353
+      },
+      "title_render_ack": {
+        "kind": "render_ack",
+        "phase": "render_ready",
+        "step": "title",
+        "time_s": 2.935994624000159,
+        "seq": 4,
+        "seconds": 0.000450655999884475
+      }
+    },
+    "profile": {
+      "home": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home",
+      "home_mode": "0700",
+      "marker": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh/instead/instead-home/.openbox-started",
+      "marker_regular": true,
+      "marker_bytes": 0,
+      "marker_mode": "0o600"
+    },
+    "distinct_run": true
+  },
+  "errors": {},
+  "run": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wyXVVakh",
+  "codes": {
+    "instead": 0,
+    "nlbnavigator": 0,
+    "compare": 0
+  },
+  "checks_passed": true
+}

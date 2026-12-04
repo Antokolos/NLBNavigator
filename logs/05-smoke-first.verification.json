@@ -1,0 +1,151 @@
+{
+  "label": "05-smoke-first",
+  "smoke_exit": 1,
+  "checks": {
+    "instead_report": {
+      "ok": true,
+      "errors": [],
+      "steps": [
+        "title",
+        "opening",
+        "opening-next-portion",
+        "opening-choices",
+        "jump-over-fence",
+        "robbery-final-portion",
+        "robbery-choices"
+      ]
+    },
+    "cleanup_instead": {
+      "exit": 0,
+      "pid": 16421,
+      "timed_out": false,
+      "cancelled": false,
+      "cancel_signal": null,
+      "supervisor_error": null,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "16421": 0
+      },
+      "seconds": 23.91
+    },
+    "cleanup_nlbnavigator": {
+      "exit": 1,
+      "pid": 16569,
+      "timed_out": false,
+      "cancelled": false,
+      "cancel_signal": null,
+      "supervisor_error": null,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "16569": 1,
+        "16570": 0,
+        "16581": 0
+      },
+      "seconds": 180.695
+    },
+    "cleanup_instead_inner": {
+      "exit": 0,
+      "pid": 16423,
+      "timed_out": false,
+      "cancelled": false,
+      "cancel_signal": null,
+      "supervisor_error": null,
+      "clean": true,
+      "leftover": false,
+      "signals": [],
+      "reaped": {
+        "16423": 0,
+        "16424": 0,
+        "16435": 0
+      },
+      "seconds": 23.739
+    },
+    "instead_tsv": 30978,
+    "x11": {
+      "openbox_started": {
+        "kind": "started",
+        "phase": "openbox_ready",
+        "step": null,
+        "time_s": 0.014264592999097658,
+        "argv": [
+          "openbox",
+          "--sm-disable",
+          "--config-file",
+          "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.config/openbox-route.xml",
+          "--startup",
+          "touch -- /workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.openbox-started"
+        ],
+        "pid": 16441
+      },
+      "openbox_ready": {
+        "kind": "ready",
+        "phase": "openbox_ready",
+        "step": null,
+        "time_s": 0.4091390159992443,
+        "window_id": "0x20011f",
+        "startup_marker": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.openbox-started"
+      },
+      "player_start": {
+        "kind": "started",
+        "phase": "player_start",
+        "step": null,
+        "time_s": 0.4094523459989432,
+        "argv": [
+          "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/instead/bin/sdl-instead",
+          "-nosound",
+          "-noautosave",
+          "-appdata",
+          "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-appdata",
+          "-themespath",
+          "/workspace/scratch/pr82-tester-acceptance.mnkvHIO0/prefix-tester/test-data/instead/themes",
+          "-theme",
+          "default",
+          "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-game-overlay"
+        ],
+        "pid": 16460
+      },
+      "window_discovery": {
+        "kind": "ready",
+        "phase": "window_discovery",
+        "step": null,
+        "time_s": 0.9267715269998007,
+        "window_id": "4194310",
+        "pid": 16460
+      },
+      "title_render_ack": {
+        "kind": "render_ack",
+        "phase": "render_ready",
+        "step": "title",
+        "time_s": 2.9402957940001215,
+        "seq": 4,
+        "seconds": 0.000812070999018033
+      }
+    },
+    "profile": {
+      "home": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home",
+      "home_mode": "0700",
+      "marker": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/instead/instead-home/.openbox-started",
+      "marker_regular": true,
+      "marker_bytes": 0,
+      "marker_mode": "0o600"
+    }
+  },
+  "errors": {
+    "smoke_exit": "AssertionError: smoke.sh exit=1",
+    "three_codes": "AssertionError: exit-codes.tsv=[['instead', '0'], ['nlbnavigator', '1']]",
+    "nlbnavigator_report": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/nlbnavigator/route-report.json'",
+    "compare_report": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/comparison-report.json'",
+    "cleanup_compare": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/logs/compare/process.json'",
+    "nlbnavigator_jsonl": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK/nlbnavigator/state-log.jsonl'"
+  },
+  "run": "/workspace/pr82-final-63e0153.r5OEBwIW/runs/task.wvG60zuK",
+  "codes": {
+    "instead": 0,
+    "nlbnavigator": 1
+  },
+  "checks_passed": false
+}
