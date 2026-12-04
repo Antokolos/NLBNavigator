@@ -1,0 +1,58 @@
+{
+  "inventory-new-before": {
+    "parts": [
+      "inventory-new-before-01.jsonl",
+      "inventory-new-before-02.jsonl",
+      "inventory-new-before-03.jsonl",
+      "inventory-new-before-04.jsonl",
+      "inventory-new-before-05.jsonl",
+      "inventory-new-before-06.jsonl",
+      "inventory-new-before-07.jsonl"
+    ],
+    "sha256": "4a8166e064516596a2ec9c0851a6480106f9468c983d93079e0afa9ed30938c4",
+    "bytes": 4305454,
+    "records": 16806
+  },
+  "inventory-new-after": {
+    "parts": [
+      "inventory-new-after-01.jsonl",
+      "inventory-new-after-02.jsonl",
+      "inventory-new-after-03.jsonl",
+      "inventory-new-after-04.jsonl",
+      "inventory-new-after-05.jsonl",
+      "inventory-new-after-06.jsonl",
+      "inventory-new-after-07.jsonl"
+    ],
+    "sha256": "4a8166e064516596a2ec9c0851a6480106f9468c983d93079e0afa9ed30938c4",
+    "bytes": 4305454,
+    "records": 16806
+  },
+  "inventory-after-setup": {
+    "parts": [
+      "inventory-after-setup-01.jsonl",
+      "inventory-after-setup-02.jsonl",
+      "inventory-after-setup-03.jsonl",
+      "inventory-after-setup-04.jsonl",
+      "inventory-after-setup-05.jsonl",
+      "inventory-after-setup-06.jsonl",
+      "inventory-after-setup-07.jsonl"
+    ],
+    "sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+    "bytes": 4305455,
+    "records": 16806
+  },
+  "inventory-after-acceptance": {
+    "parts": [
+      "inventory-after-acceptance-01.jsonl",
+      "inventory-after-acceptance-02.jsonl",
+      "inventory-after-acceptance-03.jsonl",
+      "inventory-after-acceptance-04.jsonl",
+      "inventory-after-acceptance-05.jsonl",
+      "inventory-after-acceptance-06.jsonl",
+      "inventory-after-acceptance-07.jsonl"
+    ],
+    "sha256": "72f4deb6162448d25df74e0edebbe74ee87f44903be9b64996e47fdbc8f0a115",
+    "bytes": 4305455,
+    "records": 16806
+  }
+}

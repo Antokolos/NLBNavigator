@@ -1,0 +1,6 @@
+From https://github.com/Antokolos/NLBNavigator
+ * branch            7908b0f0385e53e65a0256e815a8d31eff2b3d07 -> FETCH_HEAD
+ * branch            b3102cf5dc771f062e8eed727d6b18c9dd85c28d -> FETCH_HEAD
+AGENTS.md совпадает с main
+CLAUDE.md совпадает с main
+Чистый HEAD 7908b0f0385e53e65a0256e815a8d31eff2b3d07 и отсутствующий холодный префикс подтверждены. exit=0

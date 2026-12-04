@@ -1,0 +1,6 @@
+test_partial_output_preserves_the_original_timeout (test_infra_hardening.SdlTimeoutTest.test_partial_output_preserves_the_original_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+OK

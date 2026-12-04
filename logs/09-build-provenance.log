@@ -1,0 +1,53 @@
+{
+  "head": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "key": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "ready_manifest_sha256": "d78869b2e64551882374873ef007497cd81524d08e5c2582396d73bed4850ab9",
+  "pins": {
+    "wolfman": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "instead-am_i_a_monster_vn": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "instead": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "recipe_files": {
+    "tests/differential/instead_x11.py": "ed5fbb9805f4432e41a4ea1b917bddc55e6c394f44349a421483c9411c2f0a67",
+    "tests/differential/save_load_process.py": "5546cec6971ab8b6cc5353789441c7e742aeb2aaea4aecd4e513e0c19522c35d",
+    "tools/cloud/activate.sh": "6daf7644f53a4278be48296b08520aa1177449b1b3514650fd954dcd88a8fb4a",
+    "tools/cloud/activation-guard.sh": "1ae752951820965b8a3f99f65f2c2f19a9fbf6a6eb40d0dc2229b1ee5cf80063",
+    "tools/cloud/build.sh": "48278c6797a7bc608522454e214ad0023f2ee5215b8ca4b97b9ef92f991a682a",
+    "tools/cloud/check-lua.sh": "222dc18e1b1690122c07424d36ef2d624d2316d1ee14be02b74e2c060298765b",
+    "tools/cloud/check-x11.py": "c8bbf2aa84e93823d2dd6de0c6de69b2a63f5f3fd1ebe486ee3360f757043f47",
+    "tools/cloud/common.py": "8e25b4dd4a18e1ea701702f11dc0df3dcb85560677936770a2855753a0a4f5c5",
+    "tools/cloud/dependencies.lock": "0c6dc190c2b0039496f34864ff09915580349aa8b48a1ff7b5b282d74bca8592",
+    "tools/cloud/doctor.sh": "6e2b08b1533c1b2fa07bf3fbba334c14f64ccfae9932890668e1947b36dabc6a",
+    "tools/cloud/lua-run.c": "b5c3cf8e8a6a2a7e5d672ebd810f7f28884c660dfcbd5e7cfcf9825b8d92a5f0",
+    "tools/cloud/maintenance.sh": "759ac922e6beda4524d94234cbc0f25c6a40651c5a576903d7e05463c4af12f8",
+    "tools/cloud/maven-profile.py": "d83fe595c75df8ffd90644c0efe1dbc7aec1ada4a7f2a05d28919528bb4decfc",
+    "tools/cloud/nlb-maven.sh": "33751e0695fd24faf49104c555b2994b06ba799353fcad2fe3437087e999d134",
+    "tools/cloud/setup.sh": "8891f4f11ba399d443347b74cb6e1a1008664dd51fae691f729b5f238f93edda",
+    "tools/cloud/smoke.py": "9ec3e5a4b82efb0c78159dac6fe02f5d50c7ad1c0b9e6a65e3148f437d13758e",
+    "tools/cloud/smoke.sh": "8a9089d55c7fcfd34773fe74d5f97c64de5f33fd40d5906f37d2b7273ad892a1",
+    "tools/cloud/wolfman-pins.py": "95f22a81e91b825eb9f5e6719e887169ea0a494266ace0b532394d53d9dfb5d5"
+  },
+  "base": {
+    "arch": "x86_64",
+    "dpkg_status": "71bf0781a0129b4ac338677f87af5c05dc313a075d93d600d627684b56c0d2f6",
+    "glibc": "glibc 2.41",
+    "os_release": "e249e69c32d81350fdd6b05ac5575255f14e380ba14b8454acea14e49f088bfa"
+  },
+  "java_layer": false,
+  "external_java_tools": {
+    "java": "/usr/bin/java",
+    "javac": null,
+    "mvn": null
+  },
+  "build_manifest": {
+    "head": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+    "repo": "/workspace/pr82-final-7908b0f.JaZEsEpt/checkout",
+    "environment": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+    "player_sha256": "d5b096b3c465f5bcbccb4c3102d6108806d48d6671630a79fbd79c0a0716c914"
+  },
+  "binary_sha256": {
+    "nlb_main": "989c7af04ed29e7cbaad5ac4b31284346cdba213ad361d69f4e4bc88f426edde",
+    "nlb_sdl": "d5b096b3c465f5bcbccb4c3102d6108806d48d6671630a79fbd79c0a0716c914",
+    "nlb_save_portion_test": "a96fb95d8e2b412455b5cb04ab1fbf586c04862dd3101ea07e3b8aa645c9e119"
+  }
+}

@@ -1,0 +1,6 @@
+10-smoke-first: smoke=0, codes={'instead': 0, 'nlbnavigator': 0, 'compare': 0}, очистка=True, проверено=15, ошибок=0
+openbox_started 0.0249707960001615 {}
+openbox_ready 0.41845713400016393 {'startup_marker': '/workspace/pr82-final-7908b0f.JaZEsEpt/runs/task.hWpvEGK3/instead/instead-home/.openbox-started', 'window_id': '0x20011f'}
+player_start 0.4188838410000244 {}
+window_discovery 0.9572191880006358 {'window_id': '4194310'}
+title_render_ack 2.975722900000619 {'seq': 4}

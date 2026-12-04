@@ -1,0 +1,9 @@
+Живой Openbox подтвердил EWMH и startup-маркер
+1920 1080
+libSDL3.so.0 3.4.18 /workspace/pr82-final-7908b0f.JaZEsEpt/prefix/sdl/lib/libSDL3.so.0.4.18
+libSDL3_image.so.0 3.2.4 /workspace/pr82-final-7908b0f.JaZEsEpt/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL3_image.so.0.2.4
+libSDL3_ttf.so.0 3.2.2 /workspace/pr82-final-7908b0f.JaZEsEpt/prefix/debian/usr/lib/x86_64-linux-gnu/libSDL3_ttf.so.0.2.2
+libSDL3_mixer.so.0 3.2.4 /workspace/pr82-final-7908b0f.JaZEsEpt/prefix/mixer/lib/libSDL3_mixer.so.0.2.4
+SDL_Init: x11 и dummy
+PNG: 1920x1080, verify и load
+Openbox wait=0

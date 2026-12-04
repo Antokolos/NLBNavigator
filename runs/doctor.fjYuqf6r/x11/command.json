@@ -1,0 +1,16 @@
+[
+  "dbus-run-session",
+  "--config-file=/workspace/pr82-final-7908b0f.JaZEsEpt/runs/doctor.fjYuqf6r/x11/session-bus.conf",
+  "--",
+  "xvfb-run",
+  "-a",
+  "-n",
+  "199",
+  "-e",
+  "/workspace/pr82-final-7908b0f.JaZEsEpt/runs/doctor.fjYuqf6r/x11/xvfb.log",
+  "-s",
+  "-screen 0 1920x1080x24 -noreset",
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/pr82-final-7908b0f.JaZEsEpt/checkout/tools/cloud/check-x11.py",
+  "/workspace/pr82-final-7908b0f.JaZEsEpt/runs/doctor.fjYuqf6r"
+]
