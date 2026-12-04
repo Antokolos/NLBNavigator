@@ -1,6 +1,6 @@
 cefedfcf3088e43668b9fef092261583aa537623a61cfcaf7aff70502043539e  ./HANDOFF.md
-ae5d21b883873182d5bf12350d7ce840660401db774ac35c243a8c66ab665827  ./REVIEW_REPORT.md
-2ad2e2aad8b56a67e1b1edbfc334ee6b657751328496b5383d1ec77254e3852f  ./developer/prefix/base-packages.tsv
+1955b2672e0f496a545db2525f9de6710d681e49a409c4acd74439617bab8e7b  ./REVIEW_REPORT.md
+670736eddb1f2acc5602028a1de53e291a35c2825189a4a0cbcfaa8e171cb957  ./developer/prefix/base-packages.tsv
 f9957383b67878c5b791ac5bc452a6934ac445c1b367ea4e9a9800cc9804ff1b  ./developer/prefix/debian-packages.tsv
 2c9bece151b16fb7f1c592d2754357be02d47a3a4ee2c130f42487dfea552c98  ./developer/prefix/manifest.json
 2c9bece151b16fb7f1c592d2754357be02d47a3a4ee2c130f42487dfea552c98  ./developer/prefix/ready.json
@@ -84,9 +84,11 @@ c614daf62243496fafe307ac86bcac1892f8a1fa90780c8a20b623888092a973  ./developer/ru
 286312bb340a5f3fa37c2551586ce6447fbc265abe4f9146a07ef545ec1000bd  ./developer/runs/task.cS82oXv6/nlbnavigator/state-log.jsonl
 6f748c3cd02a858c087697c3afac639205c62b7b206558bd40d1bcbd98165a5c  ./developer/runs/task.cS82oXv6/openbox.log
 efc98c0f3caaf73cce5e5406a0ac43f1f5e970df2c27a9ec3e52ee4719d7d7c1  ./developer/runs/task.cS82oXv6/xprop.txt
+b331d9fadf6d317d87ea965236d370b5185280021dd8a52248154a09f45f3c93  ./logs/ci-jobs.json
 436551fd8b0e9a7ad9c912fca06b93c04f9000ee4db01d209c6a34762c64feec  ./logs/ci-plan.command
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/ci-plan.exit
 3045b0a6796d812e3a499579846f7e945d4cc695c8bdab8cde4e7fadcde84014  ./logs/ci-plan.log
+f310d725303d1f2cc5a0bd543f671bf368ba061bf46784f1da05533cee34adfe  ./logs/ci-run.json
 363f6c6d1fe41aa0894861ee130b0f9c0194ad5ad7d438acdfe72274ff9dcb61  ./logs/developer/activation.txt
 68e7738d6ded995dff227c3553a81c25ba696ee78c11cf6b3bd078e71013f291  ./logs/developer/build.command
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/developer/build.exit
@@ -139,7 +141,7 @@ b44debd947a32b843411c0107788720b455b18dbfa5c0b2177bfb14819384998  ./logs/develop
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/developer/sequence.exit
 acd49598ac3828c3086808b6f8e8831fd8fc6ba26b252eae62dba635883245a7  ./logs/developer/setup.command
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/developer/setup.exit
-8da4dda23de229bcfc62e0216784baafddf6dc2c8ba6ef655e7151dfe1d74360  ./logs/developer/setup.log
+5ae2813b6f3e5bbcc077ebccd0ed58e8b2432efb98c0c004a86a8c3aa496c1a9  ./logs/developer/setup.log
 2b96350da75b3384418462fb781a1bccdfe53daad849e427b1002a5a044117ee  ./logs/guards-before.command
 4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865  ./logs/guards-before.exit
 b0e48a2ccfe194d3503a2981784da47b61cc0e67e432800aa6ece23395928b66  ./logs/guards-before.log
@@ -171,12 +173,12 @@ b2990762e32dfc1880608ebb07429be45136afb2231de643b9d4cf9c6276c478  ./logs/tester/
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/tester/sequence.exit
 d30a489a02b832bffb1537f5766c92252219d185073edbc4695a47598d2a1845  ./logs/tester/setup.command
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./logs/tester/setup.exit
-917371f700c61c1a3ce52b450d697c45c553bc0e345214bef0b9e5abf5da8d90  ./logs/tester/setup.log
+12996595c2ac1a99212615e5e29df5945f56fb3e886c050179f2c78bad061f88  ./logs/tester/setup.log
 8a705885e6760dd8380403e7b80fb51b8bf59d302e2e5189b0cc0764647e1067  ./logs/timeout-before.command
 4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865  ./logs/timeout-before.exit
 720d1f6bacbe7d592edd82bcc2ed5b1c7d260d95dcede60f161c87aceeb75ec2  ./logs/timeout-before.log
-343fa7bb218f31d0d16612920a7b6a37f5a4080b5f28e2179854ed8d74e803ec  ./metadata.json
-2ad2e2aad8b56a67e1b1edbfc334ee6b657751328496b5383d1ec77254e3852f  ./tester/prefix/base-packages.tsv
+d47e7dd7ff374547dd0fef4f1b6d5de5a720352de26b7b591a19243ffc785c4d  ./metadata.json
+670736eddb1f2acc5602028a1de53e291a35c2825189a4a0cbcfaa8e171cb957  ./tester/prefix/base-packages.tsv
 f9957383b67878c5b791ac5bc452a6934ac445c1b367ea4e9a9800cc9804ff1b  ./tester/prefix/debian-packages.tsv
 738cddc720b64ff7751b58a19e2c1f2011d35e5596ed8d2fbf579030227b6f65  ./tester/prefix/manifest.json
 738cddc720b64ff7751b58a19e2c1f2011d35e5596ed8d2fbf579030227b6f65  ./tester/prefix/ready.json

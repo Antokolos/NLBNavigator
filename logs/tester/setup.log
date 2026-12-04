@@ -1381,7 +1381,7 @@ CMake Warning at doc/CMakeLists.txt:21 (MESSAGE):
 -- Installing: /workspace/nlb-pr82-final.1DhjkeNw/tester/prefix/instead/share/instead/stead/stead2/para.lua
 -- Installing: /workspace/nlb-pr82-final.1DhjkeNw/tester/prefix/instead/share/instead/stead/stead2/pixels.lua
 -- Installing: /workspace/nlb-pr82-final.1DhjkeNw/tester/prefix/instead/share/instead/stead/stead2/prefs.lua
--- Installing: /workspace/nlb-pr82-final.1DhjkeNw/tester/prefix/instead/share/instead/stead/stead2/<proxy-host>menu.lua
+-- Installing: /workspace/nlb-pr82-final.1DhjkeNw/tester/prefix/instead/share/instead/stead/stead2/proxymenu.lua
 -- Installing: /workspace/nlb-pr82-final.1DhjkeNw/tester/prefix/instead/share/instead/stead/stead2/quotes.lua
 -- Installing: /workspace/nlb-pr82-final.1DhjkeNw/tester/prefix/instead/share/instead/stead/stead2/snapshots.lua
 -- Installing: /workspace/nlb-pr82-final.1DhjkeNw/tester/prefix/instead/share/instead/stead/stead2/sound.lua

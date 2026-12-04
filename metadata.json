@@ -137,12 +137,7 @@
       "surefire-isolation": "0"
     }
   },
-  "log_sanitization": {
-    "logs/developer/setup.log": "служебные ANSI-коды и/или внутренний адрес прокси",
-    "logs/tester/setup.log": "служебные ANSI-коды и/или внутренний адрес прокси",
-    "developer/prefix/base-packages.tsv": "служебные ANSI-коды и/или внутренний адрес прокси",
-    "tester/prefix/base-packages.tsv": "служебные ANSI-коды и/или внутренний адрес прокси"
-  },
+  "log_sanitization": {},
   "log_parts": {},
   "ci_at_local_evidence_publication": {
     "event": "pull_request",
@@ -151,5 +146,81 @@
     "id": 47407431020,
     "run_number": 284,
     "status": "in_progress"
+  },
+  "evidence_correction": {
+    "restored_original_files": [
+      "logs/developer/setup.log",
+      "logs/tester/setup.log",
+      "developer/prefix/base-packages.tsv",
+      "tester/prefix/base-packages.tsv"
+    ],
+    "reason": "Фильтр первой публикации затронул открытые имена пакета и установленного файла"
+  },
+  "ci": {
+    "run": {
+      "conclusion": "success",
+      "event": "pull_request",
+      "head_sha": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47407431020",
+      "id": 47407431020,
+      "run_attempt": 1,
+      "run_number": 284,
+      "run_started_at": "2026-12-04T19:21:23Z",
+      "status": "completed",
+      "updated_at": "2026-12-04T19:42:25Z"
+    },
+    "job_counts": {
+      "success": 28
+    },
+    "routes_selected": [
+      "wolfman-chase-robber",
+      "wolfman-eat-robber",
+      "wolfman-forest-wolfiness-one-hawthorn-ending39",
+      "wolfman-forest-wolfiness-one-kalina-ending34",
+      "wolfman-forest-wolfiness-one-rowan-ending34",
+      "wolfman-forest-wolfiness-three-ending37",
+      "wolfman-forest-wolfiness-two-left",
+      "wolfman-forest-wolfiness-two-page18-bypass",
+      "wolfman-forest-wolfiness-two-page24-bypass",
+      "wolfman-forest-wolfiness-two-right",
+      "wolfman-forest-wolfiness-zero-left",
+      "wolfman-forest-wolfiness-zero-page18-bypass",
+      "wolfman-forest-wolfiness-zero-page25-bypass",
+      "wolfman-forest-wolfiness-zero-right",
+      "wolfman-guard-high-wolves-attack",
+      "wolfman-guard-high-wolves-talk",
+      "wolfman-guard-high-wolves-talk-ending38",
+      "wolfman-guard-low-wolfiness-escape",
+      "wolfman-opening",
+      "wolfman-police-hospital-corpse",
+      "wolfman-police-hospital-corpse-ending41",
+      "wolfman-police-hospital-doctor"
+    ],
+    "routes_passed": [
+      "wolfman-chase-robber",
+      "wolfman-eat-robber",
+      "wolfman-forest-wolfiness-one-hawthorn-ending39",
+      "wolfman-forest-wolfiness-one-kalina-ending34",
+      "wolfman-forest-wolfiness-one-rowan-ending34",
+      "wolfman-forest-wolfiness-three-ending37",
+      "wolfman-forest-wolfiness-two-left",
+      "wolfman-forest-wolfiness-two-page18-bypass",
+      "wolfman-forest-wolfiness-two-page24-bypass",
+      "wolfman-forest-wolfiness-two-right",
+      "wolfman-forest-wolfiness-zero-left",
+      "wolfman-forest-wolfiness-zero-page18-bypass",
+      "wolfman-forest-wolfiness-zero-page25-bypass",
+      "wolfman-forest-wolfiness-zero-right",
+      "wolfman-guard-high-wolves-attack",
+      "wolfman-guard-high-wolves-talk",
+      "wolfman-guard-high-wolves-talk-ending38",
+      "wolfman-guard-low-wolfiness-escape",
+      "wolfman-opening",
+      "wolfman-police-hospital-corpse",
+      "wolfman-police-hospital-corpse-ending41",
+      "wolfman-police-hospital-doctor"
+    ],
+    "missing_routes": [],
+    "achievement": "success"
   }
 }

@@ -799,7 +799,7 @@ libproc2-0:amd64	2:4.0.4-9	amd64
 libproj25:amd64	9.6.0-1	amd64
 libprotobuf-lite32t64:amd64	3.21.12-11+deb13u1	amd64
 libprotobuf32t64:amd64	3.21.12-11+deb13u1	amd64
-lib<proxy-host>1v5:amd64	0.5.9-1	amd64
+libproxy1v5:amd64	0.5.9-1	amd64
 libpsl-dev:amd64	0.21.2-1.1+b1	amd64
 libpsl5t64:amd64	0.21.2-1.1+b1	amd64
 libpsm2-2	11.2.185-2.1	amd64
