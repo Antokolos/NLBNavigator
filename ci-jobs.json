@@ -1,0 +1,135 @@
+[
+  {
+    "id": 145806945468,
+    "name": "Validate route definitions",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145806945468",
+    "started_at": "2026-12-05T19:57:39Z",
+    "completed_at": "2026-12-05T19:57:54Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Static checks of catalog, routes and runner",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145806945731,
+    "name": "Select routes",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145806945731",
+    "started_at": "2026-12-05T19:57:38Z",
+    "completed_at": "2026-12-05T19:57:47Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run case \"$EVENT\" in",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145806998834,
+    "name": "Build nlb_sdl",
+    "status": "in_progress",
+    "conclusion": null,
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145806998834",
+    "started_at": "2026-12-05T19:57:50Z",
+    "completed_at": null,
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install build tools and Linux graphics dependencies",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "name": "Restore vcpkg binary cache",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Install SDL3 dependencies with vcpkg",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Configure and build nlb_sdl",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Smoke-test executable",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Record binary provenance",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Upload nlb_sdl",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "pending",
+        "conclusion": null
+      }
+    ]
+  }
+]

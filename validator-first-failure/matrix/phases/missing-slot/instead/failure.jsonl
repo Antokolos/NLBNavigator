@@ -1,0 +1,1 @@
+{"phase": "validation", "step": null, "time_s": 10.792703614999482, "type": "RuntimeError", "message": "Проверка INSTEAD не прошла: load-missing: отсутствует Lua state trace для контрольной точки; load-missing: нет свежей записи команды load для save9 — выполнение не подтверждено", "cleanup_errors": []}

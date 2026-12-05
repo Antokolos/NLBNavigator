@@ -1,0 +1,21 @@
+[
+  "python3",
+  "-B",
+  "/workspace/NLBNavigator/tests/differential/check_wolfman_paired_save_load.py",
+  "--player",
+  "/workspace/nlb-cloud/runs/task.guYs4yd9/build/nlb_sdl",
+  "--instead-binary",
+  "/workspace/nlb-cloud/v1/instead/bin/sdl-instead",
+  "--book",
+  "/workspace/nlb-cloud/v1/test-data/wolfman",
+  "--game",
+  "/workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn",
+  "--theme",
+  "/workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default",
+  "--base-theme",
+  "/workspace/nlb-cloud/v1/test-data/instead/themes/default",
+  "--output",
+  "/workspace/nlb-cloud/runs/task.guYs4yd9/matrix/result",
+  "--case-timeout",
+  "420"
+]

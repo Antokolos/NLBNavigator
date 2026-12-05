@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "navigator_commit": "d1ca08bdf1fe3cf7db77df289756f901508bb8a0",
+  "pins": {
+    "book": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "game": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  },
+  "phases": {
+    "baseline": {
+      "status": "cancelled",
+      "engines": {
+        "nlbnavigator": {
+          "ok": false,
+          "output": "/workspace/nlb-cloud/runs/task.guYs4yd9/matrix/result/phases/baseline/nlbnavigator",
+          "process": {
+            "exit": -15,
+            "pid": 14118,
+            "timed_out": false,
+            "cancelled": true,
+            "cancel_signal": "SIGTERM",
+            "supervisor_error": null,
+            "clean": true,
+            "leftover": false,
+            "signals": [
+              {
+                "pid": 14118,
+                "signal": "SIGTERM"
+              },
+              {
+                "pid": 14120,
+                "signal": "SIGTERM"
+              },
+              {
+                "pid": 14121,
+                "signal": "SIGTERM"
+              },
+              {
+                "pid": 14142,
+                "signal": "SIGTERM"
+              },
+              {
+                "pid": 14147,
+                "signal": "SIGTERM"
+              }
+            ],
+            "reaped": {
+              "14118": -15,
+              "14120": 0,
+              "14121": -15,
+              "14142": 0,
+              "14147": -15
+            },
+            "seconds": 45.775,
+            "monitor_pid": 14115,
+            "monitor_exit": 0
+          },
+          "error": "Процесс завершился с тайм-аутом, отменой или незавершёнными потомками: {'exit': -15, 'pid': 14118, 'timed_out': False, 'cancelled': True, 'cancel_signal': 'SIGTERM', 'supervisor_error': None, 'clean': True, 'leftover': False, 'signals': [{'pid': 14118, 'signal': 'SIGTERM'}, {'pid': 14120, 'signal': 'SIGTERM'}, {'pid': 14121, 'signal': 'SIGTERM'}, {'pid': 14142, 'signal': 'SIGTERM'}, {'pid': 14147, 'signal': 'SIGTERM'}], 'reaped': {'14118': -15, '14120': 0, '14121': -15, '14142': 0, '14147': -15}, 'seconds': 45.775, 'monitor_pid': 14115, 'monitor_exit': 0}"
+        },
+        "instead": {
+          "ok": true,
+          "output": "/workspace/nlb-cloud/runs/task.guYs4yd9/matrix/result/phases/baseline/instead",
+          "process": {
+            "exit": 0,
+            "pid": 14117,
+            "timed_out": false,
+            "cancelled": false,
+            "cancel_signal": null,
+            "supervisor_error": null,
+            "clean": true,
+            "leftover": false,
+            "signals": [],
+            "reaped": {
+              "14117": 0,
+              "14141": 0,
+              "14119": 0
+            },
+            "seconds": 44.822,
+            "monitor_pid": 14116,
+            "monitor_exit": 0
+          },
+          "states": {
+            "hospital-page3": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Вы очнулись от яркого света, который проникал даже сквозь опущенные веки. Вы лежали на чём-то твёрдом и холодном.",
+              "index": 0,
+              "count": 2,
+              "more": true,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "hospital-page3-last": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "page",
+              "visible": "Приоткрыв глаза, вы увидели склонившегося над вами мужика в медицинской маске. Он пытался снять телефон с вашей шеи. Заметив, что вы на него смотрите, медработник сильно вздрогнул и попятился, выпучив глаза.",
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "hospital-choices": {
+              "page": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+              "screen": "choices",
+              "visible": [
+                "Съесть врача",
+                "Съесть труп"
+              ],
+              "index": 1,
+              "count": 2,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "2",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "3",
+              "finished": null,
+              "model_choices": null
+            },
+            "eat-doctor": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+              "index": 0,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "doctor-page4-portion-1": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Вновь обретя звериный облик, вы настигли медработника уже в коридоре. Набросившись сзади, вы повалили его на пол и в мгновение ока перегрызли горло.",
+              "index": 1,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "doctor-page4-portion-2": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Но надо было поторапливаться. На его истошные вопли скоро сбежится пол города. Жадно проглотив несколько кусков мяса, вы почувствовали как силы быстро возвращаются.",
+              "index": 2,
+              "count": 4,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "doctor-page4-portion-3": {
+              "page": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+              "screen": "page",
+              "visible": "Напугав по пути уборщицу до полуобморочного состояния, вы, наконец, выбрались из здания. Вскоре боль перестала вас мучить. С удивлением, вы обнаружили, что рана от пули затянулась.",
+              "index": 3,
+              "count": 4,
+              "more": false,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "4",
+              "finished": null,
+              "model_choices": null
+            },
+            "page5-after-doctor": {
+              "page": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+              "screen": "page",
+              "visible": "Вы мчались по пустынным ночным улицам так быстро, как только могли, и вскоре многоэтажные кирпичные дома начали сменяться небольшими частными домиками.",
+              "index": 0,
+              "count": 6,
+              "more": true,
+              "variables": {
+                "wolfiness": "1",
+                "hp": "3",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "5",
+              "finished": null,
+              "model_choices": null
+            },
+            "title": {
+              "page": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+              "screen": "page",
+              "visible": "",
+              "index": 0,
+              "count": 0,
+              "more": false,
+              "variables": {
+                "wolfiness": "0",
+                "hp": "0",
+                "barExit": "false",
+                "forestExit": "false",
+                "wolvesTalk": "false",
+                "guardDone": "false"
+              },
+              "background": "title",
+              "finished": null,
+              "model_choices": null
+            }
+          },
+          "commands": {},
+          "game_pid": 14172
+        }
+      },
+      "comparator": null
+    }
+  },
+  "status": "cancelled",
+  "ok": false,
+  "cancel_signal": "SIGTERM",
+  "exit_code": 143,
+  "seconds": 45.834
+}

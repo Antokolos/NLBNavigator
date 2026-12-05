@@ -1,0 +1,140 @@
+/workspace/nlb-cloud/runs/task.m3Qu8S3I/build/nlb_sdl: OK
+Linux 6.18.64 x86_64 GNU/Linux
+Python 3.12.14, Pillow 13.0.0
+book: 888b4b7a7a564693274f53341728ee9f3b4c2879
+game: 0db8d2c611faa596987baaf041763ef6c9282484
+base_theme: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+INSTEAD 3.5.2
+	linux-vdso.so.1 (0x00007fb5f4cc7000)
+	libSDL3_image.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL3_image.so.0 (0x00007fb5f4aaa000)
+	libSDL3_ttf.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL3_ttf.so.0 (0x00007fb5f4a8b000)
+	libSDL3_mixer.so.0 => /workspace/nlb-cloud/v1/mixer/lib/libSDL3_mixer.so.0 (0x00007fb5f4a5a000)
+	libSDL3.so.0 => /workspace/nlb-cloud/v1/sdl/lib/libSDL3.so.0 (0x00007fb5f46d1000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007fb5f4448000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fb5f4358000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fb5f432b000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fb5f4137000)
+	libjpeg.so.62 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libjpeg.so.62 (0x00007fb5f40a0000)
+	libtiff.so.6 => /lib/x86_64-linux-gnu/libtiff.so.6 (0x00007fb5f400a000)
+	libwebp.so.7 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libwebp.so.7 (0x00007fb5f3f88000)
+	libwebpdemux.so.2 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libwebpdemux.so.2 (0x00007fb5f3f81000)
+	libpng16.so.16 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libpng16.so.16 (0x00007fb5f3f48000)
+	libharfbuzz.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libharfbuzz.so.0 (0x00007fb5f3e07000)
+	libfreetype.so.6 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libfreetype.so.6 (0x00007fb5f3d35000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fb5f4cc9000)
+	libzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x00007fb5f3c6b000)
+	liblzma.so.5 => /lib/x86_64-linux-gnu/liblzma.so.5 (0x00007fb5f3c3a000)
+	libLerc.so.4 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libLerc.so.4 (0x00007fb5f3bac000)
+	libjbig.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libjbig.so.0 (0x00007fb5f3b9b000)
+	libdeflate.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libdeflate.so.0 (0x00007fb5f3b82000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007fb5f3b62000)
+	libsharpyuv.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libsharpyuv.so.0 (0x00007fb5f3b59000)
+	libglib-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libglib-2.0.so.0 (0x00007fb5f3a00000)
+	libgraphite2.so.3 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libgraphite2.so.3 (0x00007fb5f39d6000)
+	libbz2.so.1.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libbz2.so.1.0 (0x00007fb5f39c1000)
+	libbrotlidec.so.1 => /lib/x86_64-linux-gnu/libbrotlidec.so.1 (0x00007fb5f39b3000)
+	libatomic.so.1 => /lib/x86_64-linux-gnu/libatomic.so.1 (0x00007fb5f39a9000)
+	libpcre2-8.so.0 => /lib/x86_64-linux-gnu/libpcre2-8.so.0 (0x00007fb5f38fa000)
+	libbrotlicommon.so.1 => /lib/x86_64-linux-gnu/libbrotlicommon.so.1 (0x00007fb5f38d7000)
+	linux-vdso.so.1 (0x00007f692a8cc000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f692a800000)
+	libluajit-5.1.so.2 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libluajit-5.1.so.2 (0x00007f692a76d000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f692a67d000)
+	libSDL2-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0 (0x00007f692a490000)
+	libSDL2_mixer-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL2_mixer-2.0.so.0 (0x00007f692a462000)
+	libSDL2_image-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL2_image-2.0.so.0 (0x00007f692a441000)
+	libSDL2_ttf-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL2_ttf-2.0.so.0 (0x00007f692a42c000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f692a238000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f692a20b000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f692a8ce000)
+	libasound.so.2 => /lib/x86_64-linux-gnu/libasound.so.2 (0x00007f692a0e8000)
+	libpulse.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libpulse.so.0 (0x00007f692a093000)
+	libsamplerate.so.0 => /lib/x86_64-linux-gnu/libsamplerate.so.0 (0x00007f6929f25000)
+	libX11.so.6 => /lib/x86_64-linux-gnu/libX11.so.6 (0x00007f6929ddd000)
+	libXext.so.6 => /lib/x86_64-linux-gnu/libXext.so.6 (0x00007f6929dc8000)
+	libXcursor.so.1 => /lib/x86_64-linux-gnu/libXcursor.so.1 (0x00007f6929dbb000)
+	libXi.so.6 => /lib/x86_64-linux-gnu/libXi.so.6 (0x00007f6929da5000)
+	libXfixes.so.3 => /lib/x86_64-linux-gnu/libXfixes.so.3 (0x00007f6929d9d000)
+	libXrandr.so.2 => /lib/x86_64-linux-gnu/libXrandr.so.2 (0x00007f6929d90000)
+	libXss.so.1 => /lib/x86_64-linux-gnu/libXss.so.1 (0x00007f6929d8b000)
+	libdrm.so.2 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libdrm.so.2 (0x00007f6929d74000)
+	libgbm.so.1 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libgbm.so.1 (0x00007f6929d6c000)
+	libwayland-egl.so.1 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libwayland-egl.so.1 (0x00007f6929d67000)
+	libwayland-client.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libwayland-client.so.0 (0x00007f6929d54000)
+	libwayland-cursor.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0 (0x00007f6929d4a000)
+	libxkbcommon.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libxkbcommon.so.0 (0x00007f6929cff000)
+	libdecor-0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libdecor-0.so.0 (0x00007f6929cf2000)
+	libxmp.so.4 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libxmp.so.4 (0x00007f6929c54000)
+	libvorbisfile.so.3 => /lib/x86_64-linux-gnu/libvorbisfile.so.3 (0x00007f6929c4a000)
+	libFLAC.so.14 => /lib/x86_64-linux-gnu/libFLAC.so.14 (0x00007f6929be0000)
+	libmpg123.so.0 => /lib/x86_64-linux-gnu/libmpg123.so.0 (0x00007f6929b83000)
+	libopusfile.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libopusfile.so.0 (0x00007f6929b72000)
+	libpng16.so.16 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libpng16.so.16 (0x00007f6929b39000)
+	libjpeg.so.62 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libjpeg.so.62 (0x00007f6929aa2000)
+	libtiff.so.6 => /lib/x86_64-linux-gnu/libtiff.so.6 (0x00007f6929a0e000)
+	libwebpdemux.so.2 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libwebpdemux.so.2 (0x00007f6929a07000)
+	libwebp.so.7 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libwebp.so.7 (0x00007f6929983000)
+	libfreetype.so.6 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libfreetype.so.6 (0x00007f69298b3000)
+	libharfbuzz.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libharfbuzz.so.0 (0x00007f6929772000)
+	libpulsecommon-17.0.so => /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-17.0.so (0x00007f69296ea000)
+	libdbus-1.so.3 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libdbus-1.so.3 (0x00007f6929693000)
+	libxcb.so.1 => /lib/x86_64-linux-gnu/libxcb.so.1 (0x00007f6929666000)
+	libXrender.so.1 => /lib/x86_64-linux-gnu/libXrender.so.1 (0x00007f6929659000)
+	libexpat.so.1 => /lib/x86_64-linux-gnu/libexpat.so.1 (0x00007f692962b000)
+	libffi.so.8 => /lib/x86_64-linux-gnu/libffi.so.8 (0x00007f692961e000)
+	libvorbis.so.0 => /lib/x86_64-linux-gnu/libvorbis.so.0 (0x00007f69295f0000)
+	libogg.so.0 => /lib/x86_64-linux-gnu/libogg.so.0 (0x00007f69295e4000)
+	libopus.so.0 => /lib/x86_64-linux-gnu/libopus.so.0 (0x00007f6929280000)
+	libzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x00007f69291b6000)
+	liblzma.so.5 => /lib/x86_64-linux-gnu/liblzma.so.5 (0x00007f6929185000)
+	libLerc.so.4 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libLerc.so.4 (0x00007f69290f7000)
+	libjbig.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libjbig.so.0 (0x00007f69290e4000)
+	libdeflate.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libdeflate.so.0 (0x00007f69290cd000)
+	libsharpyuv.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libsharpyuv.so.0 (0x00007f69290c4000)
+	libbz2.so.1.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libbz2.so.1.0 (0x00007f69290b1000)
+	libbrotlidec.so.1 => /lib/x86_64-linux-gnu/libbrotlidec.so.1 (0x00007f69290a3000)
+	libglib-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libglib-2.0.so.0 (0x00007f6928f48000)
+	libgraphite2.so.3 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libgraphite2.so.3 (0x00007f6928f1e000)
+	libsndfile.so.1 => /lib/x86_64-linux-gnu/libsndfile.so.1 (0x00007f6928e8f000)
+	libX11-xcb.so.1 => /lib/x86_64-linux-gnu/libX11-xcb.so.1 (0x00007f6928e8a000)
+	libsystemd.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libsystemd.so.0 (0x00007f6928d74000)
+	libasyncns.so.0 => /lib/x86_64-linux-gnu/libasyncns.so.0 (0x00007f6928d6b000)
+	libXau.so.6 => /lib/x86_64-linux-gnu/libXau.so.6 (0x00007f6928d66000)
+	libXdmcp.so.6 => /lib/x86_64-linux-gnu/libXdmcp.so.6 (0x00007f6928d5e000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f6928af8000)
+	libbrotlicommon.so.1 => /lib/x86_64-linux-gnu/libbrotlicommon.so.1 (0x00007f6928ad5000)
+	libatomic.so.1 => /lib/x86_64-linux-gnu/libatomic.so.1 (0x00007f6928ac9000)
+	libpcre2-8.so.0 => /lib/x86_64-linux-gnu/libpcre2-8.so.0 (0x00007f6928a1a000)
+	libvorbisenc.so.2 => /lib/x86_64-linux-gnu/libvorbisenc.so.2 (0x00007f692896f000)
+	libmp3lame.so.0 => /lib/x86_64-linux-gnu/libmp3lame.so.0 (0x00007f69288f6000)
+	libcap.so.2 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libcap.so.2 (0x00007f69288ea000)
+/usr/bin/dbus-run-session
+/usr/bin/dbus-send
+/workspace/nlb-cloud/v1/debian/usr/bin/xvfb-run
+/workspace/nlb-cloud/v1/debian/usr/bin/Xvfb
+/usr/bin/xauth
+/workspace/nlb-cloud/v1/debian/usr/bin/xdotool
+/usr/bin/xprop
+/usr/bin/import
+/workspace/nlb-cloud/v1/debian/usr/bin/openbox
+Openbox-Message: 23:58:55.656: Unable to make directory '/home/agent/.cache/openbox': Read-only file system
+Openbox 3.6.1
+Copyright (c) 2004   Mikael Magnusson
+Copyright (c) 2002   Dana Jansens
+
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions. See the file COPYING for details.
+
+Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org
+Copyright: (C) 1999 ImageMagick Studio LLC
+License: https://imagemagick.org/script/license.php
+Features: Cipher DPC Modules OpenMP(4.5) 
+Delegates (built-in): bzlib djvu fftw fontconfig freetype heic jbig jng jp2 jpeg lcms lqr ltdl lzma openexr pangocairo png raw tiff webp wmf x xml zlib zstd
+Compiler: gcc (14.2)
+method return time=1796493535.721053 sender=org.freedesktop.DBus -> destination=:1.0 serial=3 reply_serial=2
+   array [
+      string "org.freedesktop.DBus"
+      string ":1.0"
+   ]
+_NET_SUPPORTING_WM_CHECK:  no such atom on any window.

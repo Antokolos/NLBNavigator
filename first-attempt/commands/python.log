@@ -1,0 +1,39 @@
+..................E.........................................................................ss..........sssss.............................................[INSTEAD] starting step 1/1: title
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup: process logs closed
+......[INSTEAD] cleanup: begin
+[INSTEAD] cleanup: process logs closed
+.............baseline: failed
+corpse-baseline: failed
+ending: passed
+cycles: blocked
+a0-write: blocked
+a1-roundtrip: blocked
+b2-roundtrip: blocked
+b3-roundtrip: blocked
+missing-slot: blocked
+choices-live: blocked
+a0-restart: blocked
+resave: blocked
+a1-restart: blocked
+b2-restart: blocked
+b3-restart: blocked
+choices-restart-doctor: blocked
+choices-restart-corpse: blocked
+.............baseline: passed
+a0-write: failed
+a0-restart: blocked
+....................................................sssssssssss
+======================================================================
+ERROR: test_changed_fragment_selects_routes_with_it (test_choose_prefix.PrefixTest.test_changed_fragment_selects_routes_with_it)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tests/differential/test_choose_prefix.py", line 89, in test_changed_fragment_selects_routes_with_it
+    chosen, _, _ = select_routes.select(routes, ["tests/differential/routes/fragments/wolfman-police-start.json"])
+    ^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 3)
+
+----------------------------------------------------------------------
+Ran 249 tests in 9.363s
+
+FAILED (errors=1, skipped=18)

@@ -1,0 +1,13 @@
+{
+  "id": 47562555820,
+  "run_number": 286,
+  "run_attempt": 1,
+  "head_sha": "de4f65887f145f61fa8aef14e71bc5054b0818d0",
+  "status": "in_progress",
+  "conclusion": null,
+  "event": "pull_request",
+  "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820",
+  "run_started_at": "2026-12-05T19:57:35Z",
+  "updated_at": "2026-12-05T19:57:50Z",
+  "merge_commit_sha": "2a3dd3e48a6f27cddf0faf4894afd625b9c2744d"
+}

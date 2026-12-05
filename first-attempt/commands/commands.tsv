@@ -1,0 +1,17 @@
+tree	verify_tree 
+maintenance	bash tools/cloud/maintenance.sh --check developer 
+activation	source /workspace/nlb-cloud/v1/activate.sh 
+run-directory	bash tools/cloud/maintenance.sh --new-run 
+build	bash tools/cloud/build.sh /workspace/nlb-cloud/runs/task.guYs4yd9/build 
+ctest	ctest --test-dir /workspace/nlb-cloud/runs/task.guYs4yd9/build --output-on-failure 
+python	python3 -B -m unittest discover -s tests/differential -p test_\*.py 
+lua	bash tools/cloud/check-lua.sh 
+catalog	python3 -B tests/differential/validate_catalog.py 
+static	python3 -B tests/differential/check_wolfman_paired_save_load.py --check --output /workspace/nlb-cloud/runs/task.guYs4yd9/static 
+actionlint	/workspace/work/wolfman-ci.aRYj3rLT/bin/actionlint .github/workflows/nlb-sdl-test.yml 
+diff-check	git diff --check HEAD\^ HEAD 
+matrix	bash tests/differential/ci/run_save_load.sh /workspace/nlb-cloud/runs/task.guYs4yd9/matrix /workspace/nlb-cloud/runs/task.guYs4yd9/build/nlb_sdl /workspace/nlb-cloud/v1/instead/bin/sdl-instead /workspace/nlb-cloud/v1/test-data 
+pack	python3 -B tests/differential/ci/save_load_results.py pack --source /workspace/nlb-cloud/runs/task.guYs4yd9/matrix/result --launch /workspace/nlb-cloud/runs/task.guYs4yd9/matrix/launch --package /workspace/nlb-cloud/runs/task.guYs4yd9/evidence --player /workspace/nlb-cloud/runs/task.guYs4yd9/build/nlb_sdl --player-sha256 f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434 
+verify-package	python3 -B tests/differential/ci/save_load_results.py verify --package /workspace/nlb-cloud/runs/task.guYs4yd9/evidence --player-sha256 f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434 
+report	python3 -B tests/differential/ci/report_results.py report --plan \{\"include\":\[\]\} --count 0 --achievements false --save-load true --player-sha256 f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434 --routes /workspace/nlb-cloud/runs/task.guYs4yd9/no-routes --achievement /workspace/nlb-cloud/runs/task.guYs4yd9/no-achievement --matrix /workspace/nlb-cloud/runs/task.guYs4yd9/downloaded --output /workspace/nlb-cloud/runs/task.guYs4yd9/report-artifacts 
+final-tree	verify_tree 
