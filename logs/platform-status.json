@@ -1,0 +1,15 @@
+{
+  "environment_id": "ccarenv_b64_Y2NhcmVudl8zZjkzZWFmZWMyZWM4MTkxYjNjNzU0N2EzZDk5OGQ3ZA",
+  "source_config_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfg_982b5797fda48199879c5a6e05e5602f",
+  "source_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b1424226d14819983ef213aaa084745",
+  "latest_published_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b1424226d14819983ef213aaa084745",
+  "observed_phase": "running",
+  "desired_phase": "running",
+  "connectivity": "connected",
+  "observations_current": true,
+  "spec_revision": "1",
+  "observed_spec_revision": "1",
+  "provider": "cloud",
+  "failure": null,
+  "capture_context": "Повторное чтение API перед публикацией. Идентификатор экземпляра и обе версии совпали с наблюдением при входной приёмке."
+}

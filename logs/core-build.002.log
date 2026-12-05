@@ -1,0 +1,203 @@
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+[ 32%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/Clipboard.cpp.o
+[ 33%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/CommandChainCommand.cpp.o
+[ 35%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/CoordsImpl.cpp.o
+[ 36%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/LinkImpl.cpp.o
+In file included from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/util/FileManipulator.h:7,
+                 from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/CoordsImpl.h:5,
+                 from /workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/CoordsImpl.cpp:1:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+[ 38%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/MediaExportParameters.cpp.o
+In file included from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/util/FileManipulator.h:7,
+                 from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/CoordsImpl.h:5,
+                 from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/LinkImpl.h:8,
+                 from /workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/LinkImpl.cpp:1:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+[ 39%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/MediaFileImpl.cpp.o
+[ 41%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/ModificationImpl.cpp.o
+In file included from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/util/FileManipulator.h:7,
+                 from /workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/ModificationImpl.cpp:2:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+[ 42%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/NonLinearBookFacade.cpp.o
+[ 44%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp.o
+In file included from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/PartialProgressData.h:4,
+                 from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:15,
+                 from /workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookFacade.cpp:1:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/DummyProgressData.h: In member function ‘virtual void DummyProgressData::setProgressValue(int)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/DummyProgressData.h:11:31: warning: unused parameter ‘progress’ [-Wunused-parameter]
+   11 |     void setProgressValue(int progress) override {};
+      |                           ~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/DummyProgressData.h: In member function ‘virtual void DummyProgressData::setNoteText(const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/DummyProgressData.h:12:41: warning: unused parameter ‘text’ [-Wunused-parameter]
+   12 |     void setNoteText(const std::string& text) override {};
+      |                      ~~~~~~~~~~~~~~~~~~~^~~~
+In file included from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:16:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+In file included from /workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookFacade.cpp:34:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/RootModulePage.h: In member function ‘virtual Modification* RootModulePage::getModificationById(const std::string&) const’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/RootModulePage.h:86:66: warning: unused parameter ‘modId’ [-Wunused-parameter]
+   86 |     virtual Modification* getModificationById(const std::string& modId) const override { return nullptr; }
+      |                                               ~~~~~~~~~~~~~~~~~~~^~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/RootModulePage.h: In member function ‘virtual Link* RootModulePage::getLinkById(const std::string&) const’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/RootModulePage.h:96:50: warning: unused parameter ‘id’ [-Wunused-parameter]
+   96 |     virtual Link* getLinkById(const std::string& id) const override { return nullptr; }
+      |                               ~~~~~~~~~~~~~~~~~~~^~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/RootModulePage.h: In member function ‘virtual std::string RootModulePage::addObserver(NLBObserver*)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/RootModulePage.h:99:50: warning: unused parameter ‘observer’ [-Wunused-parameter]
+   99 |     virtual std::string addObserver(NLBObserver* observer) override { return nlb::Constants::EMPTY_STRING; }
+      |                                     ~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/RootModulePage.h: In member function ‘virtual void RootModulePage::removeObserver(const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/RootModulePage.h:100:52: warning: unused parameter ‘observerId’ [-Wunused-parameter]
+  100 |     virtual void removeObserver(const std::string& observerId) override {}
+      |                                 ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h: In constructor ‘NonLinearBookFacade::NonLinearBookFacade(Author*, VCSAdapter*)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:62:26: warning: ‘NonLinearBookFacade::m_parentFacade’ will be initialized after [-Wreorder]
+   62 |     NonLinearBookFacade* m_parentFacade;
+      |                          ^~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:60:13: warning:   ‘Author* NonLinearBookFacade::m_author’ [-Wreorder]
+   60 |     Author* m_author;
+      |             ^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookFacade.cpp:42:1: warning:   when initialized here [-Wreorder]
+   42 | NonLinearBookFacade::NonLinearBookFacade(Author* author, VCSAdapter* vcsAdapter)
+      | ^~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:60:13: warning: ‘NonLinearBookFacade::m_author’ will be initialized after [-Wreorder]
+   60 |     Author* m_author;
+      |             ^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:59:17: warning:   ‘VCSAdapter* NonLinearBookFacade::m_vcsAdapter’ [-Wreorder]
+   59 |     VCSAdapter* m_vcsAdapter;
+      |                 ^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookFacade.cpp:42:1: warning:   when initialized here [-Wreorder]
+   42 | NonLinearBookFacade::NonLinearBookFacade(Author* author, VCSAdapter* vcsAdapter)
+      | ^~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:59:17: warning: ‘NonLinearBookFacade::m_vcsAdapter’ will be initialized after [-Wreorder]
+   59 |     VCSAdapter* m_vcsAdapter;
+      |                 ^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:51:18: warning:   ‘UndoManager* NonLinearBookFacade::m_undoManager’ [-Wreorder]
+   51 |     UndoManager* m_undoManager;
+      |                  ^~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookFacade.cpp:42:1: warning:   when initialized here [-Wreorder]
+   42 | NonLinearBookFacade::NonLinearBookFacade(Author* author, VCSAdapter* vcsAdapter)
+      | ^~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h: In constructor ‘NonLinearBookFacade::NonLinearBookFacade(NonLinearBookFacade*, Author*, VCSAdapter*, NonLinearBookImpl*)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:62:26: warning: ‘NonLinearBookFacade::m_parentFacade’ will be initialized after [-Wreorder]
+   62 |     NonLinearBookFacade* m_parentFacade;
+      |                          ^~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookFacade.h:60:13: warning:   ‘Author* NonLinearBookFacade::m_author’ [-Wreorder]
+   60 |     Author* m_author;
+      |             ^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookFacade.cpp:53:1: warning:   when initialized here [-Wreorder]

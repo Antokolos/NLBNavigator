@@ -1,0 +1,34 @@
+{
+  "source_path": "/workspace/scratch/nlb-setup.Sh7SP3DK/setup.log",
+  "source_file_mtime_utc": "2026-12-05T14:42:44.870909+00:00",
+  "proxy_response_dates_utc": [
+    "2026-12-05T14:42:37Z",
+    "2026-12-05T14:42:38Z",
+    "2026-12-05T14:42:40Z",
+    "2026-12-05T14:42:44Z"
+  ],
+  "first_response_local_asia_omsk": "2026-12-05T20:42:37+06:00",
+  "last_response_local_asia_omsk": "2026-12-05T20:42:44+06:00",
+  "profile_marker": "tester",
+  "recipe_ref_marker": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "manifest_matches_current_expected_recipe": true,
+  "ready_marker_present": false,
+  "stage": "apt",
+  "exit_code": 100,
+  "http_status_in_log": 403,
+  "snapshot_url": "https://snapshot.debian.org/archive/debian/20261123T000000Z/dists/trixie/InRelease",
+  "recipe_subcommand": "APT_CONFIG=\"$apt_root/apt.conf\" apt-get update",
+  "subcommand_source": "https://github.com/Antokolos/NLBNavigator/blob/d0a4b7cd843dc073f4944eca404cb9cf58390f24/tools/cloud/setup.sh#L78-L102",
+  "command_basis": "Подкоманда восстановлена по скрипту, источнику APT и строкам загрузки InRelease. В журнале отсутствует трассировка argv.",
+  "apt_config_inferred_path": "/workspace/scratch/nlb-setup.Sh7SP3DK/profile/apt/apt.conf",
+  "launcher_command": null,
+  "launcher_identity": null,
+  "automatic_setup_link_verified": false,
+  "redaction": {
+    "field": "внутренние адрес и порт прокси в полях [IP: …]",
+    "occurrences": 5,
+    "source_byte_count": 1690,
+    "source_sha256": "3a182851db534bb437ddd4457ebb60683fbba548c8f6ce0f5ba54ce21842b72a",
+    "published_sha256": "56aa53416a0cb4b155cb3df6e63a227986f48ddc03ba3bb5a86c1f7414846428"
+  }
+}

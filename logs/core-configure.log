@@ -1,0 +1,23 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- 
+-- Configuration Summary:
+--   Project: NLBReader 1.0.0
+--   Build type: Release
+--   C++ standard: 17
+--   Build shared libs: OFF
+-- 
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_FIND_USE_PACKAGE_REGISTRY
+    CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY
+
+
+-- Build files have been written to: /workspace/work/nlb-entry.rx45sSCt/build-core

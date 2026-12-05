@@ -1,0 +1,1 @@
+/workspace/work/nlb-entry.rx45sSCt/tooling/cmake/data/bin/cmake -S /workspace/NLBNavigator -B /workspace/work/nlb-entry.rx45sSCt/build-core -G Unix\ Makefiles -DCMAKE_BUILD_TYPE=Release -DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF -DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=OFF -DNLB_BUILD_APPS=ON -DNLB_WITH_SDL3=OFF -DNLB_BUILD_TESTS=ON 

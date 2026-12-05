@@ -1,0 +1,118 @@
+{
+  "status": "BLOCKED",
+  "repository": "Antokolos/NLBNavigator",
+  "pull_request": 82,
+  "evidence_branch": "evidence/pr-82-tester-entry-blocked-d0a4b7c",
+  "tested_head": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "tested_tree": "e719d944261df2e6239867ed1a339dd3ddf94b6e",
+  "approved_recipe_ref": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "profile_requested": "tester",
+  "recipe_file_count": 18,
+  "expected_install_key": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "installed_key_verified": false,
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "instead_x11_sha256": "ed5fbb9805f4432e41a4ea1b917bddc55e6c394f44349a421483c9411c2f0a67",
+  "base_environment": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "arch": "x86_64",
+    "kernel": "6.18.64",
+    "cpu_quota": 2,
+    "memory_limit_bytes": 8589934592
+  },
+  "tool_versions": {
+    "gcc_and_gxx": "14.2.0",
+    "git": "2.56.1",
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "core_build_cmake": "3.31.10",
+    "core_build_make": "4.4.1",
+    "system_openjdk": "21.0.13"
+  },
+  "cloud_status_evidence": "logs/platform-status.json",
+  "automatic_setup_log_available": false,
+  "automatic_setup_log_scope": "Журнал автонастройки конкретного экземпляра по доступным источникам не найден. История диагностических снимков API вернула not_found.",
+  "scratch_setup_provenance": "logs/prior-scratch-setup-provenance.json",
+  "canonical_paths_absent": [
+    "/workspace/nlb-cloud",
+    "/workspace/nlb-cloud/v1",
+    "/workspace/nlb-cloud/runs"
+  ],
+  "entry_command_exit_codes": {
+    "catalog": 0,
+    "checkout-before": 0,
+    "cmake-tool": 0,
+    "cmake-version": 0,
+    "core-build": 0,
+    "core-configure": 0,
+    "core-ctest": 0,
+    "core-sha256": 0,
+    "differential-python": 0,
+    "doctor": 1,
+    "git-diff": 0,
+    "guards": 0,
+    "inventory-before": 0,
+    "matrix": 0,
+    "new-run": 1,
+    "origin-after": 0,
+    "origin-before": 0,
+    "pins": 0,
+    "recipe-expected": 0,
+    "start": 2
+  },
+  "supplemental_results": {
+    "build_targets": [
+      "nlb_main",
+      "nlb_save_portion_test"
+    ],
+    "build_sdl3": false,
+    "ctest_passed": 19,
+    "guards_passed": 9,
+    "python_total": 224,
+    "python_passed": 206,
+    "python_skipped": 18,
+    "catalog_routes": 22,
+    "static_d1_d5_phases": 17
+  },
+  "blocked_before_runtime": [
+    "Tester activation",
+    "Doctor runtime",
+    "nlb_sdl",
+    "Lua lifecycle",
+    "wolfman-opening"
+  ],
+  "tester_java_layer_verified": false,
+  "refs_before_publication": {
+    "main": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+    "UE": "67f7de82bf8007c680908d98d0c8033517a52cde",
+    "infra/codex-cloud-profiles": null,
+    "evidence/pr-82-tester-entry-blocked-d0a4b7c": null
+  },
+  "core_build_log_parts": [
+    "logs/core-build.001.log",
+    "logs/core-build.002.log",
+    "logs/core-build.003.log",
+    "logs/core-build.004.log",
+    "logs/core-build.005.log",
+    "logs/core-build.006.log",
+    "logs/core-build.007.log",
+    "logs/core-build.008.log",
+    "logs/core-build.009.log"
+  ],
+  "original_observations": {
+    "start_log_mtime_utc": "2026-12-05T15:05:56.237280+00:00",
+    "core_ctest_log_mtime_utc": "2026-12-05T15:07:03.868453+00:00"
+  }
+}

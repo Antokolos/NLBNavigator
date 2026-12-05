@@ -1,0 +1,168 @@
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+In file included from /workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:13:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::restart()’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:158:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  158 |         m_events.push_back({Event::Kind::Music, ""});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:158:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:158:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::walkTo(const std::string&, bool)’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:630:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  630 |         m_events.push_back({Event::Kind::Info, "Страница не найдена: " + pageId});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:630:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:630:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::applySave(const std::vector<std::vector<std::__cxx11::basic_string<char> > >&)’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:951:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  951 |         m_events.push_back({Event::Kind::Music, music});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:951:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:951:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:958:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  958 |         m_events.push_back({Event::Kind::ExternalGame, m_externalGame->name});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:958:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:958:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:960:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  960 |         m_events.push_back({Event::Kind::Finish, ""});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:960:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:960:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::refreshSceneImages()’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1005:31: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+ 1005 |             m_events.push_back({kind, image->text, image->frames, ""});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1005:31: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::settle(bool)’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1051:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1051 |         m_events.push_back({Event::Kind::Finish, ""});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1051:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1051:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::startPendingExternalGame()’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1065:23: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1065 |     m_events.push_back({Event::Kind::ExternalGame, m_externalGame->name});
+      |     ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1065:23: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1065:23: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::renderPage()’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1172:55: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1172 |         if (!trim(caption).empty()) m_events.push_back({Event::Kind::PageCaption, caption});
+      |                                     ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1172:55: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1172:55: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1176:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1176 |         m_events.push_back({Event::Kind::PageText, text});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1176:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1176:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1189:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1189 |         if (!trim(dsc).empty()) m_events.push_back({Event::Kind::ObjectText, dsc});
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1189:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1189:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1195:31: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1195 |             m_events.push_back({Event::Kind::AltText, displayText(m_interpreter->expandText(link.altText))});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1195:31: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1195:31: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1205:35: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1205 |                 m_events.push_back({Event::Kind::Text, text});
+      |                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1205:35: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1205:35: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1212:31: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1212 |             m_events.push_back({Event::Kind::Info, item.text});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1212:31: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1212:31: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1218:56: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1218 |             Event e{Event::Kind::Achievement, item.text};
+      |                                                        ^
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1218:56: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1218:56: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::flushOutput(bool)’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1234:35: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1234 |                 m_events.push_back({Event::Kind::Text, text});
+      |                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1234:35: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1234:35: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1243:31: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1243 |             m_events.push_back({Event::Kind::Info, item.text});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1243:31: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1243:31: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1249:56: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1249 |             Event e{Event::Kind::Achievement, item.text};
+      |                                                        ^
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1249:56: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1249:56: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::appendMediaEvents(const std::vector<PlayerContext::OutputItem>&)’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1261:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1261 |             case OK::Image:     m_events.push_back({Event::Kind::Image, item.text}); break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1261:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1261:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1262:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1262 |             case OK::Animation: m_events.push_back({Event::Kind::Animation, item.text, item.frames}); break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1262:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1262:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1263:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1263 |             case OK::Sound:     m_events.push_back({Event::Kind::Sound, item.text}); break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1263:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1263:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1264:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1264 |             case OK::Voice:     m_events.push_back({Event::Kind::Voice, item.text}); break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1264:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1264:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1265:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1265 |             case OK::Music:     m_events.push_back({Event::Kind::Music, item.text}); m_currentMusic = item.text; break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1265:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1265:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘std::vector<nlb::presentation::Paragraph> PlayerEngine::objectsText(const std::vector<std::__cxx11::basic_string<char> >&) const’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1359:42: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1359 |         else result.back().runs.push_back({TextRun::Kind::Plain, " ", ""});
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘PlayerEngine::PageView PlayerEngine::view() const’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1576:97: warning: missing initializer for member ‘PlayerEngine::ObjectView::placement’ [-Wmissing-field-initializers]
+ 1576 |             ObjectView view{instanceId, label, obj->isTakable(), active, objPosition(instanceId)};
+      |                                                                                                 ^
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1591:34: warning: missing initializer for member ‘PlayerEngine::ObjectView::placement’ [-Wmissing-field-initializers]
+ 1591 |             v.inventory.push_back({instanceId, objDisp(instanceId), false, active, objPosition(instanceId)});
+      |             ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘std::vector<nlb::presentation::TextRun> PlayerEngine::textRuns(const std::string&, const std::string&) const’:

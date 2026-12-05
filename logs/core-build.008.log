@@ -1,0 +1,196 @@
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1808:27: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1808 |             runs.push_back({nlb::presentation::TextRun::Kind::Plain, text.substr(pos), ""});
+      |             ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1811:39: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1811 |         if (open > pos) runs.push_back({nlb::presentation::TextRun::Kind::Plain, text.substr(pos, open - pos), ""});
+      |                         ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 75%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/util/FileManipulator.cpp.o
+In file included from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/util/FileManipulator.h:7,
+                 from /workspace/NLBNavigator/Source/NLBCore/Private/nlb/util/FileManipulator.cpp:3:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+[ 76%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/util/FileUtils.cpp.o
+[ 77%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/util/BookPack.cpp.o
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/util/BookPack.cpp: In static member function ‘static std::unique_ptr<BookPack> BookPack::build(const std::string&, std::string&, bool, const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/util/BookPack.cpp:91:65: warning: missing initializer for member ‘BookPack::Entry::sourceFile’ [-Wmissing-field-initializers]
+   91 |     pack->m_entries[""] = Entry{Entry::Type::Directory, 0, 0, {}};
+      |                                                                 ^
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/util/BookPack.cpp:137:73: warning: missing initializer for member ‘BookPack::Entry::sourceFile’ [-Wmissing-field-initializers]
+  137 |         pack->m_entries[prefix] = Entry{Entry::Type::Directory, 0, 0, {}};
+      |                                                                         ^
+[ 79%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/util/Json.cpp.o
+[ 80%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/util/MultiLangString.cpp.o
+[ 82%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/util/QuotationHelper.cpp.o
+[ 83%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/util/ResourceManager.cpp.o
+In file included from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/util/ResourceManager.h:9,
+                 from /workspace/NLBNavigator/Source/NLBCore/Private/nlb/util/ResourceManager.cpp:2:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/util/ResourceManager.cpp: In static member function ‘static std::map<std::__cxx11::basic_string<char>, std::vector<std::__cxx11::basic_string<char> > > ResourceManager::getResourceFolderFiles(void*)’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/util/ResourceManager.cpp:19:95: warning: unused parameter ‘loader’ [-Wunused-parameter]
+   19 | std::map<std::string, std::vector<std::string>> ResourceManager::getResourceFolderFiles(void* loader) {
+      |                                                                                         ~~~~~~^~~~~~
+[ 85%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBCore/Private/nlb/util/StringHelper.cpp.o
+[ 86%] Linking CXX static library libNLBReader.a
+[ 86%] Built target NLBReader
+[ 89%] Building CXX object CMakeFiles/nlb_main.dir/Source/PlatformPaths.cpp.o
+[ 89%] Building CXX object CMakeFiles/nlb_main.dir/Source/main.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/main.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+[ 91%] Building CXX object CMakeFiles/nlb_main.dir/Source/ImageConvert.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/builtin-features.inc:29,
+                 from /workspace/NLBNavigator/Source/main.cpp:2:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc: In function ‘cparse::packToken builtin_operations::Assign(const cparse::packToken&, const cparse::packToken&, cparse::evaluationData*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc:7:35: warning: unused parameter ‘left’ [-Wunused-parameter]
+    7 | packToken Assign(const packToken& left, const packToken& right, evaluationData* data) {
+      |                  ~~~~~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc: In function ‘cparse::packToken builtin_operations::Comma(const cparse::packToken&, const cparse::packToken&, cparse::evaluationData*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc:50:80: warning: unused parameter ‘data’ [-Wunused-parameter]
+   50 | packToken Comma(const packToken& left, const packToken& right, evaluationData* data) {
+      |                                                                ~~~~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc: In function ‘cparse::packToken builtin_operations::Colon(const cparse::packToken&, const cparse::packToken&, cparse::evaluationData*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc:59:80: warning: unused parameter ‘data’ [-Wunused-parameter]
+   59 | packToken Colon(const packToken& left, const packToken& right, evaluationData* data) {
+      |                                                                ~~~~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc: In function ‘cparse::packToken builtin_operations::UnaryNotOperation(const cparse::packToken&, const cparse::packToken&, cparse::evaluationData*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc:137:46: warning: unused parameter ‘left’ [-Wunused-parameter]
+  137 | packToken UnaryNotOperation(const packToken& left, const packToken& right, evaluationData* data) {
+      |                             ~~~~~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc:137:92: warning: unused parameter ‘data’ [-Wunused-parameter]
+  137 | packToken UnaryNotOperation(const packToken& left, const packToken& right, evaluationData* data) {
+      |                                                                            ~~~~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc: In function ‘cparse::packToken builtin_operations::FormatOperation(const cparse::packToken&, const cparse::packToken&, cparse::evaluationData*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/operations.inc:196:94: warning: unused parameter ‘data’ [-Wunused-parameter]
+  196 | packToken FormatOperation(const packToken& p_left, const packToken& p_right, evaluationData* data) {
+      |                                                                              ~~~~~~~~~~~~~~~~^~~~
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/builtin-features.inc:31:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc: In function ‘void builtin_reservedWords::True(const char*, const char**, cparse::rpnBuilder*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:9:23: warning: unused parameter ‘expr’ [-Wunused-parameter]
+    9 | void True(const char* expr, const char** rest, rpnBuilder* data) {
+      |           ~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:9:42: warning: unused parameter ‘rest’ [-Wunused-parameter]
+    9 | void True(const char* expr, const char** rest, rpnBuilder* data) {
+      |                             ~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc: In function ‘void builtin_reservedWords::False(const char*, const char**, cparse::rpnBuilder*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:13:24: warning: unused parameter ‘expr’ [-Wunused-parameter]
+   13 | void False(const char* expr, const char** rest, rpnBuilder* data) {
+      |            ~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:13:43: warning: unused parameter ‘rest’ [-Wunused-parameter]
+   13 | void False(const char* expr, const char** rest, rpnBuilder* data) {
+      |                              ~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc: In function ‘void builtin_reservedWords::None(const char*, const char**, cparse::rpnBuilder*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:17:23: warning: unused parameter ‘expr’ [-Wunused-parameter]
+   17 | void None(const char* expr, const char** rest, rpnBuilder* data) {
+      |           ~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:17:42: warning: unused parameter ‘rest’ [-Wunused-parameter]
+   17 | void None(const char* expr, const char** rest, rpnBuilder* data) {
+      |                             ~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc: In function ‘void builtin_reservedWords::LineComment(const char*, const char**, cparse::rpnBuilder*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:21:67: warning: unused parameter ‘data’ [-Wunused-parameter]
+   21 | void LineComment(const char* expr, const char** rest, rpnBuilder* data) {
+      |                                                       ~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc: In function ‘void builtin_reservedWords::SlashStarComment(const char*, const char**, cparse::rpnBuilder*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:26:72: warning: unused parameter ‘data’ [-Wunused-parameter]
+   26 | void SlashStarComment(const char* expr, const char** rest, rpnBuilder* data) {
+      |                                                            ~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc: In function ‘void builtin_reservedWords::KeywordOperator(const char*, const char**, cparse::rpnBuilder*)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:36:34: warning: unused parameter ‘expr’ [-Wunused-parameter]
+   36 | void KeywordOperator(const char* expr, const char** rest, rpnBuilder* data) {
+      |                      ~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/reservedWords.inc:36:53: warning: unused parameter ‘rest’ [-Wunused-parameter]
+   36 | void KeywordOperator(const char* expr, const char** rest, rpnBuilder* data) {
+      |                                        ~~~~~~~~~~~~~^~~~
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/builtin-features.inc:33:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/typeSpecificFunctions.inc: In function ‘cparse::packToken builtin_typeSpecificFunctions::list_pop(cparse::TokenMap)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./builtin-features/typeSpecificFunctions.inc:72:13: warning: comparison of unsigned expression in ‘< 0’ is always false [-Wtype-limits]
+   72 |     if (pos < 0) pos = list.list().size()-pos;
+      |         ~~~~^~~
+In file included from /workspace/NLBNavigator/Source/ImageConvert.cpp:9:
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h: In function ‘int stbi_write_bmp_to_func(void (*)(void*, void*, int), void*, int, int, int, const void*)’:
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:514:32: warning: missing initializer for member ‘stbi__write_context::context’ [-Wmissing-field-initializers]
+  514 |    stbi__write_context s = { 0 };
+      |                                ^
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:514:32: warning: missing initializer for member ‘stbi__write_context::buffer’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:514:32: warning: missing initializer for member ‘stbi__write_context::buf_used’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h: In function ‘int stbi_write_bmp(const char*, int, int, int, const void*)’:
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:522:32: warning: missing initializer for member ‘stbi__write_context::context’ [-Wmissing-field-initializers]
+  522 |    stbi__write_context s = { 0 };
+      |                                ^
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:522:32: warning: missing initializer for member ‘stbi__write_context::buffer’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:522:32: warning: missing initializer for member ‘stbi__write_context::buf_used’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h: In function ‘int stbi_write_tga_to_func(void (*)(void*, void*, int), void*, int, int, int, const void*)’:
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:613:32: warning: missing initializer for member ‘stbi__write_context::context’ [-Wmissing-field-initializers]
+  613 |    stbi__write_context s = { 0 };
+      |                                ^
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:613:32: warning: missing initializer for member ‘stbi__write_context::buffer’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:613:32: warning: missing initializer for member ‘stbi__write_context::buf_used’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h: In function ‘int stbi_write_tga(const char*, int, int, int, const void*)’:
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:621:32: warning: missing initializer for member ‘stbi__write_context::context’ [-Wmissing-field-initializers]
+  621 |    stbi__write_context s = { 0 };
+      |                                ^
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:621:32: warning: missing initializer for member ‘stbi__write_context::buffer’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:621:32: warning: missing initializer for member ‘stbi__write_context::buf_used’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h: In function ‘int stbi_write_hdr_to_func(void (*)(void*, void*, int), void*, int, int, int, const float*)’:
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:789:32: warning: missing initializer for member ‘stbi__write_context::context’ [-Wmissing-field-initializers]
+  789 |    stbi__write_context s = { 0 };
+      |                                ^
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:789:32: warning: missing initializer for member ‘stbi__write_context::buffer’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:789:32: warning: missing initializer for member ‘stbi__write_context::buf_used’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h: In function ‘int stbi_write_hdr(const char*, int, int, int, const float*)’:
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:796:32: warning: missing initializer for member ‘stbi__write_context::context’ [-Wmissing-field-initializers]
+  796 |    stbi__write_context s = { 0 };
+      |                                ^
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:796:32: warning: missing initializer for member ‘stbi__write_context::buffer’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:796:32: warning: missing initializer for member ‘stbi__write_context::buf_used’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h: In function ‘int stbi_write_jpg_to_func(void (*)(void*, void*, int), void*, int, int, int, const void*, int)’:
+/workspace/NLBNavigator/Source/thirdparty/stb/stb_image_write.h:1609:32: warning: missing initializer for member ‘stbi__write_context::context’ [-Wmissing-field-initializers]
+ 1609 |    stbi__write_context s = { 0 };
+      |                                ^

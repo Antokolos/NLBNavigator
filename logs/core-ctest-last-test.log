@@ -1,0 +1,317 @@
+Start testing: Dec 05 21:07 +06
+----------------------------------------------------------
+1/19 Testing: save_portion.advance_save
+1/19 Test: save_portion.advance_save
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "advance_save" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.advance_save" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+advance_save: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/advance_save-1935243087"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.advance_save" end time: Dec 05 21:07 +06
+"save_portion.advance_save" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/19 Testing: save_portion.load_save
+2/19 Test: save_portion.load_save
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "load_save" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.load_save" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+load_save: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/load_save-1467838184"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.load_save" end time: Dec 05 21:07 +06
+"save_portion.load_save" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/19 Testing: save_portion.snapshot
+3/19 Test: save_portion.snapshot
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "snapshot" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.snapshot" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+snapshot: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/snapshot-2791689876"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.snapshot" end time: Dec 05 21:07 +06
+"save_portion.snapshot" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/19 Testing: save_portion.restart
+4/19 Test: save_portion.restart
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "restart" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.restart" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+restart: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/restart-3928203856"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.restart" end time: Dec 05 21:07 +06
+"save_portion.restart" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/19 Testing: save_portion.failed_load
+5/19 Test: save_portion.failed_load
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "failed_load" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.failed_load" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+failed_load: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/failed_load-1635220666"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.failed_load" end time: Dec 05 21:07 +06
+"save_portion.failed_load" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/19 Testing: save_portion.legacy
+6/19 Test: save_portion.legacy
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "legacy" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.legacy" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+legacy: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/legacy-1943576245"
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.legacy" end time: Dec 05 21:07 +06
+"save_portion.legacy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/19 Testing: save_portion.invalid
+7/19 Test: save_portion.invalid
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "invalid" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.invalid" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+Обработано некорректное значение: []
+Обработано некорректное значение: [12abc]
+Обработано некорректное значение: [-1]
+Обработано некорректное значение: [+1]
+Обработано некорректное значение: [18446744073709551616]
+Обработано некорректное значение: [текст]
+invalid: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/invalid-1346439061"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.invalid" end time: Dec 05 21:07 +06
+"save_portion.invalid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/19 Testing: save_portion.clamp
+8/19 Test: save_portion.clamp
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "clamp" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.clamp" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+clamp: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/clamp-673821352"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.clamp" end time: Dec 05 21:07 +06
+"save_portion.clamp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/19 Testing: save_portion.standard
+9/19 Test: save_portion.standard
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "standard" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.standard" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+standard: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/standard-3712732047"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.standard" end time: Dec 05 21:07 +06
+"save_portion.standard" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/19 Testing: save_portion.timer
+10/19 Test: save_portion.timer
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "timer" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.timer" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+timer: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/timer-3191861849"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.timer" end time: Dec 05 21:07 +06
+"save_portion.timer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/19 Testing: save_portion.choices_menu
+11/19 Test: save_portion.choices_menu
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "choices_menu" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.choices_menu" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+choices_menu: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/choices_menu-199419233"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_menu" end time: Dec 05 21:07 +06
+"save_portion.choices_menu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/19 Testing: save_portion.choices_restore
+12/19 Test: save_portion.choices_restore
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "choices_restore" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.choices_restore" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+choices_restore: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/choices_restore-1586643894"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_restore" end time: Dec 05 21:07 +06
+"save_portion.choices_restore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/19 Testing: save_portion.choices_errors
+13/19 Test: save_portion.choices_errors
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "choices_errors" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.choices_errors" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+choices_errors: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/choices_errors-3545890881"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_errors" end time: Dec 05 21:07 +06
+"save_portion.choices_errors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/19 Testing: save_portion.choices_lifecycle
+14/19 Test: save_portion.choices_lifecycle
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "choices_lifecycle" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.choices_lifecycle" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+choices_lifecycle: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/choices_lifecycle-3216041565"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_lifecycle" end time: Dec 05 21:07 +06
+"save_portion.choices_lifecycle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/19 Testing: save_portion.choices_invalid
+15/19 Test: save_portion.choices_invalid
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "choices_invalid" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.choices_invalid" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+choices_invalid: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/choices_invalid-157596906"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_invalid" end time: Dec 05 21:07 +06
+"save_portion.choices_invalid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/19 Testing: save_portion.choices_eligibility
+16/19 Test: save_portion.choices_eligibility
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "choices_eligibility" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.choices_eligibility" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+choices_eligibility: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/choices_eligibility-91430505"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_eligibility" end time: Dec 05 21:07 +06
+"save_portion.choices_eligibility" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/19 Testing: save_portion.ending_restore
+17/19 Test: save_portion.ending_restore
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "ending_restore" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.ending_restore" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+ending_restore: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/ending_restore-1499373702"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.ending_restore" end time: Dec 05 21:07 +06
+"save_portion.ending_restore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/19 Testing: save_portion.choices_failed_pending
+18/19 Test: save_portion.choices_failed_pending
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "choices_failed_pending" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.choices_failed_pending" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+Отказ: файл сохранения не найден
+Слот до update(0): choices, после: choices
+choices_failed_pending: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/choices_failed_pending-2398776304"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_failed_pending" end time: Dec 05 21:07 +06
+"save_portion.choices_failed_pending" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/19 Testing: save_portion.portion_failed_pending
+19/19 Test: save_portion.portion_failed_pending
+Command: "/workspace/work/nlb-entry.rx45sSCt/build-core/nlb_save_portion_test" "portion_failed_pending" "/workspace/work/nlb-entry.rx45sSCt/build-core"
+Directory: /workspace/work/nlb-entry.rx45sSCt/build-core
+"save_portion.portion_failed_pending" start time: Dec 05 21:07 +06
+Output:
+----------------------------------------------------------
+Отказ: это не файл сохранения NLBNavigator
+Источник start 1/3, до загрузки на экране next 0/2, после update(0) порция 1/3
+portion_failed_pending: OK, "/workspace/work/nlb-entry.rx45sSCt/build-core/portion_failed_pending-3890047564"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.portion_failed_pending" end time: Dec 05 21:07 +06
+"save_portion.portion_failed_pending" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 05 21:07 +06

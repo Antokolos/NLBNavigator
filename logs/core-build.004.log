@@ -1,0 +1,219 @@
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:907:60: warning: unused parameter ‘exportDir’ [-Wunused-parameter]
+  907 | void NonLinearBookImpl::exportToTXTFile(const std::string& exportDir) const {
+      |                                         ~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp: In member function ‘void NonLinearBookImpl::exportToHTMLFile(const std::string&) const’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:915:61: warning: unused parameter ‘exportDir’ [-Wunused-parameter]
+  915 | void NonLinearBookImpl::exportToHTMLFile(const std::string& exportDir) const {
+      |                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp: In member function ‘void NonLinearBookImpl::exportToJSIQFile(const std::string&) const’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:923:61: warning: unused parameter ‘exportDir’ [-Wunused-parameter]
+  923 | void NonLinearBookImpl::exportToJSIQFile(const std::string& exportDir) const {
+      |                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp: In member function ‘void NonLinearBookImpl::exportToSTEADFile(const std::string&) const’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:931:62: warning: unused parameter ‘exportDir’ [-Wunused-parameter]
+  931 | void NonLinearBookImpl::exportToSTEADFile(const std::string& exportDir) const {
+      |                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp: In member function ‘void NonLinearBookImpl::exportToVNSTEADFile(const std::string&) const’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:939:64: warning: unused parameter ‘exportDir’ [-Wunused-parameter]
+  939 | void NonLinearBookImpl::exportToVNSTEADFile(const std::string& exportDir) const {
+      |                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp: In member function ‘void NonLinearBookImpl::exportToASMFile(const std::string&) const’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:947:60: warning: unused parameter ‘exportDir’ [-Wunused-parameter]
+  947 | void NonLinearBookImpl::exportToASMFile(const std::string& exportDir) const {
+      |                                         ~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp: In member function ‘void NonLinearBookImpl::writeMediaFiles(FileManipulator*, const std::string&, const std::vector<MediaFile*>&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:1496:22: warning: unused variable ‘mediaFile’ [-Wunused-variable]
+ 1496 |     for (const auto& mediaFile : mediaFiles) {
+      |                      ^~~~~~~~~
+In file included from /workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:1:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h: In constructor ‘NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(NonLinearBookImpl*, const std::string&, Theme, const std::string&, const std::string&, const std::string&, const std::string&, const std::string&, bool, bool, bool, bool)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:439:39: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newLicense’ will be initialized after [-Wreorder]
+  439 |             std::string m_oldLicense, m_newLicense;
+      |                                       ^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:439:25: warning:   ‘std::string NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldLicense’ [-Wreorder]
+  439 |             std::string m_oldLicense, m_newLicense;
+      |                         ^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:440:31: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newTheme’ will be initialized after [-Wreorder]
+  440 |             Theme m_oldTheme, m_newTheme;
+      |                               ^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:440:19: warning:   ‘Theme NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldTheme’ [-Wreorder]
+  440 |             Theme m_oldTheme, m_newTheme;
+      |                   ^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:441:40: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newLanguage’ will be initialized after [-Wreorder]
+  441 |             std::string m_oldLanguage, m_newLanguage;
+      |                                        ^~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:441:25: warning:   ‘std::string NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldLanguage’ [-Wreorder]
+  441 |             std::string m_oldLanguage, m_newLanguage;
+      |                         ^~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:442:37: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newTitle’ will be initialized after [-Wreorder]
+  442 |             std::string m_oldTitle, m_newTitle;
+      |                                     ^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:442:25: warning:   ‘std::string NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldTitle’ [-Wreorder]
+  442 |             std::string m_oldTitle, m_newTitle;
+      |                         ^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:443:38: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newAuthor’ will be initialized after [-Wreorder]
+  443 |             std::string m_oldAuthor, m_newAuthor;
+      |                                      ^~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:443:25: warning:   ‘std::string NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldAuthor’ [-Wreorder]
+  443 |             std::string m_oldAuthor, m_newAuthor;
+      |                         ^~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:444:39: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newVersion’ will be initialized after [-Wreorder]
+  444 |             std::string m_oldVersion, m_newVersion;
+      |                                       ^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:444:25: warning:   ‘std::string NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldVersion’ [-Wreorder]
+  444 |             std::string m_oldVersion, m_newVersion;
+      |                         ^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:445:58: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newPerfectGameAchievementName’ will be initialized after [-Wreorder]
+  445 |             std::string m_oldPerfectGameAchievementName, m_newPerfectGameAchievementName;
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:445:25: warning:   ‘std::string NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldPerfectGameAchievementName’ [-Wreorder]
+  445 |             std::string m_oldPerfectGameAchievementName, m_newPerfectGameAchievementName;
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:446:37: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newFullAutowire’ will be initialized after [-Wreorder]
+  446 |             bool m_oldFullAutowire, m_newFullAutowire;
+      |                                     ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:446:18: warning:   ‘bool NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldFullAutowire’ [-Wreorder]
+  446 |             bool m_oldFullAutowire, m_newFullAutowire;
+      |                  ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:447:38: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newSuppressMedia’ will be initialized after [-Wreorder]
+  447 |             bool m_oldSuppressMedia, m_newSuppressMedia;
+      |                                      ^~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:447:18: warning:   ‘bool NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldSuppressMedia’ [-Wreorder]
+  447 |             bool m_oldSuppressMedia, m_newSuppressMedia;
+      |                  ^~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:448:38: warning: ‘NonLinearBookImpl::UpdateBookPropertiesCommand::m_newSuppressSound’ will be initialized after [-Wreorder]
+  448 |             bool m_oldSuppressSound, m_newSuppressSound;
+      |                                      ^~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/NonLinearBookImpl.h:448:18: warning:   ‘bool NonLinearBookImpl::UpdateBookPropertiesCommand::m_oldSuppressSound’ [-Wreorder]
+  448 |             bool m_oldSuppressSound, m_newSuppressSound;
+      |                  ^~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2041:1: warning:   when initialized here [-Wreorder]
+ 2041 | NonLinearBookImpl::UpdateBookPropertiesCommand::UpdateBookPropertiesCommand(
+      | ^~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp: In member function ‘NLBCommand* NonLinearBookImpl::createDeleteCommand(const std::vector<std::__cxx11::basic_string<char> >&, const std::vector<std::__cxx11::basic_string<char> >&)’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2140:84: warning: unused parameter ‘pageIds’ [-Wunused-parameter]
+ 2140 | NLBCommand* NonLinearBookImpl::createDeleteCommand(const std::vector<std::string>& pageIds,
+      |                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2141:37: warning: unused parameter ‘objIds’ [-Wunused-parameter]
+ 2141 |     const std::vector<std::string>& objIds)
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp: In member function ‘NLBCommand* NonLinearBookImpl::createUpdatePageCommand(Page*, const std::string&, bool, bool, const std::string&, bool, const std::string&, const std::string&, const std::string&, MultiLangString*, MultiLangString*, Theme, bool, bool, const std::string&, bool, MultiLangString*, bool, bool, MultiLangString*, const std::string&, const std::string&, bool, MultiLangString*, MultiLangString*, bool, bool, bool, const std::string&, const std::string&, bool, bool, bool, LinksTableModel*)’:
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2170:62: warning: unused parameter ‘page’ [-Wunused-parameter]
+ 2170 | NLBCommand* NonLinearBookImpl::createUpdatePageCommand(Page* page,
+      |                                                        ~~~~~~^~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2171:24: warning: unused parameter ‘imageFileName’ [-Wunused-parameter]
+ 2171 |     const std::string& imageFileName, bool imageBackground, bool imageAnimated, const std::string& soundFileName,
+      |     ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2171:44: warning: unused parameter ‘imageBackground’ [-Wunused-parameter]
+ 2171 |     const std::string& imageFileName, bool imageBackground, bool imageAnimated, const std::string& soundFileName,
+      |                                       ~~~~~^~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2171:66: warning: unused parameter ‘imageAnimated’ [-Wunused-parameter]
+ 2171 |     const std::string& imageFileName, bool imageBackground, bool imageAnimated, const std::string& soundFileName,
+      |                                                             ~~~~~^~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2171:100: warning: unused parameter ‘soundFileName’ [-Wunused-parameter]
+ 2171 |     const std::string& imageFileName, bool imageBackground, bool imageAnimated, const std::string& soundFileName,
+      |                                                                                 ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2172:10: warning: unused parameter ‘soundSFX’ [-Wunused-parameter]
+ 2172 |     bool soundSFX, const std::string& pageVariableName, const std::string& pageTimerVariableName,
+      |     ~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2172:39: warning: unused parameter ‘pageVariableName’ [-Wunused-parameter]
+ 2172 |     bool soundSFX, const std::string& pageVariableName, const std::string& pageTimerVariableName,
+      |                    ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2172:76: warning: unused parameter ‘pageTimerVariableName’ [-Wunused-parameter]
+ 2172 |     bool soundSFX, const std::string& pageVariableName, const std::string& pageTimerVariableName,
+      |                                                         ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2173:24: warning: unused parameter ‘pageDefTagVariableValue’ [-Wunused-parameter]
+ 2173 |     const std::string& pageDefTagVariableValue, MultiLangString* pageText,
+      |     ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2173:66: warning: unused parameter ‘pageText’ [-Wunused-parameter]
+ 2173 |     const std::string& pageDefTagVariableValue, MultiLangString* pageText,
+      |                                                 ~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2174:22: warning: unused parameter ‘pageCaptionText’ [-Wunused-parameter]
+ 2174 |     MultiLangString* pageCaptionText, Theme theme, bool useCaption, bool useMPL,
+      |     ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2174:45: warning: unused parameter ‘theme’ [-Wunused-parameter]
+ 2174 |     MultiLangString* pageCaptionText, Theme theme, bool useCaption, bool useMPL,
+      |                                       ~~~~~~^~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2174:57: warning: unused parameter ‘useCaption’ [-Wunused-parameter]
+ 2174 |     MultiLangString* pageCaptionText, Theme theme, bool useCaption, bool useMPL,
+      |                                                    ~~~~~^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2174:74: warning: unused parameter ‘useMPL’ [-Wunused-parameter]
+ 2174 |     MultiLangString* pageCaptionText, Theme theme, bool useCaption, bool useMPL,
+      |                                                                     ~~~~~^~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2175:24: warning: unused parameter ‘moduleName’ [-Wunused-parameter]
+ 2175 |     const std::string& moduleName, bool moduleExternal, MultiLangString* traverseText,
+      |     ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2175:41: warning: unused parameter ‘moduleExternal’ [-Wunused-parameter]
+ 2175 |     const std::string& moduleName, bool moduleExternal, MultiLangString* traverseText,
+      |                                    ~~~~~^~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2175:74: warning: unused parameter ‘traverseText’ [-Wunused-parameter]
+ 2175 |     const std::string& moduleName, bool moduleExternal, MultiLangString* traverseText,
+      |                                                         ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2176:10: warning: unused parameter ‘autoTraverse’ [-Wunused-parameter]
+ 2176 |     bool autoTraverse, bool autoReturn, MultiLangString* returnText, const std::string& returnPageId,
+      |     ~~~~~^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2176:29: warning: unused parameter ‘autoReturn’ [-Wunused-parameter]
+ 2176 |     bool autoTraverse, bool autoReturn, MultiLangString* returnText, const std::string& returnPageId,
+      |                        ~~~~~^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2176:58: warning: unused parameter ‘returnText’ [-Wunused-parameter]
+ 2176 |     bool autoTraverse, bool autoReturn, MultiLangString* returnText, const std::string& returnPageId,
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2176:89: warning: unused parameter ‘returnPageId’ [-Wunused-parameter]
+ 2176 |     bool autoTraverse, bool autoReturn, MultiLangString* returnText, const std::string& returnPageId,
+      |                                                                      ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2177:24: warning: unused parameter ‘moduleConsraintVariableName’ [-Wunused-parameter]
+ 2177 |     const std::string& moduleConsraintVariableName, bool autowire, MultiLangString* autowireInText,
+      |     ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2177:58: warning: unused parameter ‘autowire’ [-Wunused-parameter]
+ 2177 |     const std::string& moduleConsraintVariableName, bool autowire, MultiLangString* autowireInText,
+      |                                                     ~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2177:85: warning: unused parameter ‘autowireInText’ [-Wunused-parameter]
+ 2177 |     const std::string& moduleConsraintVariableName, bool autowire, MultiLangString* autowireInText,
+      |                                                                    ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2178:22: warning: unused parameter ‘autowireOutText’ [-Wunused-parameter]
+ 2178 |     MultiLangString* autowireOutText, bool autoIn, bool needsAction, bool autoOut,
+      |     ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2178:44: warning: unused parameter ‘autoIn’ [-Wunused-parameter]
+ 2178 |     MultiLangString* autowireOutText, bool autoIn, bool needsAction, bool autoOut,
+      |                                       ~~~~~^~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2178:57: warning: unused parameter ‘needsAction’ [-Wunused-parameter]
+ 2178 |     MultiLangString* autowireOutText, bool autoIn, bool needsAction, bool autoOut,
+      |                                                    ~~~~~^~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2178:75: warning: unused parameter ‘autoOut’ [-Wunused-parameter]
+ 2178 |     MultiLangString* autowireOutText, bool autoIn, bool needsAction, bool autoOut,
+      |                                                                      ~~~~~^~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2179:24: warning: unused parameter ‘autowireInConstraint’ [-Wunused-parameter]
+ 2179 |     const std::string& autowireInConstraint, const std::string& autowireOutConstraint, bool globalAutowire, bool noSave,
+      |     ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2179:65: warning: unused parameter ‘autowireOutConstraint’ [-Wunused-parameter]
+ 2179 |     const std::string& autowireInConstraint, const std::string& autowireOutConstraint, bool globalAutowire, bool noSave,
+      |                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Private/nlb/domain/NonLinearBookImpl.cpp:2179:93: warning: unused parameter ‘globalAutowire’ [-Wunused-parameter]
+ 2179 |     const std::string& autowireInConstraint, const std::string& autowireOutConstraint, bool globalAutowire, bool noSave,

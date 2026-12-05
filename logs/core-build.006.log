@@ -1,0 +1,188 @@
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/NLBReader.cpp: In static member function ‘static void NLBReader::validateBook(NonLinearBook*)’:
+/workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/NLBReader.cpp:181:45: warning: unused parameter ‘book’ [-Wunused-parameter]
+  181 | void NLBReader::validateBook(NonLinearBook* book)
+      |                              ~~~~~~~~~~~~~~~^~~~
+[ 55%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBReader/Private/nlb/domain/NLBExplorer.cpp.o
+[ 57%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBReader/Private/nlb/domain/NLBExplorerScreenReader.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/NLBExplorer.h:3,
+                 from /workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/NLBExplorer.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/NLBExplorer.h:3,
+                 from /workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/NLBExplorerScreenReader.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+[ 58%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/presentation/AudioDirector.cpp.o
+[ 60%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/presentation/BookMediaSource.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Public/nlb/presentation/AudioDirector.h:7,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/AudioDirector.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+[ 61%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/presentation/Session.cpp.o
+[ 63%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Public/nlb/presentation/Session.h:13,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/Session.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+In file included from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/PartialProgressData.h:4,
+                 from /workspace/NLBNavigator/Source/NLBCore/Public/nlb/domain/PageImpl.h:4,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/Session.cpp:5:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/DummyProgressData.h: In member function ‘virtual void DummyProgressData::setProgressValue(int)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/DummyProgressData.h:11:31: warning: unused parameter ‘progress’ [-Wunused-parameter]
+   11 |     void setProgressValue(int progress) override {};
+      |                           ~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/DummyProgressData.h: In member function ‘virtual void DummyProgressData::setNoteText(const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/api/DummyProgressData.h:12:41: warning: unused parameter ‘text’ [-Wunused-parameter]
+   12 |     void setNoteText(const std::string& text) override {};
+      |                      ~~~~~~~~~~~~~~~~~~~^~~~
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp: In static member function ‘static nlb::presentation::ScreenTheme nlb::presentation::ScreenTheme::defaults(bool)’:
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:82:108: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::upImage’ [-Wmissing-field-initializers]
+   82 |         t.text = {{248, 838, 1424, 204}, {255, 255, 255, 255}, {0, 255, 0, 255}, {255, 215, 0, 255}, "", 32};
+      |                                                                                                            ^
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:82:108: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::downImage’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:82:108: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::fontItalicFile’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:82:108: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::fontBoldFile’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:83:111: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::upImage’ [-Wmissing-field-initializers]
+   83 |         t.inventory = {{0, 1050, 1920, 30}, {255, 255, 255, 255}, {0, 255, 0, 255}, {255, 215, 0, 255}, "", 24};
+      |                                                                                                               ^
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:83:111: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::downImage’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:83:111: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::fontItalicFile’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:83:111: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::fontBoldFile’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:88:107: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::upImage’ [-Wmissing-field-initializers]
+   88 |         t.text = {{68, 670, 1704, 301}, {255, 255, 255, 255}, {0, 255, 0, 255}, {255, 215, 0, 255}, "", 24};
+      |                                                                                                           ^
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:88:107: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::downImage’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:88:107: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::fontItalicFile’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:88:107: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::fontBoldFile’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:89:111: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::upImage’ [-Wmissing-field-initializers]
+   89 |         t.inventory = {{68, 982, 1704, 90}, {255, 255, 255, 255}, {0, 255, 0, 255}, {255, 215, 0, 255}, "", 24};
+      |                                                                                                               ^
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:89:111: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::downImage’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:89:111: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::fontItalicFile’ [-Wmissing-field-initializers]
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/ScreenTheme.cpp:89:111: warning: missing initializer for member ‘nlb::presentation::ScreenTheme::Window::fontBoldFile’ [-Wmissing-field-initializers]
+[ 64%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Public/nlb/presentation/Session.h:13,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Public/nlb/presentation/GameScreen.h:11,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp: In member function ‘float nlb::presentation::GameScreen::renderParagraphs(const std::vector<nlb::presentation::Paragraph>&, float, float, float, const nlb::presentation::FontRef&, const nlb::presentation::ScreenTheme::Window&, bool, float)’:
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp:1257:31: warning: missing initializer for member ‘nlb::presentation::GameScreen::renderParagraphs(const std::vector<nlb::presentation::Paragraph>&, float, float, float, const nlb::presentation::FontRef&, const nlb::presentation::ScreenTheme::Window&, bool, float)::Word::image’ [-Wmissing-field-initializers]
+ 1257 |                 line.push_back({w, ww, run.kind, run.target, glued});
+      |                 ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp: In member function ‘void nlb::presentation::GameScreen::renderTextWindow(const nlb::presentation::ScreenTheme::Window&)’:
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp:1383:37: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1383 |                 title.runs.push_back({TextRun::Kind::ChoiceLink, m_screen.roomTitle, "-1"});
+      |                 ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp:1396:56: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1396 |             if (!ways.runs.empty()) ways.runs.push_back({TextRun::Kind::Plain, " | ", ""});
+      |                                     ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp:1397:32: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1397 |             ways.runs.push_back({TextRun::Kind::ChoiceLink, c.text, std::to_string(c.index)});
+      |             ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp:1439:86: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1439 |                     if (!composed.back().runs.empty()) composed.back().runs.push_back({TextRun::Kind::Plain, " ", ""});
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp:1475:31: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1475 |             alt.runs.push_back({TextRun::Kind::Plain, c.altText, ""});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/presentation/GameScreen.cpp:1481:32: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1481 |             link.runs.push_back({TextRun::Kind::ChoiceLink, c.text, std::to_string(c.index)});
+      |             ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 66%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/presentation/ScreenModelJson.cpp.o
+[ 67%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/platform/PlatformBridge.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Public/nlb/platform/PlatformBridge.h:10,
+                 from /workspace/NLBNavigator/Source/NLBPresentation/Private/nlb/platform/PlatformBridge.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+[ 69%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBPresentation/Private/nlb/presentation/Localization.cpp.o
+[ 70%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBReader/Private/nlb/domain/PlayerContext.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/PlayerContext.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+[ 72%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBReader/Private/nlb/domain/ModificationInterpreter.cpp.o
+In file included from /workspace/NLBNavigator/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /workspace/NLBNavigator/Source/NLBReader/Public/nlb/domain/ModificationInterpreter.h:10,
+                 from /workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/ModificationInterpreter.cpp:1:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/workspace/NLBNavigator/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+In file included from /workspace/NLBNavigator/Source/NLBReader/Private/nlb/domain/ModificationInterpreter.cpp:10:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/workspace/NLBNavigator/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+[ 73%] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp.o
