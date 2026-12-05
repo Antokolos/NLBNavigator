@@ -1,0 +1,17 @@
+[
+  "dbus-run-session",
+  "--config-file=/workspace/work/xvfb-pr84.Z8bwebg6/stock-preflight/session-bus.conf",
+  "--",
+  "xvfb-run",
+  "-a",
+  "-n",
+  "619",
+  "-e",
+  "/workspace/work/xvfb-pr84.Z8bwebg6/stock-preflight/xvfb.log",
+  "-s",
+  "-screen 0 1920x1080x24 -noreset",
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-B",
+  "/workspace/NLBNavigator/tests/differential/ci/check_xvfb_transport.py",
+  "--probe"
+]

@@ -1,0 +1,47 @@
+{
+  "candidate": "06eb0f51d735decebc2c5efb1ddfa35ed75ad283",
+  "main": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "developer_environment": "cecfgver_6b141e040d3c819688da6c450ae4766d",
+  "installed_recipe_ref": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "approved_recipe": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "matrix_context": {
+    "run_id": "1796513648",
+    "run_attempt": "1",
+    "checkout_sha": "06eb0f51d735decebc2c5efb1ddfa35ed75ad283",
+    "pins": {
+      "book": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "game": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+    },
+    "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434"
+  },
+  "matrix_elapsed_seconds": 888.278,
+  "phases": 17,
+  "passed": 16,
+  "expected_rejection": 1,
+  "engine_processes": 34,
+  "comparisons": 16,
+  "local_checks": {
+    "tree": "0",
+    "maintenance": "0",
+    "activation": "0",
+    "run-directory": "0",
+    "build": "0",
+    "ctest": "0",
+    "python": "0",
+    "lua": "0",
+    "catalog": "0",
+    "static": "0",
+    "actionlint": "0",
+    "diff-check": "0",
+    "matrix": "0",
+    "pack": "0",
+    "verify-package": "0",
+    "transfer": "0",
+    "report": "0",
+    "report-verdict": "0",
+    "final-tree": "0"
+  },
+  "report_verified": true,
+  "first_ci_diagnostic_evidence": "05765ec23c1cdd47dd850de0e28b9b1c84b399a5"
+}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tests/differential/ci/check_xvfb_transport.py", line 66, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/NLBNavigator/tests/differential/ci/check_xvfb_transport.py", line 60, in main
+    verify_transport(log, result)
+  File "/workspace/NLBNavigator/tests/differential/ci/check_xvfb_transport.py", line 44, in verify_transport
+    raise ValueError(f"Xvfb preflight: неверное содержимое {log / filename}: {seen[:512]!r}")
+ValueError: Xvfb preflight: неверное содержимое /workspace/work/xvfb-pr84.Z8bwebg6/stock-preflight/stdout.log: b'Wolfman Xvfb stderr\nWolfman Xvfb stdout\n'

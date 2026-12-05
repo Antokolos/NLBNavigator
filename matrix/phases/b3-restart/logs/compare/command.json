@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/NLBNavigator/tests/differential/run_route.py",
+  "--runtime",
+  "compare",
+  "--route",
+  "/workspace/nlb-cloud/runs/task.wZc0Lvuz/matrix/result/specs/b3-restart.json",
+  "--output",
+  "/workspace/nlb-cloud/runs/task.wZc0Lvuz/matrix/result/phases/b3-restart"
+]
