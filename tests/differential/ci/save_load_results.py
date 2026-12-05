@@ -14,6 +14,7 @@ HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE))
 
 from check_wolfman_paired_save_load import PINS, REPO, verify_comparator  # noqa: E402
+from ci.check_xvfb_transport import EXIT as PREFLIGHT_EXIT, verify_transport  # noqa: E402
 from save_load_semantics import (ENGINES, EXPECTED_INSTEAD_ERRORS, INSTEAD, MISSING, SDL,  # noqa: E402
                                 SDL_HOME_SLOT, SLOTS, absolute, checkpoints, compare_phase, equal,
                                 first_branch, instead_slot_events, matching_report, projection,
@@ -26,6 +27,8 @@ PROCESS_FILES = ("command.json", "process.json", "stdout.log", "stderr.log", "su
 TRACE = {SDL: "state-log.jsonl", INSTEAD: "instead-state.tsv"}
 LAUNCH_FILES = ("environment.log", "command.json", "exit-code.txt", "stdout.log", "stderr.log")
 PROVISION_LOGS = ("provision.log", "data.log")
+PREFLIGHT = Path("launch/xvfb-transport")
+PREFLIGHT_FILES = (*PROCESS_FILES, "monitor.json", "xvfb.log")
 
 
 def sha256(path):
@@ -129,6 +132,9 @@ def package(source, launch, root, player, expected):
 
     for name in (*LAUNCH_FILES, *PROVISION_LOGS):
         collect(launch, Path(name), Path("launch") / name)
+    for name in PREFLIGHT_FILES:
+        path = PREFLIGHT / name
+        collect(launch, path.relative_to("launch"), path)
     collect(source, Path(SUMMARY), Path(SUMMARY))
     for phase in build_phases():
         base = phase_dir(phase.name)
@@ -161,7 +167,8 @@ def verify_inventory(root, expected, phases):
     manifest = read_json(root / MANIFEST)
     require(type(manifest["schema"]) is int and manifest["schema"] == 1
             and manifest["context"] == expected, "Пакет D1–D5 относится к другому запуску или сборке")
-    required = {Path(SUMMARY), *(Path("launch") / name for name in LAUNCH_FILES)}
+    required = {Path(SUMMARY), *(Path("launch") / name for name in LAUNCH_FILES),
+                *(PREFLIGHT / name for name in PREFLIGHT_FILES)}
     allowed = {Path("launch") / name for name in PROVISION_LOGS}
     for phase in phases:
         required.update(required_files(phase))
@@ -429,6 +436,10 @@ def verify_engine(phase, base, original_root, spec, engine, receipt, expected, p
 def verify_package(root, expected):
     phases = build_phases()
     manifest = verify_inventory(root, expected, phases)
+    preflight = root / PREFLIGHT
+    monitor = read_json(preflight / "monitor.json")
+    verify_process(preflight, monitor, PREFLIGHT_EXIT)
+    verify_transport(preflight, monitor)
     original_root = absolute_path(manifest["matrix_root"])
     player = absolute_path(manifest["player_path"])
     require((root / "launch/exit-code.txt").read_text(encoding="utf-8").strip() == "0",

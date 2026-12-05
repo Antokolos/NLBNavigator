@@ -38,7 +38,8 @@ class FilesTest(unittest.TestCase):
 
 class EvidenceTest(FilesTest):
     def inventory(self, omit=None):
-        files = {Path(evidence.SUMMARY), *(Path("launch") / name for name in evidence.LAUNCH_FILES)}
+        files = {Path(evidence.SUMMARY), *(Path("launch") / name for name in evidence.LAUNCH_FILES),
+                 *(evidence.PREFLIGHT / name for name in evidence.PREFLIGHT_FILES)}
         for phase in PHASES:
             files.update(evidence.required_files(phase))
         contents = {path.as_posix(): evidence.sha256(self.write(path)) for path in files if path != omit}
@@ -64,6 +65,11 @@ class EvidenceTest(FilesTest):
 
     def test_missing_primary_file_cannot_be_hidden_in_manifest(self):
         self.inventory(omit=Path("phases/missing-slot/logs/instead/x11-input.jsonl"))
+        with self.assertRaisesRegex(ValueError, "обязательные файлы"):
+            evidence.verify_inventory(self.work, CONTEXT, PHASES)
+
+    def test_preflight_primary_file_is_required_after_download(self):
+        self.inventory(omit=evidence.PREFLIGHT / "stderr.log")
         with self.assertRaisesRegex(ValueError, "обязательные файлы"):
             evidence.verify_inventory(self.work, CONTEXT, PHASES)
 

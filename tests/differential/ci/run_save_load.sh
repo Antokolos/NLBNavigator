@@ -17,7 +17,32 @@ game="$data/instead-am_i_a_monster_vn"
 base="$data/instead/themes/default"
 export MAGICK_THREAD_LIMIT=2
 
-(
+{
+    wrapper="$repo/tests/differential/ci/xvfb-run-transport.sh"
+    system_xvfb_run=$(type -P xvfb-run)
+    system_xvfb_run=$(realpath -e -- "$system_xvfb_run")
+    if [[ ! -f "$system_xvfb_run" || ! -x "$system_xvfb_run" ]] || cmp -s -- "$wrapper" "$system_xvfb_run"; then
+        printf 'Неверный системный xvfb-run: %s\n' "$system_xvfb_run" >&2
+        exit 2
+    fi
+    printf 'Системный xvfb-run: %s\n' "$system_xvfb_run"
+    sha256sum -- "$system_xvfb_run"
+    if [[ "$system_xvfb_run" == "${NLB_CLOUD_ROOT:-}/debian/usr/bin/xvfb-run" ]]; then
+        xvfb_version=$(awk '$1 == "xvfb" {print $2}' "$NLB_CLOUD_ROOT/debian-packages.tsv")
+    else
+        owner=$(dpkg-query -S -- "$system_xvfb_run")
+        [[ "$owner" == "xvfb: $system_xvfb_run" ]]
+        xvfb_version=$(dpkg-query -W -f='${Version}' xvfb)
+    fi
+    test -n "$xvfb_version"
+    printf 'Пакет xvfb: %s\n' "$xvfb_version"
+    wrapper_dir=$(mktemp -d -- "$root/xvfb-tools.XXXXXXXX")
+    install -m 700 -- "$wrapper" "$wrapper_dir/xvfb-run"
+    printf 'Обёртка xvfb-run: %s\n' "$wrapper_dir/xvfb-run"
+    sha256sum -- "$wrapper_dir/xvfb-run"
+    export NLB_CI_XVFB_RUN="$system_xvfb_run"
+    export PATH="$wrapper_dir:$PATH"
+
     test -x "$player" && test -x "$instead"
     printf '%s  %s\n' "$PLAYER_SHA256" "$player" | sha256sum --check
     uname -srmo
@@ -75,12 +100,8 @@ PY
     done
     openbox --version
     import -version
-    dbus-run-session -- xvfb-run -a -s '-screen 0 1920x1080x24 -noreset' bash -eu -c '
-        dbus-send --session --print-reply --dest=org.freedesktop.DBus /org/freedesktop/DBus org.freedesktop.DBus.ListNames
-        xprop -root _NET_SUPPORTING_WM_CHECK
-        test "$(xdotool getdisplaygeometry)" = "1920 1080"
-    '
-) >"$launch/environment.log" 2>&1
+    "$py" -B "$repo/tests/differential/ci/check_xvfb_transport.py" "$launch/xvfb-transport"
+} >"$launch/environment.log" 2>&1
 
 command=("$py" -B "$repo/tests/differential/check_wolfman_paired_save_load.py"
     --player "$player" --instead-binary "$instead" --book "$book" --game "$game"
