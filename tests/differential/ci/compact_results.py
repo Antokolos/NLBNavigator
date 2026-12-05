@@ -14,6 +14,7 @@ from pathlib import Path
 from PIL import Image
 
 TEXT_SUFFIXES = {".json", ".jsonl", ".tsv", ".txt", ".log", ".script", ".ini"}
+PRIVATE_DIRS = {"instead-appdata", "instead-game-overlay", "instead-home", "nlbnavigator-home"}
 
 
 def compact(source, target):
@@ -23,9 +24,12 @@ def compact(source, target):
     if not source.exists():
         return
     for path in source.rglob("*"):
-        if not path.is_file():
+        relative = path.relative_to(source)
+        if PRIVATE_DIRS.intersection(relative.parts) or any(part.startswith(".") for part in relative.parts):
             continue
-        destination = target / path.relative_to(source)
+        if not path.is_file() or path.resolve() != path.absolute():
+            continue
+        destination = target / relative
         destination.parent.mkdir(parents=True, exist_ok=True)
         if path.suffix.lower() in TEXT_SUFFIXES or not path.suffix:
             # файлы без расширения — тоже текст: TSV достижений `wolfman.achievements`

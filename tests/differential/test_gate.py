@@ -10,17 +10,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "ci"))
 import gate  # noqa: E402
 
 DOCS_ONLY = dict(validate="success", plan="success", build="skipped", route="skipped",
-                 report="skipped", achievement="skipped", count="0", achievements="false")
-ROUTES = dict(DOCS_ONLY, build="success", route="success", report="success", count="22")
+                 report="skipped", achievement="skipped", count="0", achievements="false",
+                 save_load="skipped", save_load_planned="false", save_load_verified="", build_planned="false")
+ROUTES = dict(DOCS_ONLY, build="success", route="success", report="success", count="22", build_planned="true")
 ACHIEVEMENT = dict(DOCS_ONLY, build="success", achievement="success", report="success",
-                   achievements="true")
+                   achievements="true", build_planned="true")
+
+MATRIX = dict(DOCS_ONLY, build="success", save_load="success", report="success",
+              save_load_planned="true", save_load_verified="true", build_planned="true")
 
 
 def verdict(**overrides):
     data = dict(DOCS_ONLY)
     data.update(overrides)
-    return gate.verdict(data["validate"], data["plan"], data["build"], data["route"],
-                        data["report"], data["achievement"], data["count"], data["achievements"])
+    return gate.verdict(**data)
 
 
 class GateTest(unittest.TestCase):
@@ -84,6 +87,27 @@ class GateTest(unittest.TestCase):
         for data in (dict(ROUTES, report="skipped"), dict(ACHIEVEMENT, report="skipped")):
             problems = verdict(**data)
             self.assertTrue(any("report" in problem for problem in problems), data)
+
+    def test_matrix_only_and_full_suite_pass(self):
+        self.assertEqual(verdict(**MATRIX), [])
+        self.assertEqual(verdict(**dict(MATRIX, route="success", count="22",
+                                        achievement="success", achievements="true")), [])
+
+    def test_invalid_plan_flags_fail_before_docs_only(self):
+        for flag in ("save_load_planned", "achievements", "build_planned"):
+            for value in ("", "unknown", "True"):
+                with self.subTest(flag=flag, value=value):
+                    self.assertTrue(verdict(**{flag: value}))
+        self.assertTrue(verdict(build_planned="true"))
+
+    def test_matrix_needs_successful_job_report_and_verified_evidence(self):
+        for job in ("save_load", "report", "build"):
+            for outcome in ("", "failure", "skipped", "cancelled"):
+                with self.subTest(job=job, outcome=outcome):
+                    self.assertTrue(verdict(**dict(MATRIX, **{job: outcome})))
+        for proof in ("", "false", "skipped"):
+            self.assertTrue(verdict(**dict(MATRIX, save_load_verified=proof)))
+        self.assertTrue(verdict(**dict(MATRIX, build_planned="false")))
 
     def test_summary_reports_failure(self):
         lines, problems = gate.summary(dict(ACHIEVEMENT, achievement="skipped"))
