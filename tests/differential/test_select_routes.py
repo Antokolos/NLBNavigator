@@ -2,6 +2,7 @@
 import contextlib
 import io
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -94,7 +95,7 @@ class SelectAchievementsTest(unittest.TestCase):
     def test_achievement_route_change_selects_it_and_achievements(self):
         catalog = select_routes.load_routes()
         changed = [select_routes.ACHIEVEMENT_ROUTE]
-        chosen, _, achievements = select_routes.select(catalog, changed)
+        chosen, _, achievements, _ = select_routes.select(catalog, changed)
         self.assertTrue(achievements)
         self.assertEqual([r["id"] for r in chosen], ["wolfman-guard-low-wolfiness-escape"])
 
@@ -110,22 +111,22 @@ class SelectAchievementsTest(unittest.TestCase):
             self.assertFalse(select_routes.select(ROUTES, [changed])[2], changed)
 
     def test_unknown_base_needs_routes_and_achievements(self):
-        chosen, _, achievements = select_routes.select(ROUTES, None)
+        chosen, _, achievements, _ = select_routes.select(ROUTES, None)
         self.assertTrue(achievements)
         self.assertEqual([r["id"] for r in chosen], ["a", "b"])
 
     def test_outputs_build_flag_for_achievements_only(self):
         # COUNT=0, но проверка достижений нужна — сборка обязательна, иначе job нечего запускать
         catalog = select_routes.load_routes()
-        values = select_routes.outputs(catalog, [], "тест", True)
+        values = select_routes.outputs([], "тест", True, False)
         self.assertEqual(values["count"], "0")
         self.assertEqual(values["achievements"], "true")
         self.assertEqual(values["build"], "true")
-        self.assertIn("достижения: да", values["reason"])
-        values = select_routes.outputs(catalog, [], "документы", False)
+        self.assertIn("достижения", values["reason"])
+        values = select_routes.outputs([], "документы", False, False)
         self.assertEqual(values["build"], "false")
         self.assertNotIn("достижения", values["reason"])
-        values = select_routes.outputs(catalog, catalog, "маршруты", False)
+        values = select_routes.outputs(catalog, "маршруты", False, False)
         self.assertEqual(values["count"], str(len(catalog)))
         self.assertEqual(values["achievements"], "false")
         self.assertEqual(values["build"], "true")
@@ -162,6 +163,7 @@ class PullRequestDocsOnlyRegressionTest(unittest.TestCase):
                                ["tests/differential/README.md", "docs/state-log.md"])
         self.assertEqual(values["count"], "0")
         self.assertEqual(values["achievements"], "false")
+        self.assertEqual(values["save_load"], "false")
         self.assertEqual(values["build"], "false")
         self.assertIn("документ", values["reason"])
 
@@ -196,6 +198,60 @@ class PullRequestDocsOnlyRegressionTest(unittest.TestCase):
         self.assertEqual(values["achievements"], "true")
         self.assertEqual(values["build"], "true")
 
+    def test_every_matrix_dependency_selects_the_matrix(self):
+        prefix = "tests/differential/routes/fragments/wolfman-forest-wolfiness-one-to-page"
+        for changed in (*select_routes.SAVE_LOAD_INPUTS, *select_routes.SAVE_LOAD_ROUTES,
+                        f"{prefix}20.json", f"{prefix}29.json", "tools/check_state_log.py",
+                        "Source/NLBPlatforms/Steam.cpp", "tests/differential/ci/save_load_results.py"):
+            with self.subTest(changed=changed):
+                values = self.run_main(["--base", "base", "--head", "head"], [changed])
+                self.assertEqual(values["save_load"], "true")
+                self.assertEqual(values["build"], "true")
+
+    def test_matrix_only_selects_build_even_with_count_zero(self):
+        values = self.run_main(["--base", "base", "--head", "head"],
+                               ["tests/differential/save_load_semantics.py", "docs/state-log.md"])
+        self.assertEqual(values["count"], "0")
+        self.assertEqual(values["achievements"], "false")
+        self.assertEqual(values["save_load"], "true")
+        self.assertEqual(values["build"], "true")
+
+    def test_unrelated_route_keeps_its_existing_selection(self):
+        values = self.run_main(["--base", "base", "--head", "head"],
+                               ["tests/differential/routes/wolfman-opening.json"])
+        self.assertEqual(values["count"], "1")
+        self.assertEqual(values["save_load"], "false")
+
+    def test_push_with_missing_diff_and_schedule_select_full_suite(self):
+        for argv in (["--base", "before", "--head", "HEAD"], ["--all"]):
+            values = self.run_main(argv, None)
+            self.assertEqual(values["count"], "22")
+            self.assertEqual(values["achievements"], "true")
+            self.assertEqual(values["save_load"], "true")
+
+    def test_manual_route_filter_keeps_achievement_and_matrix(self):
+        values = self.run_main(["--all", "--only", "wolfman-opening"], [])
+        self.assertEqual(values["count"], "1")
+        self.assertEqual(values["achievements"], "true")
+        self.assertEqual(values["save_load"], "true")
+
+    def test_git_diff_uses_full_nul_paths_and_keeps_rename_source(self):
+        before = "tests/differential/save_load_semantics.py"
+        after = "tests/differential/семантика D1.md"
+        result = subprocess.CompletedProcess([], 0, (before + "\0" + after + "\0").encode(), b"")
+        with mock.patch.object(select_routes.subprocess, "run", return_value=result) as git:
+            files = select_routes.changed_files("before", "after")
+        self.assertEqual(files, [before, after])
+        self.assertEqual(git.call_args.args[0],
+                         ["git", "diff", "--name-only", "--no-renames", "-z", "before", "after", "--"])
+        self.assertTrue(select_routes.select(ROUTES, files)[3])
+
+    def test_git_diff_error_selects_full_suite(self):
+        result = subprocess.CompletedProcess([], 1, b"", b"missing base")
+        with mock.patch.object(select_routes.subprocess, "run", return_value=result), \
+                contextlib.redirect_stderr(io.StringIO()):
+            self.assertIsNone(select_routes.changed_files("before", "after"))
+
     def test_docs_only_shortcut_flag_is_rejected(self):
         # старый флаг удалён: иначе им снова можно было бы обойти gate
         with self.assertRaises(SystemExit):
@@ -208,6 +264,8 @@ class PullRequestDocsOnlyRegressionTest(unittest.TestCase):
         self.assertNotIn("docs-only-since", workflow)
         # pull request решается только по базе и текущей голове
         self.assertIn('--base "$PR_BASE" --head HEAD', workflow)
+        self.assertIn('--base "$PUSH_BEFORE" --head HEAD', workflow)
+        self.assertNotIn("paths:", workflow.split("permissions:")[0])
 
 
 if __name__ == "__main__":
