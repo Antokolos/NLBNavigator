@@ -1,0 +1,98 @@
+{
+  "entries": 16806,
+  "groups": {
+    ".": {
+      "entries": 1,
+      "regular_bytes": 0,
+      "sha256": "6b357a2d27436a2bd71ee9b6d2286614e14d9aa62a9f7040fb47fa67b60a62fb"
+    },
+    "activate.sh": {
+      "entries": 1,
+      "regular_bytes": 2681,
+      "sha256": "241e3f35e5c20c0502df8c7f69ff34da7e77a8463053df124ac7832b14335d2e"
+    },
+    "apt": {
+      "entries": 143,
+      "regular_bytes": 200069113,
+      "sha256": "213841286ecb2bed5c0b352046f9045733bf8cad209dd1ca1b2be522aee62f08"
+    },
+    "base-packages.tsv": {
+      "entries": 1,
+      "regular_bytes": 52982,
+      "sha256": "dea239fd77ae657300a3f48f4f7c2255e0bf3d5bd6c92529f3b7efb289c788e6"
+    },
+    "build": {
+      "entries": 570,
+      "regular_bytes": 49976677,
+      "sha256": "f77f7b101350a915f53b31cb45db77e3a496274a569617b0995bd526399e9421"
+    },
+    "common.py": {
+      "entries": 1,
+      "regular_bytes": 16566,
+      "sha256": "37c79f490faf8d48341cdef8d091abf550de93e1df36a87a3ae1aa8f637efe3f"
+    },
+    "debian": {
+      "entries": 9509,
+      "regular_bytes": 215920032,
+      "sha256": "dcee4d5e42a688faab7913dbb3eb2e22fa1c635b088a697b06eba0a363e36c65"
+    },
+    "debian-packages.tsv": {
+      "entries": 1,
+      "regular_bytes": 4178,
+      "sha256": "6381bfedd70983f4f851b85db2c591c9e85a5f83c289da5092f30aeba39f2773"
+    },
+    "dependencies.lock": {
+      "entries": 1,
+      "regular_bytes": 1380,
+      "sha256": "70eb0ee1b5afc046958a05c854597ba2c91ba3705def4446b5a6af8bbceb7f8d"
+    },
+    "instead": {
+      "entries": 171,
+      "regular_bytes": 4225648,
+      "sha256": "9584c93aee2dcff1d24073d1a63dd6ee3be8c31e61cf5e187046205cb856dadb"
+    },
+    "manifest.json": {
+      "entries": 1,
+      "regular_bytes": 2627,
+      "sha256": "6ed96b86b619aef2bea3951f7ec61423c5966f0ac58a6c3e3010e725a74c426e"
+    },
+    "mixer": {
+      "entries": 33,
+      "regular_bytes": 391177,
+      "sha256": "38a4cad8ce36408c6dc178127248015c9eab12555cea97ec5204a70cd144ddb4"
+    },
+    "profile": {
+      "entries": 1,
+      "regular_bytes": 7,
+      "sha256": "93d52c42ae593a95e4b62e3e7b588f0200ea208657138d7efbcb8b64dcd91369"
+    },
+    "ready.json": {
+      "entries": 1,
+      "regular_bytes": 2627,
+      "sha256": "873f19b4f480c0375a35fd856c36dbf3d254a9ff02782f27d0f71fa5fd1b3863"
+    },
+    "recipe-ref": {
+      "entries": 1,
+      "regular_bytes": 41,
+      "sha256": "61aad7e4872d0244f68bf9506e860f0b74ed5a94b9bea2a2177b60cd1131ecc0"
+    },
+    "sdl": {
+      "entries": 95,
+      "regular_bytes": 7686266,
+      "sha256": "643b76ee75c3ec4f8589646a235414d5725fac17e6ab481f8866e66c3729402b"
+    },
+    "src": {
+      "entries": 3630,
+      "regular_bytes": 95782153,
+      "sha256": "84de5d909dc51111341bc9e313889bb5b2400033f0f5e6a72a7ca2bad5e100b1"
+    },
+    "test-data": {
+      "entries": 2645,
+      "regular_bytes": 615031261,
+      "sha256": "f0bfc97f79ea5c3c18c82f686bd4b519fb8c56801466ec2d9057637eee58c975"
+    }
+  },
+  "inventory_sha256": "b3e349753e9c7d444de10404e7551f2d67076fabed09802f9a60749351748ea9",
+  "regular_bytes": 1189165416,
+  "root": "/workspace/nlb-cloud/v1"
+}

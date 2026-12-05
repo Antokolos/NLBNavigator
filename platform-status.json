@@ -1,0 +1,26 @@
+{
+  "startup": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9hNGUxMDQ4Yjc4MTQ4MTkxOTcxZDdjNTFhOTYwZmQ5Mg",
+    "source_config_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfg_982b5797fda48199879c5a6e05e5602f",
+    "source_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "latest_published_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "observed_phase": "starting",
+    "connectivity": "offline",
+    "failure": null,
+    "observations_current": true,
+    "spec_revision": "1",
+    "observed_spec_revision": "1"
+  },
+  "running": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9hNGUxMDQ4Yjc4MTQ4MTkxOTcxZDdjNTFhOTYwZmQ5Mg",
+    "source_config_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfg_982b5797fda48199879c5a6e05e5602f",
+    "source_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "latest_published_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "observed_phase": "running",
+    "connectivity": "connected",
+    "failure": null,
+    "observations_current": true,
+    "spec_revision": "1",
+    "observed_spec_revision": "1"
+  }
+}

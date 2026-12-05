@@ -1,0 +1,7 @@
+# Передача Ревьюеру
+
+Ты — Ревьюер NLBNavigator. Проведи независимое ревью входной приёмки опубликованной версии `cecfgver_6b142e7e20488199b17762b68ca95ee2`. Результат Тестировщика — PASS на `main=d0a4b7cd843dc073f4944eca404cb9cf58390f24` с рецептом `7908b0f0385e53e65a0256e815a8d31eff2b3d07`. Сначала целиком прочитай `AGENTS.md` и `CLAUDE.md` на проверенном SHA и сверь с актуальным `main`. [AGENTS.md](https://github.com/Antokolos/NLBNavigator/blob/d0a4b7cd843dc073f4944eca404cb9cf58390f24/AGENTS.md) · [CLAUDE.md](https://github.com/Antokolos/NLBNavigator/blob/d0a4b7cd843dc073f4944eca404cb9cf58390f24/CLAUDE.md)
+
+Открой доказательства из `evidence/pr-82-codex-entry-tester-d0a4b7c` по закреплённому SHA этой ветки, сверь `SHA256SUMS.txt`, первичные журналы, происхождение плеера, неизменность инвентаря и семь шагов по JSONL и TSV. Отдельно проверь коды трёх процессов и флаги завершения. В Руководстве описаны локальная приёмка, правила изоляции и статус пиксельных метрик. По регламенту первичные доказательства функциональных прогонов публикуются текстом в отдельной evidence-ветке, затем проверяются удалённый ref и читаемость файлов через GitHub API. [Отчёт](REVIEW_REPORT.md) · [Контрольные суммы](SHA256SUMS.txt) · [Руководство](https://github.com/Antokolos/NLBNavigator/blob/7908b0f0385e53e65a0256e815a8d31eff2b3d07/docs/cloud/CODEX_ENVIRONMENT.md)
+
+Вынеси независимый вердикт PASS / FAIL / BLOCKED. Работа по issue #28 остаётся на паузе до окончательного вердикта Ревьюера.

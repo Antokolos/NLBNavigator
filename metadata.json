@@ -1,0 +1,402 @@
+{
+  "schema": 1,
+  "role": "Тестировщик",
+  "verdict": "PASS",
+  "repository": "Antokolos/NLBNavigator",
+  "pull_request": 82,
+  "pull_request_state": "merged",
+  "tested_head": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "approved_recipe_ref": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "evidence_branch": "evidence/pr-82-codex-entry-tester-d0a4b7c",
+  "client_timezone": "Asia/Omsk",
+  "tested_date": "2026-12-05",
+  "platform": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9hNGUxMDQ4Yjc4MTQ4MTkxOTcxZDdjNTFhOTYwZmQ5Mg",
+    "source_config_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfg_982b5797fda48199879c5a6e05e5602f",
+    "source_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "latest_published_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "observed_phase": "running",
+    "connectivity": "connected",
+    "failure": null,
+    "observations_current": true,
+    "spec_revision": "1",
+    "observed_spec_revision": "1"
+  },
+  "profile": "tester",
+  "install_key": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "recipe_files_count": 18,
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "base": {
+    "arch": "x86_64",
+    "dpkg_status": "71bf0781a0129b4ac338677f87af5c05dc313a075d93d600d627684b56c0d2f6",
+    "glibc": "glibc 2.41",
+    "os_release": "e249e69c32d81350fdd6b05ac5575255f14e380ba14b8454acea14e49f088bfa"
+  },
+  "prefix": "/workspace/nlb-cloud/v1",
+  "run_root": "/workspace/nlb-cloud/runs",
+  "java_layer": false,
+  "base_java_command": "/usr/bin/java",
+  "installation_invoked_during_acceptance": false,
+  "tool_versions": {
+    "gcc": "14.2.0",
+    "g++": "14.2.0",
+    "cmake": "3.31.6",
+    "ctest": "3.31.6",
+    "ninja": "1.12.1",
+    "git": "2.56.1",
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "SDL3": "3.4.18",
+    "SDL3_image": "3.2.4",
+    "SDL3_ttf": "3.2.2",
+    "SDL3_mixer": "3.2.4",
+    "INSTEAD": "3.5.2",
+    "INSTEAD_source_commit": "85c0244fb04fb0359135bc45165b2d2d02d22d53",
+    "debian_snapshot": "20261123T000000Z"
+  },
+  "build_jobs": 2,
+  "build_manifest": {
+    "head": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+    "repo": "/workspace/NLBNavigator",
+    "environment": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+    "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434"
+  },
+  "binary_sha256": {
+    "nlb_main": "77deae0167bac0c49df0f73c3df6e0c379fd6c1562139149f42a16437c6f9597",
+    "nlb_sdl": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434",
+    "nlb_save_portion_test": "a96fb95d8e2b412455b5cb04ab1fbf586c04862dd3101ea07e3b8aa645c9e119"
+  },
+  "route_sha256": "a30ced32f51d249054126b5993f2530d7c7dd98eb7f24fec067f4557a8492352",
+  "prefix_inventory": {
+    "entries": 16806,
+    "groups": {
+      ".": {
+        "entries": 1,
+        "regular_bytes": 0,
+        "sha256": "6b357a2d27436a2bd71ee9b6d2286614e14d9aa62a9f7040fb47fa67b60a62fb"
+      },
+      "activate.sh": {
+        "entries": 1,
+        "regular_bytes": 2681,
+        "sha256": "241e3f35e5c20c0502df8c7f69ff34da7e77a8463053df124ac7832b14335d2e"
+      },
+      "apt": {
+        "entries": 143,
+        "regular_bytes": 200069113,
+        "sha256": "213841286ecb2bed5c0b352046f9045733bf8cad209dd1ca1b2be522aee62f08"
+      },
+      "base-packages.tsv": {
+        "entries": 1,
+        "regular_bytes": 52982,
+        "sha256": "dea239fd77ae657300a3f48f4f7c2255e0bf3d5bd6c92529f3b7efb289c788e6"
+      },
+      "build": {
+        "entries": 570,
+        "regular_bytes": 49976677,
+        "sha256": "f77f7b101350a915f53b31cb45db77e3a496274a569617b0995bd526399e9421"
+      },
+      "common.py": {
+        "entries": 1,
+        "regular_bytes": 16566,
+        "sha256": "37c79f490faf8d48341cdef8d091abf550de93e1df36a87a3ae1aa8f637efe3f"
+      },
+      "debian": {
+        "entries": 9509,
+        "regular_bytes": 215920032,
+        "sha256": "dcee4d5e42a688faab7913dbb3eb2e22fa1c635b088a697b06eba0a363e36c65"
+      },
+      "debian-packages.tsv": {
+        "entries": 1,
+        "regular_bytes": 4178,
+        "sha256": "6381bfedd70983f4f851b85db2c591c9e85a5f83c289da5092f30aeba39f2773"
+      },
+      "dependencies.lock": {
+        "entries": 1,
+        "regular_bytes": 1380,
+        "sha256": "70eb0ee1b5afc046958a05c854597ba2c91ba3705def4446b5a6af8bbceb7f8d"
+      },
+      "instead": {
+        "entries": 171,
+        "regular_bytes": 4225648,
+        "sha256": "9584c93aee2dcff1d24073d1a63dd6ee3be8c31e61cf5e187046205cb856dadb"
+      },
+      "manifest.json": {
+        "entries": 1,
+        "regular_bytes": 2627,
+        "sha256": "6ed96b86b619aef2bea3951f7ec61423c5966f0ac58a6c3e3010e725a74c426e"
+      },
+      "mixer": {
+        "entries": 33,
+        "regular_bytes": 391177,
+        "sha256": "38a4cad8ce36408c6dc178127248015c9eab12555cea97ec5204a70cd144ddb4"
+      },
+      "profile": {
+        "entries": 1,
+        "regular_bytes": 7,
+        "sha256": "93d52c42ae593a95e4b62e3e7b588f0200ea208657138d7efbcb8b64dcd91369"
+      },
+      "ready.json": {
+        "entries": 1,
+        "regular_bytes": 2627,
+        "sha256": "873f19b4f480c0375a35fd856c36dbf3d254a9ff02782f27d0f71fa5fd1b3863"
+      },
+      "recipe-ref": {
+        "entries": 1,
+        "regular_bytes": 41,
+        "sha256": "61aad7e4872d0244f68bf9506e860f0b74ed5a94b9bea2a2177b60cd1131ecc0"
+      },
+      "sdl": {
+        "entries": 95,
+        "regular_bytes": 7686266,
+        "sha256": "643b76ee75c3ec4f8589646a235414d5725fac17e6ab481f8866e66c3729402b"
+      },
+      "src": {
+        "entries": 3630,
+        "regular_bytes": 95782153,
+        "sha256": "84de5d909dc51111341bc9e313889bb5b2400033f0f5e6a72a7ca2bad5e100b1"
+      },
+      "test-data": {
+        "entries": 2645,
+        "regular_bytes": 615031261,
+        "sha256": "f0bfc97f79ea5c3c18c82f686bd4b519fb8c56801466ec2d9057637eee58c975"
+      }
+    },
+    "inventory_sha256": "b3e349753e9c7d444de10404e7551f2d67076fabed09802f9a60749351748ea9",
+    "regular_bytes": 1189165416,
+    "root": "/workspace/nlb-cloud/v1"
+  },
+  "scope": {
+    "d1_d5": "static",
+    "opening_pair_count": 1,
+    "pixel_metrics": "advisory"
+  },
+  "results": {
+    "activation_guards": 9,
+    "ctest": 19,
+    "python_passed": 206,
+    "python_windows_skips": 18,
+    "lua": 11,
+    "catalog_routes": 22,
+    "static_phases": 17,
+    "opening_pairs": 1,
+    "opening_exit": [
+      0,
+      0,
+      0
+    ],
+    "opening_ok": true,
+    "opening_errors": [],
+    "opening_clean": true,
+    "opening_leftover": false,
+    "opening_steps": {
+      "title": {
+        "page_id": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+        "sdl_screen": "page",
+        "instead_screen": "page",
+        "instead_scene_seq": 4,
+        "instead_input_seq": [],
+        "expected_choices": [],
+        "expected_variables": {}
+      },
+      "opening": {
+        "page_id": "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+        "sdl_screen": "page",
+        "instead_screen": "page",
+        "instead_scene_seq": 6,
+        "instead_input_seq": [
+          5,
+          6
+        ],
+        "expected_choices": [],
+        "expected_variables": {}
+      },
+      "opening-next-portion": {
+        "page_id": "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+        "sdl_screen": "page",
+        "instead_screen": "page",
+        "instead_scene_seq": 14,
+        "instead_input_seq": [
+          14
+        ],
+        "expected_choices": [],
+        "expected_variables": {}
+      },
+      "opening-choices": {
+        "page_id": "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+        "sdl_screen": "choices",
+        "instead_screen": "choices",
+        "instead_scene_seq": 51,
+        "instead_input_seq": [
+          18,
+          22,
+          26,
+          30,
+          34,
+          38,
+          42,
+          46,
+          51
+        ],
+        "expected_choices": [
+          "Попытаться прорваться сквозь полицию",
+          "Перепрыгнуть через забор"
+        ],
+        "expected_variables": {}
+      },
+      "jump-over-fence": {
+        "page_id": "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+        "sdl_screen": "page",
+        "instead_screen": "page",
+        "instead_scene_seq": 59,
+        "instead_input_seq": [
+          59
+        ],
+        "expected_choices": [],
+        "expected_variables": {
+          "wolfiness": 0,
+          "hp": 3
+        }
+      },
+      "robbery-final-portion": {
+        "page_id": "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+        "sdl_screen": "page",
+        "instead_screen": "page",
+        "instead_scene_seq": 78,
+        "instead_input_seq": [
+          66,
+          70,
+          74,
+          78
+        ],
+        "expected_choices": [],
+        "expected_variables": {
+          "wolfiness": 0,
+          "hp": 3
+        }
+      },
+      "robbery-choices": {
+        "page_id": "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+        "sdl_screen": "choices",
+        "instead_screen": "choices",
+        "instead_scene_seq": 83,
+        "instead_input_seq": [
+          83
+        ],
+        "expected_choices": [
+          "Съесть грабителя",
+          "Прогнать грабителя"
+        ],
+        "expected_variables": {
+          "wolfiness": 0,
+          "hp": 3
+        }
+      }
+    },
+    "prefix_unchanged": true
+  },
+  "checks": [
+    {
+      "command": "tool-versions",
+      "start_utc": "2026-12-05T15:40:12Z",
+      "end_utc": "2026-12-05T15:40:12Z",
+      "exit": 0
+    },
+    {
+      "command": "activation-guards",
+      "start_utc": "2026-12-05T15:40:12Z",
+      "end_utc": "2026-12-05T15:40:13Z",
+      "exit": 0
+    },
+    {
+      "command": "build",
+      "start_utc": "2026-12-05T15:40:13Z",
+      "end_utc": "2026-12-05T15:41:46Z",
+      "exit": 0
+    },
+    {
+      "command": "build-provenance",
+      "start_utc": "2026-12-05T15:41:46Z",
+      "end_utc": "2026-12-05T15:41:46Z",
+      "exit": 0
+    },
+    {
+      "command": "ctest",
+      "start_utc": "2026-12-05T15:41:46Z",
+      "end_utc": "2026-12-05T15:41:46Z",
+      "exit": 0
+    },
+    {
+      "command": "python",
+      "start_utc": "2026-12-05T15:41:46Z",
+      "end_utc": "2026-12-05T15:41:56Z",
+      "exit": 0
+    },
+    {
+      "command": "lua",
+      "start_utc": "2026-12-05T15:41:56Z",
+      "end_utc": "2026-12-05T15:41:57Z",
+      "exit": 0
+    },
+    {
+      "command": "catalog",
+      "start_utc": "2026-12-05T15:41:57Z",
+      "end_utc": "2026-12-05T15:41:57Z",
+      "exit": 0
+    },
+    {
+      "command": "d1-d5-static",
+      "start_utc": "2026-12-05T15:41:57Z",
+      "end_utc": "2026-12-05T15:41:57Z",
+      "exit": 0
+    },
+    {
+      "command": "wolfman-opening",
+      "start_utc": "2026-12-05T15:41:57Z",
+      "end_utc": "2026-12-05T15:43:03Z",
+      "exit": 0
+    },
+    {
+      "command": "binary-after",
+      "start_utc": "2026-12-05T15:43:03Z",
+      "end_utc": "2026-12-05T15:43:03Z",
+      "exit": 0
+    },
+    {
+      "command": "git-diff-check",
+      "start_utc": "2026-12-05T15:43:03Z",
+      "end_utc": "2026-12-05T15:43:03Z",
+      "exit": 0
+    },
+    {
+      "command": "prefix-inventory-after",
+      "start_utc": "2026-12-05T15:43:03Z",
+      "end_utc": "2026-12-05T15:43:06Z",
+      "exit": 0
+    },
+    {
+      "command": "prefix-inventory-compare",
+      "start_utc": "2026-12-05T15:43:06Z",
+      "end_utc": "2026-12-05T15:43:06Z",
+      "exit": 0
+    },
+    {
+      "command": "checkout-after",
+      "start_utc": "2026-12-05T15:43:06Z",
+      "end_utc": "2026-12-05T15:43:06Z",
+      "exit": 0
+    }
+  ]
+}

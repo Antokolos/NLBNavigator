@@ -1,0 +1,2 @@
+command: cmp /workspace/work/nlb-entry-d0a4b7c.UO0kPgYQ/prefix-before.jsonl /workspace/work/nlb-entry-d0a4b7c.UO0kPgYQ/prefix-after.jsonl
+exit=0

@@ -1,0 +1,12 @@
+command: bash -e -c $'\n        build=$1\n        test -x "$build/nlb_main"\n        test -x "$build/nlb_sdl"\n        test -x "$build/nlb_save_portion_test"\n        cd "$build"\n        sha256sum nlb_main nlb_sdl nlb_save_portion_test > "$2/binary-SHA256.txt"\n        cat "$2/binary-SHA256.txt"\n        cat build-manifest.json\n        python3 -B - "$3" <<\'PY\'\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport sys\nmarker = json.loads((Path(os.environ["NLB_CLOUD_ROOT"]) / "ready.json").read_text())\nbuild = json.loads(Path("build-manifest.json").read_text())\nassert build == {"environment": marker["key"], "head": sys.argv[1], "repo": os.environ["NLB_REPO"],\n                 "player_sha256": hashlib.sha256(Path("nlb_sdl").read_bytes()).hexdigest()}\nprint("Provenance: test HEAD, prefix install key and contents are consistent")\nPY\n    ' bash /workspace/nlb-cloud/runs/task.yKSFufHN/build /workspace/work/nlb-entry-d0a4b7c.UO0kPgYQ/evidence d0a4b7cd843dc073f4944eca404cb9cf58390f24
+77deae0167bac0c49df0f73c3df6e0c379fd6c1562139149f42a16437c6f9597  nlb_main
+f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434  nlb_sdl
+a96fb95d8e2b412455b5cb04ab1fbf586c04862dd3101ea07e3b8aa645c9e119  nlb_save_portion_test
+{
+  "head": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "repo": "/workspace/NLBNavigator",
+  "environment": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434"
+}
+Provenance: test HEAD, prefix install key and contents are consistent
+exit=0

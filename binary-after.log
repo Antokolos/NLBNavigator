@@ -1,0 +1,5 @@
+command: bash -e -c cd\ \"\$1\"\;\ sha256sum\ --check\ \"\$2\" bash /workspace/nlb-cloud/runs/task.yKSFufHN/build /workspace/work/nlb-entry-d0a4b7c.UO0kPgYQ/evidence/binary-SHA256.txt
+nlb_main: OK
+nlb_sdl: OK
+nlb_save_portion_test: OK
+exit=0

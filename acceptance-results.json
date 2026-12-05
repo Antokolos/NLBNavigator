@@ -1,0 +1,124 @@
+{
+  "activation_guards": 9,
+  "ctest": 19,
+  "python_passed": 206,
+  "python_windows_skips": 18,
+  "lua": 11,
+  "catalog_routes": 22,
+  "static_phases": 17,
+  "opening_pairs": 1,
+  "opening_exit": [
+    0,
+    0,
+    0
+  ],
+  "opening_ok": true,
+  "opening_errors": [],
+  "opening_clean": true,
+  "opening_leftover": false,
+  "opening_steps": {
+    "title": {
+      "page_id": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+      "sdl_screen": "page",
+      "instead_screen": "page",
+      "instead_scene_seq": 4,
+      "instead_input_seq": [],
+      "expected_choices": [],
+      "expected_variables": {}
+    },
+    "opening": {
+      "page_id": "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+      "sdl_screen": "page",
+      "instead_screen": "page",
+      "instead_scene_seq": 6,
+      "instead_input_seq": [
+        5,
+        6
+      ],
+      "expected_choices": [],
+      "expected_variables": {}
+    },
+    "opening-next-portion": {
+      "page_id": "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+      "sdl_screen": "page",
+      "instead_screen": "page",
+      "instead_scene_seq": 14,
+      "instead_input_seq": [
+        14
+      ],
+      "expected_choices": [],
+      "expected_variables": {}
+    },
+    "opening-choices": {
+      "page_id": "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+      "sdl_screen": "choices",
+      "instead_screen": "choices",
+      "instead_scene_seq": 51,
+      "instead_input_seq": [
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        51
+      ],
+      "expected_choices": [
+        "Попытаться прорваться сквозь полицию",
+        "Перепрыгнуть через забор"
+      ],
+      "expected_variables": {}
+    },
+    "jump-over-fence": {
+      "page_id": "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+      "sdl_screen": "page",
+      "instead_screen": "page",
+      "instead_scene_seq": 59,
+      "instead_input_seq": [
+        59
+      ],
+      "expected_choices": [],
+      "expected_variables": {
+        "wolfiness": 0,
+        "hp": 3
+      }
+    },
+    "robbery-final-portion": {
+      "page_id": "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+      "sdl_screen": "page",
+      "instead_screen": "page",
+      "instead_scene_seq": 78,
+      "instead_input_seq": [
+        66,
+        70,
+        74,
+        78
+      ],
+      "expected_choices": [],
+      "expected_variables": {
+        "wolfiness": 0,
+        "hp": 3
+      }
+    },
+    "robbery-choices": {
+      "page_id": "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+      "sdl_screen": "choices",
+      "instead_screen": "choices",
+      "instead_scene_seq": 83,
+      "instead_input_seq": [
+        83
+      ],
+      "expected_choices": [
+        "Съесть грабителя",
+        "Прогнать грабителя"
+      ],
+      "expected_variables": {
+        "wolfiness": 0,
+        "hp": 3
+      }
+    }
+  },
+  "prefix_unchanged": true
+}

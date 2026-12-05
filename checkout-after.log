@@ -1,0 +1,3 @@
+command: bash -e -c $'\n    head=$(git rev-parse HEAD)\n    printf "HEAD=%s\\n" "$head"\n    test "$head" = "$1"\n    git --no-optional-locks status --porcelain=v1 --untracked-files=all\n    test -z "$(git --no-optional-locks status --porcelain=v1 --untracked-files=all)"\n' bash d0a4b7cd843dc073f4944eca404cb9cf58390f24
+HEAD=d0a4b7cd843dc073f4944eca404cb9cf58390f24
+exit=0

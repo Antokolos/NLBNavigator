@@ -1,0 +1,3 @@
+command: python3 -B /workspace/work/nlb-entry-d0a4b7c.UO0kPgYQ/prefix-inventory.py /workspace/nlb-cloud/v1 /workspace/work/nlb-entry-d0a4b7c.UO0kPgYQ/prefix-after.jsonl /workspace/work/nlb-entry-d0a4b7c.UO0kPgYQ/evidence/prefix-after.json
+entries=16806 regular_bytes=1189165416 inventory_sha256=b3e349753e9c7d444de10404e7551f2d67076fabed09802f9a60749351748ea9
+exit=0
