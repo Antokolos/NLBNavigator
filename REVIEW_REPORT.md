@@ -58,7 +58,11 @@ CTest 19/19, Python 250 всего с 18 Windows-пропусками, Lua 11/11
 
 ## Штатный CI
 
-Первая попытка CI №286 на head `de4f65887f145f61fa8aef14e71bc5054b0818d0`. Статус на момент фиксации **ВЫПОЛНЯЕТСЯ**. [GitHub Actions](https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820) · [Задания](ci-jobs.json) · [Артефакты](ci-artifacts.json).
+Первая попытка CI №286 на head `de4f65887f145f61fa8aef14e71bc5054b0818d0` завершилась со статусом **FAILURE**. Merge checkout — `2a3dd3e48a6f27cddf0faf4894afd625b9c2744d`. Подробности отсутствующих или неуспешных заданий указаны в сверке. [GitHub Actions](https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820) · [Сверка по API](ci-readback.md) · [Задания](ci-jobs.json) · [Артефакты](ci-artifacts.json).
+
+Рабочие refs сверены до и после CI. [До публикации доказательств](refs-pre-evidence.tsv) · [После CI](refs-after-ci.tsv).
+
+В CI единственный функциональный отказ матрицы — D5a `missing-slot`. Все 16 положительных фаз прошли. Координатор, report и gate вернули 1. Точная внутренняя причина пока не подтверждена. [Первичная диагностика CI](CI286_D5A.md).
 
 ## Прочтение доказательств
 

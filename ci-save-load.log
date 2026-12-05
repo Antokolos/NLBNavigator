@@ -1,0 +1,70 @@
+2026-12-05T20:20:42.2129876Z baseline: passed
+2026-12-05T20:20:42.2134056Z corpse-baseline: passed
+2026-12-05T20:20:42.2134591Z ending: passed
+2026-12-05T20:20:42.2134969Z cycles: passed
+2026-12-05T20:20:42.2135343Z a0-write: passed
+2026-12-05T20:20:42.2135722Z a1-roundtrip: passed
+2026-12-05T20:20:42.2138039Z b2-roundtrip: passed
+2026-12-05T20:20:42.2138431Z b3-roundtrip: passed
+2026-12-05T20:20:42.2138986Z missing-slot: failed
+2026-12-05T20:20:42.2139414Z choices-live: passed
+2026-12-05T20:20:42.2139828Z a0-restart: passed
+2026-12-05T20:20:42.2140225Z resave: passed
+2026-12-05T20:20:42.2140601Z a1-restart: passed
+2026-12-05T20:20:42.2141006Z b2-restart: passed
+2026-12-05T20:20:42.2141462Z b3-restart: passed
+2026-12-05T20:20:42.2141925Z choices-restart-doctor: passed
+2026-12-05T20:20:42.2142499Z choices-restart-corpse: passed
+2026-12-05T20:20:42.2143279Z Длительность: 914.345 с
+2026-12-05T20:20:42.2158050Z ##[error]Process completed with exit code 1.
+2026-12-05T20:20:42.2212302Z ##[group]Run "$PYTHON" -B tests/differential/ci/save_load_results.py pack \
+2026-12-05T20:20:42.2212908Z [36;1m"$PYTHON" -B tests/differential/ci/save_load_results.py pack \[0m
+2026-12-05T20:20:42.2213566Z [36;1m  --source "$RUNNER_TEMP/wolfman-save-load/result" --launch "$RUNNER_TEMP/wolfman-save-load/launch" \[0m
+2026-12-05T20:20:42.2214263Z [36;1m  --package "$RUNNER_TEMP/wolfman-save-load-results" --player build/nlb_sdl \[0m
+2026-12-05T20:20:42.2214732Z [36;1m  --player-sha256 "$PLAYER_SHA256"[0m
+2026-12-05T20:20:42.2257744Z shell: /usr/bin/bash -e {0}
+2026-12-05T20:20:42.2258031Z env:
+2026-12-05T20:20:42.2258288Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T20:20:42.2258869Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T20:20:42.2259276Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T20:20:42.2259656Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T20:20:42.2260034Z   PYTHON: /usr/bin/python3
+2026-12-05T20:20:42.2260419Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T20:20:42.2260846Z ##[endgroup]
+2026-12-05T20:20:42.6686566Z ##[group]Run "$PYTHON" -B tests/differential/ci/save_load_results.py verify \
+2026-12-05T20:20:42.6687540Z [36;1m"$PYTHON" -B tests/differential/ci/save_load_results.py verify \[0m
+2026-12-05T20:20:42.6688833Z [36;1m  --package "$RUNNER_TEMP/wolfman-save-load-results" --player-sha256 "$PLAYER_SHA256"[0m
+2026-12-05T20:20:42.6753241Z shell: /usr/bin/bash -e {0}
+2026-12-05T20:20:42.6753709Z env:
+2026-12-05T20:20:42.6754475Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T20:20:42.6755136Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T20:20:42.6755960Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T20:20:42.6756640Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T20:20:42.6757218Z   PYTHON: /usr/bin/python3
+2026-12-05T20:20:42.6757894Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T20:20:42.6758884Z ##[endgroup]
+2026-12-05T20:20:42.9895011Z Координатор завершился с ошибкой
+2026-12-05T20:20:43.0001871Z ##[error]Process completed with exit code 1.
+2026-12-05T20:20:43.0056916Z ##[group]Run actions/upload-artifact@v4
+2026-12-05T20:20:43.0057238Z with:
+2026-12-05T20:20:43.0057486Z   name: wolfman-save-load-results
+2026-12-05T20:20:43.0057836Z   path: /home/runner/work/_temp/wolfman-save-load-results/
+2026-12-05T20:20:43.0058193Z   retention-days: 14
+2026-12-05T20:20:43.0058457Z   if-no-files-found: error
+2026-12-05T20:20:43.0059023Z   compression-level: 6
+2026-12-05T20:20:43.0059276Z   overwrite: false
+2026-12-05T20:20:43.0059516Z   include-hidden-files: false
+2026-12-05T20:20:43.0059773Z env:
+2026-12-05T20:20:43.0060015Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T20:20:43.0060387Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T20:20:43.0060793Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T20:20:43.0061174Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T20:20:43.0061508Z   PYTHON: /usr/bin/python3
+2026-12-05T20:20:43.0061928Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T20:20:43.0062357Z ##[endgroup]
+2026-12-05T20:20:43.1826395Z (node:9482) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T20:20:43.1827340Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T20:20:43.3706388Z With the provided path, there will be 617 files uploaded
+2026-12-05T20:20:43.3712006Z Artifact name is valid!
+2026-12-05T20:20:43.3712670Z Root directory input is valid!
+2026-12-05T20:20:43.7216194Z Beginning upload of artifact content to blob storage

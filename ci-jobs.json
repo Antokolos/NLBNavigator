@@ -74,11 +74,11 @@
   {
     "id": 145806998834,
     "name": "Build nlb_sdl",
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145806998834",
     "started_at": "2026-12-05T19:57:50Z",
-    "completed_at": null,
+    "completed_at": "2026-12-05T20:04:28Z",
     "steps": [
       {
         "name": "Set up job",
@@ -92,43 +92,2314 @@
       },
       {
         "name": "Install build tools and Linux graphics dependencies",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Restore vcpkg binary cache",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Install SDL3 dependencies with vcpkg",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Configure and build nlb_sdl",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Smoke-test executable",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Record binary provenance",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Upload nlb_sdl",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore vcpkg binary cache",
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "name": "Post Run actions/checkout@v4",
-        "status": "pending",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053432,
+    "name": "Achievement persistence",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053432",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:16:29Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run achievement persistence scenarios",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record achievement artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload achievement results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053482,
+    "name": "Wolfman D1–D5",
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053482",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:20:49Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download shared nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify shared build manifest",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare pinned INSTEAD and Linux runtime",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Read canonical matrix pins",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore canonical game data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch canonical game data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run accepted paired matrix once",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Package all available matrix diagnostics",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify packaged matrix evidence",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Upload matrix evidence and diagnostics",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore canonical game data",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053765,
+    "name": "wolfman-opening",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053765",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:06:04Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053766,
+    "name": "wolfman-forest-wolfiness-zero-right",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053766",
+    "started_at": "2026-12-05T20:04:32Z",
+    "completed_at": "2026-12-05T20:10:17Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053780,
+    "name": "wolfman-forest-wolfiness-zero-left",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053780",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:10:18Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053798,
+    "name": "wolfman-forest-wolfiness-two-page18-bypass",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053798",
+    "started_at": "2026-12-05T20:04:32Z",
+    "completed_at": "2026-12-05T20:09:57Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053806,
+    "name": "wolfman-eat-robber",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053806",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:08:51Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053811,
+    "name": "wolfman-chase-robber",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053811",
+    "started_at": "2026-12-05T20:06:07Z",
+    "completed_at": "2026-12-05T20:10:34Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053827,
+    "name": "wolfman-forest-wolfiness-two-right",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053827",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:10:20Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053836,
+    "name": "wolfman-forest-wolfiness-two-left",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053836",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:09:13Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053868,
+    "name": "wolfman-police-hospital-corpse",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053868",
+    "started_at": "2026-12-05T20:04:32Z",
+    "completed_at": "2026-12-05T20:09:42Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053878,
+    "name": "wolfman-forest-wolfiness-zero-page18-bypass",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053878",
+    "started_at": "2026-12-05T20:04:32Z",
+    "completed_at": "2026-12-05T20:09:52Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053882,
+    "name": "wolfman-forest-wolfiness-one-rowan-ending34",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053882",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:10:24Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053885,
+    "name": "wolfman-police-hospital-doctor",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053885",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:10:28Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053897,
+    "name": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053897",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:11:40Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053899,
+    "name": "wolfman-forest-wolfiness-two-page24-bypass",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053899",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:09:58Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053902,
+    "name": "wolfman-guard-low-wolfiness-escape",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053902",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:11:16Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053908,
+    "name": "wolfman-forest-wolfiness-one-kalina-ending34",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053908",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:11:19Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053935,
+    "name": "wolfman-guard-high-wolves-talk-ending38",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053935",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:10:22Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053942,
+    "name": "wolfman-forest-wolfiness-zero-page25-bypass",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053942",
+    "started_at": "2026-12-05T20:04:31Z",
+    "completed_at": "2026-12-05T20:09:08Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053945,
+    "name": "wolfman-guard-high-wolves-talk",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053945",
+    "started_at": "2026-12-05T20:09:11Z",
+    "completed_at": "2026-12-05T20:15:17Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053955,
+    "name": "wolfman-guard-high-wolves-attack",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053955",
+    "started_at": "2026-12-05T20:04:32Z",
+    "completed_at": "2026-12-05T20:10:16Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809053967,
+    "name": "wolfman-forest-wolfiness-three-ending37",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809053967",
+    "started_at": "2026-12-05T20:08:53Z",
+    "completed_at": "2026-12-05T20:15:12Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145809054009,
+    "name": "wolfman-police-hospital-corpse-ending41",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145809054009",
+    "started_at": "2026-12-05T20:09:15Z",
+    "completed_at": "2026-12-05T20:17:01Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install runtime dependencies",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download nlb_sdl",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch pinned test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in INSTEAD",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run in NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Compare INSTEAD and NLBNavigator",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Prepare compact diagnostic artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Record route artifact provenance",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verdict",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Restore test data",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145814192423,
+    "name": "Report",
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145814192423",
+    "started_at": "2026-12-05T20:20:53Z",
+    "completed_at": "2026-12-05T20:21:26Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download route results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download achievement results",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Download matrix evidence",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify and aggregate planned artifacts",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Upload nlb-sdl-test-logs",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "id": 145814382881,
+    "name": "Differential gate",
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47562555820/job/145814382881",
+    "started_at": "2026-12-05T20:21:30Z",
+    "completed_at": "2026-12-05T20:21:42Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Summary",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
       }
     ]
   }

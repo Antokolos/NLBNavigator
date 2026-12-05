@@ -1,0 +1,74 @@
+2026-12-05T20:21:38.3236845Z  * [new ref]         2a3dd3e48a6f27cddf0faf4894afd625b9c2744d -> pull/84/merge
+2026-12-05T20:21:38.3238668Z ##[endgroup]
+2026-12-05T20:21:38.3239422Z ##[group]Determining the checkout info
+2026-12-05T20:21:38.3240651Z ##[endgroup]
+2026-12-05T20:21:38.3254878Z [command]/usr/bin/git sparse-checkout disable
+2026-12-05T20:21:38.3342408Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-05T20:21:38.3366240Z ##[group]Checking out the ref
+2026-12-05T20:21:38.3370063Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/84/merge
+2026-12-05T20:21:38.3659208Z Note: switching to 'refs/remotes/pull/84/merge'.
+2026-12-05T20:21:38.3659487Z 
+2026-12-05T20:21:38.3659721Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-05T20:21:38.3660285Z changes and commit them, and you can discard any commits you make in this
+2026-12-05T20:21:38.3660760Z state without impacting any branches by switching back to a branch.
+2026-12-05T20:21:38.3660999Z 
+2026-12-05T20:21:38.3661382Z If you want to create a new branch to retain commits you create, you may
+2026-12-05T20:21:38.3661756Z do so (now or later) by using -c with the switch command. Example:
+2026-12-05T20:21:38.3662027Z 
+2026-12-05T20:21:38.3662149Z   git switch -c <new-branch-name>
+2026-12-05T20:21:38.3662322Z 
+2026-12-05T20:21:38.3662433Z Or undo this operation with:
+2026-12-05T20:21:38.3662620Z 
+2026-12-05T20:21:38.3662771Z   git switch -
+2026-12-05T20:21:38.3662881Z 
+2026-12-05T20:21:38.3663081Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-05T20:21:38.3663319Z 
+2026-12-05T20:21:38.3663637Z HEAD is now at 2a3dd3e Merge de4f65887f145f61fa8aef14e71bc5054b0818d0 into d0a4b7cd843dc073f4944eca404cb9cf58390f24
+2026-12-05T20:21:38.3672695Z ##[endgroup]
+2026-12-05T20:21:38.3712283Z [command]/usr/bin/git log -1 --format=%H
+2026-12-05T20:21:38.3731741Z 2a3dd3e48a6f27cddf0faf4894afd625b9c2744d
+2026-12-05T20:21:38.3911755Z ##[group]Run set -o pipefail
+2026-12-05T20:21:38.3912156Z [36;1mset -o pipefail[0m
+2026-12-05T20:21:38.3912639Z [36;1mpython3 tests/differential/ci/gate.py | tee -a "$GITHUB_STEP_SUMMARY"[0m
+2026-12-05T20:21:38.9066370Z shell: /usr/bin/bash -e {0}
+2026-12-05T20:21:38.9066759Z env:
+2026-12-05T20:21:38.9067288Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T20:21:38.9067650Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T20:21:38.9067985Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T20:21:38.9068358Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T20:21:38.9068645Z   VALIDATE: success
+2026-12-05T20:21:38.9068883Z   PLAN: success
+2026-12-05T20:21:38.9069124Z   BUILD: success
+2026-12-05T20:21:38.9069342Z   ROUTE: success
+2026-12-05T20:21:38.9069613Z   REPORT: failure
+2026-12-05T20:21:38.9069830Z   ACHIEVEMENT: success
+2026-12-05T20:21:38.9070058Z   COUNT: 22
+2026-12-05T20:21:38.9070408Z   ACHIEVEMENTS: true
+2026-12-05T20:21:38.9070646Z   BUILD_PLANNED: true
+2026-12-05T20:21:38.9070891Z   SAVE_LOAD: failure
+2026-12-05T20:21:38.9071123Z   SAVE_LOAD_PLANNED: true
+2026-12-05T20:21:38.9071364Z   SAVE_LOAD_VERIFIED: 
+2026-12-05T20:21:38.9071786Z   REASON: все маршруты: изменились раннер, workflow, каталог или плеер (22) · достижения · D1–D5
+2026-12-05T20:21:38.9072167Z ##[endgroup]
+2026-12-05T20:21:38.9258655Z ### Differential gate
+2026-12-05T20:21:38.9259415Z validate: success, plan: success, build: success, route: success, report: failure, achievement: success, save_load: failure
+2026-12-05T20:21:38.9260552Z Маршруты: все маршруты: изменились раннер, workflow, каталог или плеер (22) · достижения · D1–D5
+2026-12-05T20:21:38.9260994Z Проверка достижений: нужна
+2026-12-05T20:21:38.9261247Z Матрица D1–D5: true
+2026-12-05T20:21:38.9261471Z **Провал:**
+2026-12-05T20:21:38.9261750Z - save_load: failure (D1–D5 обязательна)
+2026-12-05T20:21:38.9262095Z - report: полный пакет D1–D5 не подтверждён
+2026-12-05T20:21:38.9262471Z - report: failure (нужен success: артефакты для разбора)
+2026-12-05T20:21:38.9293940Z ##[error]Process completed with exit code 1.
+2026-12-05T20:21:38.9411590Z Post job cleanup.
+2026-12-05T20:21:39.0109545Z [command]/usr/bin/git version
+2026-12-05T20:21:39.0140267Z git version 2.56.1
+2026-12-05T20:21:39.0166793Z Temporarily overriding HOME='/home/runner/work/_temp/3adb781f-9638-4bbc-aa5e-d907355e90b0' before making global git config changes
+2026-12-05T20:21:39.0167993Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T20:21:39.0171294Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-05T20:21:39.0201163Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T20:21:39.0226206Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T20:21:39.0398601Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T20:21:39.0633573Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T20:21:39.0659896Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T20:21:39.0963785Z Cleaning up orphan processes

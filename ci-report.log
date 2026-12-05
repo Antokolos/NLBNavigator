@@ -1,0 +1,68 @@
+2026-12-05T20:21:13.4664009Z Обязательные артефакты не подтверждены
+2026-12-05T20:21:13.4664515Z | Проверка | Результат |
+2026-12-05T20:21:13.4664915Z |---|---|
+2026-12-05T20:21:13.4665213Z | wolfman-opening | ok |
+2026-12-05T20:21:13.4665557Z | wolfman-eat-robber | ok |
+2026-12-05T20:21:13.4665914Z | wolfman-chase-robber | ok |
+2026-12-05T20:21:13.4666301Z | wolfman-forest-wolfiness-zero-right | ok |
+2026-12-05T20:21:13.4666740Z | wolfman-forest-wolfiness-zero-left | ok |
+2026-12-05T20:21:13.4667198Z | wolfman-forest-wolfiness-two-right | ok |
+2026-12-05T20:21:13.4667650Z | wolfman-forest-wolfiness-two-left | ok |
+2026-12-05T20:21:13.4668127Z | wolfman-forest-wolfiness-two-page18-bypass | ok |
+2026-12-05T20:21:13.4668609Z | wolfman-forest-wolfiness-two-page24-bypass | ok |
+2026-12-05T20:21:13.4669120Z | wolfman-forest-wolfiness-zero-page18-bypass | ok |
+2026-12-05T20:21:13.4669611Z | wolfman-forest-wolfiness-zero-page25-bypass | ok |
+2026-12-05T20:21:13.4670068Z | wolfman-guard-high-wolves-talk | ok |
+2026-12-05T20:21:13.4670463Z | wolfman-guard-high-wolves-attack | ok |
+2026-12-05T20:21:13.4670806Z | wolfman-guard-low-wolfiness-escape | ok |
+2026-12-05T20:21:13.4671967Z | wolfman-police-hospital-doctor | ok |
+2026-12-05T20:21:13.4672310Z | wolfman-police-hospital-corpse | ok |
+2026-12-05T20:21:13.4672677Z | wolfman-guard-high-wolves-talk-ending38 | ok |
+2026-12-05T20:21:13.4673058Z | wolfman-forest-wolfiness-three-ending37 | ok |
+2026-12-05T20:21:13.4673446Z | wolfman-forest-wolfiness-one-rowan-ending34 | ok |
+2026-12-05T20:21:13.4673839Z | wolfman-forest-wolfiness-one-kalina-ending34 | ok |
+2026-12-05T20:21:13.4674333Z | wolfman-forest-wolfiness-one-hawthorn-ending39 | ok |
+2026-12-05T20:21:13.4674731Z | wolfman-police-hospital-corpse-ending41 | ok |
+2026-12-05T20:21:13.4675184Z | Достижения | ok |
+2026-12-05T20:21:13.4675517Z | Wolfman D1–D5 | **Ошибка** |
+2026-12-05T20:21:13.4675705Z 
+2026-12-05T20:21:13.4675852Z | Фаза D1–D5 | Исход координатора |
+2026-12-05T20:21:13.4676150Z |---|---|
+2026-12-05T20:21:13.4676392Z | baseline | passed |
+2026-12-05T20:21:13.4676665Z | corpse-baseline | passed |
+2026-12-05T20:21:13.4676952Z | ending | passed |
+2026-12-05T20:21:13.4677228Z | cycles | passed |
+2026-12-05T20:21:13.4677620Z | a0-write | passed |
+2026-12-05T20:21:13.4677915Z | a1-roundtrip | passed |
+2026-12-05T20:21:13.4678195Z | b2-roundtrip | passed |
+2026-12-05T20:21:13.4678469Z | b3-roundtrip | passed |
+2026-12-05T20:21:13.4678734Z | missing-slot | failed |
+2026-12-05T20:21:13.4679011Z | choices-live | passed |
+2026-12-05T20:21:13.4679279Z | a0-restart | passed |
+2026-12-05T20:21:13.4679543Z | resave | passed |
+2026-12-05T20:21:13.4679791Z | a1-restart | passed |
+2026-12-05T20:21:13.4680055Z | b2-restart | passed |
+2026-12-05T20:21:13.4680313Z | b3-restart | passed |
+2026-12-05T20:21:13.4680593Z | choices-restart-doctor | passed |
+2026-12-05T20:21:13.4680905Z | choices-restart-corpse | passed |
+2026-12-05T20:21:13.4681090Z 
+2026-12-05T20:21:13.4681451Z - Wolfman D1–D5 — Координатор завершился с ошибкой
+2026-12-05T20:21:13.4681837Z 
+2026-12-05T20:21:13.4770380Z ##[error]Process completed with exit code 1.
+2026-12-05T20:21:13.4841793Z ##[group]Run actions/upload-artifact@v4
+2026-12-05T20:21:13.4842128Z with:
+2026-12-05T20:21:13.4842391Z   name: nlb-sdl-test-logs
+2026-12-05T20:21:13.4842676Z   path: ci-artifacts/
+2026-12-05T20:21:13.4842961Z   if-no-files-found: error
+2026-12-05T20:21:13.4843246Z   retention-days: 14
+2026-12-05T20:21:13.4843521Z   compression-level: 6
+2026-12-05T20:21:13.4843785Z   overwrite: false
+2026-12-05T20:21:13.4844058Z   include-hidden-files: false
+2026-12-05T20:21:13.4844347Z env:
+2026-12-05T20:21:13.4844615Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T20:21:13.4845006Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T20:21:13.4845404Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T20:21:13.4845798Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T20:21:13.4846129Z ##[endgroup]
+2026-12-05T20:21:13.6103961Z (node:2207) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T20:21:13.6104832Z (Use `node --trace-deprecation ...` to show where the warning was created)
