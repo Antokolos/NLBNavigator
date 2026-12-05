@@ -1,0 +1,17 @@
+instead/route-report.json ok=true errors=[] title opening opening-next-portion opening-choices jump-over-fence robbery-final-portion robbery-choices
+nlbnavigator/route-report.json ok=true errors=[] title opening opening-next-portion opening-choices jump-over-fence robbery-final-portion robbery-choices
+comparison-report.json ok=true errors=[] title opening opening-next-portion opening-choices jump-over-fence robbery-final-portion robbery-choices
+logs/instead/process.json exit=0 clean=true leftover=false
+logs/nlbnavigator/process.json exit=0 clean=true leftover=false
+logs/compare/process.json exit=0 clean=true leftover=false
+instead/isolation/process.json exit=0 clean=true leftover=false
+{"kind": "ready", "phase": "openbox_ready", "step": null, "time_s": 0.3344217990000118, "window_id": "0x20011f", "startup_marker": "/workspace/nlb-cloud/runs/task.cIU6pnkV/instead/instead-home/.openbox-started"}
+{"kind": "started", "phase": "player_start", "step": null, "time_s": 0.33476959100002546, "argv": ["/workspace/nlb-cloud/v1/instead/bin/sdl-instead", "-nosound", "-noautosave", "-appdata", "/workspace/nlb-cloud/runs/task.cIU6pnkV/instead/instead-appdata", "-themespath", "/workspace/nlb-cloud/v1/test-data/instead/themes", "-theme", "default", "/workspace/nlb-cloud/runs/task.cIU6pnkV/instead/instead-game-overlay"], "pid": 3202}
+{"kind": "ready", "phase": "window_discovery", "step": null, "time_s": 0.849058245000009, "window_id": "4194310", "pid": 3202}
+{"kind": "render_ack", "phase": "render_ready", "step": "title", "time_s": 2.859191135000003, "seq": 4, "seconds": 0.0006110789999809185}
+stdout.log EWMH and startup marker confirmed
+doctor.log EWMH and startup marker confirmed
+nlb_sdl sha256 f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434
+Text fragment passed in both runtimes: opening
+Text fragment passed in both runtimes: opening-next-portion
+Text fragment passed in both runtimes: jump-over-fence

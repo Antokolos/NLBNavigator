@@ -1,0 +1,24 @@
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Linux 6.18.64 x86_64 GNU/Linux
+glibc 2.41
+3
+/sys/fs/cgroup/cpu.max 200000 100000
+/sys/fs/cgroup/memory.max 8589934592
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         7.9G   36M  7.4G   1% /workspace
+e249e69c32d81350fdd6b05ac5575255f14e380ba14b8454acea14e49f088bfa  /etc/os-release
+71bf0781a0129b4ac338677f87af5c05dc313a075d93d600d627684b56c0d2f6  /var/lib/dpkg/status
+/workspace overlay
+/workspace/NLBNavigator
+/workspace/NLB
+/workspace/nlb-cloud/v1
+/workspace/nlb-cloud/runs

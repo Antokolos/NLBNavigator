@@ -1,0 +1,21 @@
+prefix-path	/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B tools/cloud/common.py separate /workspace/NLBNavigator /workspace/nlb-cloud/v1 /workspace/nlb-cloud/runs /workspace/NLB 
+recipe	verify_recipe 
+prefix-before	python3 -B /workspace/work/nlb-entry.ddLdpINn/inventory.py /workspace/nlb-cloud/v1 
+maintenance	bash tools/cloud/maintenance.sh --check developer 
+activate	source /workspace/nlb-cloud/v1/activate.sh 
+doctor	bash tools/cloud/doctor.sh 
+versions	record_versions 
+guards	python3 -B -m unittest discover -s tools/cloud/tests -p test_\*.py 
+new-run	bash tools/cloud/maintenance.sh --new-run 
+build	bash tools/cloud/build.sh /workspace/nlb-cloud/runs/task.E7wmdflX/build 
+build-manifest	verify_build /workspace/nlb-cloud/runs/task.E7wmdflX/build 
+ctest	ctest --test-dir /workspace/nlb-cloud/runs/task.E7wmdflX/build --output-on-failure 
+python	python3 -B -m unittest discover -s tests/differential -p test_\*.py 
+lua	bash tools/cloud/check-lua.sh 
+catalog	python3 -B tests/differential/validate_catalog.py 
+matrix	python3 -B tests/differential/check_wolfman_paired_save_load.py --check --output /workspace/nlb-cloud/runs/task.E7wmdflX/matrix-check 
+smoke	bash tools/cloud/smoke.sh /workspace/nlb-cloud/runs/task.E7wmdflX/build/nlb_sdl 
+diff-check	git diff --check 
+maven	bash tools/cloud/nlb-maven.sh /workspace/NLB c81a500a96c0389486ac9abe301297d44c676975 
+prefix-after	python3 -B /workspace/work/nlb-entry.ddLdpINn/inventory.py /workspace/nlb-cloud/v1 
+prefix-identical	cmp /workspace/work/nlb-entry.ddLdpINn/prefix-before.log /workspace/work/nlb-entry.ddLdpINn/prefix-after.log 

@@ -1,0 +1,21 @@
+{
+  "source_config_version_id": "71692382e9bafac010ac63f1c331f7c5c4d4b6f1338d83335fdabb250ad260b4~cecfgver_6b141e040d3c819688da6c450ae4766d",
+  "latest_published_config_version_id": "71692382e9bafac010ac63f1c331f7c5c4d4b6f1338d83335fdabb250ad260b4~cecfgver_6b141e040d3c819688da6c450ae4766d",
+  "observed_phase": "running",
+  "connectivity": "connected",
+  "observations_current": true,
+  "config_current": true,
+  "published_version_id": "cecfgver_6b141e040d3c819688da6c450ae4766d",
+  "pre_publication_observation": {
+    "source_config_version_id": "71692382e9bafac010ac63f1c331f7c5c4d4b6f1338d83335fdabb250ad260b4~cecfgver_6b141e040d3c819688da6c450ae4766d",
+    "latest_published_config_version_id": "71692382e9bafac010ac63f1c331f7c5c4d4b6f1338d83335fdabb250ad260b4~cecfgver_6b141e040d3c819688da6c450ae4766d",
+    "observed_phase": "running",
+    "connectivity": "connected",
+    "observations_current": true,
+    "config_current": true
+  },
+  "automatic_setup_diagnostics": {
+    "history_status": "not_found",
+    "records": []
+  }
+}

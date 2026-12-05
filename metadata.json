@@ -1,0 +1,204 @@
+{
+  "verdict": "PASS",
+  "date": "2026-12-05",
+  "timezone": "Asia/Omsk",
+  "cloud": {
+    "source_config_version_id": "71692382e9bafac010ac63f1c331f7c5c4d4b6f1338d83335fdabb250ad260b4~cecfgver_6b141e040d3c819688da6c450ae4766d",
+    "latest_published_config_version_id": "71692382e9bafac010ac63f1c331f7c5c4d4b6f1338d83335fdabb250ad260b4~cecfgver_6b141e040d3c819688da6c450ae4766d",
+    "observed_phase": "running",
+    "connectivity": "connected",
+    "observations_current": true,
+    "config_current": true,
+    "published_version_id": "cecfgver_6b141e040d3c819688da6c450ae4766d",
+    "pre_publication_observation": {
+      "source_config_version_id": "71692382e9bafac010ac63f1c331f7c5c4d4b6f1338d83335fdabb250ad260b4~cecfgver_6b141e040d3c819688da6c450ae4766d",
+      "latest_published_config_version_id": "71692382e9bafac010ac63f1c331f7c5c4d4b6f1338d83335fdabb250ad260b4~cecfgver_6b141e040d3c819688da6c450ae4766d",
+      "observed_phase": "running",
+      "connectivity": "connected",
+      "observations_current": true,
+      "config_current": true
+    },
+    "automatic_setup_diagnostics": {
+      "history_status": "not_found",
+      "records": []
+    },
+    "published_fields": {
+      "install_script": null,
+      "start_skill": null,
+      "availability": "Недоступны в API статуса экземпляра и в диагностике опубликованной версии",
+      "install_template_path_at_tested_commit": "docs/cloud/CODEX_ENVIRONMENT.md",
+      "start_template_path_at_tested_commit": "tools/cloud/profiles/developer.md"
+    }
+  },
+  "automated_setup_log_available": false,
+  "cold_install_verified": false,
+  "base": {
+    "system": "Debian 13.7 (trixie), amd64",
+    "kernel": "6.18.64",
+    "glibc": "2.41",
+    "build_jobs": 2,
+    "memory_limit_bytes": 8589934592,
+    "fingerprints": {
+      "arch": "x86_64",
+      "dpkg_status": "71bf0781a0129b4ac338677f87af5c05dc313a075d93d600d627684b56c0d2f6",
+      "glibc": "glibc 2.41",
+      "os_release": "e249e69c32d81350fdd6b05ac5575255f14e380ba14b8454acea14e49f088bfa"
+    },
+    "image_registry_reference": null,
+    "visible_logical_cpus": 3,
+    "cpu_quota": 200000,
+    "cpu_period": 100000,
+    "workspace_fstype": "overlay",
+    "workspace_size_at_acceptance": "7.9 GiB"
+  },
+  "profile": "developer",
+  "prefix": "/workspace/nlb-cloud/v1",
+  "approved_recipe_ref": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "installed_recipe_ref": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "recipe_tree": "e719d944261df2e6239867ed1a339dd3ddf94b6e",
+  "install_key": "c96f458e52cc444a054afe0878d347533b00cfd0b66112cca649bcf0d2d02541",
+  "recipe_files": {
+    "tests/differential/instead_x11.py": "ed5fbb9805f4432e41a4ea1b917bddc55e6c394f44349a421483c9411c2f0a67",
+    "tests/differential/save_load_process.py": "5546cec6971ab8b6cc5353789441c7e742aeb2aaea4aecd4e513e0c19522c35d",
+    "tools/cloud/activate.sh": "6daf7644f53a4278be48296b08520aa1177449b1b3514650fd954dcd88a8fb4a",
+    "tools/cloud/activation-guard.sh": "1ae752951820965b8a3f99f65f2c2f19a9fbf6a6eb40d0dc2229b1ee5cf80063",
+    "tools/cloud/build.sh": "48278c6797a7bc608522454e214ad0023f2ee5215b8ca4b97b9ef92f991a682a",
+    "tools/cloud/check-lua.sh": "222dc18e1b1690122c07424d36ef2d624d2316d1ee14be02b74e2c060298765b",
+    "tools/cloud/check-x11.py": "c8bbf2aa84e93823d2dd6de0c6de69b2a63f5f3fd1ebe486ee3360f757043f47",
+    "tools/cloud/common.py": "8e25b4dd4a18e1ea701702f11dc0df3dcb85560677936770a2855753a0a4f5c5",
+    "tools/cloud/dependencies.lock": "0c6dc190c2b0039496f34864ff09915580349aa8b48a1ff7b5b282d74bca8592",
+    "tools/cloud/doctor.sh": "6e2b08b1533c1b2fa07bf3fbba334c14f64ccfae9932890668e1947b36dabc6a",
+    "tools/cloud/lua-run.c": "b5c3cf8e8a6a2a7e5d672ebd810f7f28884c660dfcbd5e7cfcf9825b8d92a5f0",
+    "tools/cloud/maintenance.sh": "759ac922e6beda4524d94234cbc0f25c6a40651c5a576903d7e05463c4af12f8",
+    "tools/cloud/maven-profile.py": "d83fe595c75df8ffd90644c0efe1dbc7aec1ada4a7f2a05d28919528bb4decfc",
+    "tools/cloud/nlb-maven.sh": "33751e0695fd24faf49104c555b2994b06ba799353fcad2fe3437087e999d134",
+    "tools/cloud/setup.sh": "8891f4f11ba399d443347b74cb6e1a1008664dd51fae691f729b5f238f93edda",
+    "tools/cloud/smoke.py": "9ec3e5a4b82efb0c78159dac6fe02f5d50c7ad1c0b9e6a65e3148f437d13758e",
+    "tools/cloud/smoke.sh": "8a9089d55c7fcfd34773fe74d5f97c64de5f33fd40d5906f37d2b7273ad892a1",
+    "tools/cloud/wolfman-pins.py": "95f22a81e91b825eb9f5e6719e887169ea0a494266ace0b532394d53d9dfb5d5"
+  },
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "tools": {
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "git": "2.56.1",
+    "gcc": "14.2.0",
+    "cmake": "3.31.6",
+    "ninja": "1.12.1",
+    "sdl3": "3.4.18",
+    "sdl3_image": "3.2.4",
+    "sdl3_ttf": "3.2.2",
+    "sdl3_mixer": "3.2.4",
+    "instead": "3.5.2",
+    "java": "Corretto 21.0.13.1.2",
+    "maven": "3.9.9"
+  },
+  "nlbnavigator": {
+    "head": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+    "repo": "/workspace/NLBNavigator",
+    "environment": "c96f458e52cc444a054afe0878d347533b00cfd0b66112cca649bcf0d2d02541",
+    "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434"
+  },
+  "nlb_head": "c81a500a96c0389486ac9abe301297d44c676975",
+  "nlb_tree": "7cf42efe792ddf024c8131c927f421822fa2bd68",
+  "codes": {
+    "prefix-path": 0,
+    "recipe": 0,
+    "prefix-before": 0,
+    "maintenance": 0,
+    "activate": 0,
+    "doctor": 0,
+    "versions": 0,
+    "guards": 0,
+    "new-run": 0,
+    "build": 0,
+    "build-manifest": 0,
+    "ctest": 0,
+    "python": 0,
+    "lua": 0,
+    "catalog": 0,
+    "matrix": 0,
+    "smoke": 0,
+    "diff-check": 0,
+    "maven": 0,
+    "prefix-after": 0,
+    "prefix-identical": 0
+  },
+  "supplemental_codes": {
+    "verify-smoke": 0,
+    "dependency-archives": 0,
+    "smoke-text": 0,
+    "verify-maven": 0,
+    "refs-and-checkouts": 0,
+    "markers-after": 0
+  },
+  "smoke_codes": {
+    "instead": 0,
+    "nlbnavigator": 0,
+    "compare": 0
+  },
+  "maven_codes": {
+    "fetch-books": 0,
+    "maven-package": 0,
+    "surefire-isolation": 0
+  },
+  "prefix_inventory": {
+    "before": {
+      "sha256": "47a71b54c2bde429f8a56f1188bf0346c9932720b644f5a57454abb2ec382601",
+      "entries": 17466
+    },
+    "after": {
+      "sha256": "47a71b54c2bde429f8a56f1188bf0346c9932720b644f5a57454abb2ec382601",
+      "entries": 17466
+    }
+  },
+  "surefire": {
+    "NLBL": {
+      "tests": 315,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "NLBW": {
+      "tests": 21,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "NLBB": {
+      "tests": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "recipe_provenance": {
+    "merge_pull_request": 82,
+    "approved_ref_is_second_parent": true,
+    "same_git_tree": true,
+    "setup_records_input": "NLB_CLOUD_RECIPE_REF",
+    "reason_for_selection": null
+  },
+  "publication": {
+    "branch": "evidence/pr-82-codex-entry-developer-d0a4b7c",
+    "reviewer_accepted_preliminary_pass": true,
+    "local_and_remote_refs_before": "environment/publication-refs-before.tsv",
+    "publication_copy_omissions": [
+      "cloud.environment_id",
+      "cloud.source_config_id"
+    ]
+  }
+}
