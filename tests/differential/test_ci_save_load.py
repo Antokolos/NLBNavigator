@@ -96,6 +96,16 @@ class EvidenceTest(FilesTest):
         with self.assertRaisesRegex(ValueError, "расходится с реестром"):
             evidence.verify_specification(spec, phase)
 
+    def test_ending_normalizes_its_first_checkpoint_to_title(self):
+        phase = PHASE_BY_ID["ending"]
+        first = phase.route["steps"][0]["id"]
+        self.assertNotEqual(first, "title")
+        points = {step["id"]: step["id"] for step in phase.route["steps"]}
+        with mock.patch.object(evidence, "projection", side_effect=lambda row, engine: row):
+            states = evidence.phase_states(phase, points, evidence.INSTEAD)
+        self.assertEqual(states["title"], first)
+        self.assertEqual(set(states), {"title"} | {step for step, _, _ in phase.comparisons})
+
     def test_incomplete_or_cancelled_matrix_cannot_pass(self):
         evidence.verify_summary(self.summary(), CONTEXT, PHASES)
         for status in ("running", "cancelled"):

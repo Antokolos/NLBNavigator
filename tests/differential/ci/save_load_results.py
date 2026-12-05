@@ -362,6 +362,12 @@ def verify_missing_input(phase, output, original, rows, report, log):
                       "route_sha256": report["metadata"]["route_sha256"], "x11": actions[-4:]}}
 
 
+def phase_states(phase, points, engine):
+    states = {step: projection(points[step], engine) for step, _, _ in phase.comparisons}
+    states["title"] = projection(points[phase.route["steps"][0]["id"]], engine)
+    return states
+
+
 def verify_engine(phase, base, original_root, spec, engine, receipt, expected, player, instead):
     output = base / engine
     original = original_root / phase_dir(phase.name) / engine
@@ -403,8 +409,7 @@ def verify_engine(phase, base, original_root, spec, engine, receipt, expected, p
     else:
         require(report["state_log_validation"] == f"ok: {len(rows)} записей", "Неполный SDL state log")
     commands = slot_events(phase, original if engine == INSTEAD else output, engine, rows, points)
-    targets = {step for step, _, _ in phase.comparisons} | {phase.route["steps"][0]["id"]}
-    states = {name: projection(points[name], engine) for name in targets}
+    states = phase_states(phase, points, engine)
     absolute(states["title"], "title", engine)
     if phase.without_saves:
         prove_without_saves(output, engine, rows)
