@@ -1,0 +1,40 @@
+{
+  "exit": -15,
+  "pid": 26973,
+  "timed_out": true,
+  "cancelled": false,
+  "cancel_signal": null,
+  "supervisor_error": null,
+  "clean": true,
+  "leftover": false,
+  "signals": [
+    {
+      "pid": 26973,
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 26974,
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 26975,
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 26985,
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 26988,
+      "signal": "SIGTERM"
+    }
+  ],
+  "reaped": {
+    "26973": -15,
+    "26974": 0,
+    "26975": -15,
+    "26985": 0,
+    "26988": -15
+  },
+  "seconds": 3.1
+}

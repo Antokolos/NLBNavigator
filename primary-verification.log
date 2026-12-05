@@ -1,0 +1,7 @@
+CI286 selection ZIP SHA-256: 9af6ffd6af85307f6d2c6b6fb967b446cfacca43498cf0ebbe39b0b368a455a6
+38 primary files agree with the original 616-record manifest
+run_id=47562555820 run_attempt=1 checkout=2a3dd3e48a6f27cddf0faf4894afd625b9c2744d
+nlbnavigator: exit=1 clean=true leftover=false stdout=992 bytes stderr=0 bytes
+[ERROR] nlb_sdl: load-missing: не выполнено: menu:1
+instead: exit=1 clean=true leftover=false stdout=1008 bytes stderr=0 bytes
+[ERROR] Проверка INSTEAD не прошла: load-missing: отсутствует Lua state trace для контрольной точки; load-missing: нет свежей записи команды load для save9 — выполнение не подтверждено

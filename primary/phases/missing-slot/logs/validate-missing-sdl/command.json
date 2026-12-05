@@ -1,0 +1,7 @@
+[
+  "/usr/bin/python3",
+  "/home/runner/work/NLBNavigator/NLBNavigator/tools/check_state_log.py",
+  "/home/runner/work/_temp/wolfman-save-load/result/phases/missing-slot/nlbnavigator/state-log.jsonl",
+  "--commands",
+  "6"
+]

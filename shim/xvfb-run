@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# В эксперименте сюда передаётся путь к файлу из проверенного пакета Ubuntu.
+real_xvfb_run=${CI286_EXPERIMENT_XVFB_RUN:?}
+options=()
+while (($#)); do
+    case $1 in
+        -a)
+            options+=("$1")
+            shift
+            ;;
+        -n|-e|-s)
+            (($# >= 2)) || { printf '%s\n' 'xvfb-run: отсутствует значение параметра' >&2; exit 2; }
+            options+=("$1" "$2")
+            shift 2
+            ;;
+        --)
+            shift
+            break
+            ;;
+        -*)
+            printf 'xvfb-run: неизвестный параметр %s\n' "$1" >&2
+            exit 2
+            ;;
+        *)
+            break
+            ;;
+    esac
+done
+(($#)) || { printf '%s\n' 'xvfb-run: отсутствует команда' >&2; exit 2; }
+
+exec 8>&1 9>&2
+exec "$real_xvfb_run" "${options[@]}" -- /bin/sh -c '
+    exec 1>&8 2>&9 8>&- 9>&-
+    exec "$@"
+' xvfb-child "$@"

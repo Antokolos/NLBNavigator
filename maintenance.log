@@ -1,0 +1,52 @@
+Диагностика: /workspace/nlb-cloud/runs/doctor.VNXHG5XJ
+gcc /usr/bin/gcc
+g++ /usr/bin/g++
+cmake /workspace/nlb-cloud/v1/debian/usr/bin/cmake
+ctest /workspace/nlb-cloud/v1/debian/usr/bin/ctest
+ninja /workspace/nlb-cloud/v1/debian/usr/bin/ninja
+python3 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3
+git /usr/local/bin/git
+pkg-config /usr/bin/pkg-config
+Xvfb /workspace/nlb-cloud/v1/debian/usr/bin/Xvfb
+xvfb-run /workspace/nlb-cloud/v1/debian/usr/bin/xvfb-run
+xauth /usr/bin/xauth
+xdotool /workspace/nlb-cloud/v1/debian/usr/bin/xdotool
+openbox /workspace/nlb-cloud/v1/debian/usr/bin/openbox
+xwininfo /usr/bin/xwininfo
+xdpyinfo /usr/bin/xdpyinfo
+xprop /usr/bin/xprop
+import /usr/bin/import
+sdl-instead /workspace/nlb-cloud/v1/instead/bin/sdl-instead
+dbus-run-session /usr/bin/dbus-run-session
+dbus-daemon /usr/bin/dbus-daemon
+timeout /usr/bin/timeout
+gcc (Debian 14.2.0-19) 14.2.0
+g++ (Debian 14.2.0-19) 14.2.0
+cmake version 3.31.6
+1.12.1
+Python 3.12.14
+Pillow 13.0.0
+INSTEAD 3.5.2
+	libSDL2-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0 (0x00007f8fbf95c000)
+	libSDL2_image-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL2_image-2.0.so.0 (0x00007f8fbf90d000)
+	libSDL2_ttf-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL2_ttf-2.0.so.0 (0x00007f8fbf8f8000)
+	libSDL2_mixer-2.0.so.0 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL2_mixer-2.0.so.0 (0x00007f8fbf92e000)
+	libluajit-5.1.so.2 => /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libluajit-5.1.so.2 (0x00007f8fbfc39000)
+OpenJDK Runtime Environment Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+javac 21.0.13.1
+Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+instead 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+instead-am_i_a_monster_vn 0db8d2c611faa596987baaf041763ef6c9282484
+wolfman 888b4b7a7a564693274f53341728ee9f3b4c2879
+Живой Openbox подтвердил EWMH и startup-маркер
+1920 1080
+libSDL3.so.0 3.4.18 /workspace/nlb-cloud/v1/sdl/lib/libSDL3.so.0.4.18
+libSDL3_image.so.0 3.2.4 /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL3_image.so.0.2.4
+libSDL3_ttf.so.0 3.2.2 /workspace/nlb-cloud/v1/debian/usr/lib/x86_64-linux-gnu/libSDL3_ttf.so.0.2.2
+libSDL3_mixer.so.0 3.2.4 /workspace/nlb-cloud/v1/mixer/lib/libSDL3_mixer.so.0.2.4
+SDL_Init: x11 и dummy
+PNG: 1920x1080, verify и load
+Openbox wait=0
+Doctor: exit=0, потомки завершились, результаты /workspace/nlb-cloud/runs/doctor.VNXHG5XJ
+Проверен существующий профиль developer в /workspace/nlb-cloud/v1

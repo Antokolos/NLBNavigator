@@ -1,0 +1,36 @@
+   154	# Start Xvfb.
+   155	MCOOKIE=$(mcookie)
+   156	tries=10
+   157	while [ $tries -gt 0 ]; do
+   158	    tries=$(( $tries - 1 ))
+   159	    XAUTHORITY=$AUTHFILE xauth source - << EOF >>"$ERRORFILE" 2>&1
+   160	add :$SERVERNUM $XAUTHPROTO $MCOOKIE
+   161	EOF
+   162	    # handle SIGUSR1 so Xvfb knows to send a signal when it's ready to accept
+   163	    # connections
+   164	    trap : USR1
+   165	    (trap '' USR1; exec Xvfb ":$SERVERNUM" $XVFBARGS $LISTENTCP -auth $AUTHFILE >>"$ERRORFILE" 2>&1) &
+   166	    XVFBPID=$!
+   167	
+   168	    wait || :
+   169	    if kill -0 $XVFBPID 2>/dev/null; then
+   170	        break
+   171	    elif [ -n "$AUTONUM" ]; then
+   172	        # The display is in use so try another one (if '-a' was specified).
+   173	        SERVERNUM=$((SERVERNUM + 1))
+   174	        SERVERNUM=$(find_free_servernum)
+   175	        continue
+   176	    fi
+   177	    error "Xvfb failed to start" >&2
+   178	    XVFBPID=
+   179	    exit 1
+   180	done
+   181	
+   182	# Start the command and save its exit status.
+   183	set +e
+   184	DISPLAY=:$SERVERNUM XAUTHORITY=$AUTHFILE "$@" 2>&1
+   185	RETVAL=$?
+   186	set -e
+   187	
+   188	# Return the executed command's exit status.
+   189	exit $RETVAL

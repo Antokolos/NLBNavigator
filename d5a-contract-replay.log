@@ -1,0 +1,10 @@
+nlbnavigator: точный stderr + exit 1 → принят
+nlbnavigator: пустой stderr → отклонён (SDL: посторонняя ошибка раннера)
+nlbnavigator: только посторонняя ошибка → отклонён (SDL: посторонняя ошибка раннера)
+nlbnavigator: точная ошибка и посторонняя строка → отклонён (SDL: посторонняя ошибка раннера)
+nlbnavigator: неверный exit → отклонён (nlbnavigator: раннер 37, ожидался 1)
+instead: точный stderr + exit 1 → принят; game_delivery=unobserved
+instead: пустой stderr → отклонён (INSTEAD: посторонняя ошибка на stderr)
+instead: только посторонняя ошибка → отклонён (INSTEAD: посторонняя ошибка на stderr)
+instead: точная ошибка и посторонняя строка → отклонён (INSTEAD: посторонняя ошибка на stderr)
+instead: неверный exit → отклонён (instead: раннер 37, ожидался 1)

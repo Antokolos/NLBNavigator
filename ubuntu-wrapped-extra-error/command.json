@@ -1,0 +1,18 @@
+[
+  "dbus-run-session",
+  "--config-file=/workspace/work/ci286-d5a.zwSyUEqW/ubuntu-wrapped-extra-error/session-bus.conf",
+  "--",
+  "xvfb-run",
+  "-a",
+  "-n",
+  "668",
+  "-e",
+  "/workspace/work/ci286-d5a.zwSyUEqW/ubuntu-wrapped-extra-error/xvfb.log",
+  "-s",
+  "-screen 0 1920x1080x24 -noreset",
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-B",
+  "-c",
+  "\nimport errno\nimport os\nfrom pathlib import Path\nimport sys\n\nassert sys.argv[1] == \"literal argument ; with spaces\"\nassert os.environ[\"DISPLAY\"]\nassert Path(os.environ[\"XAUTHORITY\"]).is_file()\nassert os.environ[\"DBUS_SESSION_BUS_ADDRESS\"]\nfor descriptor in (8, 9):\n    try:\n        os.fstat(descriptor)\n    except OSError as error:\n        assert error.errno == errno.EBADF\n    else:\n        raise AssertionError(f\"fd {descriptor} leaked into payload\")\nos.write(1, b\"stdout: CI286 sentinel\\n\")\nos.write(2, b\"stderr: CI286 sentinel\\n\")\n\nos.write(2, b\"foreign diagnostic\\n\")\nraise SystemExit(1)\n",
+  "literal argument ; with spaces"
+]

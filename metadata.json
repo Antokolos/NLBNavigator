@@ -1,0 +1,201 @@
+{
+  "pull_request": 84,
+  "code_head": "de4f65887f145f61fa8aef14e71bc5054b0818d0",
+  "main": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "ue": "67f7de82bf8007c680908d98d0c8033517a52cde",
+  "existing_evidence_sha": "c85a33719b0f44d30174aedacdefc4175b4788df",
+  "github_artifact": {
+    "id": 15951731006,
+    "run_number": 286,
+    "context": {
+      "run_id": "47562555820",
+      "run_attempt": "1",
+      "checkout_sha": "2a3dd3e48a6f27cddf0faf4894afd625b9c2744d",
+      "pins": {
+        "book": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+        "game": "0db8d2c611faa596987baaf041763ef6c9282484",
+        "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+      },
+      "player_sha256": "174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9"
+    },
+    "sha256_from_github_api": "3e020591716ce41e1e15cd422eff8561eba4a595335cf1ffe0a5b5037b7077ea",
+    "full_manifest_entries": 616,
+    "primary_selection_files_verified_here": 38,
+    "selection_sha256": "9af6ffd6af85307f6d2c6b6fb967b446cfacca43498cf0ebbe39b0b368a455a6"
+  },
+  "local_environment": {
+    "version": "cecfgver_6b141e040d3c819688da6c450ae4766d",
+    "recipe": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+    "profile": "developer",
+    "maintenance_check": "passed",
+    "os": "Debian developer environment",
+    "xvfb": {
+      "distribution": "Ubuntu noble-updates",
+      "architecture": "amd64",
+      "package_version": "2:21.1.12-1ubuntu1.9",
+      "package_sha256": "2011271eabcc2eb460e99995c5ef26e46633e87d04f570e305b62f178f7b452c",
+      "script_sha256": "48ee444c30fdaaede4cc311644b30e554162e956f949b206858e37eb8ba1ae05",
+      "merging_line": 184,
+      "experiment_used_extracted_script_and_xvfb": true
+    }
+  },
+  "transport_experiment": {
+    "ubuntu-stock": {
+      "case": {
+        "exit": 37,
+        "pid": 26916,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "26916": 37,
+          "26928": 0,
+          "26917": 0
+        },
+        "seconds": 0.078
+      },
+      "stdout_sha256": "16784b0615a96b64f72b4db1882e6cae7340eb8ae30303b8b3bb1c3d4fc21941",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ubuntu-wrapped": {
+      "case": {
+        "exit": 37,
+        "pid": 26935,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "26935": 37,
+          "26947": 0,
+          "26936": 0
+        },
+        "seconds": 0.101
+      },
+      "stdout_sha256": "e59c1b2379a90f2008716d6f862c4552fd2485335c7f327bbe25f4fea6ca70a5",
+      "stderr_sha256": "da01c7b30d403be9c8f613e6c5c6936c3fff27b03d65d9da2320e804d91c1d82"
+    },
+    "ubuntu-wrapped-extra-error": {
+      "case": {
+        "exit": 1,
+        "pid": 26954,
+        "timed_out": false,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [],
+        "reaped": {
+          "26954": 1,
+          "26966": 0,
+          "26955": 0
+        },
+        "seconds": 0.101
+      },
+      "stdout_sha256": "e59c1b2379a90f2008716d6f862c4552fd2485335c7f327bbe25f4fea6ca70a5",
+      "stderr_sha256": "2d8006d8c99bb8c5bde3eee2b0f887fdd947c2209eb486922a7908a437d837e6"
+    },
+    "ubuntu-wrapped-timeout": {
+      "case": {
+        "exit": -15,
+        "pid": 26973,
+        "timed_out": true,
+        "cancelled": false,
+        "cancel_signal": null,
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [
+          {
+            "pid": 26973,
+            "signal": "SIGTERM"
+          },
+          {
+            "pid": 26974,
+            "signal": "SIGTERM"
+          },
+          {
+            "pid": 26975,
+            "signal": "SIGTERM"
+          },
+          {
+            "pid": 26985,
+            "signal": "SIGTERM"
+          },
+          {
+            "pid": 26988,
+            "signal": "SIGTERM"
+          }
+        ],
+        "reaped": {
+          "26973": -15,
+          "26974": 0,
+          "26975": -15,
+          "26985": 0,
+          "26988": -15
+        },
+        "seconds": 3.1
+      },
+      "stdout_sha256": "e59c1b2379a90f2008716d6f862c4552fd2485335c7f327bbe25f4fea6ca70a5",
+      "stderr_sha256": "da01c7b30d403be9c8f613e6c5c6936c3fff27b03d65d9da2320e804d91c1d82"
+    },
+    "ubuntu-wrapped-cancelled": {
+      "case": {
+        "exit": -15,
+        "pid": 26991,
+        "timed_out": false,
+        "cancelled": true,
+        "cancel_signal": "SIGTERM",
+        "supervisor_error": null,
+        "clean": true,
+        "leftover": false,
+        "signals": [
+          {
+            "pid": 26991,
+            "signal": "SIGTERM"
+          },
+          {
+            "pid": 26992,
+            "signal": "SIGTERM"
+          },
+          {
+            "pid": 26993,
+            "signal": "SIGTERM"
+          },
+          {
+            "pid": 27003,
+            "signal": "SIGTERM"
+          },
+          {
+            "pid": 27006,
+            "signal": "SIGTERM"
+          }
+        ],
+        "reaped": {
+          "26991": -15,
+          "26992": 0,
+          "26993": -15,
+          "27003": 0,
+          "27006": -15
+        },
+        "seconds": 0.281
+      },
+      "stdout_sha256": "e59c1b2379a90f2008716d6f862c4552fd2485335c7f327bbe25f4fea6ca70a5",
+      "stderr_sha256": "da01c7b30d403be9c8f613e6c5c6936c3fff27b03d65d9da2320e804d91c1d82"
+    }
+  },
+  "semantic_replay": {
+    "source": "previous accepted local run at code_head",
+    "engines": 2,
+    "accepted_controls": 2,
+    "rejections": 8
+  }
+}
