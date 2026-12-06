@@ -1,0 +1,470 @@
+﻿2026-12-06T20:07:58.8008133Z Current runner version: '2.338.2'
+2026-12-06T20:07:58.8035063Z ##[group]Runner Image Provisioner
+2026-12-06T20:07:58.8036103Z Hosted Compute Agent
+2026-12-06T20:07:58.8036702Z Version: 20261111.635
+2026-12-06T20:07:58.8037342Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T20:07:58.8038014Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T20:07:58.8039205Z Worker ID: {aff0fc18-8b5a-4c50-b737-7b2be741271e}
+2026-12-06T20:07:58.8039929Z Region: eastus3
+2026-12-06T20:07:58.8040457Z Cloud: Azure
+2026-12-06T20:07:58.8040996Z ##[endgroup]
+2026-12-06T20:07:58.8042544Z ##[group]Operating System
+2026-12-06T20:07:58.8043160Z Ubuntu
+2026-12-06T20:07:58.8043650Z 24.04.5
+2026-12-06T20:07:58.8044136Z LTS
+2026-12-06T20:07:58.8044662Z ##[endgroup]
+2026-12-06T20:07:58.8045180Z ##[group]Runner Image
+2026-12-06T20:07:58.8045769Z Image: ubuntu-24.04
+2026-12-06T20:07:58.8046296Z Version: 20261129.29.1
+2026-12-06T20:07:58.8047557Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T20:07:58.8049297Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T20:07:58.8050212Z ##[endgroup]
+2026-12-06T20:07:58.8051327Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T20:07:58.8053756Z Contents: read
+2026-12-06T20:07:58.8054322Z Metadata: read
+2026-12-06T20:07:58.8054874Z ##[endgroup]
+2026-12-06T20:07:58.8057024Z Secret source: Actions
+2026-12-06T20:07:58.8057938Z Cache mode: write
+2026-12-06T20:07:58.8059301Z Prepare workflow directory
+2026-12-06T20:07:58.8543546Z Prepare all required actions
+2026-12-06T20:07:58.8616771Z Getting action download info
+2026-12-06T20:07:59.1245461Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T20:07:59.2619537Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+2026-12-06T20:07:59.5773278Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-06T20:07:59.8511689Z Complete job name: Report
+2026-12-06T20:07:59.9411976Z ##[group]Run actions/checkout@v4
+2026-12-06T20:07:59.9413557Z with:
+2026-12-06T20:07:59.9414591Z   repository: Antokolos/NLBNavigator
+2026-12-06T20:07:59.9424400Z   token: ***
+2026-12-06T20:07:59.9425408Z   ssh-strict: true
+2026-12-06T20:07:59.9426398Z   ssh-user: git
+2026-12-06T20:07:59.9427423Z   persist-credentials: true
+2026-12-06T20:07:59.9428633Z   clean: true
+2026-12-06T20:07:59.9429609Z   sparse-checkout-cone-mode: true
+2026-12-06T20:07:59.9430734Z   fetch-depth: 1
+2026-12-06T20:07:59.9431645Z   fetch-tags: false
+2026-12-06T20:07:59.9432658Z   show-progress: true
+2026-12-06T20:07:59.9433700Z   lfs: false
+2026-12-06T20:07:59.9434629Z   submodules: false
+2026-12-06T20:07:59.9435694Z   set-safe-directory: true
+2026-12-06T20:07:59.9436825Z   allow-unsafe-pr-checkout: false
+2026-12-06T20:07:59.9438555Z env:
+2026-12-06T20:07:59.9439925Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T20:07:59.9441701Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T20:07:59.9443871Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T20:07:59.9445515Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T20:07:59.9446954Z ##[endgroup]
+2026-12-06T20:08:00.2334375Z Syncing repository: Antokolos/NLBNavigator
+2026-12-06T20:08:00.2336944Z ##[group]Getting Git version info
+2026-12-06T20:08:00.2337917Z Working directory is '/home/runner/work/NLBNavigator/NLBNavigator'
+2026-12-06T20:08:00.2339370Z [command]/usr/bin/git version
+2026-12-06T20:08:00.2408195Z git version 2.56.1
+2026-12-06T20:08:00.2427735Z ##[endgroup]
+2026-12-06T20:08:00.2445454Z Temporarily overriding HOME='/home/runner/work/_temp/e0f12796-655d-406b-b756-9d01ad4f117d' before making global git config changes
+2026-12-06T20:08:00.2447358Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T20:08:00.2450624Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T20:08:00.2508898Z Deleting the contents of '/home/runner/work/NLBNavigator/NLBNavigator'
+2026-12-06T20:08:00.2512588Z ##[group]Initializing the repository
+2026-12-06T20:08:00.2516082Z [command]/usr/bin/git init /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T20:08:00.2626693Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T20:08:00.2628520Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T20:08:00.2630021Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T20:08:00.2631316Z hint: call:
+2026-12-06T20:08:00.2632243Z hint:
+2026-12-06T20:08:00.2633301Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T20:08:00.2634535Z hint:
+2026-12-06T20:08:00.2635617Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T20:08:00.2639317Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T20:08:00.2640654Z hint:
+2026-12-06T20:08:00.2641617Z hint: 	git branch -m <name>
+2026-12-06T20:08:00.2643918Z hint:
+2026-12-06T20:08:00.2645098Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T20:08:00.2646921Z Initialized empty Git repository in /home/runner/work/NLBNavigator/NLBNavigator/.git/
+2026-12-06T20:08:00.2650451Z [command]/usr/bin/git remote add origin https://github.com/Antokolos/NLBNavigator
+2026-12-06T20:08:00.2705034Z ##[endgroup]
+2026-12-06T20:08:00.2706484Z ##[group]Disabling automatic garbage collection
+2026-12-06T20:08:00.2707978Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T20:08:00.2748021Z ##[endgroup]
+2026-12-06T20:08:00.2749452Z ##[group]Setting up auth
+2026-12-06T20:08:00.2757514Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T20:08:00.2798578Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T20:08:00.3277615Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T20:08:00.3319560Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T20:08:00.3510341Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T20:08:00.3546334Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T20:08:00.3736635Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T20:08:00.3779895Z ##[endgroup]
+2026-12-06T20:08:00.3781317Z ##[group]Fetching the repository
+2026-12-06T20:08:00.3793695Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +7ad57ecd499f26f34e1c13f994fdf58aa9c56d15:refs/remotes/pull/84/merge
+2026-12-06T20:08:00.8547374Z From https://github.com/Antokolos/NLBNavigator
+2026-12-06T20:08:00.8548616Z  * [new ref]         7ad57ecd499f26f34e1c13f994fdf58aa9c56d15 -> pull/84/merge
+2026-12-06T20:08:00.8552033Z ##[endgroup]
+2026-12-06T20:08:00.8552951Z ##[group]Determining the checkout info
+2026-12-06T20:08:00.8554780Z ##[endgroup]
+2026-12-06T20:08:00.8599256Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T20:08:00.8657759Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T20:08:00.8690326Z ##[group]Checking out the ref
+2026-12-06T20:08:00.8692783Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/84/merge
+2026-12-06T20:08:00.9058808Z Note: switching to 'refs/remotes/pull/84/merge'.
+2026-12-06T20:08:00.9059567Z 
+2026-12-06T20:08:00.9060047Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T20:08:00.9061850Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T20:08:00.9063103Z state without impacting any branches by switching back to a branch.
+2026-12-06T20:08:00.9063693Z 
+2026-12-06T20:08:00.9064258Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T20:08:00.9065270Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T20:08:00.9065817Z 
+2026-12-06T20:08:00.9066189Z   git switch -c <new-branch-name>
+2026-12-06T20:08:00.9066708Z 
+2026-12-06T20:08:00.9067001Z Or undo this operation with:
+2026-12-06T20:08:00.9067425Z 
+2026-12-06T20:08:00.9067683Z   git switch -
+2026-12-06T20:08:00.9068043Z 
+2026-12-06T20:08:00.9068724Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T20:08:00.9069435Z 
+2026-12-06T20:08:00.9070599Z HEAD is now at 7ad57ec Merge 7c67fc5cd3c2befbbde1be1018539bd39bed5849 into d0a4b7cd843dc073f4944eca404cb9cf58390f24
+2026-12-06T20:08:00.9073339Z ##[endgroup]
+2026-12-06T20:08:00.9150221Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T20:08:00.9169435Z 7ad57ecd499f26f34e1c13f994fdf58aa9c56d15
+2026-12-06T20:08:00.9443682Z ##[group]Run actions/download-artifact@v4
+2026-12-06T20:08:00.9444251Z with:
+2026-12-06T20:08:00.9444699Z   pattern: route-*
+2026-12-06T20:08:00.9445183Z   path: route-results
+2026-12-06T20:08:00.9445665Z   merge-multiple: false
+2026-12-06T20:08:00.9446140Z   repository: Antokolos/NLBNavigator
+2026-12-06T20:08:00.9446652Z   run-id: 47693502957
+2026-12-06T20:08:00.9447078Z env:
+2026-12-06T20:08:00.9447966Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T20:08:00.9448884Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T20:08:00.9449624Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T20:08:00.9450308Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T20:08:00.9450821Z ##[endgroup]
+2026-12-06T20:08:01.1254354Z (node:2341) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T20:08:01.1256099Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T20:08:01.2746095Z Found 25 artifact(s)
+2026-12-06T20:08:01.2747338Z Filtering artifacts by pattern 'route-*'
+2026-12-06T20:08:01.2766510Z Preparing to download the following artifacts:
+2026-12-06T20:08:01.2768081Z - route-wolfman-forest-wolfiness-zero-right (ID: 16007185158, Size: 7276407, Expected Digest: sha256:c32dc8a14326ec6c66d84f17ff4c3c7990a6d0fdd1a8d36d22b3652e54e2d400)
+2026-12-06T20:08:01.2770278Z - route-wolfman-police-hospital-corpse-ending41 (ID: 16007160559, Size: 11144271, Expected Digest: sha256:8025bbeeb6301bc9990feda50d1b5a68450f84fabb49beabd6fea5cdf174c22c)
+2026-12-06T20:08:01.2772009Z - route-wolfman-forest-wolfiness-one-hawthorn-ending39 (ID: 16007155161, Size: 9786836, Expected Digest: sha256:364bd0a0f7bc1aac05aaad3ab1d4337e60a31cd45fdcb544792986f1b5ee1a22)
+2026-12-06T20:08:01.2773624Z - route-wolfman-police-hospital-doctor (ID: 16007040671, Size: 7292137, Expected Digest: sha256:075f3d9ca9826fb6e58493036e7a0f955665c2ed130460c4eea9e0287e29032a)
+2026-12-06T20:08:01.2775021Z - route-wolfman-forest-wolfiness-two-page18-bypass (ID: 16006930360, Size: 6434420, Expected Digest: sha256:04d5d93a90c1b7fd516d30c813ba1992751fe23148ef549e31dec922b02cdfd2)
+2026-12-06T20:08:01.2776327Z - route-wolfman-forest-wolfiness-zero-left (ID: 16006785970, Size: 7090066, Expected Digest: sha256:fa4e9042c4314fd2423bb2b305ce5573be205ec0ce8e75f5779d14a043253985)
+2026-12-06T20:08:01.2777506Z - route-wolfman-opening (ID: 16006785404, Size: 1546569, Expected Digest: sha256:cb3863c38c3917e385b9deda01c0d75aa2fa3a6211eaa44b8e464f5ed09de3b1)
+2026-12-06T20:08:01.2779147Z - route-wolfman-forest-wolfiness-two-left (ID: 16006750698, Size: 6960986, Expected Digest: sha256:0aa6fa7fd2e2503ac5c669088fd569e9cff08aded2c1f29fcd2e67a526fe735c)
+2026-12-06T20:08:01.2781188Z - route-wolfman-forest-wolfiness-one-rowan-ending34 (ID: 16006691553, Size: 9336610, Expected Digest: sha256:6b36f5659f352af2b1239fed527ba5735863a09026ace6d91abff0a5f7abfbc1)
+2026-12-06T20:08:01.2783744Z - route-wolfman-forest-wolfiness-two-right (ID: 16006656489, Size: 7260578, Expected Digest: sha256:05f78aa72e3fe48351f63bc572e8202a2a063d9c3ef3d5eddc90eb71742f1de4)
+2026-12-06T20:08:01.2785461Z - route-wolfman-forest-wolfiness-one-kalina-ending34 (ID: 16006641719, Size: 9339249, Expected Digest: sha256:925816986001a87d9eb5ba3567cb2d4f890b3411e1b4ab9072c26d2dda2b1ed5)
+2026-12-06T20:08:01.2787702Z - route-wolfman-forest-wolfiness-two-page24-bypass (ID: 16006621050, Size: 6766329, Expected Digest: sha256:d388596ce3b8c1a46ebb55276fc406be6c9c7c6b55d715f2bc7609c525273368)
+2026-12-06T20:08:01.2790064Z - route-wolfman-forest-wolfiness-zero-page18-bypass (ID: 16006522640, Size: 6596562, Expected Digest: sha256:a6519da1f14f4f74897c5d7e17318e5071ea76c413424ab4d946a4bdf16fb2d0)
+2026-12-06T20:08:01.2791885Z - route-wolfman-police-hospital-corpse (ID: 16006482509, Size: 5893481, Expected Digest: sha256:cb490286de865dcf03240abadd2e5b9981bdfdfd88ee76eae185cb7bf4db3a62)
+2026-12-06T20:08:01.2793992Z - route-wolfman-guard-high-wolves-attack (ID: 16006278799, Size: 7073634, Expected Digest: sha256:fe2c7a128ee68aa480f07afe6ea36588228567333bd2c80c94a4cbb5a173afa7)
+2026-12-06T20:08:01.2795357Z - route-wolfman-guard-high-wolves-talk (ID: 16006224262, Size: 7394339, Expected Digest: sha256:d2bed55da052dd56f7723a2419008515bde616fb475bee6156a26023ffc34700)
+2026-12-06T20:08:01.2796695Z - route-wolfman-guard-high-wolves-talk-ending38 (ID: 16006124453, Size: 8262280, Expected Digest: sha256:8ad2ee5247abd3e95c81a50f5138fc68c8e1e0c4020b562e6027a26d5423de80)
+2026-12-06T20:08:01.2798288Z - route-wolfman-eat-robber (ID: 16006112997, Size: 5587551, Expected Digest: sha256:9c1f71782b6119c16c2fe6f0223dbe2c2781c357cd49df012622d99b3e69b821)
+2026-12-06T20:08:01.2800006Z - route-wolfman-forest-wolfiness-three-ending37 (ID: 16006069920, Size: 8758189, Expected Digest: sha256:86e999ed09e5d355e5d253a27ed8e190b5f9a18d9d01dc0d1a2f982551d05ed4)
+2026-12-06T20:08:01.2802018Z - route-wolfman-forest-wolfiness-zero-page25-bypass (ID: 16006034494, Size: 6749579, Expected Digest: sha256:0903c73e3888f5301be433c388d456b5c9cf38e526e339c506bb6b9847fc555b)
+2026-12-06T20:08:01.2803973Z - route-wolfman-chase-robber (ID: 16006034476, Size: 5735497, Expected Digest: sha256:f1594dc6b3e10cd8d0272a8ce608390f595cd20b06e60a23cd4bd2f2c108de10)
+2026-12-06T20:08:01.2805883Z - route-wolfman-guard-low-wolfiness-escape (ID: 16005988973, Size: 10240775, Expected Digest: sha256:981ad466e1ed0eee7e8d625891007de62c4d6ef678e98ca33fea61c4a9d1c9a8)
+2026-12-06T20:08:01.4563145Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-242802e0-f45d-5797-9d14-ed335f1ad2b6/artifacts/612892881c74f1e391587c8855f68f23c4db18e8d105e2e315690f0a1f31ba87.zip
+2026-12-06T20:08:01.4565870Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-police-hospital-corpse-ending41
+2026-12-06T20:08:01.5311984Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-39556ff6-9ac3-54d0-9deb-b8968d3e63fa/artifacts/caa572d3b6e1f2856c3ef4df5ce0304731ab4dbd612283b668adeadaf9845a61.zip
+2026-12-06T20:08:01.5313859Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-opening
+2026-12-06T20:08:01.5326322Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-5c70b571-a26f-5eb0-b951-dc3d8f89ce36/artifacts/21fd9e05166c730ecd3be02000c4ab52e1a4740e0d6c5be418be4d738550eee7.zip
+2026-12-06T20:08:01.5329123Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-police-hospital-doctor
+2026-12-06T20:08:01.5420986Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-ddc70d93-0392-5b44-bcc2-885199b5149e/artifacts/ee0470ff9d57400abd6c395efe9859929170b905781a533851fa8d124ece8db6.zip
+2026-12-06T20:08:01.5423032Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-two-left
+2026-12-06T20:08:01.5442341Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-dadeafc0-a906-5bc0-9955-60cc676eb41e/artifacts/c5bec26c5712a53069f72a2f20a643a6635855d2c55fea160bf543459849e8cf.zip
+2026-12-06T20:08:01.5444269Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-zero-left
+2026-12-06T20:08:01.5457619Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-36f90466-3fc5-5baa-bfaf-8ad9eb3c509e/artifacts/c225a1977e56e44d9b2c0a12fe2a8a6038e16a11fc1606fc9036019f3e82a2eb.zip
+2026-12-06T20:08:01.5462203Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-two-page18-bypass
+2026-12-06T20:08:01.5603593Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-0aeec05c-8d7b-5c27-96cc-b884377523fc/artifacts/21521bae2e8d5245a0b533926a52559189a8a853e0e24f4eefb32053e5f03b82.zip
+2026-12-06T20:08:01.5605596Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-one-kalina-ending34
+2026-12-06T20:08:01.5630737Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-f7f9298c-64bc-51d4-89ff-6488a78b54c9/artifacts/033132ce54fc34e6d45f58da9e6e2f70559d8e3fcaf7094ef17c91bc269fc2e2.zip
+2026-12-06T20:08:01.5632875Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-one-hawthorn-ending39
+2026-12-06T20:08:01.5695966Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-b065889b-f5cc-553b-b8d0-70891f9c42a9/artifacts/37fb7723492f009019d85cb8e40e5055940811bdf2c3b7605e8f13d61ef44730.zip
+2026-12-06T20:08:01.5698802Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-guard-high-wolves-attack
+2026-12-06T20:08:01.5737370Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-4318f3e0-43ea-5a5e-8673-64e4e3efad6e/artifacts/f571503bd27c73a6cb1d6ea674df2186cca27fb302083fc94abb2773b5504c75.zip
+2026-12-06T20:08:01.5739694Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-two-right
+2026-12-06T20:08:01.5746071Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-a7a05e3d-0345-5c22-b071-8881df715f47/artifacts/6e14b9b9a055ae274ca206e475c576b66f633c27741c817be2e89c8d21cb91f1.zip
+2026-12-06T20:08:01.5748688Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-two-page24-bypass
+2026-12-06T20:08:01.5755278Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-ccc8a001-5f81-5192-938b-e0804c7f7ccf/artifacts/175226c3d9b0f0818026c0dfd444927093d98084224b0db4333e9138d669fb8f.zip
+2026-12-06T20:08:01.5757318Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-guard-low-wolfiness-escape
+2026-12-06T20:08:01.5769019Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-80dcbe90-a453-5bb2-bc6a-56f41852680c/artifacts/6f9351735325ad088248a5fa78d95529defa072876942ac3750515afa9a27e62.zip
+2026-12-06T20:08:01.5770932Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-guard-high-wolves-talk-ending38
+2026-12-06T20:08:01.5782098Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-abb94f94-4783-5dec-b4e8-2f0dd3282cef/artifacts/603bb5f967da10cde5ce9ea19874c0c978f480c9fdcf7120e970417be1638689.zip
+2026-12-06T20:08:01.5790542Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-eat-robber
+2026-12-06T20:08:01.5827372Z (node:2341) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-06T20:08:01.5858862Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-c536e22a-a0ad-5e0a-8cd0-609beb80b2a5/artifacts/5d9edf9a304159953d7770323c2d6d4cb355f3453997f5ad9cd4cad5aef475e8.zip
+2026-12-06T20:08:01.5860967Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-one-rowan-ending34
+2026-12-06T20:08:01.5870376Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-abe64b06-1e45-5058-91a7-fa095ef53bf6/artifacts/b297950e15ed515a2731dee233b8895fa092625556afc71ec6024e33c47c6e8e.zip
+2026-12-06T20:08:01.5872568Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-police-hospital-corpse
+2026-12-06T20:08:01.5913621Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-d728530b-6894-5ca1-91ad-06db55ae9874/artifacts/7561ae67e1beb6c526a4bde2fd446270429935ae7ebdc858f7c4571a220cc58b.zip
+2026-12-06T20:08:01.5915682Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-zero-page18-bypass
+2026-12-06T20:08:01.5971937Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-a6dc43ca-24d8-5b24-af9e-0a54978afb4f/artifacts/037a6821af5763ac433f09b5849417db9c83b8d4f507954f4d4d3e4b56a1104c.zip
+2026-12-06T20:08:01.5974594Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-guard-high-wolves-talk
+2026-12-06T20:08:01.5993549Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-9fd7b369-651d-5fc5-b52e-029dbd95799c/artifacts/fefa69a3b07c5a4f51fc49b2027622d4527165ba0fbf82dc18c806b120d20d10.zip
+2026-12-06T20:08:01.5995860Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-three-ending37
+2026-12-06T20:08:01.6004355Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-8050635d-c837-52bf-9f66-1a189e3d8d03/artifacts/c8e6d2a5789cd6adf946411be48a3fe3aab6854b04629ba09600f4b1fa118912.zip
+2026-12-06T20:08:01.6006287Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-zero-right
+2026-12-06T20:08:01.6021109Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-4a0eac8a-46d1-5fd3-9170-2f27bf335b22/artifacts/604ef46e7d102745968a708330dda43e43a9a377f3167609c92c7b3d44d7529a.zip
+2026-12-06T20:08:01.6024428Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-forest-wolfiness-zero-page25-bypass
+2026-12-06T20:08:01.6032264Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-805d8c0a-4aeb-5296-bd9c-14eda830b80a/artifacts/748b1de8bbf7f69aae7ecb0c9c073d25a864599915d8759c217a72d5a64a0f79.zip
+2026-12-06T20:08:01.6034216Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/route-results/route-wolfman-chase-robber
+2026-12-06T20:08:02.3134159Z SHA256 digest of downloaded artifact is cb3863c38c3917e385b9deda01c0d75aa2fa3a6211eaa44b8e464f5ed09de3b1
+2026-12-06T20:08:02.3135010Z Artifact download completed successfully.
+2026-12-06T20:08:02.9082996Z SHA256 digest of downloaded artifact is fa4e9042c4314fd2423bb2b305ce5573be205ec0ce8e75f5779d14a043253985
+2026-12-06T20:08:02.9084611Z Artifact download completed successfully.
+2026-12-06T20:08:02.9666707Z SHA256 digest of downloaded artifact is 925816986001a87d9eb5ba3567cb2d4f890b3411e1b4ab9072c26d2dda2b1ed5
+2026-12-06T20:08:02.9667970Z Artifact download completed successfully.
+2026-12-06T20:08:02.9921828Z SHA256 digest of downloaded artifact is cb490286de865dcf03240abadd2e5b9981bdfdfd88ee76eae185cb7bf4db3a62
+2026-12-06T20:08:02.9923060Z Artifact download completed successfully.
+2026-12-06T20:08:02.9934443Z SHA256 digest of downloaded artifact is 8025bbeeb6301bc9990feda50d1b5a68450f84fabb49beabd6fea5cdf174c22c
+2026-12-06T20:08:02.9935727Z Artifact download completed successfully.
+2026-12-06T20:08:02.9936695Z SHA256 digest of downloaded artifact is 075f3d9ca9826fb6e58493036e7a0f955665c2ed130460c4eea9e0287e29032a
+2026-12-06T20:08:02.9937783Z Artifact download completed successfully.
+2026-12-06T20:08:03.0034147Z SHA256 digest of downloaded artifact is a6519da1f14f4f74897c5d7e17318e5071ea76c413424ab4d946a4bdf16fb2d0
+2026-12-06T20:08:03.0035479Z Artifact download completed successfully.
+2026-12-06T20:08:03.0069432Z SHA256 digest of downloaded artifact is c32dc8a14326ec6c66d84f17ff4c3c7990a6d0fdd1a8d36d22b3652e54e2d400
+2026-12-06T20:08:03.0070573Z Artifact download completed successfully.
+2026-12-06T20:08:03.0106383Z SHA256 digest of downloaded artifact is 0aa6fa7fd2e2503ac5c669088fd569e9cff08aded2c1f29fcd2e67a526fe735c
+2026-12-06T20:08:03.0107316Z Artifact download completed successfully.
+2026-12-06T20:08:03.0215913Z SHA256 digest of downloaded artifact is 6b36f5659f352af2b1239fed527ba5735863a09026ace6d91abff0a5f7abfbc1
+2026-12-06T20:08:03.0227723Z Artifact download completed successfully.
+2026-12-06T20:08:03.0313706Z SHA256 digest of downloaded artifact is 9c1f71782b6119c16c2fe6f0223dbe2c2781c357cd49df012622d99b3e69b821
+2026-12-06T20:08:03.0315022Z Artifact download completed successfully.
+2026-12-06T20:08:03.0334934Z SHA256 digest of downloaded artifact is 86e999ed09e5d355e5d253a27ed8e190b5f9a18d9d01dc0d1a2f982551d05ed4
+2026-12-06T20:08:03.0335722Z Artifact download completed successfully.
+2026-12-06T20:08:03.0486509Z SHA256 digest of downloaded artifact is f1594dc6b3e10cd8d0272a8ce608390f595cd20b06e60a23cd4bd2f2c108de10
+2026-12-06T20:08:03.0487615Z Artifact download completed successfully.
+2026-12-06T20:08:03.0495611Z SHA256 digest of downloaded artifact is 364bd0a0f7bc1aac05aaad3ab1d4337e60a31cd45fdcb544792986f1b5ee1a22
+2026-12-06T20:08:03.0496977Z Artifact download completed successfully.
+2026-12-06T20:08:03.0499989Z SHA256 digest of downloaded artifact is 04d5d93a90c1b7fd516d30c813ba1992751fe23148ef549e31dec922b02cdfd2
+2026-12-06T20:08:03.0500994Z Artifact download completed successfully.
+2026-12-06T20:08:03.0542624Z SHA256 digest of downloaded artifact is d388596ce3b8c1a46ebb55276fc406be6c9c7c6b55d715f2bc7609c525273368
+2026-12-06T20:08:03.0543501Z Artifact download completed successfully.
+2026-12-06T20:08:03.0834857Z SHA256 digest of downloaded artifact is 05f78aa72e3fe48351f63bc572e8202a2a063d9c3ef3d5eddc90eb71742f1de4
+2026-12-06T20:08:03.0836138Z Artifact download completed successfully.
+2026-12-06T20:08:03.0870678Z SHA256 digest of downloaded artifact is fe2c7a128ee68aa480f07afe6ea36588228567333bd2c80c94a4cbb5a173afa7
+2026-12-06T20:08:03.0871860Z Artifact download completed successfully.
+2026-12-06T20:08:03.0903740Z SHA256 digest of downloaded artifact is 8ad2ee5247abd3e95c81a50f5138fc68c8e1e0c4020b562e6027a26d5423de80
+2026-12-06T20:08:03.0904812Z Artifact download completed successfully.
+2026-12-06T20:08:03.1421489Z SHA256 digest of downloaded artifact is d2bed55da052dd56f7723a2419008515bde616fb475bee6156a26023ffc34700
+2026-12-06T20:08:03.1422236Z Artifact download completed successfully.
+2026-12-06T20:08:03.1684228Z SHA256 digest of downloaded artifact is 0903c73e3888f5301be433c388d456b5c9cf38e526e339c506bb6b9847fc555b
+2026-12-06T20:08:03.1685200Z Artifact download completed successfully.
+2026-12-06T20:08:03.1695351Z SHA256 digest of downloaded artifact is 981ad466e1ed0eee7e8d625891007de62c4d6ef678e98ca33fea61c4a9d1c9a8
+2026-12-06T20:08:03.1696342Z Artifact download completed successfully.
+2026-12-06T20:08:03.1697137Z Total of 22 artifact(s) downloaded
+2026-12-06T20:08:03.1704729Z Download artifact has finished successfully
+2026-12-06T20:08:03.2738180Z ##[group]Run actions/download-artifact@v4
+2026-12-06T20:08:03.2738771Z with:
+2026-12-06T20:08:03.2739110Z   name: achievement-results
+2026-12-06T20:08:03.2739484Z   path: achievement-results
+2026-12-06T20:08:03.2739844Z   merge-multiple: false
+2026-12-06T20:08:03.2740211Z   repository: Antokolos/NLBNavigator
+2026-12-06T20:08:03.2740597Z   run-id: 47693502957
+2026-12-06T20:08:03.2740928Z env:
+2026-12-06T20:08:03.2741287Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T20:08:03.2741770Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T20:08:03.2742271Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T20:08:03.2742762Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T20:08:03.2743206Z ##[endgroup]
+2026-12-06T20:08:03.4235861Z Downloading single artifact
+2026-12-06T20:08:03.4384358Z (node:2362) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T20:08:03.4385669Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T20:08:03.5804532Z Preparing to download the following artifacts:
+2026-12-06T20:08:03.5805744Z - achievement-results (ID: 16006343620, Size: 14744902, Expected Digest: sha256:0d9da81cf79fb27809b0b57032fa6f99394a7df014743fc97fd9c2573182a814)
+2026-12-06T20:08:03.7494834Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-ec694375-3579-5fb7-821d-83edea8c9c4a/artifacts/4a7afd5e083ee9a537158dca34f22832c7c7bbb1fcc4c5f6835dee504efe153d.zip
+2026-12-06T20:08:03.7496699Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/achievement-results
+2026-12-06T20:08:03.8862323Z (node:2362) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-06T20:08:04.1957322Z SHA256 digest of downloaded artifact is 0d9da81cf79fb27809b0b57032fa6f99394a7df014743fc97fd9c2573182a814
+2026-12-06T20:08:04.1958048Z Artifact download completed successfully.
+2026-12-06T20:08:04.1958743Z Total of 1 artifact(s) downloaded
+2026-12-06T20:08:04.1962808Z Download artifact has finished successfully
+2026-12-06T20:08:04.2145291Z ##[group]Run actions/download-artifact@v4
+2026-12-06T20:08:04.2145733Z with:
+2026-12-06T20:08:04.2146081Z   name: wolfman-save-load-results
+2026-12-06T20:08:04.2146482Z   path: save-load-results
+2026-12-06T20:08:04.2146864Z   merge-multiple: false
+2026-12-06T20:08:04.2147238Z   repository: Antokolos/NLBNavigator
+2026-12-06T20:08:04.2147633Z   run-id: 47693502957
+2026-12-06T20:08:04.2147975Z env:
+2026-12-06T20:08:04.2148579Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T20:08:04.2149076Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T20:08:04.2149599Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T20:08:04.2150098Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T20:08:04.2150519Z ##[endgroup]
+2026-12-06T20:08:04.3627576Z Downloading single artifact
+2026-12-06T20:08:04.3782717Z (node:2374) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T20:08:04.3784172Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T20:08:04.5429940Z Preparing to download the following artifacts:
+2026-12-06T20:08:04.5431399Z - wolfman-save-load-results (ID: 16007405592, Size: 80155517, Expected Digest: sha256:34fba8b6d1edd1922667bdfa1e237e2cc47091f9a84176818be98e8cfc6a9c8c)
+2026-12-06T20:08:04.7100198Z Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/8fb606b7-6863-8c65-8c91-1a33659cf8bf/workflow-job-run-b25f2348-b9f8-50a8-b57b-de7d89a54361/artifacts/2ebe0cb04bf9f455496399cfbeb87087548cbf71af274290ce5f9dacc9a0b0de.zip
+2026-12-06T20:08:04.7101962Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator/save-load-results
+2026-12-06T20:08:04.8540785Z (node:2374) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-06T20:08:05.7866484Z SHA256 digest of downloaded artifact is 34fba8b6d1edd1922667bdfa1e237e2cc47091f9a84176818be98e8cfc6a9c8c
+2026-12-06T20:08:05.7867479Z Artifact download completed successfully.
+2026-12-06T20:08:05.7868106Z Total of 1 artifact(s) downloaded
+2026-12-06T20:08:05.7872195Z Download artifact has finished successfully
+2026-12-06T20:08:05.8062193Z ##[group]Run python3 -B tests/differential/ci/report_results.py report \
+2026-12-06T20:08:05.8063001Z [36;1mpython3 -B tests/differential/ci/report_results.py report \[0m
+2026-12-06T20:08:05.8063656Z [36;1m  --plan "$PLAN_MATRIX" --count "$COUNT" --achievements "$ACHIEVEMENTS" \[0m
+2026-12-06T20:08:05.8064307Z [36;1m  --save-load "$SAVE_LOAD_PLANNED" --player-sha256 "$PLAYER_SHA256" \[0m
+2026-12-06T20:08:05.8065013Z [36;1m  --routes route-results --achievement achievement-results --matrix save-load-results \[0m
+2026-12-06T20:08:05.8065617Z [36;1m  --output ci-artifacts[0m
+2026-12-06T20:08:05.8099834Z shell: /usr/bin/bash -e {0}
+2026-12-06T20:08:05.8100255Z env:
+2026-12-06T20:08:05.8100641Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T20:08:05.8101146Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T20:08:05.8101672Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T20:08:05.8102223Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T20:08:05.8113702Z   PLAN_MATRIX: {"include": [{"id": "wolfman-opening", "path": "tests/differential/routes/wolfman-opening.json", "instead_timeout": 176, "nlb_timeout": 125}, {"id": "wolfman-eat-robber", "path": "tests/differential/routes/wolfman-eat-robber.json", "instead_timeout": 328, "nlb_timeout": 220}, {"id": "wolfman-chase-robber", "path": "tests/differential/routes/wolfman-chase-robber.json", "instead_timeout": 336, "nlb_timeout": 225}, {"id": "wolfman-forest-wolfiness-zero-right", "path": "tests/differential/routes/wolfman-forest-wolfiness-zero-right.json", "instead_timeout": 392, "nlb_timeout": 260}, {"id": "wolfman-forest-wolfiness-zero-left", "path": "tests/differential/routes/wolfman-forest-wolfiness-zero-left.json", "instead_timeout": 384, "nlb_timeout": 255}, {"id": "wolfman-forest-wolfiness-two-right", "path": "tests/differential/routes/wolfman-forest-wolfiness-two-right.json", "instead_timeout": 392, "nlb_timeout": 260}, {"id": "wolfman-forest-wolfiness-two-left", "path": "tests/differential/routes/wolfman-forest-wolfiness-two-left.json", "instead_timeout": 376, "nlb_timeout": 250}, {"id": "wolfman-forest-wolfiness-two-page18-bypass", "path": "tests/differential/routes/wolfman-forest-wolfiness-two-page18-bypass.json", "instead_timeout": 360, "nlb_timeout": 240}, {"id": "wolfman-forest-wolfiness-two-page24-bypass", "path": "tests/differential/routes/wolfman-forest-wolfiness-two-page24-bypass.json", "instead_timeout": 376, "nlb_timeout": 250}, {"id": "wolfman-forest-wolfiness-zero-page18-bypass", "path": "tests/differential/routes/wolfman-forest-wolfiness-zero-page18-bypass.json", "instead_timeout": 368, "nlb_timeout": 245}, {"id": "wolfman-forest-wolfiness-zero-page25-bypass", "path": "tests/differential/routes/wolfman-forest-wolfiness-zero-page25-bypass.json", "instead_timeout": 376, "nlb_timeout": 250}, {"id": "wolfman-guard-high-wolves-talk", "path": "tests/differential/routes/wolfman-guard-high-wolves-talk.json", "instead_timeout": 400, "nlb_timeout": 265}, {"id": "wolfman-guard-high-wolves-attack", "path": "tests/differential/routes/wolfman-guard-high-wolves-attack.json", "instead_timeout": 384, "nlb_timeout": 255}, {"id": "wolfman-guard-low-wolfiness-escape", "path": "tests/differential/routes/wolfman-guard-low-wolfiness-escape.json", "instead_timeout": 488, "nlb_timeout": 320}, {"id": "wolfman-police-hospital-doctor", "path": "tests/differential/routes/wolfman-police-hospital-doctor.json", "instead_timeout": 440, "nlb_timeout": 290}, {"id": "wolfman-police-hospital-corpse", "path": "tests/differential/routes/wolfman-police-hospital-corpse.json", "instead_timeout": 360, "nlb_timeout": 240}, {"id": "wolfman-guard-high-wolves-talk-ending38", "path": "tests/differential/routes/wolfman-guard-high-wolves-talk-ending38.json", "instead_timeout": 1212, "nlb_timeout": 545}, {"id": "wolfman-forest-wolfiness-three-ending37", "path": "tests/differential/routes/wolfman-forest-wolfiness-three-ending37.json", "instead_timeout": 2180, "nlb_timeout": 870}, {"id": "wolfman-forest-wolfiness-one-rowan-ending34", "path": "tests/differential/routes/wolfman-forest-wolfiness-one-rowan-ending34.json", "instead_timeout": 1356, "nlb_timeout": 600}, {"id": "wolfman-forest-wolfiness-one-kalina-ending34", "path": "tests/differential/routes/wolfman-forest-wolfiness-one-kalina-ending34.json", "instead_timeout": 1356, "nlb_timeout": 600}, {"id": "wolfman-forest-wolfiness-one-hawthorn-ending39", "path": "tests/differential/routes/wolfman-forest-wolfiness-one-hawthorn-ending39.json", "instead_timeout": 1852, "nlb_timeout": 770}, {"id": "wolfman-police-hospital-corpse-ending41", "path": "tests/differential/routes/wolfman-police-hospital-corpse-ending41.json", "instead_timeout": 4684, "nlb_timeout": 1735}]}
+2026-12-06T20:08:05.8125636Z   COUNT: 22
+2026-12-06T20:08:05.8125985Z   ACHIEVEMENTS: true
+2026-12-06T20:08:05.8126351Z   SAVE_LOAD_PLANNED: true
+2026-12-06T20:08:05.8126872Z   PLAYER_SHA256: 21de0519d37b7971a1e7e7df55e0718d9acbd13afb2ffe114636b1d6ecad6045
+2026-12-06T20:08:05.8127397Z ##[endgroup]
+2026-12-06T20:08:07.6599780Z baseline: passed
+2026-12-06T20:08:07.6600377Z corpse-baseline: passed
+2026-12-06T20:08:07.6600953Z ending: passed
+2026-12-06T20:08:07.6601427Z cycles: passed
+2026-12-06T20:08:07.6601768Z a0-write: passed
+2026-12-06T20:08:07.6602110Z a1-roundtrip: passed
+2026-12-06T20:08:07.6602469Z b2-roundtrip: passed
+2026-12-06T20:08:07.6602809Z b3-roundtrip: passed
+2026-12-06T20:08:07.6603169Z missing-slot: expected_rejection
+2026-12-06T20:08:07.6603573Z choices-live: passed
+2026-12-06T20:08:07.6603917Z a0-restart: passed
+2026-12-06T20:08:07.6604259Z resave: passed
+2026-12-06T20:08:07.6604585Z a1-restart: passed
+2026-12-06T20:08:07.6604926Z b2-restart: passed
+2026-12-06T20:08:07.6605257Z b3-restart: passed
+2026-12-06T20:08:07.6605615Z choices-restart-doctor: passed
+2026-12-06T20:08:07.6606017Z choices-restart-corpse: passed
+2026-12-06T20:08:07.6606927Z D1–D5: 17 фаз, 16 passed, 1 expected_rejection, 34 прогона, 16 сравнений
+2026-12-06T20:08:07.6607467Z | Проверка | Результат |
+2026-12-06T20:08:07.6607886Z |---|---|
+2026-12-06T20:08:07.6608218Z | wolfman-opening | ok |
+2026-12-06T20:08:07.6608916Z | wolfman-eat-robber | ok |
+2026-12-06T20:08:07.6609567Z | wolfman-chase-robber | ok |
+2026-12-06T20:08:07.6610010Z | wolfman-forest-wolfiness-zero-right | ok |
+2026-12-06T20:08:07.6610482Z | wolfman-forest-wolfiness-zero-left | ok |
+2026-12-06T20:08:07.6610938Z | wolfman-forest-wolfiness-two-right | ok |
+2026-12-06T20:08:07.6611433Z | wolfman-forest-wolfiness-two-left | ok |
+2026-12-06T20:08:07.6611918Z | wolfman-forest-wolfiness-two-page18-bypass | ok |
+2026-12-06T20:08:07.6612433Z | wolfman-forest-wolfiness-two-page24-bypass | ok |
+2026-12-06T20:08:07.6612940Z | wolfman-forest-wolfiness-zero-page18-bypass | ok |
+2026-12-06T20:08:07.6613446Z | wolfman-forest-wolfiness-zero-page25-bypass | ok |
+2026-12-06T20:08:07.6613896Z | wolfman-guard-high-wolves-talk | ok |
+2026-12-06T20:08:07.6614338Z | wolfman-guard-high-wolves-attack | ok |
+2026-12-06T20:08:07.6614787Z | wolfman-guard-low-wolfiness-escape | ok |
+2026-12-06T20:08:07.6615227Z | wolfman-police-hospital-doctor | ok |
+2026-12-06T20:08:07.6615646Z | wolfman-police-hospital-corpse | ok |
+2026-12-06T20:08:07.6616123Z | wolfman-guard-high-wolves-talk-ending38 | ok |
+2026-12-06T20:08:07.6616609Z | wolfman-forest-wolfiness-three-ending37 | ok |
+2026-12-06T20:08:07.6617109Z | wolfman-forest-wolfiness-one-rowan-ending34 | ok |
+2026-12-06T20:08:07.6617611Z | wolfman-forest-wolfiness-one-kalina-ending34 | ok |
+2026-12-06T20:08:07.6618136Z | wolfman-forest-wolfiness-one-hawthorn-ending39 | ok |
+2026-12-06T20:08:07.6618865Z | wolfman-police-hospital-corpse-ending41 | ok |
+2026-12-06T20:08:07.6619384Z | Достижения | ok |
+2026-12-06T20:08:07.6619776Z | Wolfman D1–D5 | ok |
+2026-12-06T20:08:07.6619989Z 
+2026-12-06T20:08:07.6620288Z | Фаза D1–D5 | Исход координатора |
+2026-12-06T20:08:07.6620714Z |---|---|
+2026-12-06T20:08:07.6621059Z | baseline | passed |
+2026-12-06T20:08:07.6621476Z | corpse-baseline | passed |
+2026-12-06T20:08:07.6621857Z | ending | passed |
+2026-12-06T20:08:07.6622375Z | cycles | passed |
+2026-12-06T20:08:07.6622726Z | a0-write | passed |
+2026-12-06T20:08:07.6623103Z | a1-roundtrip | passed |
+2026-12-06T20:08:07.6623475Z | b2-roundtrip | passed |
+2026-12-06T20:08:07.6623833Z | b3-roundtrip | passed |
+2026-12-06T20:08:07.6624204Z | missing-slot | expected_rejection |
+2026-12-06T20:08:07.6624616Z | choices-live | passed |
+2026-12-06T20:08:07.6624975Z | a0-restart | passed |
+2026-12-06T20:08:07.6625517Z | resave | passed |
+2026-12-06T20:08:07.6625864Z | a1-restart | passed |
+2026-12-06T20:08:07.6626220Z | b2-restart | passed |
+2026-12-06T20:08:07.6626581Z | b3-restart | passed |
+2026-12-06T20:08:07.6626950Z | choices-restart-doctor | passed |
+2026-12-06T20:08:07.6627375Z | choices-restart-corpse | passed |
+2026-12-06T20:08:07.6627617Z 
+2026-12-06T20:08:07.6627622Z 
+2026-12-06T20:08:07.6808235Z ##[group]Run actions/upload-artifact@v4
+2026-12-06T20:08:07.6808819Z with:
+2026-12-06T20:08:07.6809203Z   name: nlb-sdl-test-logs
+2026-12-06T20:08:07.6809609Z   path: ci-artifacts/
+2026-12-06T20:08:07.6809982Z   if-no-files-found: error
+2026-12-06T20:08:07.6810356Z   retention-days: 14
+2026-12-06T20:08:07.6810750Z   compression-level: 6
+2026-12-06T20:08:07.6811112Z   overwrite: false
+2026-12-06T20:08:07.6811483Z   include-hidden-files: false
+2026-12-06T20:08:07.6811878Z env:
+2026-12-06T20:08:07.6812246Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T20:08:07.6812738Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T20:08:07.6813266Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T20:08:07.6814114Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T20:08:07.6814579Z ##[endgroup]
+2026-12-06T20:08:07.8422639Z (node:2407) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T20:08:07.8423623Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T20:08:08.2363182Z With the provided path, there will be 3480 files uploaded
+2026-12-06T20:08:08.2363933Z Artifact name is valid!
+2026-12-06T20:08:08.2364311Z Root directory input is valid!
+2026-12-06T20:08:08.4603594Z Beginning upload of artifact content to blob storage
+2026-12-06T20:08:08.8458131Z (node:2407) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T20:08:09.1698274Z Uploaded bytes 8388608
+2026-12-06T20:08:09.3249577Z Uploaded bytes 16777216
+2026-12-06T20:08:09.6639682Z Uploaded bytes 25165824
+2026-12-06T20:08:09.9089797Z Uploaded bytes 33554432
+2026-12-06T20:08:10.2700524Z Uploaded bytes 41943040
+2026-12-06T20:08:10.5412522Z Uploaded bytes 50331648
+2026-12-06T20:08:10.8808817Z Uploaded bytes 58720256
+2026-12-06T20:08:11.1920839Z Uploaded bytes 67108864
+2026-12-06T20:08:11.4814222Z Uploaded bytes 75497472
+2026-12-06T20:08:11.8081355Z Uploaded bytes 83886080
+2026-12-06T20:08:12.0699584Z Uploaded bytes 92274688
+2026-12-06T20:08:12.4172567Z Uploaded bytes 100663296
+2026-12-06T20:08:12.7107193Z Uploaded bytes 109051904
+2026-12-06T20:08:13.0101593Z Uploaded bytes 117440512
+2026-12-06T20:08:13.4102604Z Uploaded bytes 125829120
+2026-12-06T20:08:13.6700440Z Uploaded bytes 134217728
+2026-12-06T20:08:14.0279479Z Uploaded bytes 142606336
+2026-12-06T20:08:14.4029453Z Uploaded bytes 150994944
+2026-12-06T20:08:14.7579525Z Uploaded bytes 159383552
+2026-12-06T20:08:15.1124634Z Uploaded bytes 167772160
+2026-12-06T20:08:15.4649413Z Uploaded bytes 176160768
+2026-12-06T20:08:15.8039469Z Uploaded bytes 184549376
+2026-12-06T20:08:16.1689157Z Uploaded bytes 192937984
+2026-12-06T20:08:16.5428732Z Uploaded bytes 201326592
+2026-12-06T20:08:16.8911097Z Uploaded bytes 209715200
+2026-12-06T20:08:17.2599950Z Uploaded bytes 218103808
+2026-12-06T20:08:17.6101789Z Uploaded bytes 226492416
+2026-12-06T20:08:17.9598971Z Uploaded bytes 234881024
+2026-12-06T20:08:18.2380216Z Uploaded bytes 243269632
+2026-12-06T20:08:18.5580334Z Uploaded bytes 251658240
+2026-12-06T20:08:18.7811236Z Uploaded bytes 257439341
+2026-12-06T20:08:18.8116257Z Finished uploading artifact content to blob storage!
+2026-12-06T20:08:18.8119819Z SHA256 digest of uploaded artifact zip is e56aff17e262a5f2e89d2f25c95229cca76670c659eba5d7dd5fa61e3f1ad3d0
+2026-12-06T20:08:18.8121868Z Finalizing artifact upload
+2026-12-06T20:08:19.1774242Z Artifact nlb-sdl-test-logs.zip successfully finalized. Artifact ID 16006333974
+2026-12-06T20:08:19.1775492Z Artifact nlb-sdl-test-logs has been successfully uploaded! Final size is 257439341 bytes. Artifact ID is 16006333974
+2026-12-06T20:08:19.1782826Z Artifact download URL: https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/artifacts/16006333974
+2026-12-06T20:08:19.2048263Z Post job cleanup.
+2026-12-06T20:08:19.2880429Z [command]/usr/bin/git version
+2026-12-06T20:08:19.2925933Z git version 2.56.1
+2026-12-06T20:08:19.2967099Z Temporarily overriding HOME='/home/runner/work/_temp/111580bc-d4a4-4b91-9be6-e1b4511d18a4' before making global git config changes
+2026-12-06T20:08:19.2968132Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T20:08:19.2974008Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T20:08:19.3015376Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T20:08:19.3048110Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T20:08:19.3300185Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T20:08:19.3302717Z http.https://github.com/.extraheader
+2026-12-06T20:08:19.3315910Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T20:08:19.3353894Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T20:08:19.3594295Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T20:08:19.3626895Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T20:08:19.4034991Z Evaluate and set job outputs
+2026-12-06T20:08:19.4043356Z Set output 'save_load_verified'
+2026-12-06T20:08:19.4046095Z Cleaning up orphan processes
+2026-12-06T20:08:19.4339473Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

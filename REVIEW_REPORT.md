@@ -44,3 +44,7 @@ exit 0. Первая попытка discovery завершилась ENOSPC на
 Runtime на точном SHA проверяет первая штатная попытка CI №288.
 [Приёмка транспорта](https://github.com/Antokolos/NLBNavigator/blob/9c9f9a253990c5cbb41e87e822984716e1e7545a/REVIEW_REPORT.md)
 · [CI №288](https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/attempts/1)
+
+## Результат первой попытки CI №288
+
+Статус **PASS**, успешных заданий 29/29. Фактический checkout `7ad57ecd499f26f34e1c13f994fdf58aa9c56d15`. [Попытка 1](https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/attempts/1) · [Сверка](ci/ci-readback.md) · [Первичный пакет](https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/artifacts/16007405592)

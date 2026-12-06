@@ -1,0 +1,241 @@
+﻿2026-12-06T19:46:40.9472101Z Current runner version: '2.338.2'
+2026-12-06T19:46:40.9491569Z ##[group]Runner Image Provisioner
+2026-12-06T19:46:40.9492174Z Hosted Compute Agent
+2026-12-06T19:46:40.9492663Z Version: 20261111.635
+2026-12-06T19:46:40.9493109Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T19:46:40.9493644Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T19:46:40.9494133Z Worker ID: {76160623-9c02-4e86-b939-4005f2a92d2c}
+2026-12-06T19:46:40.9494623Z Region: us-east-1
+2026-12-06T19:46:40.9495053Z Cloud: AWS
+2026-12-06T19:46:40.9495423Z ##[endgroup]
+2026-12-06T19:46:40.9496397Z ##[group]Operating System
+2026-12-06T19:46:40.9496841Z Ubuntu
+2026-12-06T19:46:40.9497199Z 24.04.5
+2026-12-06T19:46:40.9497590Z LTS
+2026-12-06T19:46:40.9498282Z ##[endgroup]
+2026-12-06T19:46:40.9498670Z ##[group]Runner Image
+2026-12-06T19:46:40.9499110Z Image: ubuntu-24.04
+2026-12-06T19:46:40.9499507Z Version: 20261129.29.1
+2026-12-06T19:46:40.9500419Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T19:46:40.9501481Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T19:46:40.9502176Z ##[endgroup]
+2026-12-06T19:46:40.9502963Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T19:46:40.9504699Z Contents: read
+2026-12-06T19:46:40.9505104Z Metadata: read
+2026-12-06T19:46:40.9505535Z ##[endgroup]
+2026-12-06T19:46:40.9507101Z Secret source: Actions
+2026-12-06T19:46:40.9508043Z Cache mode: write
+2026-12-06T19:46:40.9508868Z Prepare workflow directory
+2026-12-06T19:46:40.9863444Z Prepare all required actions
+2026-12-06T19:46:40.9916289Z Getting action download info
+2026-12-06T19:46:41.1446981Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T19:46:42.2335559Z Complete job name: Select routes
+2026-12-06T19:46:42.3009250Z ##[group]Run actions/checkout@v4
+2026-12-06T19:46:42.3010419Z with:
+2026-12-06T19:46:42.3011136Z   fetch-depth: 0
+2026-12-06T19:46:42.3011987Z   repository: Antokolos/NLBNavigator
+2026-12-06T19:46:42.3019159Z   token: ***
+2026-12-06T19:46:42.3019899Z   ssh-strict: true
+2026-12-06T19:46:42.3020664Z   ssh-user: git
+2026-12-06T19:46:42.3021460Z   persist-credentials: true
+2026-12-06T19:46:42.3022305Z   clean: true
+2026-12-06T19:46:42.3023068Z   sparse-checkout-cone-mode: true
+2026-12-06T19:46:42.3023946Z   fetch-tags: false
+2026-12-06T19:46:42.3024730Z   show-progress: true
+2026-12-06T19:46:42.3025496Z   lfs: false
+2026-12-06T19:46:42.3026211Z   submodules: false
+2026-12-06T19:46:42.3026993Z   set-safe-directory: true
+2026-12-06T19:46:42.3028034Z   allow-unsafe-pr-checkout: false
+2026-12-06T19:46:42.3029124Z env:
+2026-12-06T19:46:42.3029937Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T19:46:42.3031103Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T19:46:42.3032465Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T19:46:42.3033653Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T19:46:42.3034805Z ##[endgroup]
+2026-12-06T19:46:45.4447302Z Syncing repository: Antokolos/NLBNavigator
+2026-12-06T19:46:45.4449109Z ##[group]Getting Git version info
+2026-12-06T19:46:45.4449546Z Working directory is '/home/runner/work/NLBNavigator/NLBNavigator'
+2026-12-06T19:46:45.4450206Z [command]/usr/bin/git version
+2026-12-06T19:46:45.6415788Z git version 2.56.1
+2026-12-06T19:46:45.6431387Z ##[endgroup]
+2026-12-06T19:46:45.6445203Z Temporarily overriding HOME='/home/runner/work/_temp/f555b110-f315-4274-b9be-bad53e599652' before making global git config changes
+2026-12-06T19:46:45.6449697Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T19:46:45.6450325Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T19:46:45.6880059Z Deleting the contents of '/home/runner/work/NLBNavigator/NLBNavigator'
+2026-12-06T19:46:45.6883296Z ##[group]Initializing the repository
+2026-12-06T19:46:45.6886359Z [command]/usr/bin/git init /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T19:46:45.7311036Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T19:46:45.7311778Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T19:46:45.7312276Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T19:46:45.7312671Z hint: call:
+2026-12-06T19:46:45.7312915Z hint:
+2026-12-06T19:46:45.7313237Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T19:46:45.7313564Z hint:
+2026-12-06T19:46:45.7313883Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T19:46:45.7314335Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T19:46:45.7314889Z hint:
+2026-12-06T19:46:45.7315192Z hint: 	git branch -m <name>
+2026-12-06T19:46:45.7315477Z hint:
+2026-12-06T19:46:45.7315821Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T19:46:45.7325898Z Initialized empty Git repository in /home/runner/work/NLBNavigator/NLBNavigator/.git/
+2026-12-06T19:46:45.7333617Z [command]/usr/bin/git remote add origin https://github.com/Antokolos/NLBNavigator
+2026-12-06T19:46:45.7375326Z ##[endgroup]
+2026-12-06T19:46:45.7375872Z ##[group]Disabling automatic garbage collection
+2026-12-06T19:46:45.7377583Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T19:46:45.7401143Z ##[endgroup]
+2026-12-06T19:46:45.7401693Z ##[group]Setting up auth
+2026-12-06T19:46:45.7405720Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T19:46:45.7433019Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T19:46:46.0268094Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T19:46:46.0292452Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T19:46:46.0444203Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T19:46:46.0471314Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T19:46:46.0622126Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T19:46:46.0652398Z ##[endgroup]
+2026-12-06T19:46:46.0653014Z ##[group]Fetching the repository
+2026-12-06T19:46:46.0665002Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/* +7ad57ecd499f26f34e1c13f994fdf58aa9c56d15:refs/remotes/pull/84/merge
+2026-12-06T19:46:49.7755874Z From https://github.com/Antokolos/NLBNavigator
+2026-12-06T19:46:49.7756538Z  * [new branch]        UE                                       -> origin/UE
+2026-12-06T19:46:49.7757016Z  * [new branch]        ci/issue-28-wolfman-save-load            -> origin/ci/issue-28-wolfman-save-load
+2026-12-06T19:46:49.7757619Z  * [new branch]        evidence/issue-28-codex-audit-b3102cf    -> origin/evidence/issue-28-codex-audit-b3102cf
+2026-12-06T19:46:49.7758401Z  * [new branch]        evidence/issue-28-codex-handoff-audit-b3102cf -> origin/evidence/issue-28-codex-handoff-audit-b3102cf
+2026-12-06T19:46:49.7758995Z  * [new branch]        evidence/issue-28-codex-profiles-dd97e63 -> origin/evidence/issue-28-codex-profiles-dd97e63
+2026-12-06T19:46:49.7759607Z  * [new branch]        evidence/issue-28-paired-save-load-64cba57 -> origin/evidence/issue-28-paired-save-load-64cba57
+2026-12-06T19:46:49.7760227Z  * [new branch]        evidence/issue-28-paired-save-load-810ae8b -> origin/evidence/issue-28-paired-save-load-810ae8b
+2026-12-06T19:46:49.7760806Z  * [new branch]        evidence/issue-28-paired-save-load-87d05f4 -> origin/evidence/issue-28-paired-save-load-87d05f4
+2026-12-06T19:46:49.7762094Z  * [new branch]        evidence/issue-28-paired-save-load-review-72bfa94 -> origin/evidence/issue-28-paired-save-load-review-72bfa94
+2026-12-06T19:46:49.7763011Z  * [new branch]        evidence/issue-80-x11-achievements-load-timeout-9128ff7 -> origin/evidence/issue-80-x11-achievements-load-timeout-9128ff7
+2026-12-06T19:46:49.7763954Z  * [new branch]        evidence/issue-80-x11-achievements-pass-a6128e5 -> origin/evidence/issue-80-x11-achievements-pass-a6128e5
+2026-12-06T19:46:49.7764725Z  * [new branch]        evidence/issue-80-x11-achievements-timeout-9128ff7 -> origin/evidence/issue-80-x11-achievements-timeout-9128ff7
+2026-12-06T19:46:49.7765531Z  * [new branch]        evidence/issue-80-x11-candidate1-fail-09f07ac -> origin/evidence/issue-80-x11-candidate1-fail-09f07ac
+2026-12-06T19:46:49.7766270Z  * [new branch]        evidence/issue-80-x11-candidate2-fail-19678b7 -> origin/evidence/issue-80-x11-candidate2-fail-19678b7
+2026-12-06T19:46:49.7767067Z  * [new branch]        evidence/issue-80-x11-candidate3-fail-15b3c8c -> origin/evidence/issue-80-x11-candidate3-fail-15b3c8c
+2026-12-06T19:46:49.7767931Z  * [new branch]        evidence/issue-80-x11-catalog-pass-9128ff7 -> origin/evidence/issue-80-x11-catalog-pass-9128ff7
+2026-12-06T19:46:49.7768707Z  * [new branch]        evidence/issue-80-x11-controls-fail-9128ff7 -> origin/evidence/issue-80-x11-controls-fail-9128ff7
+2026-12-06T19:46:49.7769410Z  * [new branch]        evidence/issue-80-x11-controls-pass-9128ff7 -> origin/evidence/issue-80-x11-controls-pass-9128ff7
+2026-12-06T19:46:49.7770176Z  * [new branch]        evidence/issue-80-x11-diagnostic-fail-0ebc446 -> origin/evidence/issue-80-x11-diagnostic-fail-0ebc446
+2026-12-06T19:46:49.7770987Z  * [new branch]        evidence/issue-80-x11-diagnostic-pass-0ebc446 -> origin/evidence/issue-80-x11-diagnostic-pass-0ebc446
+2026-12-06T19:46:49.7771896Z  * [new branch]        evidence/issue-80-x11-final-controls-pass-a6128e5 -> origin/evidence/issue-80-x11-final-controls-pass-a6128e5
+2026-12-06T19:46:49.7772650Z  * [new branch]        evidence/issue-80-x11-final-pass-a6128e5 -> origin/evidence/issue-80-x11-final-pass-a6128e5
+2026-12-06T19:46:49.7773388Z  * [new branch]        evidence/issue-80-x11-matrix-pass-a6128e5 -> origin/evidence/issue-80-x11-matrix-pass-a6128e5
+2026-12-06T19:46:49.7774140Z  * [new branch]        evidence/issue-80-x11-native-saves-pass-9128ff7 -> origin/evidence/issue-80-x11-native-saves-pass-9128ff7
+2026-12-06T19:46:49.7774947Z  * [new branch]        evidence/issue-80-x11-portion-timeout-9128ff7 -> origin/evidence/issue-80-x11-portion-timeout-9128ff7
+2026-12-06T19:46:49.7775866Z  * [new branch]        evidence/issue-80-x11-pressure-pass-9128ff7 -> origin/evidence/issue-80-x11-pressure-pass-9128ff7
+2026-12-06T19:46:49.7776870Z  * [new branch]        evidence/issue-80-x11-rgb-reference-timeout-a6128e5 -> origin/evidence/issue-80-x11-rgb-reference-timeout-a6128e5
+2026-12-06T19:46:49.7778086Z  * [new branch]        evidence/issue-80-x11-serial-pass-9128ff7 -> origin/evidence/issue-80-x11-serial-pass-9128ff7
+2026-12-06T19:46:49.7779061Z  * [new branch]        evidence/issue-80-x11-stale-wm-fail-9128ff7 -> origin/evidence/issue-80-x11-stale-wm-fail-9128ff7
+2026-12-06T19:46:49.7779976Z  * [new branch]        evidence/issue-80-x11-stale-wm-pass-a6128e5 -> origin/evidence/issue-80-x11-stale-wm-pass-a6128e5
+2026-12-06T19:46:49.7780846Z  * [new branch]        evidence/pr-81-x11-final-ci-1159bad      -> origin/evidence/pr-81-x11-final-ci-1159bad
+2026-12-06T19:46:49.7781774Z  * [new branch]        evidence/pr-81-x11-final-matrix-1159bad  -> origin/evidence/pr-81-x11-final-matrix-1159bad
+2026-12-06T19:46:49.7782844Z  * [new branch]        evidence/pr-81-x11-first-ci-log-a6128e5  -> origin/evidence/pr-81-x11-first-ci-log-a6128e5
+2026-12-06T19:46:49.7783650Z  * [new branch]        evidence/pr-81-x11-historical-ci-log-b1bab21 -> origin/evidence/pr-81-x11-historical-ci-log-b1bab21
+2026-12-06T19:46:49.7784583Z  * [new branch]        evidence/pr-81-x11-historical-ci-verified-b1bab21 -> origin/evidence/pr-81-x11-historical-ci-verified-b1bab21
+2026-12-06T19:46:49.7785297Z  * [new branch]        evidence/pr-81-x11-instead-save-green-1159bad -> origin/evidence/pr-81-x11-instead-save-green-1159bad
+2026-12-06T19:46:49.7785964Z  * [new branch]        evidence/pr-81-x11-lua-green-1159bad     -> origin/evidence/pr-81-x11-lua-green-1159bad
+2026-12-06T19:46:49.7786662Z  * [new branch]        evidence/pr-81-x11-matrix-cancelled-9128ff7 -> origin/evidence/pr-81-x11-matrix-cancelled-9128ff7
+2026-12-06T19:46:49.7787339Z  * [new branch]        evidence/pr-81-x11-static-green-1159bad  -> origin/evidence/pr-81-x11-static-green-1159bad
+2026-12-06T19:46:49.7788301Z  * [new branch]        evidence/pr-81-x11-static-red-a6128e5    -> origin/evidence/pr-81-x11-static-red-a6128e5
+2026-12-06T19:46:49.7789011Z  * [new branch]        evidence/pr-81-x11-window-id-control-1159bad -> origin/evidence/pr-81-x11-window-id-control-1159bad
+2026-12-06T19:46:49.7789678Z  * [new branch]        evidence/pr-82-activation-guards-618c1f3 -> origin/evidence/pr-82-activation-guards-618c1f3
+2026-12-06T19:46:49.7790385Z  * [new branch]        evidence/pr-82-cloud-final-7908b0f       -> origin/evidence/pr-82-cloud-final-7908b0f
+2026-12-06T19:46:49.7791039Z  * [new branch]        evidence/pr-82-codex-entry-developer-d0a4b7c -> origin/evidence/pr-82-codex-entry-developer-d0a4b7c
+2026-12-06T19:46:49.7791738Z  * [new branch]        evidence/pr-82-codex-entry-tester-d0a4b7c -> origin/evidence/pr-82-codex-entry-tester-d0a4b7c
+2026-12-06T19:46:49.7792666Z  * [new branch]        evidence/pr-82-instead-x11-instrumentation-618c1f3 -> origin/evidence/pr-82-instead-x11-instrumentation-618c1f3
+2026-12-06T19:46:49.7793710Z  * [new branch]        evidence/pr-82-instead-x11-local-618c1f3 -> origin/evidence/pr-82-instead-x11-local-618c1f3
+2026-12-06T19:46:49.7794687Z  * [new branch]        evidence/pr-82-openbox-readiness-618c1f3 -> origin/evidence/pr-82-openbox-readiness-618c1f3
+2026-12-06T19:46:49.7795564Z  * [new branch]        evidence/pr-82-openbox-startup-63e0153   -> origin/evidence/pr-82-openbox-startup-63e0153
+2026-12-06T19:46:49.7796477Z  * [new branch]        evidence/pr-82-sdl-timeout-ab-63e0153    -> origin/evidence/pr-82-sdl-timeout-ab-63e0153
+2026-12-06T19:46:49.7797472Z  * [new branch]        evidence/pr-82-tester-acceptance-618c1f3 -> origin/evidence/pr-82-tester-acceptance-618c1f3
+2026-12-06T19:46:49.7798633Z  * [new branch]        evidence/pr-82-tester-acceptance-63e0153 -> origin/evidence/pr-82-tester-acceptance-63e0153
+2026-12-06T19:46:49.7799551Z  * [new branch]        evidence/pr-82-tester-entry-blocked-d0a4b7c -> origin/evidence/pr-82-tester-entry-blocked-d0a4b7c
+2026-12-06T19:46:49.7800408Z  * [new branch]        evidence/pr-82-tester-final-7908b0f      -> origin/evidence/pr-82-tester-final-7908b0f
+2026-12-06T19:46:49.7801734Z  * [new branch]        evidence/pr-82-tester-openbox-readiness-ab-618c1f3 -> origin/evidence/pr-82-tester-openbox-readiness-ab-618c1f3
+2026-12-06T19:46:49.7802719Z  * [new branch]        evidence/pr-82-tester-sdl-ab-63e0153     -> origin/evidence/pr-82-tester-sdl-ab-63e0153
+2026-12-06T19:46:49.7803712Z  * [new branch]        evidence/pr-82-tester-window-ab-618c1f3  -> origin/evidence/pr-82-tester-window-ab-618c1f3
+2026-12-06T19:46:49.7804627Z  * [new branch]        evidence/pr-84-wolfman-d1-d5-de4f658     -> origin/evidence/pr-84-wolfman-d1-d5-de4f658
+2026-12-06T19:46:49.7805445Z  * [new branch]        evidence/pr-84-xvfb-transport-06eb0f5    -> origin/evidence/pr-84-xvfb-transport-06eb0f5
+2026-12-06T19:46:49.7806374Z  * [new branch]        evidence/pr-84-xvfb-transport-ci286-de4f658 -> origin/evidence/pr-84-xvfb-transport-ci286-de4f658
+2026-12-06T19:46:49.7807105Z  * [new branch]        main                                     -> origin/main
+2026-12-06T19:46:49.7808197Z  * [new tag]           archive/evidence/issue-76-vn-choices-red-aa5f15e -> archive/evidence/issue-76-vn-choices-red-aa5f15e
+2026-12-06T19:46:49.7809160Z  * [new tag]           archive/evidence/pr-72-save-portion-66d500c -> archive/evidence/pr-72-save-portion-66d500c
+2026-12-06T19:46:49.7810084Z  * [new tag]           archive/evidence/pr-72-save-portion-c54de52 -> archive/evidence/pr-72-save-portion-c54de52
+2026-12-06T19:46:49.7810761Z  * [new tag]           archive/evidence/pr-73-instead-save-trace-8222b56 -> archive/evidence/pr-73-instead-save-trace-8222b56
+2026-12-06T19:46:49.7811462Z  * [new tag]           archive/evidence/pr-73-instead-save-trace-b104fdd -> archive/evidence/pr-73-instead-save-trace-b104fdd
+2026-12-06T19:46:49.7812186Z  * [new tag]           archive/evidence/pr-73-instead-trace-a14d02f -> archive/evidence/pr-73-instead-trace-a14d02f
+2026-12-06T19:46:49.7812844Z  * [new tag]           archive/evidence/pr-74-windows-driver-f2c29da -> archive/evidence/pr-74-windows-driver-f2c29da
+2026-12-06T19:46:49.7813528Z  * [new tag]           archive/evidence/pr-75-hardening-9fe691a -> archive/evidence/pr-75-hardening-9fe691a
+2026-12-06T19:46:49.7814126Z  * [new tag]           archive/evidence/pr-78-pending-5bcaf50   -> archive/evidence/pr-78-pending-5bcaf50
+2026-12-06T19:46:49.7814730Z  * [new tag]           archive/evidence/pr-78-pending-red-3d31261 -> archive/evidence/pr-78-pending-red-3d31261
+2026-12-06T19:46:49.7815506Z  * [new tag]           archive/evidence/pr-78-tester-acceptance-5bcaf50 -> archive/evidence/pr-78-tester-acceptance-5bcaf50
+2026-12-06T19:46:49.7816185Z  * [new tag]           archive/evidence/pr-78-vn-save-choices-3d31261 -> archive/evidence/pr-78-vn-save-choices-3d31261
+2026-12-06T19:46:49.7816761Z  * [new ref]           7ad57ecd499f26f34e1c13f994fdf58aa9c56d15 -> pull/84/merge
+2026-12-06T19:46:49.7818776Z ##[endgroup]
+2026-12-06T19:46:49.7819193Z ##[group]Determining the checkout info
+2026-12-06T19:46:49.7819574Z ##[endgroup]
+2026-12-06T19:46:49.7819937Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T19:46:49.7863703Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T19:46:49.7883973Z ##[group]Checking out the ref
+2026-12-06T19:46:49.7887358Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/84/merge
+2026-12-06T19:46:49.8185354Z Note: switching to 'refs/remotes/pull/84/merge'.
+2026-12-06T19:46:49.8185664Z 
+2026-12-06T19:46:49.8185871Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T19:46:49.8186430Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T19:46:49.8186842Z state without impacting any branches by switching back to a branch.
+2026-12-06T19:46:49.8187108Z 
+2026-12-06T19:46:49.8187273Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T19:46:49.8187865Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T19:46:49.8188129Z 
+2026-12-06T19:46:49.8188302Z   git switch -c <new-branch-name>
+2026-12-06T19:46:49.8188481Z 
+2026-12-06T19:46:49.8188621Z Or undo this operation with:
+2026-12-06T19:46:49.8188818Z 
+2026-12-06T19:46:49.8188901Z   git switch -
+2026-12-06T19:46:49.8189042Z 
+2026-12-06T19:46:49.8189251Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T19:46:49.8189501Z 
+2026-12-06T19:46:49.8189797Z HEAD is now at 7ad57ecd Merge 7c67fc5cd3c2befbbde1be1018539bd39bed5849 into d0a4b7cd843dc073f4944eca404cb9cf58390f24
+2026-12-06T19:46:49.8197073Z ##[endgroup]
+2026-12-06T19:46:49.8235299Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T19:46:49.8254373Z 7ad57ecd499f26f34e1c13f994fdf58aa9c56d15
+2026-12-06T19:46:49.8421669Z ##[group]Run case "$EVENT" in
+2026-12-06T19:46:49.8422106Z [36;1mcase "$EVENT" in[0m
+2026-12-06T19:46:49.8422544Z [36;1m  workflow_dispatch) python3 tests/differential/ci/select_routes.py --all --only "$ONLY" ;;[0m
+2026-12-06T19:46:49.8423034Z [36;1m  schedule) python3 tests/differential/ci/select_routes.py --all ;;[0m
+2026-12-06T19:46:49.8423510Z [36;1m  pull_request) python3 tests/differential/ci/select_routes.py --base "$PR_BASE" --head HEAD ;;[0m
+2026-12-06T19:46:49.8424017Z [36;1m  *) python3 tests/differential/ci/select_routes.py --base "$PUSH_BEFORE" --head HEAD ;;[0m
+2026-12-06T19:46:49.8424560Z [36;1mesac[0m
+2026-12-06T19:46:50.2441204Z shell: /usr/bin/bash -e {0}
+2026-12-06T19:46:50.2441658Z env:
+2026-12-06T19:46:50.2441923Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T19:46:50.2442259Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T19:46:50.2442635Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T19:46:50.2443095Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T19:46:50.2443382Z   EVENT: pull_request
+2026-12-06T19:46:50.2443604Z   ONLY: 
+2026-12-06T19:46:50.2443867Z   PR_BASE: d0a4b7cd843dc073f4944eca404cb9cf58390f24
+2026-12-06T19:46:50.2444178Z   PUSH_BEFORE: 06eb0f51d735decebc2c5efb1ddfa35ed75ad283
+2026-12-06T19:46:50.2444496Z ##[endgroup]
+2026-12-06T19:46:50.2874798Z все маршруты: изменились раннер, workflow, каталог или плеер (22) · достижения · D1–D5
+2026-12-06T19:46:50.3034673Z Post job cleanup.
+2026-12-06T19:46:50.3709204Z [command]/usr/bin/git version
+2026-12-06T19:46:50.3722328Z git version 2.56.1
+2026-12-06T19:46:50.3747152Z Temporarily overriding HOME='/home/runner/work/_temp/d34dc252-178c-44d8-b5c4-f866ccb49f3d' before making global git config changes
+2026-12-06T19:46:50.3748670Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T19:46:50.3751322Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T19:46:50.3783528Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T19:46:50.3806481Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T19:46:50.3988933Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T19:46:50.4012258Z http.https://github.com/.extraheader
+2026-12-06T19:46:50.4017555Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T19:46:50.4045454Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T19:46:50.4217144Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T19:46:50.4239382Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T19:46:50.4540423Z Evaluate and set job outputs
+2026-12-06T19:46:50.4556566Z Set output 'matrix'
+2026-12-06T19:46:50.4558360Z Set output 'count'
+2026-12-06T19:46:50.4558879Z Set output 'reason'
+2026-12-06T19:46:50.4559220Z Set output 'achievements'
+2026-12-06T19:46:50.4559519Z Set output 'save_load'
+2026-12-06T19:46:50.4559831Z Set output 'build'
+2026-12-06T19:46:50.4560340Z Cleaning up orphan processes
+2026-12-06T19:46:50.4822346Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,202 @@
+﻿2026-12-06T19:46:41.1313102Z Current runner version: '2.338.2'
+2026-12-06T19:46:41.1346889Z ##[group]Runner Image Provisioner
+2026-12-06T19:46:41.1347977Z Hosted Compute Agent
+2026-12-06T19:46:41.1348770Z Version: 20261111.635
+2026-12-06T19:46:41.1349624Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T19:46:41.1350581Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T19:46:41.1351802Z Worker ID: {95a77a85-ca82-43fa-a59e-869d448c9913}
+2026-12-06T19:46:41.1352746Z Region: eastus3
+2026-12-06T19:46:41.1353408Z Cloud: Azure
+2026-12-06T19:46:41.1354143Z ##[endgroup]
+2026-12-06T19:46:41.1356182Z ##[group]Operating System
+2026-12-06T19:46:41.1357142Z Ubuntu
+2026-12-06T19:46:41.1357822Z 24.04.5
+2026-12-06T19:46:41.1358461Z LTS
+2026-12-06T19:46:41.1359164Z ##[endgroup]
+2026-12-06T19:46:41.1359871Z ##[group]Runner Image
+2026-12-06T19:46:41.1360692Z Image: ubuntu-24.04
+2026-12-06T19:46:41.1361617Z Version: 20261129.29.1
+2026-12-06T19:46:41.1363419Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T19:46:41.1365384Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T19:46:41.1366745Z ##[endgroup]
+2026-12-06T19:46:41.1368188Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T19:46:41.1371088Z Contents: read
+2026-12-06T19:46:41.1372101Z Metadata: read
+2026-12-06T19:46:41.1372873Z ##[endgroup]
+2026-12-06T19:46:41.1376050Z Secret source: Actions
+2026-12-06T19:46:41.1377267Z Cache mode: write
+2026-12-06T19:46:41.1378475Z Prepare workflow directory
+2026-12-06T19:46:41.2027407Z Prepare all required actions
+2026-12-06T19:46:41.2127372Z Getting action download info
+2026-12-06T19:46:41.4292584Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T19:46:41.6544911Z Complete job name: Validate route definitions
+2026-12-06T19:46:41.7386102Z ##[group]Run actions/checkout@v4
+2026-12-06T19:46:41.7386914Z with:
+2026-12-06T19:46:41.7387409Z   repository: Antokolos/NLBNavigator
+2026-12-06T19:46:41.7391300Z   token: ***
+2026-12-06T19:46:41.7392280Z   ssh-strict: true
+2026-12-06T19:46:41.7392817Z   ssh-user: git
+2026-12-06T19:46:41.7393325Z   persist-credentials: true
+2026-12-06T19:46:41.7394095Z   clean: true
+2026-12-06T19:46:41.7394760Z   sparse-checkout-cone-mode: true
+2026-12-06T19:46:41.7395603Z   fetch-depth: 1
+2026-12-06T19:46:41.7396418Z   fetch-tags: false
+2026-12-06T19:46:41.7396946Z   show-progress: true
+2026-12-06T19:46:41.7397450Z   lfs: false
+2026-12-06T19:46:41.7397912Z   submodules: false
+2026-12-06T19:46:41.7398471Z   set-safe-directory: true
+2026-12-06T19:46:41.7399031Z   allow-unsafe-pr-checkout: false
+2026-12-06T19:46:41.7400024Z env:
+2026-12-06T19:46:41.7400564Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T19:46:41.7401562Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T19:46:41.7402908Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T19:46:41.7403797Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T19:46:41.7404450Z ##[endgroup]
+2026-12-06T19:46:41.9937491Z Syncing repository: Antokolos/NLBNavigator
+2026-12-06T19:46:41.9941988Z ##[group]Getting Git version info
+2026-12-06T19:46:41.9943439Z Working directory is '/home/runner/work/NLBNavigator/NLBNavigator'
+2026-12-06T19:46:41.9945187Z [command]/usr/bin/git version
+2026-12-06T19:46:42.0023618Z git version 2.56.1
+2026-12-06T19:46:42.0046964Z ##[endgroup]
+2026-12-06T19:46:42.0062001Z Temporarily overriding HOME='/home/runner/work/_temp/949927b8-dc5a-4d53-8887-ba309eaa21c4' before making global git config changes
+2026-12-06T19:46:42.0064291Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T19:46:42.0068784Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T19:46:42.0123631Z Deleting the contents of '/home/runner/work/NLBNavigator/NLBNavigator'
+2026-12-06T19:46:42.0128357Z ##[group]Initializing the repository
+2026-12-06T19:46:42.0130980Z [command]/usr/bin/git init /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T19:46:42.0234818Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T19:46:42.0236844Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T19:46:42.0238170Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T19:46:42.0239380Z hint: call:
+2026-12-06T19:46:42.0240211Z hint:
+2026-12-06T19:46:42.0241227Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T19:46:42.0242332Z hint:
+2026-12-06T19:46:42.0243178Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T19:46:42.0244749Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T19:46:42.0245926Z hint:
+2026-12-06T19:46:42.0246534Z hint: 	git branch -m <name>
+2026-12-06T19:46:42.0247121Z hint:
+2026-12-06T19:46:42.0247906Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T19:46:42.0249305Z Initialized empty Git repository in /home/runner/work/NLBNavigator/NLBNavigator/.git/
+2026-12-06T19:46:42.0253861Z [command]/usr/bin/git remote add origin https://github.com/Antokolos/NLBNavigator
+2026-12-06T19:46:42.0319123Z ##[endgroup]
+2026-12-06T19:46:42.0320651Z ##[group]Disabling automatic garbage collection
+2026-12-06T19:46:42.0323311Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T19:46:42.0363828Z ##[endgroup]
+2026-12-06T19:46:42.0364864Z ##[group]Setting up auth
+2026-12-06T19:46:42.0371496Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T19:46:42.0417772Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T19:46:42.0769450Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T19:46:42.0819156Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T19:46:42.1044192Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T19:46:42.1083965Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T19:46:42.1275995Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T19:46:42.1318927Z ##[endgroup]
+2026-12-06T19:46:42.1320610Z ##[group]Fetching the repository
+2026-12-06T19:46:42.1331139Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +7ad57ecd499f26f34e1c13f994fdf58aa9c56d15:refs/remotes/pull/84/merge
+2026-12-06T19:46:42.5786573Z From https://github.com/Antokolos/NLBNavigator
+2026-12-06T19:46:42.5790009Z  * [new ref]         7ad57ecd499f26f34e1c13f994fdf58aa9c56d15 -> pull/84/merge
+2026-12-06T19:46:42.5797108Z ##[endgroup]
+2026-12-06T19:46:42.5799687Z ##[group]Determining the checkout info
+2026-12-06T19:46:42.5802486Z ##[endgroup]
+2026-12-06T19:46:42.5804657Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T19:46:42.5872004Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T19:46:42.5904374Z ##[group]Checking out the ref
+2026-12-06T19:46:42.5907127Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/84/merge
+2026-12-06T19:46:42.6259748Z Note: switching to 'refs/remotes/pull/84/merge'.
+2026-12-06T19:46:42.6260815Z 
+2026-12-06T19:46:42.6262006Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T19:46:42.6264551Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T19:46:42.6267417Z state without impacting any branches by switching back to a branch.
+2026-12-06T19:46:42.6268898Z 
+2026-12-06T19:46:42.6270292Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T19:46:42.6273180Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T19:46:42.6274627Z 
+2026-12-06T19:46:42.6275351Z   git switch -c <new-branch-name>
+2026-12-06T19:46:42.6276499Z 
+2026-12-06T19:46:42.6277365Z Or undo this operation with:
+2026-12-06T19:46:42.6278576Z 
+2026-12-06T19:46:42.6279259Z   git switch -
+2026-12-06T19:46:42.6280144Z 
+2026-12-06T19:46:42.6281845Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T19:46:42.6283925Z 
+2026-12-06T19:46:42.6286318Z HEAD is now at 7ad57ec Merge 7c67fc5cd3c2befbbde1be1018539bd39bed5849 into d0a4b7cd843dc073f4944eca404cb9cf58390f24
+2026-12-06T19:46:42.6292311Z ##[endgroup]
+2026-12-06T19:46:42.6318143Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T19:46:42.6345080Z 7ad57ecd499f26f34e1c13f994fdf58aa9c56d15
+2026-12-06T19:46:42.6626315Z ##[group]Run python3 -m py_compile tests/differential/run_route.py tests/differential/validate_catalog.py \
+2026-12-06T19:46:42.6630013Z [36;1mpython3 -m py_compile tests/differential/run_route.py tests/differential/validate_catalog.py \[0m
+2026-12-06T19:46:42.6633190Z [36;1m  tests/differential/ci/*.py tests/differential/check_wolfman_achievement.py[0m
+2026-12-06T19:46:42.6635658Z [36;1mpython3 -m json.tool tests/differential/catalog.json > /dev/null[0m
+2026-12-06T19:46:42.6638296Z [36;1mfor route in tests/differential/routes/*.json tests/differential/routes/fragments/*.json \[0m
+2026-12-06T19:46:42.6640638Z [36;1m    tests/differential/examples/*.json; do[0m
+2026-12-06T19:46:42.6642408Z [36;1m  [ -e "$route" ] || continue[0m
+2026-12-06T19:46:42.6643922Z [36;1m  python3 -m json.tool "$route" > /dev/null[0m
+2026-12-06T19:46:42.6645416Z [36;1mdone[0m
+2026-12-06T19:46:42.6646748Z [36;1mfor route in tests/differential/examples/*.json; do[0m
+2026-12-06T19:46:42.6648585Z [36;1m  [ -e "$route" ] || continue[0m
+2026-12-06T19:46:42.6650479Z [36;1m  python3 tests/differential/run_route.py --check --route "$route"[0m
+2026-12-06T19:46:42.6652484Z [36;1mdone[0m
+2026-12-06T19:46:42.6654063Z [36;1mpython3 -m unittest discover -s tests/differential -p 'test_*.py'[0m
+2026-12-06T19:46:42.6656224Z [36;1mpython3 tests/differential/validate_catalog.py[0m
+2026-12-06T19:46:42.6658286Z [36;1mpython3 -B tests/differential/check_wolfman_paired_save_load.py \[0m
+2026-12-06T19:46:42.6660321Z [36;1m  --check --output "$RUNNER_TEMP/save-load-specs"[0m
+2026-12-06T19:46:42.6662391Z [36;1mpython3 tests/differential/run_route.py --help > /dev/null[0m
+2026-12-06T19:46:42.6697164Z shell: /usr/bin/bash -e {0}
+2026-12-06T19:46:42.6698625Z env:
+2026-12-06T19:46:42.6699826Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T19:46:42.6701878Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T19:46:42.6703868Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T19:46:42.6705644Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T19:46:42.6707180Z ##[endgroup]
+2026-12-06T19:46:43.7637405Z Маршрут wolfman-police-hospital-doctor-advance: OK (7 шагов)
+2026-12-06T19:46:43.8237767Z Маршрут wolfman-police-hospital-doctor-choose: OK (7 шагов)
+2026-12-06T19:46:45.2875465Z [INSTEAD] starting step 1/1: title
+2026-12-06T19:46:45.2876569Z [INSTEAD] cleanup: begin
+2026-12-06T19:46:45.2878140Z [INSTEAD] cleanup: process logs closed
+2026-12-06T19:46:45.2937272Z [INSTEAD] cleanup: begin
+2026-12-06T19:46:45.2938371Z [INSTEAD] cleanup: process logs closed
+2026-12-06T19:46:45.3134523Z baseline: failed
+2026-12-06T19:46:45.3135531Z corpse-baseline: failed
+2026-12-06T19:46:45.3140703Z ending: passed
+2026-12-06T19:46:45.3146649Z cycles: blocked
+2026-12-06T19:46:45.3152320Z a0-write: blocked
+2026-12-06T19:46:45.3157756Z a1-roundtrip: blocked
+2026-12-06T19:46:45.3162985Z b2-roundtrip: blocked
+2026-12-06T19:46:45.3168515Z b3-roundtrip: blocked
+2026-12-06T19:46:45.3174775Z missing-slot: blocked
+2026-12-06T19:46:45.3180413Z choices-live: blocked
+2026-12-06T19:46:45.3187187Z a0-restart: blocked
+2026-12-06T19:46:45.3192915Z resave: blocked
+2026-12-06T19:46:45.3203449Z a1-restart: blocked
+2026-12-06T19:46:45.3208848Z b2-restart: blocked
+2026-12-06T19:46:45.3213849Z b3-restart: blocked
+2026-12-06T19:46:45.3218469Z choices-restart-doctor: blocked
+2026-12-06T19:46:45.3223202Z choices-restart-corpse: blocked
+2026-12-06T19:46:45.4350080Z baseline: passed
+2026-12-06T19:46:45.4350823Z a0-write: failed
+2026-12-06T19:46:45.4372689Z a0-restart: blocked
+2026-12-06T19:46:55.9496184Z ..............................................................................................ss..........sssss...............................................s....s.s............................................................................sssssssssss.......
+2026-12-06T19:46:55.9497958Z ----------------------------------------------------------------------
+2026-12-06T19:46:55.9499781Z Ran 260 tests in 11.961s
+2026-12-06T19:46:55.9500226Z 
+2026-12-06T19:46:55.9502451Z OK (skipped=21)
+2026-12-06T19:46:56.0113409Z Catalog OK: 7 books, 6 paired INSTEAD exports, 1 unpaired book, 22 routes.
+2026-12-06T19:46:56.0114490Z wolfman, INSTEAD export, base theme pins and registered routes are valid.
+2026-12-06T19:46:56.0857020Z Валидных фаз: 17
+2026-12-06T19:46:56.1727014Z Post job cleanup.
+2026-12-06T19:46:56.2574433Z [command]/usr/bin/git version
+2026-12-06T19:46:56.2621772Z git version 2.56.1
+2026-12-06T19:46:56.2664547Z Temporarily overriding HOME='/home/runner/work/_temp/b0e22408-8bc4-4aa2-a463-13a363888479' before making global git config changes
+2026-12-06T19:46:56.2665801Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T19:46:56.2670638Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T19:46:56.2711765Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T19:46:56.2746736Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T19:46:56.2976974Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T19:46:56.3007777Z http.https://github.com/.extraheader
+2026-12-06T19:46:56.3026743Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T19:46:56.3076580Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T19:46:56.3324460Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T19:46:56.3363247Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T19:46:56.3750574Z Cleaning up orphan processes
+2026-12-06T19:46:56.4110187Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
