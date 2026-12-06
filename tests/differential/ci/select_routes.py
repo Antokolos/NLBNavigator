@@ -17,10 +17,10 @@ NLBSdl, NLBAudioSDL, thirdparty; CMakeLists.txt) или файлы CI — все
 Полностью документационный PR (все изменения — .md) не запускает ничего: это и есть безопасный
 случай оптимизации.
 
-Проверка сохранения достижений (`check_wolfman_achievement.py`) нужна: при полном ручном и
-плановом прогоне; при изменениях самого теста, его маршрута, плеера и раннера (то же, что «все
-маршруты»), платформенного слоя (`Source/NLBPlatforms/`, выдача достижений), валидатора state-log
-и фрагментов, от которых зависит маршрут теста. Документы её не включают.
+Проверка сохранения достижений (`check_wolfman_achievement.py`) нужна при полном ручном и
+плановом прогоне, при изменениях самого теста, его маршрута и префиксов, плеера и раннера
+(то же, что «все маршруты») и платформенного слоя (`Source/NLBPlatforms/`, выдача достижений).
+Документы её не включают.
 
 Пишет в $GITHUB_OUTPUT (или в stdout): matrix={"include": [...]}, count=N,
 achievements=true|false, save_load=true|false, build=true|false и reason.
@@ -52,26 +52,25 @@ ALL_PREFIXES = (
     "tests/differential/ci/",
     "tests/differential/catalog.json",
     "tests/differential/run_route.py",
+    "tests/differential/instead_x11.py",
     "tests/differential/route_validation.py",
     "tests/differential/instead_trace.lua",
+    "tools/check_state_log.py",
 )
 
 # Проверка сохранения достижений: сам тест и его маршрут меняются — проверка нужна; маршрут
 # теста не входит в ALL_PREFIXES, поэтому изменение только теста не выбирает обычных маршрутов.
 ACHIEVEMENT_TEST = "tests/differential/check_wolfman_achievement.py"
 ACHIEVEMENT_ROUTE = "tests/differential/routes/wolfman-guard-low-wolfiness-escape.json"
-# Плеер и раннер — через ALL_PREFIXES; дополнительно: платформенный слой (выдача достижений в
-# PlatformBridge/PlatformServices) и валидатор state-log, которым проверяются прогоны теста.
+# Плеер, раннер и его валидатор state-log — через ALL_PREFIXES. Отдельно учитываем платформенный слой.
 ACHIEVEMENT_EXTRA_PREFIXES = (
     "Source/NLBPlatforms/",
-    "tools/check_state_log.py",
 )
 SAVE_LOAD_INPUTS = {
     "tests/differential/check_wolfman_paired_save_load.py",
     "tests/differential/wolfman_save_load_cases.py",
     "tests/differential/save_load_semantics.py",
     "tests/differential/save_load_process.py",
-    "tests/differential/instead_x11.py",
     "tools/cloud/dependencies.lock",
 }
 SAVE_LOAD_ROUTES = tuple(ROUTES_DIR + name + ".json" for name in (

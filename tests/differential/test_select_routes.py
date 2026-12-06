@@ -99,10 +99,11 @@ class SelectAchievementsTest(unittest.TestCase):
         self.assertTrue(achievements)
         self.assertEqual([r["id"] for r in chosen], ["wolfman-guard-low-wolfiness-escape"])
 
-    def test_platform_layer_and_validator_need_only_achievements(self):
-        for changed in ("Source/NLBPlatforms/Steam.cpp", "tools/check_state_log.py"):
-            self.assertEqual(select_routes.select(ROUTES, [changed])[0], [], changed)
-            self.assertTrue(select_routes.select(ROUTES, [changed])[2], changed)
+    def test_platform_layer_needs_achievements_without_story_routes(self):
+        chosen, _, achievements, save_load = select_routes.select(ROUTES, ["Source/NLBPlatforms/Steam.cpp"])
+        self.assertEqual(chosen, [])
+        self.assertTrue(achievements)
+        self.assertTrue(save_load)
 
     def test_unrelated_changes_need_nothing(self):
         for changed in ("android/app/build.gradle", "integrations/godot/src/register_types.cpp",
@@ -198,10 +199,34 @@ class PullRequestDocsOnlyRegressionTest(unittest.TestCase):
         self.assertEqual(values["achievements"], "true")
         self.assertEqual(values["build"], "true")
 
+    def test_shared_runner_dependencies_enable_the_full_suite(self):
+        for path in ("tests/differential/instead_x11.py", "tools/check_state_log.py"):
+            with self.subTest(path=path):
+                values = self.run_main(["--base", "base", "--head", "head"], [path])
+                self.assertEqual(values["count"], "22")
+                self.assertEqual(values["achievements"], "true")
+                self.assertEqual(values["save_load"], "true")
+                self.assertEqual(values["build"], "true")
+
+    def test_removed_or_renamed_instead_x11_still_enables_the_full_suite(self):
+        before = "tests/differential/instead_x11.py"
+        after = "tests/differential/ввод X11.md"
+        for paths in ([before], [before, after]):
+            with self.subTest(paths=paths):
+                result = subprocess.CompletedProcess([], 0, ("\0".join(paths) + "\0").encode(), b"")
+                with mock.patch.object(select_routes.subprocess, "run", return_value=result):
+                    changed = select_routes.changed_files("before", "after")
+                self.assertEqual(changed, paths)
+                values = self.run_main(["--base", "before", "--head", "after"], changed)
+                self.assertEqual(values["count"], "22")
+                self.assertEqual(values["achievements"], "true")
+                self.assertEqual(values["save_load"], "true")
+                self.assertEqual(values["build"], "true")
+
     def test_every_matrix_dependency_selects_the_matrix(self):
         prefix = "tests/differential/routes/fragments/wolfman-forest-wolfiness-one-to-page"
         for changed in (*select_routes.SAVE_LOAD_INPUTS, *select_routes.SAVE_LOAD_ROUTES,
-                        f"{prefix}20.json", f"{prefix}29.json", "tools/check_state_log.py",
+                        f"{prefix}20.json", f"{prefix}29.json",
                         "Source/NLBPlatforms/Steam.cpp", "tests/differential/ci/save_load_results.py"):
             with self.subTest(changed=changed):
                 values = self.run_main(["--base", "base", "--head", "head"], [changed])
