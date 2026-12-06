@@ -9,8 +9,8 @@ expected_rejection, 34 исхода и 16 сравнений. Перенесён
 Передать результат Ревьюеру для независимой сверки. Решения о Ready и merge принимает Владелец.
 [Попытка 1](https://github.com/Antokolos/NLBNavigator/actions/runs/47584561274/attempts/1) · [Сверка CI](ci/ci-readback.md)
 
-Ревьюеру для независимой проверки: скачать оригинальный ZIP Actions, сверить
-SHA-256 с GitHub digest, проверить launch/xvfb-transport и первичные stderr
+Для независимой проверки Ревьюеру нужно скачать оригинальный ZIP Actions, сверить
+SHA-256 с GitHub digest и проверить launch/xvfb-transport и первичные stderr
 D5a обоих движков. Подтвердить exit 37 и очистку в preflight, exit 1 и
 раздельные потоки в D5a, вспомогательную проверку SDL и X11 для INSTEAD.
 Сверить четыре сценария достижений и вердикты Report и Differential gate.
