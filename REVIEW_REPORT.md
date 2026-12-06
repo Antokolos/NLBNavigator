@@ -46,3 +46,9 @@ SDL подтвердил state log. Трасса xdotool подтвердила 
 
 Исторические логи CI №286 сохранены в отдельной ветке диагностики.
 [Первичная диагностика CI №286](https://github.com/Antokolos/NLBNavigator/blob/05765ec23c1cdd47dd850de0e28b9b1c84b399a5/REVIEW_REPORT.md)
+
+## Первая штатная попытка CI №287
+
+Результат GitHub Actions — success, итог сверки — PASS. Checkout CI — `4900b0b5f3a7533a6f32d793b427da1fe8f10cf8`. [Попытка 1](https://github.com/Antokolos/NLBNavigator/actions/runs/47584561274/attempts/1) · [Метаданные и журналы CI](ci/ci-readback.md) · [Оригинальный ZIP](https://github.com/Antokolos/NLBNavigator/actions/runs/47584561274/artifacts/15960382877)
+
+Доступ к исходному ZIP из текущей среды описан в архивной сверке. [Архивная сверка](ci/archive-readback.log)

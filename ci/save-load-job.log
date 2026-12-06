@@ -1,0 +1,398 @@
+﻿2026-12-05T23:56:51.9500840Z Current runner version: '2.338.2'
+2026-12-05T23:56:51.9526260Z ##[group]Runner Image Provisioner
+2026-12-05T23:56:51.9527135Z Hosted Compute Agent
+2026-12-05T23:56:51.9527724Z Version: 20261111.635
+2026-12-05T23:56:51.9528795Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-05T23:56:51.9529667Z Build Date: 2026-11-11T01:49:01Z
+2026-12-05T23:56:51.9530473Z Worker ID: {5b7bc40f-d7a0-40e7-9ded-12f28dfc6604}
+2026-12-05T23:56:51.9531241Z Region: northcentralus
+2026-12-05T23:56:51.9531867Z Cloud: Azure
+2026-12-05T23:56:51.9532497Z ##[endgroup]
+2026-12-05T23:56:51.9534030Z ##[group]Operating System
+2026-12-05T23:56:51.9534786Z Ubuntu
+2026-12-05T23:56:51.9535350Z 24.04.5
+2026-12-05T23:56:51.9535865Z LTS
+2026-12-05T23:56:51.9536501Z ##[endgroup]
+2026-12-05T23:56:51.9537075Z ##[group]Runner Image
+2026-12-05T23:56:51.9537714Z Image: ubuntu-24.04
+2026-12-05T23:56:51.9538360Z Version: 20261129.29.1
+2026-12-05T23:56:51.9539955Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-05T23:56:51.9541625Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-05T23:56:51.9542620Z ##[endgroup]
+2026-12-05T23:56:51.9544123Z ##[group]GITHUB_TOKEN Permissions
+2026-12-05T23:56:51.9546830Z Contents: read
+2026-12-05T23:56:51.9547888Z Metadata: read
+2026-12-05T23:56:51.9549164Z ##[endgroup]
+2026-12-05T23:56:51.9552203Z Secret source: Actions
+2026-12-05T23:56:51.9553877Z Cache mode: write
+2026-12-05T23:56:51.9555313Z Prepare workflow directory
+2026-12-05T23:56:52.0339638Z Prepare all required actions
+2026-12-05T23:56:52.0446340Z Getting action download info
+2026-12-05T23:56:52.2749637Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-05T23:56:52.4393206Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+2026-12-05T23:56:52.7441482Z Download action repository 'actions/cache@v4' (SHA:0057852bfaa89a56745cba8c7296529d2fc39830)
+2026-12-05T23:56:52.8915839Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-05T23:56:53.1475937Z Complete job name: Wolfman D1–D5
+2026-12-05T23:56:53.2490700Z ##[group]Run actions/checkout@v4
+2026-12-05T23:56:53.2492058Z with:
+2026-12-05T23:56:53.2492940Z   repository: Antokolos/NLBNavigator
+2026-12-05T23:56:53.2498122Z   token: ***
+2026-12-05T23:56:53.2498884Z   ssh-strict: true
+2026-12-05T23:56:53.2499391Z   ssh-user: git
+2026-12-05T23:56:53.2499892Z   persist-credentials: true
+2026-12-05T23:56:53.2500437Z   clean: true
+2026-12-05T23:56:53.2500937Z   sparse-checkout-cone-mode: true
+2026-12-05T23:56:53.2501511Z   fetch-depth: 1
+2026-12-05T23:56:53.2501988Z   fetch-tags: false
+2026-12-05T23:56:53.2502474Z   show-progress: true
+2026-12-05T23:56:53.2502974Z   lfs: false
+2026-12-05T23:56:53.2503437Z   submodules: false
+2026-12-05T23:56:53.2503940Z   set-safe-directory: true
+2026-12-05T23:56:53.2504491Z   allow-unsafe-pr-checkout: false
+2026-12-05T23:56:53.2505484Z env:
+2026-12-05T23:56:53.2506013Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T23:56:53.2506762Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T23:56:53.2507578Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:56:53.2508338Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T23:56:53.2509288Z   PYTHON: /usr/bin/python3
+2026-12-05T23:56:53.2510063Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T23:56:53.2510877Z ##[endgroup]
+2026-12-05T23:56:53.5390192Z Syncing repository: Antokolos/NLBNavigator
+2026-12-05T23:56:53.5392378Z ##[group]Getting Git version info
+2026-12-05T23:56:53.5393414Z Working directory is '/home/runner/work/NLBNavigator/NLBNavigator'
+2026-12-05T23:56:53.5394843Z [command]/usr/bin/git version
+2026-12-05T23:56:53.6468791Z git version 2.56.1
+2026-12-05T23:56:53.6496911Z ##[endgroup]
+2026-12-05T23:56:53.6512978Z Temporarily overriding HOME='/home/runner/work/_temp/22a1afcc-6c4f-449c-9077-73c218f29046' before making global git config changes
+2026-12-05T23:56:53.6516480Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-05T23:56:53.6519816Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-05T23:56:53.6574903Z Deleting the contents of '/home/runner/work/NLBNavigator/NLBNavigator'
+2026-12-05T23:56:53.6579536Z ##[group]Initializing the repository
+2026-12-05T23:56:53.6584545Z [command]/usr/bin/git init /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-05T23:56:53.6685604Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-05T23:56:53.6687598Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-05T23:56:53.6689619Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-05T23:56:53.6690984Z hint: call:
+2026-12-05T23:56:53.6692170Z hint:
+2026-12-05T23:56:53.6693305Z hint: 	git config --global init.defaultBranch <name>
+2026-12-05T23:56:53.6694913Z hint:
+2026-12-05T23:56:53.6696618Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-05T23:56:53.6699138Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-05T23:56:53.6701223Z hint:
+2026-12-05T23:56:53.6702643Z hint: 	git branch -m <name>
+2026-12-05T23:56:53.6703999Z hint:
+2026-12-05T23:56:53.6705180Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-05T23:56:53.6706867Z Initialized empty Git repository in /home/runner/work/NLBNavigator/NLBNavigator/.git/
+2026-12-05T23:56:53.6723253Z [command]/usr/bin/git remote add origin https://github.com/Antokolos/NLBNavigator
+2026-12-05T23:56:53.6800738Z ##[endgroup]
+2026-12-05T23:56:53.6803293Z ##[group]Disabling automatic garbage collection
+2026-12-05T23:56:53.6805414Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-05T23:56:53.6842307Z ##[endgroup]
+2026-12-05T23:56:53.6844424Z ##[group]Setting up auth
+2026-12-05T23:56:53.6846218Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-05T23:56:53.6893117Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-05T23:56:53.7323818Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-05T23:56:53.7368724Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-05T23:56:53.7656144Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-05T23:56:53.7702118Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-05T23:56:53.7942817Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-05T23:56:53.7993462Z ##[endgroup]
+2026-12-05T23:56:53.7995256Z ##[group]Fetching the repository
+2026-12-05T23:56:53.8006608Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +4900b0b5f3a7533a6f32d793b427da1fe8f10cf8:refs/remotes/pull/84/merge
+2026-12-05T23:56:54.1234437Z From https://github.com/Antokolos/NLBNavigator
+2026-12-05T23:56:54.1237390Z  * [new ref]         4900b0b5f3a7533a6f32d793b427da1fe8f10cf8 -> pull/84/merge
+2026-12-05T23:56:54.1243688Z ##[endgroup]
+2026-12-05T23:56:54.1246493Z ##[group]Determining the checkout info
+2026-12-05T23:56:54.1249783Z ##[endgroup]
+2026-12-05T23:56:54.1260562Z [command]/usr/bin/git sparse-checkout disable
+2026-12-05T23:56:54.1326428Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-05T23:56:54.1368185Z ##[group]Checking out the ref
+2026-12-05T23:56:54.1371308Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/84/merge
+2026-12-05T23:56:54.1802166Z Note: switching to 'refs/remotes/pull/84/merge'.
+2026-12-05T23:56:54.1803303Z 
+2026-12-05T23:56:54.1804235Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-05T23:56:54.1806440Z changes and commit them, and you can discard any commits you make in this
+2026-12-05T23:56:54.1808864Z state without impacting any branches by switching back to a branch.
+2026-12-05T23:56:54.1810321Z 
+2026-12-05T23:56:54.1811346Z If you want to create a new branch to retain commits you create, you may
+2026-12-05T23:56:54.1813816Z do so (now or later) by using -c with the switch command. Example:
+2026-12-05T23:56:54.1815190Z 
+2026-12-05T23:56:54.1815695Z   git switch -c <new-branch-name>
+2026-12-05T23:56:54.1816629Z 
+2026-12-05T23:56:54.1817200Z Or undo this operation with:
+2026-12-05T23:56:54.1818240Z 
+2026-12-05T23:56:54.1818923Z   git switch -
+2026-12-05T23:56:54.1819594Z 
+2026-12-05T23:56:54.1820704Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-05T23:56:54.1822317Z 
+2026-12-05T23:56:54.1824169Z HEAD is now at 4900b0b Merge 06eb0f51d735decebc2c5efb1ddfa35ed75ad283 into d0a4b7cd843dc073f4944eca404cb9cf58390f24
+2026-12-05T23:56:54.1830068Z ##[endgroup]
+2026-12-05T23:56:54.1870751Z [command]/usr/bin/git log -1 --format=%H
+2026-12-05T23:56:54.1905767Z 4900b0b5f3a7533a6f32d793b427da1fe8f10cf8
+2026-12-05T23:56:54.2248637Z ##[group]Run actions/download-artifact@v4
+2026-12-05T23:56:54.2250624Z with:
+2026-12-05T23:56:54.2252058Z   name: nlb-sdl-binary
+2026-12-05T23:56:54.2253738Z   merge-multiple: false
+2026-12-05T23:56:54.2255493Z   repository: Antokolos/NLBNavigator
+2026-12-05T23:56:54.2257470Z   run-id: 47584561274
+2026-12-05T23:56:54.2259199Z env:
+2026-12-05T23:56:54.2260831Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T23:56:54.2263420Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T23:56:54.2266133Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:56:54.2268166Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T23:56:54.2269832Z   PYTHON: /usr/bin/python3
+2026-12-05T23:56:54.2271453Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T23:56:54.2273230Z ##[endgroup]
+2026-12-05T23:56:54.3863875Z Downloading single artifact
+2026-12-05T23:56:54.4054135Z (node:2309) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T23:56:54.4057581Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T23:56:54.5381106Z Preparing to download the following artifacts:
+2026-12-05T23:56:54.5384056Z - nlb-sdl-binary (ID: 15960455419, Size: 3772114, Expected Digest: sha256:e5d6e9e422c8dc999a18aaa9f4821fe83f35e86d5f0ee5058ce4e858faff67a2)
+2026-12-05T23:56:54.6995509Z Redirecting to blob download url: https://productionresultssa14.blob.core.windows.net/actions-results/7fcc5ef6-7389-8107-8a7f-da1a97a60b70/workflow-job-run-a213ee4f-85ad-5499-8298-19c7b62430a3/artifacts/57353635550956cad7d87f51049b2fd82ccc0df28b24886ddc12f210ff8d24e5.zip
+2026-12-05T23:56:54.7004857Z Starting download of artifact to: /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-05T23:56:54.8464775Z (node:2309) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-05T23:56:55.1361450Z SHA256 digest of downloaded artifact is e5d6e9e422c8dc999a18aaa9f4821fe83f35e86d5f0ee5058ce4e858faff67a2
+2026-12-05T23:56:55.1365780Z Artifact download completed successfully.
+2026-12-05T23:56:55.1368057Z Total of 1 artifact(s) downloaded
+2026-12-05T23:56:55.1370422Z Download artifact has finished successfully
+2026-12-05T23:56:55.1591805Z ##[group]Run "$PYTHON" -B - <<'PY'
+2026-12-05T23:56:55.1592741Z [36;1m"$PYTHON" -B - <<'PY'[0m
+2026-12-05T23:56:55.1593484Z [36;1mimport hashlib[0m
+2026-12-05T23:56:55.1594377Z [36;1mimport json[0m
+2026-12-05T23:56:55.1594940Z [36;1mimport os[0m
+2026-12-05T23:56:55.1595533Z [36;1mfrom pathlib import Path[0m
+2026-12-05T23:56:55.1596307Z [36;1mimport subprocess[0m
+2026-12-05T23:56:55.1596939Z [36;1m[0m
+2026-12-05T23:56:55.1598051Z [36;1mcheckout = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()[0m
+2026-12-05T23:56:55.1599815Z [36;1massert checkout == os.environ["GITHUB_SHA"][0m
+2026-12-05T23:56:55.1600943Z [36;1mwith Path("build/nlb_sdl").open("rb") as binary:[0m
+2026-12-05T23:56:55.1602242Z [36;1m    digest = hashlib.file_digest(binary, "sha256").hexdigest()[0m
+2026-12-05T23:56:55.1603508Z [36;1massert digest == os.environ["PLAYER_SHA256"][0m
+2026-12-05T23:56:55.1604916Z [36;1massert json.loads(Path("build/build-manifest.json").read_text()) == {[0m
+2026-12-05T23:56:55.1606404Z [36;1m    "checkout_sha": checkout, "player_sha256": digest,[0m
+2026-12-05T23:56:55.1607378Z [36;1m}[0m
+2026-12-05T23:56:55.1607861Z [36;1mPY[0m
+2026-12-05T23:56:55.1608360Z [36;1mchmod +x build/nlb_sdl[0m
+2026-12-05T23:56:55.1658710Z shell: /usr/bin/bash -e {0}
+2026-12-05T23:56:55.1659382Z env:
+2026-12-05T23:56:55.1659949Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T23:56:55.1661042Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T23:56:55.1662212Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:56:55.1663333Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T23:56:55.1664276Z   PYTHON: /usr/bin/python3
+2026-12-05T23:56:55.1665421Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T23:56:55.1666697Z ##[endgroup]
+2026-12-05T23:56:55.2337866Z ##[group]Run launch="$RUNNER_TEMP/wolfman-save-load/launch"
+2026-12-05T23:56:55.2339416Z [36;1mlaunch="$RUNNER_TEMP/wolfman-save-load/launch"[0m
+2026-12-05T23:56:55.2340407Z [36;1mmkdir -p "$launch"[0m
+2026-12-05T23:56:55.2341054Z [36;1m{[0m
+2026-12-05T23:56:55.2341590Z [36;1m  sudo apt-get update[0m
+2026-12-05T23:56:55.2342324Z [36;1m  sudo apt-get install -y \[0m
+2026-12-05T23:56:55.2343517Z [36;1m    python3-pil xvfb xauth xdotool imagemagick x11-utils openbox dbus \[0m
+2026-12-05T23:56:55.2345022Z [36;1m    build-essential cmake ninja-build pkg-config curl \[0m
+2026-12-05T23:56:55.2346889Z [36;1m    libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libluajit-5.1-dev zlib1g-dev \[0m
+2026-12-05T23:56:55.2349353Z [36;1m    libx11-6 libxext6 libxrandr2 libxcursor1 libxi6 libxinerama1 libxss1 libxkbcommon0 \[0m
+2026-12-05T23:56:55.2351321Z [36;1m    libwayland-client0 libwayland-cursor0 libwayland-egl1 libdecor-0-0 \[0m
+2026-12-05T23:56:55.2353205Z [36;1m    libegl1 libgl1 libdbus-1-3 libudev1 libasound2t64 libpulse0 libfreetype6[0m
+2026-12-05T23:56:55.2355020Z [36;1m  bash tests/differential/ci/build_instead.sh "$RUNNER_TEMP/wolfman-instead"[0m
+2026-12-05T23:56:55.2356376Z [36;1m} > "$launch/provision.log" 2>&1[0m
+2026-12-05T23:56:55.2404671Z shell: /usr/bin/bash -e {0}
+2026-12-05T23:56:55.2405317Z env:
+2026-12-05T23:56:55.2405881Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T23:56:55.2406945Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T23:56:55.2408236Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:56:55.2409811Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T23:56:55.2411307Z   PYTHON: /usr/bin/python3
+2026-12-05T23:56:55.2413189Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T23:56:55.2415372Z ##[endgroup]
+2026-12-05T23:57:34.8819896Z ##[group]Run "$PYTHON" -B - <<'PY'
+2026-12-05T23:57:34.8820309Z [36;1m"$PYTHON" -B - <<'PY'[0m
+2026-12-05T23:57:34.8820586Z [36;1mimport os[0m
+2026-12-05T23:57:34.8820810Z [36;1mimport sys[0m
+2026-12-05T23:57:34.8821078Z [36;1msys.path.insert(0, "tests/differential")[0m
+2026-12-05T23:57:34.8821468Z [36;1mfrom check_wolfman_paired_save_load import PINS[0m
+2026-12-05T23:57:34.8822128Z [36;1mwith open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:[0m
+2026-12-05T23:57:34.8822580Z [36;1m    for key, value in PINS.items():[0m
+2026-12-05T23:57:34.8822928Z [36;1m        print(f"{key}={value}", file=output)[0m
+2026-12-05T23:57:34.8823234Z [36;1mPY[0m
+2026-12-05T23:57:34.8871280Z shell: /usr/bin/bash -e {0}
+2026-12-05T23:57:34.8871573Z env:
+2026-12-05T23:57:34.8871961Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T23:57:34.8872354Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T23:57:34.8872908Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:57:34.8873286Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T23:57:34.8873621Z   PYTHON: /usr/bin/python3
+2026-12-05T23:57:34.8874012Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T23:57:34.8874434Z ##[endgroup]
+2026-12-05T23:57:35.0199079Z ##[group]Run actions/cache@v4
+2026-12-05T23:57:35.0199402Z with:
+2026-12-05T23:57:35.0199634Z   path: test-data
+2026-12-05T23:57:35.0200305Z   key: test-data-888b4b7a7a564693274f53341728ee9f3b4c2879-0db8d2c611faa596987baaf041763ef6c9282484-1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:57:35.0201019Z   enableCrossOsArchive: false
+2026-12-05T23:57:35.0201290Z   fail-on-cache-miss: false
+2026-12-05T23:57:35.0201540Z   lookup-only: false
+2026-12-05T23:57:35.0201765Z   save-always: false
+2026-12-05T23:57:35.0201979Z env:
+2026-12-05T23:57:35.0202209Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T23:57:35.0202587Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T23:57:35.0203003Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:57:35.0203378Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T23:57:35.0203708Z   PYTHON: /usr/bin/python3
+2026-12-05T23:57:35.0204121Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T23:57:35.0204536Z ##[endgroup]
+2026-12-05T23:57:35.1320809Z (node:5937) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-05T23:57:35.1321640Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-05T23:57:35.2496987Z Cache hit for: test-data-888b4b7a7a564693274f53341728ee9f3b4c2879-0db8d2c611faa596987baaf041763ef6c9282484-1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:57:35.2613760Z (node:5937) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-05T23:57:36.3863662Z Received 138412032 of 611206652 (22.6%), 131.1 MBs/sec
+2026-12-05T23:57:37.3867073Z Received 398458880 of 611206652 (65.2%), 189.3 MBs/sec
+2026-12-05T23:57:38.3330261Z Received 611206652 of 611206652 (100.0%), 197.5 MBs/sec
+2026-12-05T23:57:38.3359298Z Cache Size: ~583 MB (611206652 B)
+2026-12-05T23:57:38.3423988Z [command]/usr/bin/tar -xf /home/runner/work/_temp/c6111334-9119-496d-ba5d-c904cd73b3c9/cache.tzst -P -C /home/runner/work/NLBNavigator/NLBNavigator --use-compress-program unzstd
+2026-12-05T23:57:39.6565342Z Cache restored successfully
+2026-12-05T23:57:39.6983129Z Cache restored from key: test-data-888b4b7a7a564693274f53341728ee9f3b4c2879-0db8d2c611faa596987baaf041763ef6c9282484-1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:57:39.7291859Z ##[group]Run bash tests/differential/ci/fetch_test_data.sh > "$RUNNER_TEMP/wolfman-save-load/launch/data.log" 2>&1
+2026-12-05T23:57:39.7292706Z [36;1mbash tests/differential/ci/fetch_test_data.sh > "$RUNNER_TEMP/wolfman-save-load/launch/data.log" 2>&1[0m
+2026-12-05T23:57:39.7340760Z shell: /usr/bin/bash -e {0}
+2026-12-05T23:57:39.7341211Z env:
+2026-12-05T23:57:39.7341638Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T23:57:39.7342284Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T23:57:39.7343187Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:57:39.7343843Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T23:57:39.7344415Z   PYTHON: /usr/bin/python3
+2026-12-05T23:57:39.7345071Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T23:57:39.7345798Z ##[endgroup]
+2026-12-05T23:57:39.7607898Z ##[group]Run bash tests/differential/ci/run_save_load.sh "$RUNNER_TEMP/wolfman-save-load" \
+2026-12-05T23:57:39.7608957Z [36;1mbash tests/differential/ci/run_save_load.sh "$RUNNER_TEMP/wolfman-save-load" \[0m
+2026-12-05T23:57:39.7609590Z [36;1m  build/nlb_sdl "$RUNNER_TEMP/wolfman-instead/install/bin/sdl-instead" test-data[0m
+2026-12-05T23:57:39.7652406Z shell: /usr/bin/bash -e {0}
+2026-12-05T23:57:39.7652681Z env:
+2026-12-05T23:57:39.7652938Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-05T23:57:39.7653343Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-05T23:57:39.7653753Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-05T23:57:39.7654167Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-05T23:57:39.7654502Z   PYTHON: /usr/bin/python3
+2026-12-05T23:57:39.7654902Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-05T23:57:39.7655337Z ##[endgroup]
+2026-12-06T00:13:00.1718150Z baseline: passed
+2026-12-06T00:13:00.1718823Z corpse-baseline: passed
+2026-12-06T00:13:00.1719248Z ending: passed
+2026-12-06T00:13:00.1719604Z cycles: passed
+2026-12-06T00:13:00.1719954Z a0-write: passed
+2026-12-06T00:13:00.1720311Z a1-roundtrip: passed
+2026-12-06T00:13:00.1720666Z b2-roundtrip: passed
+2026-12-06T00:13:00.1721018Z b3-roundtrip: passed
+2026-12-06T00:13:00.1721408Z missing-slot: expected_rejection
+2026-12-06T00:13:00.1721914Z choices-live: passed
+2026-12-06T00:13:00.1722264Z a0-restart: passed
+2026-12-06T00:13:00.1722605Z resave: passed
+2026-12-06T00:13:00.1722948Z a1-restart: passed
+2026-12-06T00:13:00.1723405Z b2-restart: passed
+2026-12-06T00:13:00.1723810Z b3-restart: passed
+2026-12-06T00:13:00.1724216Z choices-restart-doctor: passed
+2026-12-06T00:13:00.1724734Z choices-restart-corpse: passed
+2026-12-06T00:13:00.1725485Z Длительность: 914.769 с
+2026-12-06T00:13:00.1802393Z ##[group]Run "$PYTHON" -B tests/differential/ci/save_load_results.py pack \
+2026-12-06T00:13:00.1803002Z [36;1m"$PYTHON" -B tests/differential/ci/save_load_results.py pack \[0m
+2026-12-06T00:13:00.1803665Z [36;1m  --source "$RUNNER_TEMP/wolfman-save-load/result" --launch "$RUNNER_TEMP/wolfman-save-load/launch" \[0m
+2026-12-06T00:13:00.1804360Z [36;1m  --package "$RUNNER_TEMP/wolfman-save-load-results" --player build/nlb_sdl \[0m
+2026-12-06T00:13:00.1804838Z [36;1m  --player-sha256 "$PLAYER_SHA256"[0m
+2026-12-06T00:13:00.1848624Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:13:00.1848932Z env:
+2026-12-06T00:13:00.1849189Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T00:13:00.1849566Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T00:13:00.1850000Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T00:13:00.1850396Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T00:13:00.1850786Z   PYTHON: /usr/bin/python3
+2026-12-06T00:13:00.1851173Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-06T00:13:00.1851596Z ##[endgroup]
+2026-12-06T00:13:00.6050862Z ##[group]Run "$PYTHON" -B tests/differential/ci/save_load_results.py verify \
+2026-12-06T00:13:00.6051506Z [36;1m"$PYTHON" -B tests/differential/ci/save_load_results.py verify \[0m
+2026-12-06T00:13:00.6052115Z [36;1m  --package "$RUNNER_TEMP/wolfman-save-load-results" --player-sha256 "$PLAYER_SHA256"[0m
+2026-12-06T00:13:00.6095235Z shell: /usr/bin/bash -e {0}
+2026-12-06T00:13:00.6095516Z env:
+2026-12-06T00:13:00.6095770Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T00:13:00.6096153Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T00:13:00.6096556Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T00:13:00.6097120Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T00:13:00.6097466Z   PYTHON: /usr/bin/python3
+2026-12-06T00:13:00.6097861Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-06T00:13:00.6098297Z ##[endgroup]
+2026-12-06T00:13:01.6503893Z baseline: passed
+2026-12-06T00:13:01.6504349Z corpse-baseline: passed
+2026-12-06T00:13:01.6504748Z ending: passed
+2026-12-06T00:13:01.6505091Z cycles: passed
+2026-12-06T00:13:01.6505412Z a0-write: passed
+2026-12-06T00:13:01.6505780Z a1-roundtrip: passed
+2026-12-06T00:13:01.6506157Z b2-roundtrip: passed
+2026-12-06T00:13:01.6506502Z b3-roundtrip: passed
+2026-12-06T00:13:01.6506876Z missing-slot: expected_rejection
+2026-12-06T00:13:01.6507305Z choices-live: passed
+2026-12-06T00:13:01.6507650Z a0-restart: passed
+2026-12-06T00:13:01.6507992Z resave: passed
+2026-12-06T00:13:01.6508328Z a1-restart: passed
+2026-12-06T00:13:01.6508878Z b2-restart: passed
+2026-12-06T00:13:01.6509268Z b3-restart: passed
+2026-12-06T00:13:01.6509656Z choices-restart-doctor: passed
+2026-12-06T00:13:01.6510099Z choices-restart-corpse: passed
+2026-12-06T00:13:01.6511015Z D1–D5: 17 фаз, 16 passed, 1 expected_rejection, 34 прогона, 16 сравнений
+2026-12-06T00:13:01.6683326Z ##[group]Run actions/upload-artifact@v4
+2026-12-06T00:13:01.6683660Z with:
+2026-12-06T00:13:01.6683913Z   name: wolfman-save-load-results
+2026-12-06T00:13:01.6684272Z   path: /home/runner/work/_temp/wolfman-save-load-results/
+2026-12-06T00:13:01.6684627Z   retention-days: 14
+2026-12-06T00:13:01.6684871Z   if-no-files-found: error
+2026-12-06T00:13:01.6685119Z   compression-level: 6
+2026-12-06T00:13:01.6685348Z   overwrite: false
+2026-12-06T00:13:01.6685586Z   include-hidden-files: false
+2026-12-06T00:13:01.6685833Z env:
+2026-12-06T00:13:01.6686072Z   GAME_REF: 888b4b7a7a564693274f53341728ee9f3b4c2879
+2026-12-06T00:13:01.6686443Z   REFERENCE_REF: 0db8d2c611faa596987baaf041763ef6c9282484
+2026-12-06T00:13:01.6686831Z   BASE_THEME_REF: 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+2026-12-06T00:13:01.6687237Z   VCPKG_COMMIT: 5363acb796e576328288fae60c25304e227e9839
+2026-12-06T00:13:01.6687566Z   PYTHON: /usr/bin/python3
+2026-12-06T00:13:01.6688106Z   PLAYER_SHA256: 174673d54c4286f3464a550708d0e8cee1b58aeb8c19aad66d91676c9bd940a9
+2026-12-06T00:13:01.6688698Z ##[endgroup]
+2026-12-06T00:13:01.8442465Z (node:9624) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:13:01.8443252Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:13:01.9904786Z With the provided path, there will be 624 files uploaded
+2026-12-06T00:13:01.9919232Z Artifact name is valid!
+2026-12-06T00:13:01.9920084Z Root directory input is valid!
+2026-12-06T00:13:02.2390447Z Beginning upload of artifact content to blob storage
+2026-12-06T00:13:02.6083571Z (node:9624) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-06T00:13:02.9725444Z Uploaded bytes 8388608
+2026-12-06T00:13:03.2942517Z Uploaded bytes 16777216
+2026-12-06T00:13:03.3595435Z Uploaded bytes 25165824
+2026-12-06T00:13:03.6112957Z Uploaded bytes 33554432
+2026-12-06T00:13:03.9259660Z Uploaded bytes 41943040
+2026-12-06T00:13:04.1929901Z Uploaded bytes 50331648
+2026-12-06T00:13:04.5070079Z Uploaded bytes 58720256
+2026-12-06T00:13:04.7273801Z Uploaded bytes 67108864
+2026-12-06T00:13:05.0696015Z Uploaded bytes 75497472
+2026-12-06T00:13:05.1979674Z Uploaded bytes 80154398
+2026-12-06T00:13:05.2357127Z Finished uploading artifact content to blob storage!
+2026-12-06T00:13:05.2361130Z SHA256 digest of uploaded artifact zip is ecbc55c4796fb50d368a4f141c85b5ab0b4e6575a0707934b531d09f2860d395
+2026-12-06T00:13:05.2363738Z Finalizing artifact upload
+2026-12-06T00:13:05.6201979Z Artifact wolfman-save-load-results.zip successfully finalized. Artifact ID 15960382877
+2026-12-06T00:13:05.6203416Z Artifact wolfman-save-load-results has been successfully uploaded! Final size is 80154398 bytes. Artifact ID is 15960382877
+2026-12-06T00:13:05.6211417Z Artifact download URL: https://github.com/Antokolos/NLBNavigator/actions/runs/47584561274/artifacts/15960382877
+2026-12-06T00:13:05.6472070Z Post job cleanup.
+2026-12-06T00:13:05.7632021Z Cache hit occurred on the primary key test-data-888b4b7a7a564693274f53341728ee9f3b4c2879-0db8d2c611faa596987baaf041763ef6c9282484-1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e, not saving cache.
+2026-12-06T00:13:05.7634168Z (node:9638) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-06T00:13:05.7635464Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T00:13:05.7773766Z Post job cleanup.
+2026-12-06T00:13:05.8704978Z [command]/usr/bin/git version
+2026-12-06T00:13:05.8758635Z git version 2.56.1
+2026-12-06T00:13:05.8810190Z Temporarily overriding HOME='/home/runner/work/_temp/d7a1fb2e-b11f-4e7b-85fc-5643e7c211de' before making global git config changes
+2026-12-06T00:13:05.8811913Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T00:13:05.8818113Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/NLBNavigator/NLBNavigator
+2026-12-06T00:13:05.8876327Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T00:13:05.8924551Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T00:13:05.9282124Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T00:13:05.9340634Z http.https://github.com/.extraheader
+2026-12-06T00:13:05.9353696Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T00:13:05.9419948Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T00:13:05.9811136Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T00:13:05.9890061Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T00:13:06.0337421Z Cleaning up orphan processes
+2026-12-06T00:13:06.0937676Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@v4, actions/checkout@v4, actions/download-artifact@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

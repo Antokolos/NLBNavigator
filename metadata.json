@@ -43,5 +43,19 @@
     "final-tree": "0"
   },
   "report_verified": true,
-  "first_ci_diagnostic_evidence": "05765ec23c1cdd47dd850de0e28b9b1c84b399a5"
+  "first_ci_diagnostic_evidence": "05765ec23c1cdd47dd850de0e28b9b1c84b399a5",
+  "first_hosted_ci": {
+    "id": 47584561274,
+    "run_number": 287,
+    "run_attempt": 1,
+    "head_sha": "06eb0f51d735decebc2c5efb1ddfa35ed75ad283",
+    "status": "completed",
+    "conclusion": "success",
+    "event": "pull_request",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47584561274",
+    "run_started_at": "2026-12-05T23:50:34Z",
+    "updated_at": "2026-12-06T00:13:47Z",
+    "merge_commit_sha": "4900b0b5f3a7533a6f32d793b427da1fe8f10cf8",
+    "acceptance": "PASS"
+  }
 }
