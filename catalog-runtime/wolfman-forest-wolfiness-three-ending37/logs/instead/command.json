@@ -1,0 +1,20 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-B",
+  "/workspace/work/nlb-pr84-final.PoSZdVce/checkout/tests/differential/run_route.py",
+  "--route",
+  "/workspace/work/nlb-pr84-final.PoSZdVce/checkout/tests/differential/routes/wolfman-forest-wolfiness-three-ending37.json",
+  "--runtime",
+  "instead",
+  "--isolated-x11",
+  "--timeout",
+  "2180",
+  "--instead-binary",
+  "/workspace/nlb-cloud/v1/instead/bin/sdl-instead",
+  "--game",
+  "/workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn",
+  "--base-theme",
+  "/workspace/nlb-cloud/v1/test-data/instead/themes/default",
+  "--output",
+  "/workspace/nlb-cloud/runs/task.IrCxVvfc/catalog-runtime/wolfman-forest-wolfiness-three-ending37/instead"
+]

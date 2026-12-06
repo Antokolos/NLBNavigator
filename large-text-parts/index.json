@@ -1,0 +1,221 @@
+[
+  {
+    "path": "catalog-runtime/wolfman-chase-robber/nlbnavigator/state-log.jsonl",
+    "sha256": "fa7330b7419a6908d018d6f5e2d9199c0cad84a4b9c175f1544c24d59b66d505",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-chase-robber/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-chase-robber/nlbnavigator/state-log.jsonl/part-002.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-eat-robber/nlbnavigator/state-log.jsonl",
+    "sha256": "c8ffc45cd6587cfbb33af576d8a048b30d88d6bf0cd1ef649c9a445e5c124dff",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-eat-robber/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-eat-robber/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-eat-robber/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+    "sha256": "456821f79b055b982aad44519ec334e9d4415be6331dfd9957eb975c8e901123",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+    "sha256": "76d10b1494cb02e1bc42f97e4fd587edddf9f63939617f11ca2cde752a76ef51",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+    "sha256": "02c70edc4c4f2ccb7765785d99f47a14fc3d74f938757729a5064bfaf4106892",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl",
+    "sha256": "b97daf60defddc0df5d9ab50be0307c309874789b577422d09183315e42d9ef4",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-two-left/nlbnavigator/state-log.jsonl",
+    "sha256": "17c71868505423674f5d04785abf82e1797a40bc65be39fa1496d2ad429c10dc",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-left/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-left/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-left/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-two-page18-bypass/nlbnavigator/state-log.jsonl",
+    "sha256": "fa77d40033e6fee7fcbcafa38facfd887af5bac642c1b9a185d8c83dbedcfee8",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-page18-bypass/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-page18-bypass/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-page18-bypass/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-two-page24-bypass/nlbnavigator/state-log.jsonl",
+    "sha256": "cd3b68581cee04bb3456a88a56cf841ebb69ae54c5a4bbcfdc0f0a7ab70a40d2",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-page24-bypass/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-page24-bypass/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-page24-bypass/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl",
+    "sha256": "c48d049e684334bd1422a2732ce58b7ab0afa7a269c74fbccece68552c7ffa54",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-zero-left/nlbnavigator/state-log.jsonl",
+    "sha256": "8505d5054d5c4280dad4822c9e65c6c4a55d65de54b5341222e4c2ef5dba80a1",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-left/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-left/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-left/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page18-bypass/nlbnavigator/state-log.jsonl",
+    "sha256": "a25ff28cdeb0d3eef6a80cb7defe36978aba541f6856b6ea51a5f8bb5f7c5b7e",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-page18-bypass/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-page18-bypass/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-page18-bypass/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/nlbnavigator/state-log.jsonl",
+    "sha256": "cabd9a0a57bc620fb2470c323e350f02912a59152b822c22d288c1938af319ea",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-forest-wolfiness-zero-right/nlbnavigator/state-log.jsonl",
+    "sha256": "6524c5b6db3dbeeaaf2071c2c19c01c8b916018942fb03d9325d4aeadc7a349d",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-right/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-right/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-zero-right/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-guard-high-wolves-attack/nlbnavigator/state-log.jsonl",
+    "sha256": "849af3240086f9dc632d8677543eaad08ed2d9801488b4d2e2eef698a3ab1d5d",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-attack/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-attack/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-attack/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-guard-high-wolves-talk/nlbnavigator/state-log.jsonl",
+    "sha256": "9aea6a9f76acd5c3ebc7c0d89f8c6db8d5c5debfd27d451f16263f7d049b86a5",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-talk/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-talk/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-talk/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl",
+    "sha256": "7fc63f1bf8d67820cd00fa1a6a534be1a7226b354c26bad52c7bc6a42c21db2d",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl/part-003.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl/part-004.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+    "sha256": "0d00b051b780dcc34c55a65403612cc8405795cc4e8baf5bcc0ec245f1c6074e",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-police-hospital-corpse/nlbnavigator/state-log.jsonl",
+    "sha256": "67ca3473c8694e273133409f5ba3b915fc75856b120ed008e5b8e0d6f21818d9",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-police-hospital-corpse/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-police-hospital-corpse/nlbnavigator/state-log.jsonl/part-002.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+    "sha256": "50bed57462d9c00c7795d2bdf1e58dc26f43da4b24b50c45e86854c46dc00662",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "catalog-runtime/wolfman-police-hospital-doctor/nlbnavigator/state-log.jsonl",
+    "sha256": "638004b6e12bd7e1822a7dc88136bcc9562be725fca4086896da8599b9a75486",
+    "parts": [
+      "large-text-parts/catalog-runtime/wolfman-police-hospital-doctor/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/catalog-runtime/wolfman-police-hospital-doctor/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/catalog-runtime/wolfman-police-hospital-doctor/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": false
+  },
+  {
+    "path": "matrix-package/phases/ending/nlbnavigator/state-log.jsonl",
+    "sha256": "806f874512c57c3e26ad3d1f0f6b48089a0ad6931b9e4fc2dfafb09001119f88",
+    "parts": [
+      "large-text-parts/matrix-package/phases/ending/nlbnavigator/state-log.jsonl/part-001.txt",
+      "large-text-parts/matrix-package/phases/ending/nlbnavigator/state-log.jsonl/part-002.txt",
+      "large-text-parts/matrix-package/phases/ending/nlbnavigator/state-log.jsonl/part-003.txt"
+    ],
+    "original_preserved": true
+  }
+]

@@ -1,0 +1,5 @@
+command: df -B1 --output=target\,size\,used\,avail /workspace/nlb-cloud/runs/task.IrCxVvfc/matrix /workspace/nlb-cloud/runs/task.IrCxVvfc/tmp
+Mounted on  1B-blocks      Used      Avail
+/workspace 8417406976 342302720 7628832768
+/workspace 8417406976 342302720 7628832768
+exit=0

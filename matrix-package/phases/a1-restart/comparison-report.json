@@ -1,0 +1,97 @@
+{
+  "route": "wolfman-paired-save-load-a1-restart",
+  "comparison_is_advisory": true,
+  "advance_comparison": [],
+  "runtime_metadata": {
+    "instead": {
+      "route_id": "wolfman-paired-save-load-a1-restart",
+      "route_sha256": "1516ccf4a2b6ed48c75dbb15532b33638703b38027a26240f4bd339988000fce",
+      "runner_sha256": "0c993ce827b907dfa2a25046d6ecfa483c61305cae0fd22ba579fafca943df75",
+      "instead_export_commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "base_theme_commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "instead_binary": "/workspace/nlb-cloud/v1/instead/bin/sdl-instead",
+      "instead_package_version": null,
+      "appdata": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/instead/instead-appdata"
+    },
+    "nlbnavigator": {
+      "route_id": "wolfman-paired-save-load-a1-restart",
+      "route_sha256": "1516ccf4a2b6ed48c75dbb15532b33638703b38027a26240f4bd339988000fce",
+      "runner_sha256": "0c993ce827b907dfa2a25046d6ecfa483c61305cae0fd22ba579fafca943df75",
+      "navigator_commit": "7c67fc5cd3c2befbbde1be1018539bd39bed5849",
+      "book_commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "theme_commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "base_theme_commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+    }
+  },
+  "text_comparison": [
+    {
+      "step_id": "replay-eat-doctor",
+      "instead_expected_fragment": "Ощутив запах панического ужаса",
+      "nlbnavigator_expected_fragment": "Ощутив запах панического ужаса",
+      "instead_check": {
+        "step_id": "replay-eat-doctor",
+        "expected_fragment": "Ощутив запах панического ужаса",
+        "passed": true,
+        "source": "iface.cmd",
+        "raw_text": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.\n",
+        "normalized_text": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.\n",
+        "page_id": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+        "screen_kind": "page",
+        "portion_index": 0,
+        "portion_count": 4
+      },
+      "nlbnavigator_check": {
+        "step_id": "replay-eat-doctor",
+        "expected_fragment": "Ощутив запах панического ужаса",
+        "passed": true,
+        "source": "state-log",
+        "raw_text": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+        "normalized_text": "Ощутив запах панического ужаса, исходящий от патологоанатома, вы почувствовали, как кровь забурлила в жилах и заурчало в желудке.",
+        "portion_index": 0,
+        "portion_count": 4,
+        "screen": "page"
+      }
+    }
+  ],
+  "ok": true,
+  "steps": [
+    {
+      "id": "title",
+      "instead": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/instead/00-title.png",
+      "nlbnavigator": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/nlbnavigator/00-title.png",
+      "changed_pixels": 1942698,
+      "changed_fraction": 0.9368721064814814,
+      "mean_absolute_channel_error": 3.935291441615226,
+      "diff_image": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/diff/title-diff.png"
+    },
+    {
+      "id": "load-a",
+      "instead": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/instead/load-a.png",
+      "nlbnavigator": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/nlbnavigator/load-a.png",
+      "changed_pixels": 1229563,
+      "changed_fraction": 0.5929605516975308,
+      "mean_absolute_channel_error": 3.311226691100823,
+      "diff_image": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/diff/load-a-diff.png"
+    },
+    {
+      "id": "replay-hospital-choices",
+      "instead": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/instead/replay-hospital-choices.png",
+      "nlbnavigator": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/nlbnavigator/replay-hospital-choices.png",
+      "changed_pixels": 1486384,
+      "changed_fraction": 0.7168132716049382,
+      "mean_absolute_channel_error": 13.502854456018518,
+      "diff_image": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/diff/replay-hospital-choices-diff.png"
+    },
+    {
+      "id": "replay-eat-doctor",
+      "instead": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/instead/replay-eat-doctor.png",
+      "nlbnavigator": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/nlbnavigator/replay-eat-doctor.png",
+      "changed_pixels": 1808988,
+      "changed_fraction": 0.8723900462962964,
+      "mean_absolute_channel_error": 3.943709812242798,
+      "diff_image": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/diff/replay-eat-doctor-diff.png"
+    }
+  ],
+  "errors": [],
+  "note": "Разные рендереры могут отличаться сглаживанием и композитингом; метрики не являются pixel-perfect критерием."
+}

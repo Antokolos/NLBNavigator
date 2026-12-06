@@ -1,0 +1,20 @@
+command: bash tests/differential/ci/run_save_load.sh /workspace/nlb-cloud/runs/task.IrCxVvfc/matrix /workspace/nlb-cloud/runs/task.IrCxVvfc/build/nlb_sdl /workspace/nlb-cloud/v1/instead/bin/sdl-instead /workspace/nlb-cloud/v1/test-data
+baseline: passed
+corpse-baseline: passed
+ending: passed
+cycles: passed
+a0-write: passed
+a1-roundtrip: passed
+b2-roundtrip: passed
+b3-roundtrip: passed
+missing-slot: expected_rejection
+choices-live: passed
+a0-restart: passed
+resave: passed
+a1-restart: passed
+b2-restart: passed
+b3-restart: passed
+choices-restart-doctor: passed
+choices-restart-corpse: passed
+Длительность: 1027.518 с
+exit=0

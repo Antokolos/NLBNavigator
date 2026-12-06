@@ -1,0 +1,34 @@
+command: measure /workspace/nlb-cloud/runs/task.IrCxVvfc/tmp
+2026-12-06T21:06:19Z
+path=/tmp
+Mounted on  1B-blocks      Used      Avail
+/tmp       8417406976 301768704 7669366784
+Inodes IUsed  IFree Mounted on
+524288  3750 520538 /tmp
+149 /tmp overlay
+path=/workspace/nlb-cloud/runs
+Mounted on  1B-blocks      Used      Avail
+/workspace 8417406976 301768704 7669366784
+Inodes IUsed  IFree Mounted on
+524288  3750 520538 /workspace
+144 /workspace overlay
+path=/workspace/work/nlb-pr84-final.PoSZdVce/evidence
+Mounted on  1B-blocks      Used      Avail
+/workspace 8417406976 301768704 7669366784
+Inodes IUsed  IFree Mounted on
+524288  3750 520538 /workspace
+144 /workspace overlay
+path=/workspace/nlb-cloud/runs/task.IrCxVvfc/tmp
+Mounted on  1B-blocks      Used      Avail
+/workspace 8417406976 301768704 7669366784
+Inodes IUsed  IFree Mounted on
+524288  3750 520538 /workspace
+144 /workspace overlay
+               total        used        free      shared  buff/cache   available
+Mem:     10452434944   731901952  9754951680      225280   241569792  9720532992
+Swap:              0           0           0
+CPU quota / period: 200000 100000
+Memory quota: 8589934592
+Memory in use: 283611136
+2
+exit=0

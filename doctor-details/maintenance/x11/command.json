@@ -1,0 +1,16 @@
+[
+  "dbus-run-session",
+  "--config-file=/workspace/nlb-cloud/runs/doctor.wSG4ALtK/x11/session-bus.conf",
+  "--",
+  "xvfb-run",
+  "-a",
+  "-n",
+  "199",
+  "-e",
+  "/workspace/nlb-cloud/runs/doctor.wSG4ALtK/x11/xvfb.log",
+  "-s",
+  "-screen 0 1920x1080x24 -noreset",
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/work/nlb-pr84-final.PoSZdVce/checkout/tools/cloud/check-x11.py",
+  "/workspace/nlb-cloud/runs/doctor.wSG4ALtK"
+]

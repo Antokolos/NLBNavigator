@@ -1,0 +1,3 @@
+Запрошены GitHub Actions ZIP 16007405592 (D1–D5) и 16006343620 (achievement-results).
+Оба запроса получили HTTP 403 на хосте перенаправления productionresultssa0.blob.core.windows.net.
+Подписанные URL исключены из доказательств. Метаданные GitHub, статусы jobs и журналы из evidence-ветки Developer доступны.

@@ -1,0 +1,44 @@
+{
+  "pairs": 22,
+  "checkpoints_per_engine": 762,
+  "runner_exits_zero": 66,
+  "clean_internal_instead_supervisors": 22,
+  "terminal_checkpoints": {
+    "wolfman-guard-high-wolves-talk-ending38": {
+      "step_id": "page36-to-ending38-end-screen",
+      "uuid": "c195f996-3411-4120-a03d-1cbc25d871c7",
+      "sdl_screen": "finished",
+      "instead_screen": "choices"
+    },
+    "wolfman-forest-wolfiness-three-ending37": {
+      "step_id": "page36-to-ending37-end-screen",
+      "uuid": "61f37b28-518b-4025-8913-5c278ba14bdb",
+      "sdl_screen": "finished",
+      "instead_screen": "choices"
+    },
+    "wolfman-forest-wolfiness-one-rowan-ending34": {
+      "step_id": "page31-to-ending34-end-screen",
+      "uuid": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "sdl_screen": "finished",
+      "instead_screen": "choices"
+    },
+    "wolfman-forest-wolfiness-one-kalina-ending34": {
+      "step_id": "page32-to-ending34-end-screen",
+      "uuid": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "sdl_screen": "finished",
+      "instead_screen": "choices"
+    },
+    "wolfman-forest-wolfiness-one-hawthorn-ending39": {
+      "step_id": "page36-to-ending39-end-screen",
+      "uuid": "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+      "sdl_screen": "finished",
+      "instead_screen": "choices"
+    },
+    "wolfman-police-hospital-corpse-ending41": {
+      "step_id": "page40-to-ending41-end-screen",
+      "uuid": "eaa4f345-6237-416d-9764-f6f503028864",
+      "sdl_screen": "finished",
+      "instead_screen": "choices"
+    }
+  }
+}

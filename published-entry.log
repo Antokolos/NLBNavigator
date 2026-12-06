@@ -1,0 +1,17 @@
+command: check_entry
+2026-12-06T21:06:16Z
+directory 700 agent:agent /workspace/work/nlb-pr84-final.PoSZdVce/checkout
+144 /workspace overlay
+directory 700 agent:agent /workspace/nlb-cloud/v1
+144 /workspace overlay
+directory 700 agent:agent /workspace/nlb-cloud/runs
+144 /workspace overlay
+directory 700 agent:agent /workspace/work/nlb-pr84-final.PoSZdVce/evidence
+144 /workspace overlay
+installed_recipe_ref=7908b0f0385e53e65a0256e815a8d31eff2b3d07
+approved_recipe_ref=7908b0f0385e53e65a0256e815a8d31eff2b3d07
+instead 1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
+instead-am_i_a_monster_vn 0db8d2c611faa596987baaf041763ef6c9282484
+wolfman 888b4b7a7a564693274f53341728ee9f3b4c2879
+ready path=/workspace/nlb-cloud/v1/ready.json size=2627 mtime=2026-12-05 21:28:30.736640210 +0600
+exit=0

@@ -1,0 +1,404 @@
+{
+  "phases": [
+    "baseline",
+    "corpse-baseline",
+    "ending",
+    "cycles",
+    "a0-write",
+    "a1-roundtrip",
+    "b2-roundtrip",
+    "b3-roundtrip",
+    "missing-slot",
+    "choices-live",
+    "a0-restart",
+    "resave",
+    "a1-restart",
+    "b2-restart",
+    "b3-restart",
+    "choices-restart-doctor",
+    "choices-restart-corpse"
+  ],
+  "engine_exits": {
+    "0": 32,
+    "1": 2
+  },
+  "comparisons_exit0": 16,
+  "preflight_monitor": {
+    "exit": 37,
+    "pid": 3176,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "3176": 37,
+      "3177": 0,
+      "3188": 0
+    },
+    "seconds": 0.229,
+    "monitor_pid": 3175,
+    "monitor_exit": 0
+  },
+  "D5a": {
+    "stderr": {
+      "nlbnavigator": "[ERROR] nlb_sdl: load-missing: не выполнено: menu:1",
+      "instead": "[ERROR] Проверка INSTEAD не прошла: load-missing: отсутствует Lua state trace для контрольной точки; load-missing: нет свежей записи команды load для save9 — выполнение не подтверждено"
+    },
+    "sdl_records": 7,
+    "d5a_game_delivery": "unobserved",
+    "x11": [
+      {
+        "argv": [
+          "search",
+          "--onlyvisible",
+          "--pid",
+          "5730"
+        ],
+        "display": ":640",
+        "exit": 0,
+        "stdout": "4194310\n"
+      },
+      {
+        "argv": [
+          "windowfocus",
+          "--sync",
+          "4194310"
+        ],
+        "display": ":640",
+        "exit": 0,
+        "stdout": ""
+      },
+      {
+        "argv": [
+          "getwindowfocus",
+          "-f"
+        ],
+        "display": ":640",
+        "exit": 0,
+        "stdout": "4194310\n"
+      },
+      {
+        "argv": [
+          "keydown",
+          "--delay",
+          "0",
+          "F9"
+        ],
+        "display": ":640",
+        "exit": 0,
+        "stdout": ""
+      },
+      {
+        "argv": [
+          "keyup",
+          "--delay",
+          "0",
+          "F9"
+        ],
+        "display": ":640",
+        "exit": 0,
+        "stdout": ""
+      }
+    ]
+  },
+  "slots": 28,
+  "transfers": [
+    {
+      "phase": "a0-restart",
+      "engine": "nlbnavigator",
+      "source_phase": "a0-write",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-write/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "6437faeda6b13bf8ad30fdfb9b811d51deab2af5f6ae57a6aab8163ac8107acb"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-write/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "6437faeda6b13bf8ad30fdfb9b811d51deab2af5f6ae57a6aab8163ac8107acb"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-restart/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "6437faeda6b13bf8ad30fdfb9b811d51deab2af5f6ae57a6aab8163ac8107acb"
+      },
+      "identical": true
+    },
+    {
+      "phase": "a0-restart",
+      "engine": "instead",
+      "source_phase": "a0-write",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-write/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62384,
+        "sha256": "b8d2183cdffd6986a79e278a910bd63a2e15f818a9c090309e2f6bef77d64c18"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-write/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62384,
+        "sha256": "b8d2183cdffd6986a79e278a910bd63a2e15f818a9c090309e2f6bef77d64c18"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-restart/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62384,
+        "sha256": "b8d2183cdffd6986a79e278a910bd63a2e15f818a9c090309e2f6bef77d64c18"
+      },
+      "identical": true
+    },
+    {
+      "phase": "resave",
+      "engine": "nlbnavigator",
+      "source_phase": "a0-write",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-write/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "6437faeda6b13bf8ad30fdfb9b811d51deab2af5f6ae57a6aab8163ac8107acb"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-write/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "6437faeda6b13bf8ad30fdfb9b811d51deab2af5f6ae57a6aab8163ac8107acb"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/resave/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "1f9ff1a0da97095a3c6198820a22aa85429c3384078fa993eb2a347f9ae7d6d4"
+      },
+      "destination_before_write_observed": false
+    },
+    {
+      "phase": "resave",
+      "engine": "instead",
+      "source_phase": "a0-write",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-write/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62384,
+        "sha256": "b8d2183cdffd6986a79e278a910bd63a2e15f818a9c090309e2f6bef77d64c18"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a0-write/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62384,
+        "sha256": "b8d2183cdffd6986a79e278a910bd63a2e15f818a9c090309e2f6bef77d64c18"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/resave/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62672,
+        "sha256": "f1f20acb133ba913186817fef5cc7c75b339445f4f3f661758632c733d870bfb"
+      },
+      "destination_before_write_observed": false
+    },
+    {
+      "phase": "a1-restart",
+      "engine": "nlbnavigator",
+      "source_phase": "a1-roundtrip",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "0271838d74042d4c53ee1c804e5c0fd135ecccca2de6bb3f546ba3244d014d3c"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "0271838d74042d4c53ee1c804e5c0fd135ecccca2de6bb3f546ba3244d014d3c"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13929,
+        "sha256": "0271838d74042d4c53ee1c804e5c0fd135ecccca2de6bb3f546ba3244d014d3c"
+      },
+      "identical": true
+    },
+    {
+      "phase": "a1-restart",
+      "engine": "instead",
+      "source_phase": "a1-roundtrip",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62922,
+        "sha256": "c4dd69e138b4d253e8cd49fc4c0978225b3985b1bebac38a55e2360241db616c"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62922,
+        "sha256": "c4dd69e138b4d253e8cd49fc4c0978225b3985b1bebac38a55e2360241db616c"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/a1-restart/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 62922,
+        "sha256": "c4dd69e138b4d253e8cd49fc4c0978225b3985b1bebac38a55e2360241db616c"
+      },
+      "identical": true
+    },
+    {
+      "phase": "b2-restart",
+      "engine": "nlbnavigator",
+      "source_phase": "b2-roundtrip",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b2-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13971,
+        "sha256": "7ed779d4a157a262d9c7bffd3924287a82725a5ddfb9ff1cef6474de5cd49cab"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b2-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13971,
+        "sha256": "7ed779d4a157a262d9c7bffd3924287a82725a5ddfb9ff1cef6474de5cd49cab"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b2-restart/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13971,
+        "sha256": "7ed779d4a157a262d9c7bffd3924287a82725a5ddfb9ff1cef6474de5cd49cab"
+      },
+      "identical": true
+    },
+    {
+      "phase": "b2-restart",
+      "engine": "instead",
+      "source_phase": "b2-roundtrip",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b2-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 64823,
+        "sha256": "1447b00b88123836259583ba803e45e1ade75343e54b00362a9c4a53c0136e13"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b2-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 64823,
+        "sha256": "1447b00b88123836259583ba803e45e1ade75343e54b00362a9c4a53c0136e13"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b2-restart/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 64823,
+        "sha256": "1447b00b88123836259583ba803e45e1ade75343e54b00362a9c4a53c0136e13"
+      },
+      "identical": true
+    },
+    {
+      "phase": "b3-restart",
+      "engine": "nlbnavigator",
+      "source_phase": "b3-roundtrip",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b3-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13959,
+        "sha256": "8f9974168eb34e3fdc6040549097d0febef340a6f37c02f0d5548a8bf733948e"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b3-roundtrip/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13959,
+        "sha256": "8f9974168eb34e3fdc6040549097d0febef340a6f37c02f0d5548a8bf733948e"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b3-restart/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13959,
+        "sha256": "8f9974168eb34e3fdc6040549097d0febef340a6f37c02f0d5548a8bf733948e"
+      },
+      "identical": true
+    },
+    {
+      "phase": "b3-restart",
+      "engine": "instead",
+      "source_phase": "b3-roundtrip",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b3-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 64399,
+        "sha256": "5950efa05a564bdf315afa4d21c84a8138abe560467ffa64c53f59816dcc41cc"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b3-roundtrip/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 64399,
+        "sha256": "5950efa05a564bdf315afa4d21c84a8138abe560467ffa64c53f59816dcc41cc"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b3-restart/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 64399,
+        "sha256": "5950efa05a564bdf315afa4d21c84a8138abe560467ffa64c53f59816dcc41cc"
+      },
+      "identical": true
+    },
+    {
+      "phase": "choices-restart-doctor",
+      "engine": "nlbnavigator",
+      "source_phase": "choices-live",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-live/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13902,
+        "sha256": "28e866d2f1fc37d30f97b8fd84ff474403e98e766b1053c8c271a739dc37795f"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-live/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13902,
+        "sha256": "28e866d2f1fc37d30f97b8fd84ff474403e98e766b1053c8c271a739dc37795f"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-restart-doctor/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13902,
+        "sha256": "28e866d2f1fc37d30f97b8fd84ff474403e98e766b1053c8c271a739dc37795f"
+      },
+      "identical": true
+    },
+    {
+      "phase": "choices-restart-doctor",
+      "engine": "instead",
+      "source_phase": "choices-live",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-live/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 63476,
+        "sha256": "2085fcb13d41152cc757296d68707e6634d6c7e5de16928dfef44d1ffe475a26"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-live/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 63476,
+        "sha256": "2085fcb13d41152cc757296d68707e6634d6c7e5de16928dfef44d1ffe475a26"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-restart-doctor/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 63476,
+        "sha256": "2085fcb13d41152cc757296d68707e6634d6c7e5de16928dfef44d1ffe475a26"
+      },
+      "identical": true
+    },
+    {
+      "phase": "choices-restart-corpse",
+      "engine": "nlbnavigator",
+      "source_phase": "choices-live",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-live/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13902,
+        "sha256": "28e866d2f1fc37d30f97b8fd84ff474403e98e766b1053c8c271a739dc37795f"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-live/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13902,
+        "sha256": "28e866d2f1fc37d30f97b8fd84ff474403e98e766b1053c8c271a739dc37795f"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-restart-corpse/nlbnavigator/nlbnavigator-home/.nlbnavigator/wolfman.saves/slot1.sav",
+        "bytes": 13902,
+        "sha256": "28e866d2f1fc37d30f97b8fd84ff474403e98e766b1053c8c271a739dc37795f"
+      },
+      "identical": true
+    },
+    {
+      "phase": "choices-restart-corpse",
+      "engine": "instead",
+      "source_phase": "choices-live",
+      "source_before": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-live/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 63476,
+        "sha256": "2085fcb13d41152cc757296d68707e6634d6c7e5de16928dfef44d1ffe475a26"
+      },
+      "source_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-live/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 63476,
+        "sha256": "2085fcb13d41152cc757296d68707e6634d6c7e5de16928dfef44d1ffe475a26"
+      },
+      "destination_after": {
+        "path": "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/choices-restart-corpse/instead/instead-appdata/saves/instead-game-overlay/save9",
+        "bytes": 63476,
+        "sha256": "2085fcb13d41152cc757296d68707e6634d6c7e5de16928dfef44d1ffe475a26"
+      },
+      "identical": true
+    }
+  ]
+}

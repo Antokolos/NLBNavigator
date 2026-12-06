@@ -1,0 +1,10 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "/workspace/work/nlb-pr84-final.PoSZdVce/checkout/tests/differential/run_route.py",
+  "--runtime",
+  "compare",
+  "--route",
+  "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/specs/b3-roundtrip.json",
+  "--output",
+  "/workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result/phases/b3-roundtrip"
+]

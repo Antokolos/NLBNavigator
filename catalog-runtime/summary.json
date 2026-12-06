@@ -1,0 +1,1857 @@
+{
+  "checkout": "7c67fc5cd3c2befbbde1be1018539bd39bed5849",
+  "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434",
+  "planned": [
+    "wolfman-opening",
+    "wolfman-eat-robber",
+    "wolfman-chase-robber",
+    "wolfman-forest-wolfiness-zero-right",
+    "wolfman-forest-wolfiness-zero-left",
+    "wolfman-forest-wolfiness-two-right",
+    "wolfman-forest-wolfiness-two-left",
+    "wolfman-forest-wolfiness-two-page18-bypass",
+    "wolfman-forest-wolfiness-two-page24-bypass",
+    "wolfman-forest-wolfiness-zero-page18-bypass",
+    "wolfman-forest-wolfiness-zero-page25-bypass",
+    "wolfman-guard-high-wolves-talk",
+    "wolfman-guard-high-wolves-attack",
+    "wolfman-guard-low-wolfiness-escape",
+    "wolfman-police-hospital-doctor",
+    "wolfman-police-hospital-corpse",
+    "wolfman-guard-high-wolves-talk-ending38",
+    "wolfman-forest-wolfiness-three-ending37",
+    "wolfman-forest-wolfiness-one-rowan-ending34",
+    "wolfman-forest-wolfiness-one-kalina-ending34",
+    "wolfman-forest-wolfiness-one-hawthorn-ending39",
+    "wolfman-police-hospital-corpse-ending41"
+  ],
+  "routes": {
+    "wolfman-opening": {
+      "status": "passed",
+      "seconds": 63.376,
+      "available_bytes_before": 5964083200,
+      "inodes_before": 507657,
+      "limits": {
+        "instead": 360,
+        "nlbnavigator": 180
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 6951,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "6951": 0
+          },
+          "seconds": 24.475,
+          "monitor_pid": 6950,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 6953,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "6953": 0,
+            "6965": 0,
+            "6954": 0
+          },
+          "seconds": 24.311
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 7105,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "7105": 0,
+            "7117": 0,
+            "7106": 0
+          },
+          "seconds": 26.706,
+          "monitor_pid": 7104,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 7159,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "7159": 0
+          },
+          "seconds": 12.025,
+          "monitor_pid": 7158,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 7
+    },
+    "wolfman-eat-robber": {
+      "status": "passed",
+      "seconds": 244.85,
+      "available_bytes_before": 5897523200,
+      "inodes_before": 507150,
+      "limits": {
+        "instead": 360,
+        "nlbnavigator": 220
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 7161,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "7161": 0
+          },
+          "seconds": 96.93,
+          "monitor_pid": 7160,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 7163,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "7163": 0,
+            "7175": 0,
+            "7164": 0
+          },
+          "seconds": 96.749
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 7566,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "7566": 0,
+            "7578": 0,
+            "7567": 0
+          },
+          "seconds": 102.942,
+          "monitor_pid": 7565,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 7639,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "7639": 0
+          },
+          "seconds": 44.802,
+          "monitor_pid": 7638,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 26
+    },
+    "wolfman-chase-robber": {
+      "status": "passed",
+      "seconds": 266.674,
+      "available_bytes_before": 5578264576,
+      "inodes_before": 505704,
+      "limits": {
+        "instead": 360,
+        "nlbnavigator": 225
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 7655,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "7655": 0
+          },
+          "seconds": 102.468,
+          "monitor_pid": 7654,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 7657,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "7657": 0,
+            "7669": 0,
+            "7658": 0
+          },
+          "seconds": 102.318
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 8081,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "8081": 0,
+            "8093": 0,
+            "8082": 0
+          },
+          "seconds": 113.176,
+          "monitor_pid": 8080,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 8160,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "8160": 0
+          },
+          "seconds": 50.819,
+          "monitor_pid": 8159,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 27
+    },
+    "wolfman-forest-wolfiness-zero-right": {
+      "status": "passed",
+      "seconds": 321.664,
+      "available_bytes_before": 6159396864,
+      "inodes_before": 505507,
+      "limits": {
+        "instead": 392,
+        "nlbnavigator": 260
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 8171,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "8171": 0
+          },
+          "seconds": 123.979,
+          "monitor_pid": 8170,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 8173,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "8173": 0,
+            "8174": 0,
+            "8185": 0
+          },
+          "seconds": 123.757
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 8597,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "8597": 0,
+            "8609": 0,
+            "8598": 0
+          },
+          "seconds": 137.517,
+          "monitor_pid": 8596,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 8656,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "8656": 0
+          },
+          "seconds": 59.983,
+          "monitor_pid": 8655,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 34
+    },
+    "wolfman-forest-wolfiness-zero-left": {
+      "status": "passed",
+      "seconds": 314.147,
+      "available_bytes_before": 5861761024,
+      "inodes_before": 504915,
+      "limits": {
+        "instead": 384,
+        "nlbnavigator": 255
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 8668,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "8668": 0
+          },
+          "seconds": 120.928,
+          "monitor_pid": 8667,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 8670,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "8670": 0,
+            "8682": 0,
+            "8671": 0
+          },
+          "seconds": 120.766
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 9078,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "9078": 0,
+            "9079": 0,
+            "9090": 0
+          },
+          "seconds": 133.999,
+          "monitor_pid": 9077,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 9137,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "9137": 0
+          },
+          "seconds": 58.991,
+          "monitor_pid": 9136,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 33
+    },
+    "wolfman-forest-wolfiness-two-right": {
+      "status": "passed",
+      "seconds": 325.735,
+      "available_bytes_before": 5571878912,
+      "inodes_before": 504329,
+      "limits": {
+        "instead": 392,
+        "nlbnavigator": 260
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 9149,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "9149": 0
+          },
+          "seconds": 126.101,
+          "monitor_pid": 9148,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 9151,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "9151": 0,
+            "9163": 0,
+            "9152": 0
+          },
+          "seconds": 125.916
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 9616,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "9616": 0,
+            "9617": 0,
+            "9628": 0
+          },
+          "seconds": 139.601,
+          "monitor_pid": 9615,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 9670,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "9670": 0
+          },
+          "seconds": 59.854,
+          "monitor_pid": 9669,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 34
+    },
+    "wolfman-forest-wolfiness-two-left": {
+      "status": "passed",
+      "seconds": 307.992,
+      "available_bytes_before": 5272649728,
+      "inodes_before": 503740,
+      "limits": {
+        "instead": 376,
+        "nlbnavigator": 250
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 9682,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "9682": 0
+          },
+          "seconds": 118.081,
+          "monitor_pid": 9681,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 9684,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "9684": 0,
+            "9696": 0,
+            "9685": 0
+          },
+          "seconds": 117.89
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 10105,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "10105": 0,
+            "10117": 0,
+            "10106": 0
+          },
+          "seconds": 131.064,
+          "monitor_pid": 10104,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 10169,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "10169": 0
+          },
+          "seconds": 58.615,
+          "monitor_pid": 10168,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 32
+    },
+    "wolfman-forest-wolfiness-two-page18-bypass": {
+      "status": "passed",
+      "seconds": 287.332,
+      "available_bytes_before": 4990263296,
+      "inodes_before": 503157,
+      "limits": {
+        "instead": 360,
+        "nlbnavigator": 240
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 10181,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "10181": 0
+          },
+          "seconds": 113.603,
+          "monitor_pid": 10180,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 10183,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "10183": 0,
+            "10195": 0,
+            "10184": 0
+          },
+          "seconds": 113.388
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 10592,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "10592": 0,
+            "10604": 0,
+            "10593": 0
+          },
+          "seconds": 121.751,
+          "monitor_pid": 10591,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 10720,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "10720": 0
+          },
+          "seconds": 51.719,
+          "monitor_pid": 10719,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 30
+    },
+    "wolfman-forest-wolfiness-two-page24-bypass": {
+      "status": "passed",
+      "seconds": 305.453,
+      "available_bytes_before": 5771259904,
+      "inodes_before": 502956,
+      "limits": {
+        "instead": 376,
+        "nlbnavigator": 250
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 10722,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "10722": 0
+          },
+          "seconds": 121.224,
+          "monitor_pid": 10721,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 10724,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "10724": 0,
+            "10725": 0,
+            "10736": 0
+          },
+          "seconds": 121.03
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 11176,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "11176": 0,
+            "11188": 0,
+            "11177": 0
+          },
+          "seconds": 129.043,
+          "monitor_pid": 11175,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 11249,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "11249": 0
+          },
+          "seconds": 54.962,
+          "monitor_pid": 11248,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 32
+    },
+    "wolfman-forest-wolfiness-zero-page18-bypass": {
+      "status": "passed",
+      "seconds": 289.311,
+      "available_bytes_before": 5492387840,
+      "inodes_before": 502373,
+      "limits": {
+        "instead": 368,
+        "nlbnavigator": 245
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 11251,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "11251": 0
+          },
+          "seconds": 112.339,
+          "monitor_pid": 11250,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 11253,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "11253": 0,
+            "11265": 0,
+            "11254": 0
+          },
+          "seconds": 112.156
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 11649,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "11649": 0,
+            "11661": 0,
+            "11650": 0
+          },
+          "seconds": 123.248,
+          "monitor_pid": 11648,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 11716,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "11716": 0
+          },
+          "seconds": 53.524,
+          "monitor_pid": 11715,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 31
+    },
+    "wolfman-forest-wolfiness-zero-page25-bypass": {
+      "status": "passed",
+      "seconds": 300.111,
+      "available_bytes_before": 5222850560,
+      "inodes_before": 501793,
+      "limits": {
+        "instead": 376,
+        "nlbnavigator": 250
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 11718,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "11718": 0
+          },
+          "seconds": 117.309,
+          "monitor_pid": 11717,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 11720,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "11720": 0,
+            "11721": 0,
+            "11732": 0
+          },
+          "seconds": 117.126
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 12122,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "12122": 0,
+            "12134": 0,
+            "12123": 0
+          },
+          "seconds": 127.481,
+          "monitor_pid": 12121,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 12179,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "12179": 0
+          },
+          "seconds": 55.124,
+          "monitor_pid": 12178,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 32
+    },
+    "wolfman-guard-high-wolves-talk": {
+      "status": "passed",
+      "seconds": 348.231,
+      "available_bytes_before": 4945534976,
+      "inodes_before": 501210,
+      "limits": {
+        "instead": 400,
+        "nlbnavigator": 265
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 12191,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "12191": 0
+          },
+          "seconds": 136.184,
+          "monitor_pid": 12190,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 12193,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "12193": 0,
+            "12205": 0,
+            "12194": 0
+          },
+          "seconds": 136.029
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 12699,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "12699": 0,
+            "12711": 0,
+            "12700": 0
+          },
+          "seconds": 146.232,
+          "monitor_pid": 12698,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 12758,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "12758": 0
+          },
+          "seconds": 65.607,
+          "monitor_pid": 12757,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 35
+    },
+    "wolfman-guard-high-wolves-attack": {
+      "status": "passed",
+      "seconds": 331.399,
+      "available_bytes_before": 4638142464,
+      "inodes_before": 500618,
+      "limits": {
+        "instead": 384,
+        "nlbnavigator": 255
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 12770,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "12770": 0
+          },
+          "seconds": 127.926,
+          "monitor_pid": 12769,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 12772,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "12772": 0,
+            "12773": 0,
+            "12784": 0
+          },
+          "seconds": 127.753
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 13244,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "13244": 0,
+            "13245": 0,
+            "13256": 0
+          },
+          "seconds": 144.31,
+          "monitor_pid": 13243,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 13305,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "13305": 0
+          },
+          "seconds": 58.924,
+          "monitor_pid": 13304,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 33
+    },
+    "wolfman-guard-low-wolfiness-escape": {
+      "status": "passed",
+      "seconds": 443.303,
+      "available_bytes_before": 4347506688,
+      "inodes_before": 500032,
+      "limits": {
+        "instead": 488,
+        "nlbnavigator": 320
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 13317,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "13317": 0
+          },
+          "seconds": 173.567,
+          "monitor_pid": 13316,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 13319,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "13319": 0,
+            "13320": 0,
+            "13331": 0
+          },
+          "seconds": 173.3
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 13858,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "13858": 0,
+            "13870": 0,
+            "13859": 0
+          },
+          "seconds": 187.984,
+          "monitor_pid": 13857,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 13922,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "13922": 0
+          },
+          "seconds": 81.54,
+          "monitor_pid": 13921,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 46
+    },
+    "wolfman-police-hospital-doctor": {
+      "status": "passed",
+      "seconds": 326.833,
+      "available_bytes_before": 3936391168,
+      "inodes_before": 499407,
+      "limits": {
+        "instead": 440,
+        "nlbnavigator": 290
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 13934,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "13934": 0
+          },
+          "seconds": 129.286,
+          "monitor_pid": 13933,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 13936,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "13936": 0,
+            "13948": 0,
+            "13937": 0
+          },
+          "seconds": 129.151
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 14297,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "14297": 0,
+            "14298": 0,
+            "14309": 0
+          },
+          "seconds": 142.516,
+          "monitor_pid": 14296,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 14361,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "14361": 0
+          },
+          "seconds": 54.841,
+          "monitor_pid": 14360,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 40
+    },
+    "wolfman-police-hospital-corpse": {
+      "status": "passed",
+      "seconds": 261.345,
+      "available_bytes_before": 3647856640,
+      "inodes_before": 498800,
+      "limits": {
+        "instead": 360,
+        "nlbnavigator": 240
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 14376,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "14376": 0
+          },
+          "seconds": 101.069,
+          "monitor_pid": 14375,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 14378,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "14378": 0,
+            "14390": 0,
+            "14379": 0
+          },
+          "seconds": 100.934
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 14680,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "14680": 0,
+            "14692": 0,
+            "14681": 0
+          },
+          "seconds": 115.343,
+          "monitor_pid": 14679,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 14746,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "14746": 0
+          },
+          "seconds": 44.748,
+          "monitor_pid": 14745,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 30
+    },
+    "wolfman-guard-high-wolves-talk-ending38": {
+      "status": "passed",
+      "seconds": 423.234,
+      "available_bytes_before": 3431251968,
+      "inodes_before": 498223,
+      "limits": {
+        "instead": 1212,
+        "nlbnavigator": 545
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 14748,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "14748": 0
+          },
+          "seconds": 157.341,
+          "monitor_pid": 14747,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 14750,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "14750": 0,
+            "14762": 0,
+            "14751": 0
+          },
+          "seconds": 157.151
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 15327,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "15327": 0,
+            "15328": 0,
+            "15339": 0
+          },
+          "seconds": 172.016,
+          "monitor_pid": 15326,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 15394,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "15394": 0
+          },
+          "seconds": 93.583,
+          "monitor_pid": 15393,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 39
+    },
+    "wolfman-forest-wolfiness-three-ending37": {
+      "status": "passed",
+      "seconds": 424.231,
+      "available_bytes_before": 3088764928,
+      "inodes_before": 497619,
+      "limits": {
+        "instead": 2180,
+        "nlbnavigator": 870
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 15409,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "15409": 0
+          },
+          "seconds": 160.688,
+          "monitor_pid": 15408,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 15411,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "15411": 0,
+            "15423": 0,
+            "15412": 0
+          },
+          "seconds": 160.452
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 15951,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "15951": 0,
+            "15963": 0,
+            "15952": 0
+          },
+          "seconds": 172.551,
+          "monitor_pid": 15950,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 16058,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16058": 0
+          },
+          "seconds": 90.687,
+          "monitor_pid": 16057,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 40
+    },
+    "wolfman-forest-wolfiness-one-rowan-ending34": {
+      "status": "passed",
+      "seconds": 451.998,
+      "available_bytes_before": 2731253760,
+      "inodes_before": 497009,
+      "limits": {
+        "instead": 1356,
+        "nlbnavigator": 600
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 16060,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16060": 0
+          },
+          "seconds": 178.271,
+          "monitor_pid": 16059,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 16062,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16062": 0,
+            "16074": 0,
+            "16063": 0
+          },
+          "seconds": 178.047
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 16593,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16593": 0,
+            "16605": 0,
+            "16594": 0
+          },
+          "seconds": 183.8,
+          "monitor_pid": 16592,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 16663,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16663": 0
+          },
+          "seconds": 89.662,
+          "monitor_pid": 16662,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 42
+    },
+    "wolfman-forest-wolfiness-one-kalina-ending34": {
+      "status": "passed",
+      "seconds": 407.767,
+      "available_bytes_before": 2352934912,
+      "inodes_before": 496396,
+      "limits": {
+        "instead": 1356,
+        "nlbnavigator": 600
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 16678,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16678": 0
+          },
+          "seconds": 159.382,
+          "monitor_pid": 16677,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 16680,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "16680": 0,
+            "16681": 0,
+            "16692": 0
+          },
+          "seconds": 159.226
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 17207,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17207": 0,
+            "17219": 0,
+            "17208": 0
+          },
+          "seconds": 171.166,
+          "monitor_pid": 17206,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 17278,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17278": 0
+          },
+          "seconds": 77.012,
+          "monitor_pid": 17277,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 42
+    },
+    "wolfman-forest-wolfiness-one-hawthorn-ending39": {
+      "status": "passed",
+      "seconds": 420.694,
+      "available_bytes_before": 1974591488,
+      "inodes_before": 495783,
+      "limits": {
+        "instead": 1852,
+        "nlbnavigator": 770
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 17280,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17280": 0
+          },
+          "seconds": 166.577,
+          "monitor_pid": 17279,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 17282,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17282": 0,
+            "17294": 0,
+            "17283": 0
+          },
+          "seconds": 166.414
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 17859,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17859": 0,
+            "17871": 0,
+            "17860": 0
+          },
+          "seconds": 174.334,
+          "monitor_pid": 17858,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 17925,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17925": 0
+          },
+          "seconds": 79.58,
+          "monitor_pid": 17924,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 44
+    },
+    "wolfman-police-hospital-corpse-ending41": {
+      "status": "passed",
+      "seconds": 484.835,
+      "available_bytes_before": 1579954176,
+      "inodes_before": 495164,
+      "limits": {
+        "instead": 4684,
+        "nlbnavigator": 1735
+      },
+      "processes": {
+        "instead": {
+          "exit": 0,
+          "pid": 17937,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17937": 0
+          },
+          "seconds": 189.086,
+          "monitor_pid": 17936,
+          "monitor_exit": 0
+        },
+        "instead_isolation": {
+          "exit": 0,
+          "pid": 17939,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "17939": 0,
+            "17940": 0,
+            "17951": 0
+          },
+          "seconds": 188.906
+        },
+        "nlbnavigator": {
+          "exit": 0,
+          "pid": 18551,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "18551": 0,
+            "18563": 0,
+            "18552": 0
+          },
+          "seconds": 205.725,
+          "monitor_pid": 18550,
+          "monitor_exit": 0
+        },
+        "compare": {
+          "exit": 0,
+          "pid": 18620,
+          "timed_out": false,
+          "cancelled": false,
+          "cancel_signal": null,
+          "supervisor_error": null,
+          "clean": true,
+          "leftover": false,
+          "signals": [],
+          "reaped": {
+            "18620": 0
+          },
+          "seconds": 89.754,
+          "monitor_pid": 18619,
+          "monitor_exit": 0
+        }
+      },
+      "steps": 53
+    }
+  },
+  "status": "passed"
+}

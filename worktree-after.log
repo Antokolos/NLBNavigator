@@ -1,0 +1,2 @@
+command: bash -e -c $'\n    test "$(git rev-parse HEAD)" = "$1"\n    git --no-optional-locks status --porcelain=v1 --untracked-files=all\n    test -z "$(git --no-optional-locks status --porcelain=v1 --untracked-files=all)"\n    cmp "$2/ready.json" "$NLB_CLOUD_ROOT/ready.json"\n    cmp "$2/manifest.json" "$NLB_CLOUD_ROOT/manifest.json"\n' bash 7c67fc5cd3c2befbbde1be1018539bd39bed5849 /workspace/work/nlb-pr84-final.PoSZdVce/evidence
+exit=0

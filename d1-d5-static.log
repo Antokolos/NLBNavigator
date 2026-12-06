@@ -1,0 +1,3 @@
+command: python3 -B tests/differential/check_wolfman_paired_save_load.py --check --output /workspace/nlb-cloud/runs/task.IrCxVvfc/matrix-check
+Валидных фаз: 17
+exit=0

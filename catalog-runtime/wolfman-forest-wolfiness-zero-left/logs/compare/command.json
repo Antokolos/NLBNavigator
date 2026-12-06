@@ -1,0 +1,11 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-B",
+  "/workspace/work/nlb-pr84-final.PoSZdVce/checkout/tests/differential/run_route.py",
+  "--route",
+  "/workspace/work/nlb-pr84-final.PoSZdVce/checkout/tests/differential/routes/wolfman-forest-wolfiness-zero-left.json",
+  "--runtime",
+  "compare",
+  "--output",
+  "/workspace/nlb-cloud/runs/task.IrCxVvfc/catalog-runtime/wolfman-forest-wolfiness-zero-left"
+]

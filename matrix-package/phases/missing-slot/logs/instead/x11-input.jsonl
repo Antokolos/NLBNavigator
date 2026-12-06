@@ -1,0 +1,6 @@
+{"argv": ["search", "--onlyvisible", "--pid", "5730"], "display": ":640", "exit": 1, "stdout": ""}
+{"argv": ["search", "--onlyvisible", "--pid", "5730"], "display": ":640", "exit": 0, "stdout": "4194310\n"}
+{"argv": ["windowfocus", "--sync", "4194310"], "display": ":640", "exit": 0, "stdout": ""}
+{"argv": ["getwindowfocus", "-f"], "display": ":640", "exit": 0, "stdout": "4194310\n"}
+{"argv": ["keydown", "--delay", "0", "F9"], "display": ":640", "exit": 0, "stdout": ""}
+{"argv": ["keyup", "--delay", "0", "F9"], "display": ":640", "exit": 0, "stdout": ""}

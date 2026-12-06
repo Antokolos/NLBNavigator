@@ -1,0 +1,1082 @@
+{
+  "run": {
+    "id": 47693502957,
+    "head": "7c67fc5cd3c2befbbde1be1018539bd39bed5849",
+    "conclusion": "success",
+    "attempt": 1,
+    "number": 288
+  },
+  "checkout": {
+    "head": "7ad57ecd499f26f34e1c13f994fdf58aa9c56d15",
+    "tree": "4185ae7749530a0794de25c347910ae540cceab0"
+  },
+  "jobs_total": 29,
+  "job_success": 29,
+  "plan": {
+    "include": [
+      {
+        "id": "wolfman-opening",
+        "path": "tests/differential/routes/wolfman-opening.json",
+        "instead_timeout": 176,
+        "nlb_timeout": 125
+      },
+      {
+        "id": "wolfman-eat-robber",
+        "path": "tests/differential/routes/wolfman-eat-robber.json",
+        "instead_timeout": 328,
+        "nlb_timeout": 220
+      },
+      {
+        "id": "wolfman-chase-robber",
+        "path": "tests/differential/routes/wolfman-chase-robber.json",
+        "instead_timeout": 336,
+        "nlb_timeout": 225
+      },
+      {
+        "id": "wolfman-forest-wolfiness-zero-right",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-zero-right.json",
+        "instead_timeout": 392,
+        "nlb_timeout": 260
+      },
+      {
+        "id": "wolfman-forest-wolfiness-zero-left",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-zero-left.json",
+        "instead_timeout": 384,
+        "nlb_timeout": 255
+      },
+      {
+        "id": "wolfman-forest-wolfiness-two-right",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-two-right.json",
+        "instead_timeout": 392,
+        "nlb_timeout": 260
+      },
+      {
+        "id": "wolfman-forest-wolfiness-two-left",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-two-left.json",
+        "instead_timeout": 376,
+        "nlb_timeout": 250
+      },
+      {
+        "id": "wolfman-forest-wolfiness-two-page18-bypass",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-two-page18-bypass.json",
+        "instead_timeout": 360,
+        "nlb_timeout": 240
+      },
+      {
+        "id": "wolfman-forest-wolfiness-two-page24-bypass",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-two-page24-bypass.json",
+        "instead_timeout": 376,
+        "nlb_timeout": 250
+      },
+      {
+        "id": "wolfman-forest-wolfiness-zero-page18-bypass",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-zero-page18-bypass.json",
+        "instead_timeout": 368,
+        "nlb_timeout": 245
+      },
+      {
+        "id": "wolfman-forest-wolfiness-zero-page25-bypass",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-zero-page25-bypass.json",
+        "instead_timeout": 376,
+        "nlb_timeout": 250
+      },
+      {
+        "id": "wolfman-guard-high-wolves-talk",
+        "path": "tests/differential/routes/wolfman-guard-high-wolves-talk.json",
+        "instead_timeout": 400,
+        "nlb_timeout": 265
+      },
+      {
+        "id": "wolfman-guard-high-wolves-attack",
+        "path": "tests/differential/routes/wolfman-guard-high-wolves-attack.json",
+        "instead_timeout": 384,
+        "nlb_timeout": 255
+      },
+      {
+        "id": "wolfman-guard-low-wolfiness-escape",
+        "path": "tests/differential/routes/wolfman-guard-low-wolfiness-escape.json",
+        "instead_timeout": 488,
+        "nlb_timeout": 320
+      },
+      {
+        "id": "wolfman-police-hospital-doctor",
+        "path": "tests/differential/routes/wolfman-police-hospital-doctor.json",
+        "instead_timeout": 440,
+        "nlb_timeout": 290
+      },
+      {
+        "id": "wolfman-police-hospital-corpse",
+        "path": "tests/differential/routes/wolfman-police-hospital-corpse.json",
+        "instead_timeout": 360,
+        "nlb_timeout": 240
+      },
+      {
+        "id": "wolfman-guard-high-wolves-talk-ending38",
+        "path": "tests/differential/routes/wolfman-guard-high-wolves-talk-ending38.json",
+        "instead_timeout": 1212,
+        "nlb_timeout": 545
+      },
+      {
+        "id": "wolfman-forest-wolfiness-three-ending37",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-three-ending37.json",
+        "instead_timeout": 2180,
+        "nlb_timeout": 870
+      },
+      {
+        "id": "wolfman-forest-wolfiness-one-rowan-ending34",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-one-rowan-ending34.json",
+        "instead_timeout": 1356,
+        "nlb_timeout": 600
+      },
+      {
+        "id": "wolfman-forest-wolfiness-one-kalina-ending34",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-one-kalina-ending34.json",
+        "instead_timeout": 1356,
+        "nlb_timeout": 600
+      },
+      {
+        "id": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "path": "tests/differential/routes/wolfman-forest-wolfiness-one-hawthorn-ending39.json",
+        "instead_timeout": 1852,
+        "nlb_timeout": 770
+      },
+      {
+        "id": "wolfman-police-hospital-corpse-ending41",
+        "path": "tests/differential/routes/wolfman-police-hospital-corpse-ending41.json",
+        "instead_timeout": 4684,
+        "nlb_timeout": 1735
+      }
+    ]
+  },
+  "hosted_checks": {
+    "routes": [
+      {
+        "id": 146223136552,
+        "route": "wolfman-forest-wolfiness-zero-left",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136555,
+        "route": "wolfman-forest-wolfiness-two-left",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136568,
+        "route": "wolfman-chase-robber",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136581,
+        "route": "wolfman-forest-wolfiness-zero-page18-bypass",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136607,
+        "route": "wolfman-eat-robber",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136610,
+        "route": "wolfman-guard-low-wolfiness-escape",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136615,
+        "route": "wolfman-forest-wolfiness-zero-page25-bypass",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136618,
+        "route": "wolfman-forest-wolfiness-two-right",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136622,
+        "route": "wolfman-opening",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136623,
+        "route": "wolfman-guard-high-wolves-talk-ending38",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136633,
+        "route": "wolfman-police-hospital-doctor",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136635,
+        "route": "wolfman-forest-wolfiness-two-page24-bypass",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136638,
+        "route": "wolfman-police-hospital-corpse",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136642,
+        "route": "wolfman-forest-wolfiness-two-page18-bypass",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136651,
+        "route": "wolfman-forest-wolfiness-zero-right",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136656,
+        "route": "wolfman-forest-wolfiness-one-kalina-ending34",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136657,
+        "route": "wolfman-guard-high-wolves-attack",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136664,
+        "route": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136669,
+        "route": "wolfman-police-hospital-corpse-ending41",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136675,
+        "route": "wolfman-forest-wolfiness-one-rowan-ending34",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136705,
+        "route": "wolfman-forest-wolfiness-three-ending37",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "id": 146223136721,
+        "route": "wolfman-guard-high-wolves-talk",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Run in INSTEAD",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run in NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Compare INSTEAD and NLBNavigator",
+            "conclusion": "success"
+          },
+          {
+            "name": "Upload route results",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verdict",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "report": 41,
+    "report_rows": [
+      "2026-12-06T20:08:07.6608218Z | wolfman-opening | ok |",
+      "2026-12-06T20:08:07.6608916Z | wolfman-eat-robber | ok |",
+      "2026-12-06T20:08:07.6609567Z | wolfman-chase-robber | ok |",
+      "2026-12-06T20:08:07.6610010Z | wolfman-forest-wolfiness-zero-right | ok |",
+      "2026-12-06T20:08:07.6610482Z | wolfman-forest-wolfiness-zero-left | ok |",
+      "2026-12-06T20:08:07.6610938Z | wolfman-forest-wolfiness-two-right | ok |",
+      "2026-12-06T20:08:07.6611433Z | wolfman-forest-wolfiness-two-left | ok |",
+      "2026-12-06T20:08:07.6611918Z | wolfman-forest-wolfiness-two-page18-bypass | ok |",
+      "2026-12-06T20:08:07.6612433Z | wolfman-forest-wolfiness-two-page24-bypass | ok |",
+      "2026-12-06T20:08:07.6612940Z | wolfman-forest-wolfiness-zero-page18-bypass | ok |",
+      "2026-12-06T20:08:07.6613446Z | wolfman-forest-wolfiness-zero-page25-bypass | ok |",
+      "2026-12-06T20:08:07.6613896Z | wolfman-guard-high-wolves-talk | ok |",
+      "2026-12-06T20:08:07.6614338Z | wolfman-guard-high-wolves-attack | ok |",
+      "2026-12-06T20:08:07.6614787Z | wolfman-guard-low-wolfiness-escape | ok |",
+      "2026-12-06T20:08:07.6615227Z | wolfman-police-hospital-doctor | ok |",
+      "2026-12-06T20:08:07.6615646Z | wolfman-police-hospital-corpse | ok |",
+      "2026-12-06T20:08:07.6616123Z | wolfman-guard-high-wolves-talk-ending38 | ok |",
+      "2026-12-06T20:08:07.6616609Z | wolfman-forest-wolfiness-three-ending37 | ok |",
+      "2026-12-06T20:08:07.6617109Z | wolfman-forest-wolfiness-one-rowan-ending34 | ok |",
+      "2026-12-06T20:08:07.6617611Z | wolfman-forest-wolfiness-one-kalina-ending34 | ok |",
+      "2026-12-06T20:08:07.6618136Z | wolfman-forest-wolfiness-one-hawthorn-ending39 | ok |",
+      "2026-12-06T20:08:07.6618865Z | wolfman-police-hospital-corpse-ending41 | ok |",
+      "2026-12-06T20:08:07.6619384Z | Достижения | ok |",
+      "2026-12-06T20:08:07.6619776Z | Wolfman D1–D5 | ok |",
+      "2026-12-06T20:08:07.6621059Z | baseline | passed |",
+      "2026-12-06T20:08:07.6621476Z | corpse-baseline | passed |",
+      "2026-12-06T20:08:07.6621857Z | ending | passed |",
+      "2026-12-06T20:08:07.6622375Z | cycles | passed |",
+      "2026-12-06T20:08:07.6622726Z | a0-write | passed |",
+      "2026-12-06T20:08:07.6623103Z | a1-roundtrip | passed |",
+      "2026-12-06T20:08:07.6623475Z | b2-roundtrip | passed |",
+      "2026-12-06T20:08:07.6623833Z | b3-roundtrip | passed |",
+      "2026-12-06T20:08:07.6624204Z | missing-slot | expected_rejection |",
+      "2026-12-06T20:08:07.6624616Z | choices-live | passed |",
+      "2026-12-06T20:08:07.6624975Z | a0-restart | passed |",
+      "2026-12-06T20:08:07.6625517Z | resave | passed |",
+      "2026-12-06T20:08:07.6625864Z | a1-restart | passed |",
+      "2026-12-06T20:08:07.6626220Z | b2-restart | passed |",
+      "2026-12-06T20:08:07.6626581Z | b3-restart | passed |",
+      "2026-12-06T20:08:07.6626950Z | choices-restart-doctor | passed |",
+      "2026-12-06T20:08:07.6627375Z | choices-restart-corpse | passed |"
+    ],
+    "gate": [
+      "2026-12-06T20:08:26.4786976Z   COUNT: 22",
+      "2026-12-06T20:08:26.4787752Z   ACHIEVEMENTS: true",
+      "2026-12-06T20:08:26.4788568Z   BUILD_PLANNED: true",
+      "2026-12-06T20:08:26.4790286Z   SAVE_LOAD_PLANNED: true",
+      "2026-12-06T20:08:26.4791182Z   SAVE_LOAD_VERIFIED: true"
+    ],
+    "achievement": [
+      "2026-12-06T19:56:43.9847876Z award: runner exit=0, журнал /home/runner/work/NLBNavigator/NLBNavigator/test-results/achievement/award.log",
+      "2026-12-06T19:56:43.9863470Z award: подтверждены вызов площадки и строки id/granted",
+      "2026-12-06T19:59:14.3653962Z readback: runner exit=0, журнал /home/runner/work/NLBNavigator/NLBNavigator/test-results/achievement/readback.log",
+      "2026-12-06T19:59:14.3703358Z readback: RIGHT_CHOICE записано, строк VILLAIN_PUNISHED: 2",
+      "2026-12-06T20:01:44.1069145Z clean: runner exit=0, журнал /home/runner/work/NLBNavigator/NLBNavigator/test-results/achievement/clean.log",
+      "2026-12-06T20:01:44.1118042Z clean: RIGHT_CHOICE записано, строк VILLAIN_PUNISHED: 0",
+      "2026-12-06T20:04:32.1477996Z reaward: runner exit=0, журнал /home/runner/work/NLBNavigator/NLBNavigator/test-results/achievement/reaward.log",
+      "2026-12-06T20:04:32.1495336Z reaward: обе строки VILLAIN_PUNISHED сохранены, повторных вызовов площадки нет"
+    ]
+  },
+  "matrix_artifact": {
+    "id": 16007405592,
+    "name": "wolfman-save-load-results",
+    "bytes": 80155517,
+    "digest": "sha256:34fba8b6d1edd1922667bdfa1e237e2cc47091f9a84176818be98e8cfc6a9c8c",
+    "expired": false,
+    "created_at": "2026-12-06T20:07:53Z"
+  },
+  "achievement_artifact": {
+    "id": 16006343620,
+    "name": "achievement-results",
+    "bytes": 14744902,
+    "digest": "sha256:0d9da81cf79fb27809b0b57032fa6f99394a7df014743fc97fd9c2573182a814",
+    "expired": false,
+    "created_at": "2026-12-06T20:04:47Z"
+  },
+  "hosted_routes_verdicts": [
+    [
+      "wolfman-opening",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136622"
+    ],
+    [
+      "wolfman-eat-robber",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136607"
+    ],
+    [
+      "wolfman-chase-robber",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136568"
+    ],
+    [
+      "wolfman-forest-wolfiness-zero-right",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136651"
+    ],
+    [
+      "wolfman-forest-wolfiness-zero-left",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136552"
+    ],
+    [
+      "wolfman-forest-wolfiness-two-right",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136618"
+    ],
+    [
+      "wolfman-forest-wolfiness-two-left",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136555"
+    ],
+    [
+      "wolfman-forest-wolfiness-two-page18-bypass",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136642"
+    ],
+    [
+      "wolfman-forest-wolfiness-two-page24-bypass",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136635"
+    ],
+    [
+      "wolfman-forest-wolfiness-zero-page18-bypass",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136581"
+    ],
+    [
+      "wolfman-forest-wolfiness-zero-page25-bypass",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136615"
+    ],
+    [
+      "wolfman-guard-high-wolves-talk",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136721"
+    ],
+    [
+      "wolfman-guard-high-wolves-attack",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136657"
+    ],
+    [
+      "wolfman-guard-low-wolfiness-escape",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136610"
+    ],
+    [
+      "wolfman-police-hospital-doctor",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136633"
+    ],
+    [
+      "wolfman-police-hospital-corpse",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136638"
+    ],
+    [
+      "wolfman-guard-high-wolves-talk-ending38",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136623"
+    ],
+    [
+      "wolfman-forest-wolfiness-three-ending37",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136705"
+    ],
+    [
+      "wolfman-forest-wolfiness-one-rowan-ending34",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136675"
+    ],
+    [
+      "wolfman-forest-wolfiness-one-kalina-ending34",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136656"
+    ],
+    [
+      "wolfman-forest-wolfiness-one-hawthorn-ending39",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136664"
+    ],
+    [
+      "wolfman-police-hospital-corpse-ending41",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "success",
+      "https://github.com/Antokolos/NLBNavigator/actions/runs/47693502957/job/146223136669"
+    ]
+  ],
+  "github_redirect": {
+    "status": 403,
+    "scope": "Проверка байтов архивов CI из Cloud недоступна. Метаданные, статусы заданий получены через GitHub API. Контрольные строки первичных журналов прочитаны из зеркала Developer."
+  },
+  "source_mirror": {
+    "route-verdicts.tsv": {
+      "url": "https://github.com/Antokolos/NLBNavigator/blob/e2c22d854194f46b30ed40147326abb18dcfa60f/ci/route-verdicts.tsv",
+      "git_blob": "6843bc869d90a415931685d75192b861f4ce94f2"
+    },
+    "achievement-job.log": {
+      "url": "https://github.com/Antokolos/NLBNavigator/blob/e2c22d854194f46b30ed40147326abb18dcfa60f/ci/achievement-job.log",
+      "git_blob": "17ad3b6b343664efc32d6c4d7200e8b45f81087e"
+    },
+    "gate-job.log": {
+      "url": "https://github.com/Antokolos/NLBNavigator/blob/e2c22d854194f46b30ed40147326abb18dcfa60f/ci/gate-job.log",
+      "git_blob": "0cb167820d511b8e36fb3a1dbb7f4d4078a2af56"
+    },
+    "report-job.log": {
+      "url": "https://github.com/Antokolos/NLBNavigator/blob/e2c22d854194f46b30ed40147326abb18dcfa60f/ci/report-job.log",
+      "git_blob": "4951806d89f43ea473e8126f391d3caf70ae9474"
+    },
+    "save-load-job.log": {
+      "url": "https://github.com/Antokolos/NLBNavigator/blob/e2c22d854194f46b30ed40147326abb18dcfa60f/ci/save-load-job.log",
+      "git_blob": "bf1e53d5b922cebe97dc7e75cd756e75aded05bc"
+    },
+    "tree-readback.txt": {
+      "url": "https://github.com/Antokolos/NLBNavigator/blob/e2c22d854194f46b30ed40147326abb18dcfa60f/ci/tree-readback.txt",
+      "git_blob": "61a41e6d087e341ea4b9d671ceeee9ae46262789"
+    },
+    "archive-readback.log": {
+      "url": "https://github.com/Antokolos/NLBNavigator/blob/e2c22d854194f46b30ed40147326abb18dcfa60f/ci/archive-readback.log",
+      "git_blob": "13e5ec1f82afdc067f482763b7a6061473f415f6"
+    }
+  }
+}

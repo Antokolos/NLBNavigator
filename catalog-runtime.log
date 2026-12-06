@@ -1,0 +1,47 @@
+command: python3 -B /workspace/work/nlb-pr84-final.PoSZdVce/run-catalog.py /workspace/work/nlb-pr84-final.PoSZdVce/checkout /workspace/nlb-cloud/runs/task.IrCxVvfc/catalog-runtime /workspace/nlb-cloud/runs/task.IrCxVvfc/build /workspace/nlb-cloud/v1
+wolfman-opening: запуск пары, свободно 5964083200 байт и 507657 inode
+wolfman-opening: 0/0/0, 7 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-eat-robber: запуск пары, свободно 5897523200 байт и 507150 inode
+wolfman-eat-robber: 0/0/0, 26 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-chase-robber: запуск пары, свободно 5578264576 байт и 505704 inode
+wolfman-chase-robber: 0/0/0, 27 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-zero-right: запуск пары, свободно 6159396864 байт и 505507 inode
+wolfman-forest-wolfiness-zero-right: 0/0/0, 34 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-zero-left: запуск пары, свободно 5861761024 байт и 504915 inode
+wolfman-forest-wolfiness-zero-left: 0/0/0, 33 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-two-right: запуск пары, свободно 5571878912 байт и 504329 inode
+wolfman-forest-wolfiness-two-right: 0/0/0, 34 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-two-left: запуск пары, свободно 5272649728 байт и 503740 inode
+wolfman-forest-wolfiness-two-left: 0/0/0, 32 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-two-page18-bypass: запуск пары, свободно 4990263296 байт и 503157 inode
+wolfman-forest-wolfiness-two-page18-bypass: 0/0/0, 30 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-two-page24-bypass: запуск пары, свободно 5771259904 байт и 502956 inode
+wolfman-forest-wolfiness-two-page24-bypass: 0/0/0, 32 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-zero-page18-bypass: запуск пары, свободно 5492387840 байт и 502373 inode
+wolfman-forest-wolfiness-zero-page18-bypass: 0/0/0, 31 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-zero-page25-bypass: запуск пары, свободно 5222850560 байт и 501793 inode
+wolfman-forest-wolfiness-zero-page25-bypass: 0/0/0, 32 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-guard-high-wolves-talk: запуск пары, свободно 4945534976 байт и 501210 inode
+wolfman-guard-high-wolves-talk: 0/0/0, 35 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-guard-high-wolves-attack: запуск пары, свободно 4638142464 байт и 500618 inode
+wolfman-guard-high-wolves-attack: 0/0/0, 33 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-guard-low-wolfiness-escape: запуск пары, свободно 4347506688 байт и 500032 inode
+wolfman-guard-low-wolfiness-escape: 0/0/0, 46 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-police-hospital-doctor: запуск пары, свободно 3936391168 байт и 499407 inode
+wolfman-police-hospital-doctor: 0/0/0, 40 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-police-hospital-corpse: запуск пары, свободно 3647856640 байт и 498800 inode
+wolfman-police-hospital-corpse: 0/0/0, 30 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-guard-high-wolves-talk-ending38: запуск пары, свободно 3431251968 байт и 498223 inode
+wolfman-guard-high-wolves-talk-ending38: 0/0/0, 39 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-three-ending37: запуск пары, свободно 3088764928 байт и 497619 inode
+wolfman-forest-wolfiness-three-ending37: 0/0/0, 40 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-one-rowan-ending34: запуск пары, свободно 2731253760 байт и 497009 inode
+wolfman-forest-wolfiness-one-rowan-ending34: 0/0/0, 42 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-one-kalina-ending34: запуск пары, свободно 2352934912 байт и 496396 inode
+wolfman-forest-wolfiness-one-kalina-ending34: 0/0/0, 42 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-forest-wolfiness-one-hawthorn-ending39: запуск пары, свободно 1974591488 байт и 495783 inode
+wolfman-forest-wolfiness-one-hawthorn-ending39: 0/0/0, 44 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+wolfman-police-hospital-corpse-ending41: запуск пары, свободно 1579954176 байт и 495164 inode
+wolfman-police-hospital-corpse-ending41: 0/0/0, 53 контрольных точек, ok=true, errors=[], clean=true, leftover=false
+Каталог 22/22, по одной попытке на маршрут
+exit=0

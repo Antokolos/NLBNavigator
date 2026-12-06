@@ -1,0 +1,31 @@
+67f7de82bf8007c680908d98d0c8033517a52cde	refs/heads/UE
+7c67fc5cd3c2befbbde1be1018539bd39bed5849	refs/heads/ci/issue-28-wolfman-save-load
+d0a4b7cd843dc073f4944eca404cb9cf58390f24	refs/heads/main
+7c67fc5cd3c2befbbde1be1018539bd39bed5849	refs/pull/84/head
+7c67fc5cd3c2befbbde1be1018539bd39bed5849	refs/pull/84/head
+7c67fc5cd3c2befbbde1be1018539bd39bed5849	refs/heads/ci/issue-28-wolfman-save-load
+d0a4b7cd843dc073f4944eca404cb9cf58390f24	refs/heads/main
+67f7de82bf8007c680908d98d0c8033517a52cde	refs/heads/UE
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/work/nlb-pr84-final.PoSZdVce/checkout/.git/
+From https://github.com/Antokolos/NLBNavigator
+ * [new branch]      main              -> origin/main
+ * [new ref]         refs/pull/84/head -> origin/pr-84
+HEAD is now at 7c67fc5 Учесть общие зависимости X11 и state-log в селекторе CI
+7c67fc5cd3c2befbbde1be1018539bd39bed5849
+4185ae7749530a0794de25c347910ae540cceab0
+3041c842903ca1b174e9fbe9efe01af32765b869
+ca3b4c957f3b5206ad4b436a3acfac8c3e026fa4
+checkout_exit=0

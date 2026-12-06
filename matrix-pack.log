@@ -1,0 +1,2 @@
+command: python3 -B tests/differential/ci/save_load_results.py pack --source /workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/result --launch /workspace/nlb-cloud/runs/task.IrCxVvfc/matrix/launch --package /workspace/nlb-cloud/runs/task.IrCxVvfc/matrix-package --player /workspace/nlb-cloud/runs/task.IrCxVvfc/build/nlb_sdl --player-sha256 f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434
+exit=0
