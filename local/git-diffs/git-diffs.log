@@ -1,0 +1,6 @@
+{"case": "X11 изменён", "paths": ["tests/differential/instead_x11.py"], "count": "22", "achievements": "true", "save_load": "true", "build": "true"}
+{"case": "X11 удалён", "paths": ["tests/differential/instead_x11.py"], "count": "22", "achievements": "true", "save_load": "true", "build": "true"}
+{"case": "X11 переименован в .md", "paths": ["tests/differential/instead_x11.py", "tests/differential/ввод X11.md"], "count": "22", "achievements": "true", "save_load": "true", "build": "true"}
+{"case": "Валидатор SDL изменён", "paths": ["tools/check_state_log.py"], "count": "22", "achievements": "true", "save_load": "true", "build": "true"}
+{"case": "Только документация", "paths": ["tests/differential/README.md"], "count": "0", "achievements": "false", "save_load": "false", "build": "false"}
+{"case": "Только матрица", "paths": ["tests/differential/save_load_semantics.py"], "count": "0", "achievements": "false", "save_load": "true", "build": "true"}

@@ -1,0 +1,75 @@
+.............................EE.E.............................................................ss..........sssss.............................................[INSTEAD] starting step 1/1: title
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup: process logs closed
+......[INSTEAD] cleanup: begin
+[INSTEAD] cleanup: process logs closed
+.............baseline: failed
+corpse-baseline: failed
+ending: passed
+cycles: blocked
+a0-write: blocked
+a1-roundtrip: blocked
+b2-roundtrip: blocked
+b3-roundtrip: blocked
+missing-slot: blocked
+choices-live: blocked
+a0-restart: blocked
+resave: blocked
+a1-restart: blocked
+b2-restart: blocked
+b3-restart: blocked
+choices-restart-doctor: blocked
+choices-restart-corpse: blocked
+.............baseline: passed
+a0-write: failed
+a0-restart: blocked
+......................................................sssssssssss.......
+======================================================================
+ERROR: test_missing_primary_file_cannot_be_hidden_in_manifest (test_ci_save_load.EvidenceTest.test_missing_primary_file_cannot_be_hidden_in_manifest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 67, in test_missing_primary_file_cannot_be_hidden_in_manifest
+    self.inventory(omit=Path("phases/missing-slot/logs/instead/x11-input.jsonl"))
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 45, in inventory
+    contents = {path.as_posix(): evidence.sha256(self.write(path)) for path in files if path != omit}
+                                                 ^^^^^^^^^^^^^^^^
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 34, in write
+    path.parent.mkdir(parents=True, exist_ok=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+OSError: [Errno 28] No space left on device: '/tmp/nlb-ci-test-s4y48pd3/phases/choices-restart-corpse/slots/instead'
+
+======================================================================
+ERROR: test_package_context_and_hashes_must_match_after_download (test_ci_save_load.EvidenceTest.test_package_context_and_hashes_must_match_after_download)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 56, in test_package_context_and_hashes_must_match_after_download
+    self.inventory()
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 45, in inventory
+    contents = {path.as_posix(): evidence.sha256(self.write(path)) for path in files if path != omit}
+                                                 ^^^^^^^^^^^^^^^^
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 34, in write
+    path.parent.mkdir(parents=True, exist_ok=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+OSError: [Errno 28] No space left on device: '/tmp/nlb-ci-test-mnpx6ea6/phases/choices-restart-corpse/slots/instead'
+
+======================================================================
+ERROR: test_preflight_primary_file_is_required_after_download (test_ci_save_load.EvidenceTest.test_preflight_primary_file_is_required_after_download)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 72, in test_preflight_primary_file_is_required_after_download
+    self.inventory(omit=evidence.PREFLIGHT / "stderr.log")
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 45, in inventory
+    contents = {path.as_posix(): evidence.sha256(self.write(path)) for path in files if path != omit}
+                                                 ^^^^^^^^^^^^^^^^
+  File "/workspace/NLBNavigator/tests/differential/test_ci_save_load.py", line 34, in write
+    path.parent.mkdir(parents=True, exist_ok=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+OSError: [Errno 28] No space left on device: '/tmp/nlb-ci-test-8ucrol1u/phases/choices-restart-corpse/slots/instead'
+
+----------------------------------------------------------------------
+Ran 260 tests in 11.786s
+
+FAILED (errors=3, skipped=18)

@@ -1,0 +1,30 @@
+{
+  "candidate": "7c67fc5cd3c2befbbde1be1018539bd39bed5849",
+  "parent": "06eb0f51d735decebc2c5efb1ddfa35ed75ad283",
+  "main": "d0a4b7cd843dc073f4944eca404cb9cf58390f24",
+  "ue": "67f7de82bf8007c680908d98d0c8033517a52cde",
+  "java_nlb": "c81a500a96c0389486ac9abe301297d44c676975",
+  "proposed_ci_run_id": 47693502957,
+  "expected_ci_run_attempt": 1,
+  "developer_environment": "cecfgver_6b141e040d3c819688da6c450ae4766d",
+  "local_runtime_repeated": false,
+  "python_version": "Python 3.12.14",
+  "actionlint_version": "1.7.7",
+  "checks": {
+    "python": "0",
+    "static": "0",
+    "catalog": "0",
+    "actionlint": "0",
+    "actionlint-version": "0",
+    "diff-check": "0"
+  },
+  "python_tests": 260,
+  "python_skipped": 18,
+  "static_phases": 17,
+  "catalog_routes": 22,
+  "pins": {
+    "book": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "game": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "base_theme": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  }
+}

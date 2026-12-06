@@ -1,0 +1,6 @@
+python	python3 -B -m unittest discover -s tests/differential -p test_\*.py 
+static	python3 -B tests/differential/check_wolfman_paired_save_load.py --check --output /workspace/work/pr84-selector.ocLgVeW4/specs 
+catalog	python3 -B tests/differential/validate_catalog.py 
+actionlint	/workspace/work/wolfman-ci.aRYj3rLT/bin/actionlint .github/workflows/nlb-sdl-test.yml 
+actionlint-version	/workspace/work/wolfman-ci.aRYj3rLT/bin/actionlint --version 
+diff-check	git diff --check HEAD 
