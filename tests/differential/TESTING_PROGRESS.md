@@ -497,3 +497,11 @@ HEAD `1159bade80646125925e2239c3715ecf87a4b0e5` и merge-коммит имеют
 Последняя полная локальная D1–D5 на принятом HEAD — 17 фаз, 16 сравнений.
 [Post-merge CI](https://github.com/Antokolos/NLBNavigator/actions/runs/46769654676) ·
 [Первичная матрица](https://github.com/Antokolos/NLBNavigator/blob/7f1d5cc89540cd747a2e957f6436fa45d3730593/REVIEW_REPORT.md).
+
+### Интеграция D1–D5 для issue #28
+
+Рабочая база — `d0a4b7cd843dc073f4944eca404cb9cf58390f24`.
+[CI №285](https://github.com/Antokolos/NLBNavigator/actions/runs/47436877422)
+подтверждает предыдущий workflow с 22 маршрутами и достижениями.
+D1–D5 добавляется как отдельное обязательное задание выбранного прогона.
+Правила выбора, лимиты и формат доказательств описаны в [README](README.md#ci-githubworkflowsnlb-sdl-testyml).

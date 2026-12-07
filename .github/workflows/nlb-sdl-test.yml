@@ -1,25 +1,8 @@
 name: NLB SDL differential test
 
-# Дифференциальные маршруты NLBNavigator ↔ INSTEAD (tests/differential, issue #28).
-# plan — какие маршруты прогонять и нужна ли проверка достижений,
-# build — nlb_sdl один раз (vcpkg с бинарным кэшем),
-# route — матрица: каждый маршрут своим job в обоих движках и сравнение,
-# achievement — сохранение достижений VILLAIN_PUNISHED (check_wolfman_achievement.py) под Xvfb,
-# report — общий артефакт nlb-sdl-test-logs и сводка по маршрутам и достижениям.
-# На push и pull request — только изменённые маршруты (или все, если изменились раннер, workflow,
-# каталог или плеер); вручную и по расписанию — все (вручную можно выбрать маршруты). Документы
-# (.md) не выбирают ни маршрутов, ни проверки достижений: полностью документационный PR не
-# прогоняет ничего. Документационный коммит в PR с функциональными изменениями проверки НЕ
-# отменяет — выбор всегда по суммарному diff base..head, иначе упавший или несостоявшийся runtime
-# можно было бы прикрыть коммитом из одних .md и получить зелёный gate. Проверка достижений
-# включается изменениями самого теста, его маршрута, плеера, раннера, CI и платформенного слоя, а
-# также полным ручным и плановым прогоном — в том числе когда обычных маршрутов не выбрано
-# (COUNT=0) и сборка иначе была бы пропущена.
-# gate — итог одной проверкой, обязательная проверка защиты main (ruleset «Main»): успех, если
-# всё запланированное прошло, а незапланированное законно не запускалось; пропуск обязательного
-# achievement job проваливает gate (tests/differential/ci/gate.py). Поэтому у pull_request нет
-# фильтра путей — иначе PR с изменениями вне плеера и тестов ждал бы проверку, которая не
-# запустится; у push фильтр остаётся (обязательных проверок там нет).
+# plan выбирает сюжетные маршруты, достижения и парную матрицу D1–D5 по полному diff.
+# build выпускает один nlb_sdl для всех runtime jobs. report проверяет полноту артефактов.
+# Differential gate остаётся обязательной проверкой main даже для docs-only PR.
 
 "on":
   workflow_dispatch:
@@ -40,7 +23,7 @@ name: NLB SDL differential test
         default: "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
         type: string
       routes:
-        description: "Route ids from catalog.json, comma-separated (empty: all routes)"
+        description: "Story route ids (empty: all). D1–D5 always uses its canonical pins."
         required: false
         default: ""
         type: string
@@ -58,19 +41,6 @@ name: NLB SDL differential test
   push:
     branches:
       - main
-    paths:
-      - .github/workflows/nlb-sdl-test.yml
-      - CMakeLists.txt
-      - Source/*
-      - Source/NLBCore/**
-      - Source/NLBReader/**
-      - Source/NLBPresentation/**
-      - Source/NLBSdl/**
-      - Source/NLBAudioSDL/**
-      - Source/NLBPlatforms/**
-      - Source/thirdparty/**
-      - tests/differential/**
-      - tools/check_state_log.py
 
 permissions:
   contents: read
@@ -97,8 +67,7 @@ jobs:
       - name: Static checks of catalog, routes and runner
         run: |
           python3 -m py_compile tests/differential/run_route.py tests/differential/validate_catalog.py \
-            tests/differential/ci/select_routes.py tests/differential/ci/gate.py \
-            tests/differential/ci/compact_results.py tests/differential/check_wolfman_achievement.py
+            tests/differential/ci/*.py tests/differential/check_wolfman_achievement.py
           python3 -m json.tool tests/differential/catalog.json > /dev/null
           for route in tests/differential/routes/*.json tests/differential/routes/fragments/*.json \
               tests/differential/examples/*.json; do
@@ -111,6 +80,8 @@ jobs:
           done
           python3 -m unittest discover -s tests/differential -p 'test_*.py'
           python3 tests/differential/validate_catalog.py
+          python3 -B tests/differential/check_wolfman_paired_save_load.py \
+            --check --output "$RUNNER_TEMP/save-load-specs"
           python3 tests/differential/run_route.py --help > /dev/null
 
   plan:
@@ -122,6 +93,7 @@ jobs:
       count: ${{ steps.select.outputs.count }}
       reason: ${{ steps.select.outputs.reason }}
       achievements: ${{ steps.select.outputs.achievements }}
+      save_load: ${{ steps.select.outputs.save_load }}
       build: ${{ steps.select.outputs.build }}
     steps:
       - uses: actions/checkout@v4
@@ -144,10 +116,12 @@ jobs:
   build:
     name: Build nlb_sdl
     needs: plan
-    # сборка нужна и без обычных маршрутов, если запланирована проверка достижений
+    # Сборка общая для сюжетных маршрутов, достижений и D1–D5.
     if: needs.plan.outputs.build == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    outputs:
+      player_sha256: ${{ steps.provenance.outputs.player_sha256 }}
     env:
       VCPKG_ROOT: ${{ github.workspace }}/../vcpkg
       VCPKG_BINARY_SOURCES: clear;files,${{ github.workspace }}/../vcpkg-cache,readwrite
@@ -207,6 +181,16 @@ jobs:
           grep -q "Usage: nlb_sdl" nlb_sdl-usage.log
           cat nlb_sdl-usage.log
 
+      - name: Record binary provenance
+        id: provenance
+        run: |
+          checkout_sha=$(git rev-parse HEAD)
+          test "$checkout_sha" = "$GITHUB_SHA"
+          digest=$(sha256sum build/nlb_sdl)
+          digest=${digest%% *}
+          printf '{"checkout_sha":"%s","player_sha256":"%s"}\n' "$checkout_sha" "$digest" > build/build-manifest.json
+          printf 'player_sha256=%s\n' "$digest" >> "$GITHUB_OUTPUT"
+
       - name: Upload nlb_sdl
         uses: actions/upload-artifact@v4
         with:
@@ -214,8 +198,10 @@ jobs:
           path: |
             build/nlb_sdl
             build/CMakeCache.txt
+            build/build-manifest.json
             nlb_sdl-usage.log
           retention-days: 3
+          if-no-files-found: error
 
   route:
     name: ${{ matrix.id }}
@@ -303,13 +289,22 @@ jobs:
         if: always()
         run: python3 tests/differential/ci/compact_results.py test-results ci-artifacts
 
+      - name: Record route artifact provenance
+        if: always()
+        env:
+          ROUTE_ID: ${{ matrix.id }}
+          PLAYER_SHA256: ${{ needs.build.outputs.player_sha256 }}
+        run: |
+          python3 -B tests/differential/ci/report_results.py stamp \
+            --root "ci-artifacts/$ROUTE_ID" --name "$ROUTE_ID" --player-sha256 "$PLAYER_SHA256"
+
       - name: Upload route results
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: route-${{ matrix.id }}
           path: ci-artifacts/
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 14
 
       - name: Verdict
@@ -374,6 +369,14 @@ jobs:
         if: always()
         run: python3 tests/differential/ci/compact_results.py test-results ci-artifacts
 
+      - name: Record achievement artifact provenance
+        if: always()
+        env:
+          PLAYER_SHA256: ${{ needs.build.outputs.player_sha256 }}
+        run: |
+          python3 -B tests/differential/ci/report_results.py stamp \
+            --root ci-artifacts/achievement --name achievement --player-sha256 "$PLAYER_SHA256"
+
       # TSV достижений, журналы площадки и плеера, state-log, route-report и кадры — и при падении
       - name: Upload achievement results
         if: always()
@@ -381,83 +384,179 @@ jobs:
         with:
           name: achievement-results
           path: ci-artifacts/
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 14
 
       - name: Verdict
         if: always()
         run: test "${{ steps.scenarios.outcome }}" = success
 
+  save_load:
+    name: Wolfman D1–D5
+    needs: [plan, build, validate]
+    if: needs.plan.outputs.save_load == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      PYTHON: /usr/bin/python3
+      PLAYER_SHA256: ${{ needs.build.outputs.player_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download shared nlb_sdl
+        uses: actions/download-artifact@v4
+        with:
+          name: nlb-sdl-binary
+
+      - name: Verify shared build manifest
+        run: |
+          "$PYTHON" -B - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import subprocess
+
+          checkout = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+          assert checkout == os.environ["GITHUB_SHA"]
+          with Path("build/nlb_sdl").open("rb") as binary:
+              digest = hashlib.file_digest(binary, "sha256").hexdigest()
+          assert digest == os.environ["PLAYER_SHA256"]
+          assert json.loads(Path("build/build-manifest.json").read_text()) == {
+              "checkout_sha": checkout, "player_sha256": digest,
+          }
+          PY
+          chmod +x build/nlb_sdl
+
+      - name: Prepare pinned INSTEAD and Linux runtime
+        run: |
+          launch="$RUNNER_TEMP/wolfman-save-load/launch"
+          mkdir -p "$launch"
+          {
+            sudo apt-get update
+            sudo apt-get install -y \
+              python3-pil xvfb xauth xdotool imagemagick x11-utils openbox dbus \
+              build-essential cmake ninja-build pkg-config curl \
+              libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libluajit-5.1-dev zlib1g-dev \
+              libx11-6 libxext6 libxrandr2 libxcursor1 libxi6 libxinerama1 libxss1 libxkbcommon0 \
+              libwayland-client0 libwayland-cursor0 libwayland-egl1 libdecor-0-0 \
+              libegl1 libgl1 libdbus-1-3 libudev1 libasound2t64 libpulse0 libfreetype6
+            bash tests/differential/ci/build_instead.sh "$RUNNER_TEMP/wolfman-instead"
+          } > "$launch/provision.log" 2>&1
+
+      - name: Read canonical matrix pins
+        id: pins
+        run: |
+          "$PYTHON" -B - <<'PY'
+          import os
+          import sys
+          sys.path.insert(0, "tests/differential")
+          from check_wolfman_paired_save_load import PINS
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              for key, value in PINS.items():
+                  print(f"{key}={value}", file=output)
+          PY
+
+      - name: Restore canonical game data
+        uses: actions/cache@v4
+        with:
+          path: test-data
+          key: test-data-${{ steps.pins.outputs.book }}-${{ steps.pins.outputs.game }}-${{ steps.pins.outputs.base_theme }}
+
+      - name: Fetch canonical game data
+        env:
+          GAME_REF: ${{ steps.pins.outputs.book }}
+          REFERENCE_REF: ${{ steps.pins.outputs.game }}
+          BASE_THEME_REF: ${{ steps.pins.outputs.base_theme }}
+        run: |
+          bash tests/differential/ci/fetch_test_data.sh > "$RUNNER_TEMP/wolfman-save-load/launch/data.log" 2>&1
+
+      - name: Run accepted paired matrix once
+        run: |
+          bash tests/differential/ci/run_save_load.sh "$RUNNER_TEMP/wolfman-save-load" \
+            build/nlb_sdl "$RUNNER_TEMP/wolfman-instead/install/bin/sdl-instead" test-data
+
+      - name: Package all available matrix diagnostics
+        if: always()
+        run: |
+          "$PYTHON" -B tests/differential/ci/save_load_results.py pack \
+            --source "$RUNNER_TEMP/wolfman-save-load/result" --launch "$RUNNER_TEMP/wolfman-save-load/launch" \
+            --package "$RUNNER_TEMP/wolfman-save-load-results" --player build/nlb_sdl \
+            --player-sha256 "$PLAYER_SHA256"
+
+      - name: Verify packaged matrix evidence
+        if: always()
+        run: |
+          "$PYTHON" -B tests/differential/ci/save_load_results.py verify \
+            --package "$RUNNER_TEMP/wolfman-save-load-results" --player-sha256 "$PLAYER_SHA256"
+
+      - name: Upload matrix evidence and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wolfman-save-load-results
+          path: ${{ runner.temp }}/wolfman-save-load-results/
+          retention-days: 14
+          if-no-files-found: error
+
   report:
     name: Report
-    needs: [plan, route, achievement]
-    if: always() && (needs.plan.outputs.count != '0' || needs.plan.outputs.achievements == 'true')
+    needs: [plan, build, route, achievement, save_load]
+    if: always() && needs.plan.result == 'success' && (needs.plan.outputs.count != '0' || needs.plan.outputs.achievements == 'true' || needs.plan.outputs.save_load == 'true')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    outputs:
+      save_load_verified: ${{ steps.verify.outputs.save_load_verified }}
     steps:
+      - uses: actions/checkout@v4
+
       - name: Download route results
-        if: needs.plan.outputs.count != '0'
+        if: always() && needs.plan.outputs.count != '0'
         uses: actions/download-artifact@v4
         with:
           pattern: route-*
           path: route-results
       - name: Download achievement results
-        if: needs.plan.outputs.achievements == 'true'
+        if: always() && needs.plan.outputs.achievements == 'true'
         uses: actions/download-artifact@v4
         with:
           name: achievement-results
           path: achievement-results
-      - name: Merge into nlb-sdl-test-logs
+      - name: Download matrix evidence
+        if: always() && needs.plan.outputs.save_load == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: wolfman-save-load-results
+          path: save-load-results
+
+      - name: Verify and aggregate planned artifacts
+        id: verify
+        if: always()
+        env:
+          PLAN_MATRIX: ${{ needs.plan.outputs.matrix }}
+          COUNT: ${{ needs.plan.outputs.count }}
+          ACHIEVEMENTS: ${{ needs.plan.outputs.achievements }}
+          SAVE_LOAD_PLANNED: ${{ needs.plan.outputs.save_load }}
+          PLAYER_SHA256: ${{ needs.build.outputs.player_sha256 }}
         run: |
-          mkdir -p ci-artifacts
-          for dir in route-results/route-*; do
-            [ -d "$dir" ] && cp -r "$dir"/. ci-artifacts/
-          done
-          if [ -d achievement-results ]; then
-            cp -r achievement-results/. ci-artifacts/
-          fi
-          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
-          import json
-          from pathlib import Path
-          root = Path("ci-artifacts")
-          def state(path):
-              if not path.is_file():
-                  return "нет отчёта"
-              report = json.loads(path.read_text(encoding="utf-8"))
-              return "ok" if report.get("ok") else "**ошибка**"
-          routes = sorted(p for p in root.iterdir() if p.is_dir() and p.name != "achievement")
-          if routes:
-              print("| маршрут | INSTEAD | NLBNavigator | сравнение |")
-              print("|---|---|---|---|")
-              for route in routes:
-                  print("| {} | {} | {} | {} |".format(route.name,
-                        state(route / "instead/route-report.json"),
-                        state(route / "nlbnavigator/route-report.json"),
-                        state(route / "comparison-report.json")))
-          summary = root / "achievement/achievement-summary.json"
-          if summary.is_file():
-              data = json.loads(summary.read_text(encoding="utf-8"))
-              print()
-              print("### Сохранение достижений: `{}`".format(data.get("award", "VILLAIN_PUNISHED")))
-              print("| сценарий | результат |")
-              print("|---|---|")
-              for case in data.get("cases", []):
-                  print("| {} | {} |".format(case.get("name"), "ok" if case.get("ok") else "**ошибка**"))
-              print()
-              print("Файлы: `achievement/` — TSV достижений, журналы площадки и плеера, state-log, "
-                    "route-report и кадры.")
-          PY
+          python3 -B tests/differential/ci/report_results.py report \
+            --plan "$PLAN_MATRIX" --count "$COUNT" --achievements "$ACHIEVEMENTS" \
+            --save-load "$SAVE_LOAD_PLANNED" --player-sha256 "$PLAYER_SHA256" \
+            --routes route-results --achievement achievement-results --matrix save-load-results \
+            --output ci-artifacts
+
       - name: Upload nlb-sdl-test-logs
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: nlb-sdl-test-logs
           path: ci-artifacts/
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 14
 
   gate:
     name: Differential gate
-    needs: [validate, plan, build, route, report, achievement]
+    needs: [validate, plan, build, route, report, achievement, save_load]
     if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -476,6 +575,10 @@ jobs:
           ACHIEVEMENT: ${{ needs.achievement.result }}
           COUNT: ${{ needs.plan.outputs.count }}
           ACHIEVEMENTS: ${{ needs.plan.outputs.achievements }}
+          BUILD_PLANNED: ${{ needs.plan.outputs.build }}
+          SAVE_LOAD: ${{ needs.save_load.result }}
+          SAVE_LOAD_PLANNED: ${{ needs.plan.outputs.save_load }}
+          SAVE_LOAD_VERIFIED: ${{ needs.report.outputs.save_load_verified }}
           REASON: ${{ needs.plan.outputs.reason }}
         run: |
           set -o pipefail

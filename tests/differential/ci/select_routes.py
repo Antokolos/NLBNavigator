@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Какие задания CI выполнять: матрица маршрутов и проверка достижений для GitHub Actions.
+"""Выбор сюжетных маршрутов, достижений и парной матрицы D1–D5 для GitHub Actions.
 
   select_routes.py --all                      все маршруты (ручной запуск, расписание)
   select_routes.py --only id1,id2             только эти (ручной запуск с выбором маршрутов)
@@ -17,14 +17,13 @@ NLBSdl, NLBAudioSDL, thirdparty; CMakeLists.txt) или файлы CI — все
 Полностью документационный PR (все изменения — .md) не запускает ничего: это и есть безопасный
 случай оптимизации.
 
-Проверка сохранения достижений (`check_wolfman_achievement.py`) нужна: при полном ручном и
-плановом прогоне; при изменениях самого теста, его маршрута, плеера и раннера (то же, что «все
-маршруты»), платформенного слоя (`Source/NLBPlatforms/`, выдача достижений), валидатора state-log
-и фрагментов, от которых зависит маршрут теста. Документы её не включают.
+Проверка сохранения достижений (`check_wolfman_achievement.py`) нужна при полном ручном и
+плановом прогоне, при изменениях самого теста, его маршрута и префиксов, плеера и раннера
+(то же, что «все маршруты») и платформенного слоя (`Source/NLBPlatforms/`, выдача достижений).
+Документы её не включают.
 
 Пишет в $GITHUB_OUTPUT (или в stdout): matrix={"include": [...]}, count=N,
-achievements=true|false (нужна ли проверка достижений), build=true|false (нужна ли сборка
-nlb_sdl: маршруты или достижения) и reason — человекочитаемое объяснение для сводки CI.
+achievements=true|false, save_load=true|false, build=true|false и reason.
 У каждого маршрута — id, path и таймауты по числу шагов (снимки INSTEAD занимают ~6 с на шаг
 на hosted runners).
 """
@@ -53,20 +52,31 @@ ALL_PREFIXES = (
     "tests/differential/ci/",
     "tests/differential/catalog.json",
     "tests/differential/run_route.py",
+    "tests/differential/instead_x11.py",
     "tests/differential/route_validation.py",
     "tests/differential/instead_trace.lua",
+    "tools/check_state_log.py",
 )
 
 # Проверка сохранения достижений: сам тест и его маршрут меняются — проверка нужна; маршрут
 # теста не входит в ALL_PREFIXES, поэтому изменение только теста не выбирает обычных маршрутов.
 ACHIEVEMENT_TEST = "tests/differential/check_wolfman_achievement.py"
 ACHIEVEMENT_ROUTE = "tests/differential/routes/wolfman-guard-low-wolfiness-escape.json"
-# Плеер и раннер — через ALL_PREFIXES; дополнительно: платформенный слой (выдача достижений в
-# PlatformBridge/PlatformServices) и валидатор state-log, которым проверяются прогоны теста.
+# Плеер, раннер и его валидатор state-log — через ALL_PREFIXES. Отдельно учитываем платформенный слой.
 ACHIEVEMENT_EXTRA_PREFIXES = (
     "Source/NLBPlatforms/",
-    "tools/check_state_log.py",
 )
+SAVE_LOAD_INPUTS = {
+    "tests/differential/check_wolfman_paired_save_load.py",
+    "tests/differential/wolfman_save_load_cases.py",
+    "tests/differential/save_load_semantics.py",
+    "tests/differential/save_load_process.py",
+    "tools/cloud/dependencies.lock",
+}
+SAVE_LOAD_ROUTES = tuple(ROUTES_DIR + name + ".json" for name in (
+    "wolfman-police-hospital-doctor", "wolfman-police-hospital-corpse",
+    "wolfman-forest-wolfiness-one-rowan-ending34",
+))
 
 
 def load_routes():
@@ -94,12 +104,13 @@ def timeouts(path):
 def changed_files(base, head):
     if not base or set(base) == {"0"}:
         return None
-    result = subprocess.run(["git", "diff", "--name-only", base, head], cwd=ROOT,
-                            capture_output=True, text=True)
+    result = subprocess.run(["git", "diff", "--name-only", "--no-renames", "-z", base, head, "--"],
+                            cwd=ROOT, capture_output=True)
     if result.returncode != 0:
-        print("git diff не удался ({}): прогоняю все маршруты".format(result.stderr.strip()), file=sys.stderr)
+        print("git diff не удался ({}): выбран полный набор".format(
+            result.stderr.decode(errors="replace").strip()), file=sys.stderr)
         return None
-    return [line for line in result.stdout.splitlines() if line]
+    return [os.fsdecode(path) for path in result.stdout.split(b"\0") if path]
 
 
 def is_doc(path):
@@ -138,26 +149,37 @@ def needs_achievements(files):
     return bool(changed_fragments(files) & chain)
 
 
+def needs_save_load(files):
+    if any(touches_player_or_runner(path) or path in SAVE_LOAD_INPUTS or path in SAVE_LOAD_ROUTES
+           or path.startswith(ACHIEVEMENT_EXTRA_PREFIXES) for path in files):
+        return True
+    fragments = changed_fragments(files)
+    return bool(fragments and any(fragments.intersection(expanded(route).get("prefix_chain") or ())
+                                  for route in SAVE_LOAD_ROUTES))
+
+
 def select(routes, files):
-    """(выбранные маршруты, объяснение, нужна ли проверка достижений)"""
+    """Выбранные маршруты, объяснение и флаги достижений и D1–D5."""
     if files is None:
-        return routes, "все маршруты: база сравнения неизвестна", True
+        return routes, "полный набор: база сравнения неизвестна", True, True
     originals = files
     files = relevant(files)
     if not files:
         reason = "только документы (.md)" if docs_only(originals) else "изменений вне документов нет"
-        return [], reason + ": проверки не нужны", False
+        return [], reason + ": runtime не нужен", False, False
     achievements = needs_achievements(files)
+    save_load = needs_save_load(files)
     if any(touches_player_or_runner(f) for f in files):
-        return routes, "все маршруты: изменились раннер, workflow, каталог или плеер", achievements
+        return routes, "все маршруты: изменились раннер, workflow, каталог или плеер", achievements, save_load
     changed = set(f for f in files if f.startswith(ROUTES_DIR) and f.endswith(".json"))
     fragments = changed_fragments(files)
     chosen = [r for r in routes if r["path"] in changed
               or (fragments and fragments & set(expanded(r["path"]).get("prefix_chain") or []))]
-    return chosen, "изменённые маршруты: {}".format(", ".join(r["id"] for r in chosen) or "нет"), achievements
+    reason = "изменённые маршруты: {}".format(", ".join(r["id"] for r in chosen) or "нет")
+    return chosen, reason, achievements, save_load
 
 
-def outputs(routes, chosen, why, achievements):
+def outputs(chosen, why, achievements, save_load):
     """Значения для $GITHUB_OUTPUT: матрица, счётчики и флаги заданий"""
     include = [dict(id=r["id"], path=r["path"], **timeouts(r["path"])) for r in chosen]
     count = len(include)
@@ -165,8 +187,10 @@ def outputs(routes, chosen, why, achievements):
         "matrix": json.dumps({"include": include}, ensure_ascii=False),
         "count": str(count),
         "achievements": "true" if achievements else "false",
-        "build": "true" if (count or achievements) else "false",
-        "reason": "{} ({}){}".format(why, count, "; достижения: да" if achievements else ""),
+        "save_load": "true" if save_load else "false",
+        "build": "true" if (count or achievements or save_load) else "false",
+        "reason": "{} ({}){}{}".format(why, count, " · достижения" if achievements else "",
+                                      " · D1–D5" if save_load else ""),
     }
 
 
@@ -184,14 +208,16 @@ def main():
         unknown = [x for x in wanted if x not in {r["id"] for r in routes}]
         if unknown:
             sys.exit("Нет в catalog.json: " + ", ".join(unknown))
-        chosen, why, achievements = [r for r in routes if r["id"] in wanted], "выбраны вручную", True
+        chosen, why, achievements, save_load = (
+            [r for r in routes if r["id"] in wanted], "выбраны вручную", True, True
+        )
     elif args.all:
-        chosen, why, achievements = routes, "все маршруты", True
+        chosen, why, achievements, save_load = routes, "все маршруты", True, True
     else:
-        chosen, why, achievements = select(routes, changed_files(args.base, args.head))
+        chosen, why, achievements, save_load = select(routes, changed_files(args.base, args.head))
 
-    values = outputs(routes, chosen, why, achievements)
-    print("{}; достижения: {}".format(why, "да" if achievements else "нет"), file=sys.stderr)
+    values = outputs(chosen, why, achievements, save_load)
+    print(values["reason"], file=sys.stderr)
     lines = ["{}={}".format(key, value) for key, value in values.items()]
     output = os.environ.get("GITHUB_OUTPUT")
     if output:
