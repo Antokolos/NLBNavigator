@@ -1,0 +1,1 @@
+diff -qr /workspace/work/wolfman-p2.9VCp07Za/result-a /workspace/work/wolfman-p2.9VCp07Za/result-b 

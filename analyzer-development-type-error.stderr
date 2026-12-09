@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/work/wolfman-p2.9VCp07Za/evidence/analysis/audit.py", line 372, in <module>
+    main()
+  File "/workspace/work/wolfman-p2.9VCp07Za/evidence/analysis/audit.py", line 279, in main
+    routes_data, paths, direct, checkpoints, ui_declared, asserted = routes(args.repo, runner, graph["pages"], by_source)
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/wolfman-p2.9VCp07Za/evidence/analysis/audit.py", line 70, in routes
+    assert all(k in pages for k in ordered + ([current] if current else [])), step["id"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/wolfman-p2.9VCp07Za/evidence/analysis/audit.py", line 70, in <genexpr>
+    assert all(k in pages for k in ordered + ([current] if current else [])), step["id"]
+               ^^^^^^^^^^
+TypeError: unhashable type: 'dict'

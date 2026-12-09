@@ -1,0 +1,4283 @@
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-zero-right",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-right/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-zero-page25-bypass",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-zero-page25-bypass",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+        "row": 299,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "diagnostic/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "diagnostic/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "positive/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "positive/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Налево",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+    "kind": "module-return-mpl",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 3897,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 3894,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 5,
+    "observed_instead": [
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 351,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-zero-right",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-right/instead/instead-state.tsv",
+        "row": 359,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 351,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "row": 359,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 351,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "row": 359,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 351,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "row": 359,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 299,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+        "row": 307,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "observed_sdl": [
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 129,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-zero-right",
+        "command": "clickchoice:0",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-right/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 129,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "command": "clickchoice:0",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 129,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "command": "clickchoice:0",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 129,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "command": "clickchoice:0",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 137,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "command": "clickchoice:text=Налево",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+        "row": 138,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "paired_observed": [
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 351,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-zero-right",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-zero-right/instead/instead-state.tsv",
+          "row": 359,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 129,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-zero-right",
+          "command": "clickchoice:0",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-zero-right/nlbnavigator/state-log.jsonl",
+          "row": 130,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 351,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+          "row": 359,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 129,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+          "command": "clickchoice:0",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+          "row": 130,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 351,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+          "row": 359,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 129,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+          "command": "clickchoice:0",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+          "row": 130,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 351,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+          "row": 359,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 129,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+          "command": "clickchoice:0",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+          "row": 130,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 299,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 307,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 137,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "command": "clickchoice:text=Налево",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+          "row": 138,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+          "variables": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    ],
+    "projection_observations": 10,
+    "reachability": "witness",
+    "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+    "structural": true,
+    "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab"
+  },
+  {
+    "asserted_direct_intent": [],
+    "asserted_endpoint_and_state": [
+      {
+        "choices": [],
+        "instead_choices": [],
+        "language": "ru",
+        "page": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "route": "wolfman-forest-wolfiness-zero-page25-bypass",
+        "step": "page25-right-to-page22-bypass",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "choices": [],
+        "instead_choices": [],
+        "language": "ru",
+        "page": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "route": "wolfman-guard-low-wolfiness-escape",
+        "step": "page25-right-to-page22-bypass",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "declared_direct": [],
+    "declared_segment_candidates": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-zero-page25-bypass",
+        "step": "page25-right-to-page22-bypass"
+      },
+      {
+        "language": "ru",
+        "route": "wolfman-guard-low-wolfiness-escape",
+        "step": "page25-right-to-page22-bypass"
+      }
+    ],
+    "displayed_choice": [
+      {
+        "case": "pr84/wolfman-forest-wolfiness-zero-right",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-right/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-zero-right",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-right/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-zero-page25-bypass",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-zero-page25-bypass",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+        "row": 299,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "diagnostic/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "diagnostic/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "positive/nlbnavigator/state-log.jsonl",
+        "row": 124,
+        "screen": "page",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "positive/instead/instead-state.tsv",
+        "row": 351,
+        "screen": "choices",
+        "text": "Направо",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+    "kind": "module-return-mpl",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 3905,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 3902,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 5,
+    "observed_instead": [
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 351,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-zero-page25-bypass",
+        "command": "act 02",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/instead/instead-state.tsv",
+        "row": 359,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 351,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "command": "act 02",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+        "row": 359,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 351,
+        "before_screen": "choices",
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "command": "act 02",
+        "engine": "instead",
+        "path": "diagnostic/instead/instead-state.tsv",
+        "row": 359,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 351,
+        "before_screen": "choices",
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "command": "act 02",
+        "engine": "instead",
+        "path": "positive/instead/instead-state.tsv",
+        "row": 359,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "observed_sdl": [
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 129,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-zero-page25-bypass",
+        "command": "clickchoice:1",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 129,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "command": "clickchoice:1",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 129,
+        "before_screen": "choices",
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "command": "clickchoice:1",
+        "engine": "sdl",
+        "path": "diagnostic/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 129,
+        "before_screen": "choices",
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "command": "clickchoice:1",
+        "engine": "sdl",
+        "path": "positive/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+        "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "paired_observed": [
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 351,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-zero-page25-bypass",
+          "command": "act 02",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/instead/instead-state.tsv",
+          "row": 359,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 129,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-zero-page25-bypass",
+          "command": "clickchoice:1",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-zero-page25-bypass/nlbnavigator/state-log.jsonl",
+          "row": 130,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 351,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-guard-low-wolfiness-escape",
+          "command": "act 02",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+          "row": 359,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 129,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-guard-low-wolfiness-escape",
+          "command": "clickchoice:1",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+          "row": 130,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 351,
+          "before_screen": "choices",
+          "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+          "command": "act 02",
+          "engine": "instead",
+          "path": "diagnostic/instead/instead-state.tsv",
+          "row": 359,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 129,
+          "before_screen": "choices",
+          "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+          "command": "clickchoice:1",
+          "engine": "sdl",
+          "path": "diagnostic/nlbnavigator/state-log.jsonl",
+          "row": 130,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 351,
+          "before_screen": "choices",
+          "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+          "command": "act 02",
+          "engine": "instead",
+          "path": "positive/instead/instead-state.tsv",
+          "row": 359,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:a27840f3-04f2-4156-8854-1abf0061e0c9:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "before": {
+            "barExit": true,
+            "forestExit": false,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 129,
+          "before_screen": "choices",
+          "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+          "command": "clickchoice:1",
+          "engine": "sdl",
+          "path": "positive/nlbnavigator/state-log.jsonl",
+          "row": 130,
+          "screen": "page",
+          "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+          "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    ],
+    "projection_observations": 8,
+    "reachability": "witness",
+    "source": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+    "structural": true,
+    "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31"
+  },
+  {
+    "asserted_direct_intent": [],
+    "asserted_endpoint_and_state": [],
+    "declared_direct": [],
+    "declared_segment_candidates": [],
+    "displayed_choice": [],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+    "kind": "module-entry",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 3927,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 3924,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 14,
+    "observed_instead": [],
+    "observed_sdl": [],
+    "paired_observed": [],
+    "projection_observations": 0,
+    "reachability": "unknown",
+    "source": "b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+    "structural": true,
+    "target": "5848772f-134b-412e-9e5e-f9d2feedb3b0"
+  },
+  {
+    "asserted_direct_intent": [],
+    "asserted_endpoint_and_state": [],
+    "declared_direct": [],
+    "declared_segment_candidates": [],
+    "displayed_choice": [],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+    "kind": "module-entry",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 4872,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 4869,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 5,
+    "observed_instead": [],
+    "observed_sdl": [],
+    "paired_observed": [],
+    "projection_observations": 0,
+    "reachability": "unknown",
+    "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+    "structural": true,
+    "target": "8c0da93f-8301-442b-a9fd-60d68d9610d0"
+  },
+  {
+    "asserted_direct_intent": [],
+    "asserted_endpoint_and_state": [],
+    "declared_direct": [],
+    "declared_segment_candidates": [],
+    "displayed_choice": [],
+    "guard_outcome_witnesses": [
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "result": "false",
+        "row": 154,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+        "result": "false",
+        "row": 423,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+        "result": "false",
+        "row": 172,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+        "result": "false",
+        "row": 395,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "engine": "sdl",
+        "path": "diagnostic/nlbnavigator/state-log.jsonl",
+        "result": "false",
+        "row": 154,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "engine": "instead",
+        "path": "diagnostic/instead/instead-state.tsv",
+        "result": "false",
+        "row": 423,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "engine": "sdl",
+        "path": "positive/nlbnavigator/state-log.jsonl",
+        "result": "false",
+        "row": 154,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "engine": "instead",
+        "path": "positive/instead/instead-state.tsv",
+        "result": "false",
+        "row": 423,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcomes_by_engine": {
+      "instead": [
+        "false"
+      ],
+      "sdl": [
+        "false"
+      ]
+    },
+    "id": "return:e0d11a50-50d2-4521-be11-10267f8aab92:c92edec5-e799-4393-bb58-bac32756f883",
+    "kind": "module-return-mpl",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 5300,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 5297,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 0,
+    "observed_instead": [],
+    "observed_sdl": [],
+    "paired_observed": [],
+    "projection_observations": 0,
+    "reachability": "unknown",
+    "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+    "structural": true,
+    "target": "b8eecad7-8e40-4397-87de-e794189f7bf5"
+  },
+  {
+    "asserted_direct_intent": [
+      {
+        "language": "ru",
+        "route": "wolfman-police-hospital-corpse-ending41",
+        "source_expect": {
+          "hp": 2,
+          "wolfiness": 0
+        },
+        "step": "choose-hawthorn-page30",
+        "target_expect": {
+          "page_id": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "screen": "page",
+          "variables": {
+            "hp": 1,
+            "wolfiness": 0
+          }
+        }
+      }
+    ],
+    "asserted_endpoint_and_state": [
+      {
+        "choices": [],
+        "instead_choices": [],
+        "language": "ru",
+        "page": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "route": "wolfman-guard-low-wolfiness-escape",
+        "step": "choose-hawthorn",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "choices": [],
+        "instead_choices": [],
+        "language": "ru",
+        "page": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "route": "wolfman-police-hospital-corpse-ending41",
+        "step": "choose-hawthorn-page30",
+        "variables": {
+          "hp": 1,
+          "wolfiness": 0
+        }
+      }
+    ],
+    "declared_direct": [
+      {
+        "language": "ru",
+        "route": "wolfman-police-hospital-corpse-ending41",
+        "source_expect": {
+          "hp": 2,
+          "wolfiness": 0
+        },
+        "step": "choose-hawthorn-page30",
+        "target_expect": {
+          "page_id": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "screen": "page",
+          "variables": {
+            "hp": 1,
+            "wolfiness": 0
+          }
+        }
+      }
+    ],
+    "declared_segment_candidates": [
+      {
+        "language": "ru",
+        "route": "wolfman-guard-low-wolfiness-escape",
+        "step": "choose-hawthorn"
+      },
+      {
+        "language": "ru",
+        "route": "wolfman-police-hospital-corpse-ending41",
+        "step": "choose-hawthorn-page30"
+      }
+    ],
+    "displayed_choice": [
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "row": 154,
+        "screen": "page",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+        "row": 431,
+        "screen": "choices",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+        "row": 172,
+        "screen": "page",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+        "row": 403,
+        "screen": "choices",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "diagnostic/nlbnavigator/state-log.jsonl",
+        "row": 154,
+        "screen": "page",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "diagnostic/instead/instead-state.tsv",
+        "row": 431,
+        "screen": "choices",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "positive/nlbnavigator/state-log.jsonl",
+        "row": 154,
+        "screen": "page",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "positive/instead/instead-state.tsv",
+        "row": 431,
+        "screen": "choices",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+    "kind": "module-return-mpl",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 5308,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 5305,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 2,
+    "observed_instead": [
+      {
+        "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 431,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+        "row": 439,
+        "screen": "page",
+        "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 403,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+        "row": 411,
+        "screen": "page",
+        "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 1,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 431,
+        "before_screen": "choices",
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "diagnostic/instead/instead-state.tsv",
+        "row": 439,
+        "screen": "page",
+        "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 431,
+        "before_screen": "choices",
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "positive/instead/instead-state.tsv",
+        "row": 439,
+        "screen": "page",
+        "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "observed_sdl": [
+      {
+        "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 159,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "command": "clickchoice:0",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "row": 160,
+        "screen": "page",
+        "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 179,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "command": "clickchoice:text=Выбрать боярышник",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+        "row": 180,
+        "screen": "page",
+        "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 1,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 159,
+        "before_screen": "choices",
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "command": "clickchoice:0",
+        "engine": "sdl",
+        "path": "diagnostic/nlbnavigator/state-log.jsonl",
+        "row": 160,
+        "screen": "page",
+        "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before_row": 159,
+        "before_screen": "choices",
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "command": "clickchoice:0",
+        "engine": "sdl",
+        "path": "positive/nlbnavigator/state-log.jsonl",
+        "row": 160,
+        "screen": "page",
+        "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "paired_observed": [
+      {
+        "instead": {
+          "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 431,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-guard-low-wolfiness-escape",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+          "row": 439,
+          "screen": "page",
+          "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 159,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-guard-low-wolfiness-escape",
+          "command": "clickchoice:0",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+          "row": 160,
+          "screen": "page",
+          "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 403,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 411,
+          "screen": "page",
+          "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 179,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "command": "clickchoice:text=Выбрать боярышник",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+          "row": 180,
+          "screen": "page",
+          "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 431,
+          "before_screen": "choices",
+          "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "diagnostic/instead/instead-state.tsv",
+          "row": 439,
+          "screen": "page",
+          "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 159,
+          "before_screen": "choices",
+          "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+          "command": "clickchoice:0",
+          "engine": "sdl",
+          "path": "diagnostic/nlbnavigator/state-log.jsonl",
+          "row": 160,
+          "screen": "page",
+          "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      },
+      {
+        "instead": {
+          "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 431,
+          "before_screen": "choices",
+          "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "positive/instead/instead-state.tsv",
+          "row": 439,
+          "screen": "page",
+          "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          },
+          "before_row": 159,
+          "before_screen": "choices",
+          "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+          "command": "clickchoice:0",
+          "engine": "sdl",
+          "path": "positive/nlbnavigator/state-log.jsonl",
+          "row": 160,
+          "screen": "page",
+          "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    ],
+    "projection_observations": 8,
+    "reachability": "witness",
+    "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+    "structural": true,
+    "target": "bc738a80-9890-4416-bead-3bbc8f533412"
+  },
+  {
+    "asserted_direct_intent": [],
+    "asserted_endpoint_and_state": [],
+    "declared_direct": [],
+    "declared_segment_candidates": [],
+    "displayed_choice": [],
+    "guard_outcome_witnesses": [
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "result": "false",
+        "row": 154,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/instead/instead-state.tsv",
+        "result": "false",
+        "row": 423,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+        "result": "false",
+        "row": 172,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+        "result": "false",
+        "row": 395,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "engine": "sdl",
+        "path": "diagnostic/nlbnavigator/state-log.jsonl",
+        "result": "false",
+        "row": 154,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "engine": "instead",
+        "path": "diagnostic/instead/instead-state.tsv",
+        "result": "false",
+        "row": 423,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "engine": "sdl",
+        "path": "positive/nlbnavigator/state-log.jsonl",
+        "result": "false",
+        "row": 154,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "engine": "instead",
+        "path": "positive/instead/instead-state.tsv",
+        "result": "false",
+        "row": 423,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcomes_by_engine": {
+      "instead": [
+        "false"
+      ],
+      "sdl": [
+        "false"
+      ]
+    },
+    "id": "return:e0d11a50-50d2-4521-be11-10267f8aab92:57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+    "kind": "module-return-mpl",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 5316,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 5313,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 0,
+    "observed_instead": [],
+    "observed_sdl": [],
+    "paired_observed": [],
+    "projection_observations": 0,
+    "reachability": "unknown",
+    "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+    "structural": true,
+    "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad"
+  },
+  {
+    "asserted_direct_intent": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-rowan-ending34",
+        "source_expect": {
+          "forestExit": true,
+          "hp": 4,
+          "wolfiness": 1
+        },
+        "step": "choose-rowan",
+        "target_expect": {
+          "page_id": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+          "screen": "page",
+          "variables": {
+            "hp": 4,
+            "wolfiness": 1
+          }
+        }
+      }
+    ],
+    "asserted_endpoint_and_state": [
+      {
+        "choices": [],
+        "instead_choices": [],
+        "language": "ru",
+        "page": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+        "route": "wolfman-forest-wolfiness-one-rowan-ending34",
+        "step": "choose-rowan",
+        "variables": {
+          "hp": 4,
+          "wolfiness": 1
+        }
+      }
+    ],
+    "declared_direct": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-rowan-ending34",
+        "source_expect": {
+          "forestExit": true,
+          "hp": 4,
+          "wolfiness": 1
+        },
+        "step": "choose-rowan",
+        "target_expect": {
+          "page_id": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+          "screen": "page",
+          "variables": {
+            "hp": 4,
+            "wolfiness": 1
+          }
+        }
+      }
+    ],
+    "declared_segment_candidates": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-rowan-ending34",
+        "step": "choose-rowan"
+      }
+    ],
+    "displayed_choice": [
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать рябину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать рябину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать рябину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать рябину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать рябину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 1,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать рябину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcome_witnesses": [
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "result": "true",
+        "row": 163,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "result": "true",
+        "row": 447,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "result": "true",
+        "row": 163,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "result": "true",
+        "row": 447,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "result": "true",
+        "row": 163,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "result": "true",
+        "row": 447,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcomes_by_engine": {
+      "instead": [
+        "true"
+      ],
+      "sdl": [
+        "true"
+      ]
+    },
+    "id": "return:e307ea1f-9d44-45f0-aa58-15607482293b:c92edec5-e799-4393-bb58-bac32756f883",
+    "kind": "module-return-mpl",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 5181,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 5178,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 3,
+    "observed_instead": [
+      {
+        "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:c92edec5-e799-4393-bb58-bac32756f883",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before_row": 455,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "row": 463,
+        "screen": "page",
+        "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+        "target": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "observed_sdl": [
+      {
+        "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:c92edec5-e799-4393-bb58-bac32756f883",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before_row": 167,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "command": "clickchoice:text=Выбрать рябину",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "row": 168,
+        "screen": "page",
+        "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+        "target": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "paired_observed": [
+      {
+        "instead": {
+          "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:c92edec5-e799-4393-bb58-bac32756f883",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          },
+          "before_row": 455,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+          "command": "act 01",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+          "row": 463,
+          "screen": "page",
+          "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+          "target": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:c92edec5-e799-4393-bb58-bac32756f883",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          },
+          "before_row": 167,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+          "command": "clickchoice:text=Выбрать рябину",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+          "row": 168,
+          "screen": "page",
+          "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+          "target": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          }
+        }
+      }
+    ],
+    "projection_observations": 2,
+    "reachability": "witness",
+    "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+    "structural": true,
+    "target": "b8eecad7-8e40-4397-87de-e794189f7bf5"
+  },
+  {
+    "asserted_direct_intent": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "source_expect": {
+          "forestExit": true,
+          "hp": 4,
+          "wolfiness": 1
+        },
+        "step": "choose-hawthorn",
+        "target_expect": {
+          "page_id": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "screen": "page",
+          "variables": {
+            "hp": 3,
+            "wolfiness": 1
+          }
+        }
+      }
+    ],
+    "asserted_endpoint_and_state": [
+      {
+        "choices": [],
+        "instead_choices": [],
+        "language": "ru",
+        "page": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "route": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "step": "choose-hawthorn",
+        "variables": {
+          "hp": 3,
+          "wolfiness": 1
+        }
+      }
+    ],
+    "declared_direct": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "source_expect": {
+          "forestExit": true,
+          "hp": 4,
+          "wolfiness": 1
+        },
+        "step": "choose-hawthorn",
+        "target_expect": {
+          "page_id": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "screen": "page",
+          "variables": {
+            "hp": 3,
+            "wolfiness": 1
+          }
+        }
+      }
+    ],
+    "declared_segment_candidates": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "step": "choose-hawthorn"
+      }
+    ],
+    "displayed_choice": [
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 1,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 2,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать боярышник",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "return:e307ea1f-9d44-45f0-aa58-15607482293b:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+    "kind": "module-return-mpl",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 5189,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 5186,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 3,
+    "observed_instead": [
+      {
+        "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before_row": 455,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "command": "act 02",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "row": 463,
+        "screen": "page",
+        "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "observed_sdl": [
+      {
+        "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before_row": 167,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "command": "clickchoice:text=Выбрать боярышник",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "row": 168,
+        "screen": "page",
+        "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+        "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "paired_observed": [
+      {
+        "instead": {
+          "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          },
+          "before_row": 455,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+          "command": "act 02",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+          "row": 463,
+          "screen": "page",
+          "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          },
+          "before_row": 167,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+          "command": "clickchoice:text=Выбрать боярышник",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+          "row": 168,
+          "screen": "page",
+          "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+          "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 3,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          }
+        }
+      }
+    ],
+    "projection_observations": 2,
+    "reachability": "witness",
+    "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+    "structural": true,
+    "target": "bc738a80-9890-4416-bead-3bbc8f533412"
+  },
+  {
+    "asserted_direct_intent": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-kalina-ending34",
+        "source_expect": {
+          "forestExit": true,
+          "hp": 4,
+          "wolfiness": 1
+        },
+        "step": "choose-kalina",
+        "target_expect": {
+          "page_id": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+          "screen": "page",
+          "variables": {
+            "hp": 4,
+            "wolfiness": 1
+          }
+        }
+      }
+    ],
+    "asserted_endpoint_and_state": [
+      {
+        "choices": [],
+        "instead_choices": [],
+        "language": "ru",
+        "page": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+        "route": "wolfman-forest-wolfiness-one-kalina-ending34",
+        "step": "choose-kalina",
+        "variables": {
+          "hp": 4,
+          "wolfiness": 1
+        }
+      }
+    ],
+    "declared_direct": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-kalina-ending34",
+        "source_expect": {
+          "forestExit": true,
+          "hp": 4,
+          "wolfiness": 1
+        },
+        "step": "choose-kalina",
+        "target_expect": {
+          "page_id": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+          "screen": "page",
+          "variables": {
+            "hp": 4,
+            "wolfiness": 1
+          }
+        }
+      }
+    ],
+    "declared_segment_candidates": [
+      {
+        "language": "ru",
+        "route": "wolfman-forest-wolfiness-one-kalina-ending34",
+        "step": "choose-kalina"
+      }
+    ],
+    "displayed_choice": [
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 2,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать калину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "choice_index": 3,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать калину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 2,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать калину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "choice_index": 3,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать калину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 2,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "row": 163,
+        "screen": "page",
+        "text": "Выбрать калину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 3,
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "row": 455,
+        "screen": "choices",
+        "text": "Выбрать калину",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcome_witnesses": [
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+        "result": "true",
+        "row": 163,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+        "result": "true",
+        "row": 447,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "result": "true",
+        "row": 163,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "result": "true",
+        "row": 447,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "result": "true",
+        "row": 163,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+        "result": "true",
+        "row": 447,
+        "screen": "page",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcomes_by_engine": {
+      "instead": [
+        "true"
+      ],
+      "sdl": [
+        "true"
+      ]
+    },
+    "id": "return:e307ea1f-9d44-45f0-aa58-15607482293b:57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+    "kind": "module-return-mpl",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 5197,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 5194,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 3,
+    "observed_instead": [
+      {
+        "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before_row": 455,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "command": "act 03",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+        "row": 463,
+        "screen": "page",
+        "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+        "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "observed_sdl": [
+      {
+        "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before_row": 167,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+        "command": "clickchoice:text=Выбрать калину",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+        "row": 168,
+        "screen": "page",
+        "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+        "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "paired_observed": [
+      {
+        "instead": {
+          "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          },
+          "before_row": 455,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+          "command": "act 03",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+          "row": 463,
+          "screen": "page",
+          "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+          "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          }
+        },
+        "sdl": {
+          "attributed": "return:e307ea1f-9d44-45f0-aa58-15607482293b:57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+          "before": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          },
+          "before_row": 167,
+          "before_screen": "choices",
+          "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+          "command": "clickchoice:text=Выбрать калину",
+          "engine": "sdl",
+          "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+          "row": 168,
+          "screen": "page",
+          "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+          "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 4,
+            "wolfiness": 1,
+            "wolvesTalk": false
+          }
+        }
+      }
+    ],
+    "projection_observations": 2,
+    "reachability": "witness",
+    "source": "e307ea1f-9d44-45f0-aa58-15607482293b",
+    "structural": true,
+    "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad"
+  },
+  {
+    "asserted_direct_intent": [],
+    "asserted_endpoint_and_state": [],
+    "declared_direct": [],
+    "declared_segment_candidates": [],
+    "displayed_choice": [
+      {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "row": 166,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+        "row": 172,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "pr84/wolfman-police-hospital-corpse-ending41",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+        "row": 184,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 1,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "diagnostic/nlbnavigator/state-log.jsonl",
+        "row": 166,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "positive/nlbnavigator/state-log.jsonl",
+        "row": 166,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+    "kind": "module-return",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 4457,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 4454,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 5,
+    "observed_instead": [],
+    "observed_sdl": [],
+    "paired_observed": [],
+    "projection_observations": 0,
+    "reachability": "unknown",
+    "source": "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+    "structural": true,
+    "target": "b45ff8f3-4052-467e-bffa-4a420b67a7b3"
+  },
+  {
+    "asserted_direct_intent": [],
+    "asserted_endpoint_and_state": [],
+    "declared_direct": [],
+    "declared_segment_candidates": [],
+    "displayed_choice": [
+      {
+        "case": "pr84/wolfman-guard-high-wolves-talk-ending38",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl",
+        "row": 169,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 3,
+          "wolfiness": 2,
+          "wolvesTalk": true
+        }
+      },
+      {
+        "case": "pr84/wolfman-forest-wolfiness-three-ending37",
+        "choice_index": 0,
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl",
+        "row": 166,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 3,
+          "wolvesTalk": false
+        }
+      }
+    ],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+    "kind": "module-return",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 4649,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 4646,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 9,
+    "observed_instead": [],
+    "observed_sdl": [],
+    "paired_observed": [],
+    "projection_observations": 0,
+    "reachability": "unknown",
+    "source": "d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+    "structural": true,
+    "target": "b45ff8f3-4052-467e-bffa-4a420b67a7b3"
+  },
+  {
+    "asserted_direct_intent": [],
+    "asserted_endpoint_and_state": [],
+    "declared_direct": [],
+    "declared_segment_candidates": [],
+    "displayed_choice": [],
+    "guard_outcome_witnesses": [],
+    "guard_outcomes_by_engine": {
+      "instead": [],
+      "sdl": []
+    },
+    "id": "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+    "kind": "module-entry",
+    "lua_literal_locations": [
+      {
+        "language": "ru",
+        "line": 5522,
+        "path": "module_ru.lua"
+      },
+      {
+        "language": "en",
+        "line": 5519,
+        "path": "module_en.lua"
+      }
+    ],
+    "model_candidate_states": 14,
+    "observed_instead": [],
+    "observed_sdl": [],
+    "paired_observed": [],
+    "projection_observations": 0,
+    "reachability": "unknown",
+    "source": "d5044b52-9786-43aa-b097-67a7b3220d6a",
+    "structural": true,
+    "target": "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa"
+  }
+]

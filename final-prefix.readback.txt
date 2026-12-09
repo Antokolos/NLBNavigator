@@ -1,0 +1,3 @@
+ready.json: OK
+manifest.json: OK
+recipe-ref: OK

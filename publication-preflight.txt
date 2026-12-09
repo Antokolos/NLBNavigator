@@ -1,0 +1,1 @@
+First local publication preflight stopped before push: required JSON counterparts were present, but transfers omitted two generated TSV files. Both exact TSV files from the reproducible output were added before publication.

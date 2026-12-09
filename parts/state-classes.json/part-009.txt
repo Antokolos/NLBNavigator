@@ -1,0 +1,1744 @@
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            395
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            411
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "bc738a80-9890-4416-bead-3bbc8f533412",
+      "screen": "page",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": false,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": {
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 411,
+          "screen": "page",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": false,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": "images/35b.jpg",
+      "choices": [],
+      "histories": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "b12a01be-cd61-4dba-b427-1ce3afc06fc6",
+            59
+          ],
+          [
+            "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+            103
+          ],
+          [
+            "a2b6a777-a95c-4518-8623-ec797a483c46",
+            123
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            135
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            163
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            175
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            183
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            223
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            239
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            251
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            259
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            267
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            283
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            291
+          ],
+          [
+            "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+            307
+          ],
+          [
+            "db1bdcfc-0184-46ea-8194-d7cdbbf3b8fb",
+            323
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            331
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            339
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            355
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            379
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            395
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            411
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            423
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+      "screen": "page",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": {
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 423,
+          "screen": "page",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": "images/36.jpg",
+      "choices": [],
+      "histories": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "b12a01be-cd61-4dba-b427-1ce3afc06fc6",
+            59
+          ],
+          [
+            "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+            103
+          ],
+          [
+            "a2b6a777-a95c-4518-8623-ec797a483c46",
+            123
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            135
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            163
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            175
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            183
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            223
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            239
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            251
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            259
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            267
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            283
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            291
+          ],
+          [
+            "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+            307
+          ],
+          [
+            "db1bdcfc-0184-46ea-8194-d7cdbbf3b8fb",
+            323
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            331
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            339
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            355
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            379
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            395
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            411
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            423
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            431
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+      "screen": "page",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": {
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 431,
+          "screen": "page",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": "images/40.jpg",
+      "choices": [],
+      "histories": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "b12a01be-cd61-4dba-b427-1ce3afc06fc6",
+            59
+          ],
+          [
+            "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+            103
+          ],
+          [
+            "a2b6a777-a95c-4518-8623-ec797a483c46",
+            123
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            135
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            163
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            175
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            183
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            223
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            239
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            251
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            259
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            267
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            283
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            291
+          ],
+          [
+            "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+            307
+          ],
+          [
+            "db1bdcfc-0184-46ea-8194-d7cdbbf3b8fb",
+            323
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            331
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            339
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            355
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            379
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            395
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            411
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            423
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            431
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            439
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+      "screen": "page",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": {
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 439,
+          "screen": "page",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": "images/41.jpg",
+      "choices": [],
+      "histories": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "b12a01be-cd61-4dba-b427-1ce3afc06fc6",
+            59
+          ],
+          [
+            "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+            103
+          ],
+          [
+            "a2b6a777-a95c-4518-8623-ec797a483c46",
+            123
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            135
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            163
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            175
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            183
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            223
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            239
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            251
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            259
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            267
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            283
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            291
+          ],
+          [
+            "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+            307
+          ],
+          [
+            "db1bdcfc-0184-46ea-8194-d7cdbbf3b8fb",
+            323
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            331
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            339
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            355
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            379
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            395
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            411
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            423
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            431
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            439
+          ],
+          [
+            "eaa4f345-6237-416d-9764-f6f503028864",
+            475
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "eaa4f345-6237-416d-9764-f6f503028864",
+      "screen": "page",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": {
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 475,
+          "screen": "page",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": "images/41.jpg",
+      "choices": [
+        "Попробовать ещё раз"
+      ],
+      "histories": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "b12a01be-cd61-4dba-b427-1ce3afc06fc6",
+            59
+          ],
+          [
+            "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+            103
+          ],
+          [
+            "a2b6a777-a95c-4518-8623-ec797a483c46",
+            123
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            135
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            163
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            175
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            183
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            223
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            239
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            251
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            259
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            267
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            283
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            291
+          ],
+          [
+            "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+            307
+          ],
+          [
+            "db1bdcfc-0184-46ea-8194-d7cdbbf3b8fb",
+            323
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            331
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            339
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            355
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            379
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            395
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            411
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            423
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            431
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            439
+          ],
+          [
+            "eaa4f345-6237-416d-9764-f6f503028864",
+            475
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "eaa4f345-6237-416d-9764-f6f503028864",
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": {
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 507,
+          "screen": "choices",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": "images/41.jpg",
+      "choices": [],
+      "histories": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "b12a01be-cd61-4dba-b427-1ce3afc06fc6",
+            59
+          ],
+          [
+            "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+            103
+          ],
+          [
+            "a2b6a777-a95c-4518-8623-ec797a483c46",
+            123
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            135
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            163
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            175
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            183
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            223
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            239
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            251
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            259
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            267
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            283
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            291
+          ],
+          [
+            "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+            307
+          ],
+          [
+            "db1bdcfc-0184-46ea-8194-d7cdbbf3b8fb",
+            323
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            331
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            339
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            355
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            379
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            395
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            411
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            423
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            431
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            439
+          ],
+          [
+            "eaa4f345-6237-416d-9764-f6f503028864",
+            475
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "eaa4f345-6237-416d-9764-f6f503028864",
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "pr84/wolfman-police-hospital-corpse-ending41/instead": {
+          "case": "pr84/wolfman-police-hospital-corpse-ending41",
+          "engine": "instead",
+          "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+          "row": 515,
+          "screen": "choices",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 1,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": {
+        "currentFrame": 0,
+        "file": "42.png",
+        "frameCount": 0,
+        "framePattern": "",
+        "looped": false
+      },
+      "choices": [],
+      "histories": {
+        "p1-acceptance/wolfman-guard-low-wolfiness-escape/sdl": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            0
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            3
+          ],
+          [
+            "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+            20
+          ],
+          [
+            "5a8afdd9-5412-424e-b72e-1373d99795a2",
+            32
+          ],
+          [
+            "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+            40
+          ],
+          [
+            "ffa05a49-c979-4e9f-9b89-42936e21b81a",
+            49
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            65
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            75
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            81
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            84
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            97
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            103
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            109
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            112
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            115
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            121
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            124
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            130
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            133
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            138
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            147
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            154
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            160
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            166
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            169
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            172
+          ],
+          [
+            "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+            184
+          ]
+        ],
+        "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation/sdl": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            0
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            3
+          ],
+          [
+            "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+            20
+          ],
+          [
+            "5a8afdd9-5412-424e-b72e-1373d99795a2",
+            32
+          ],
+          [
+            "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+            40
+          ],
+          [
+            "ffa05a49-c979-4e9f-9b89-42936e21b81a",
+            49
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            65
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            75
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            81
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            84
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            97
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            103
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            109
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            112
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            115
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            121
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            124
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            130
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            133
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            138
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            147
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            154
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            160
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            166
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            169
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            172
+          ],
+          [
+            "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+            184
+          ]
+        ]
+      },
+      "inventory": [
+        null
+      ],
+      "page": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 2,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "p1-acceptance/wolfman-guard-low-wolfiness-escape/sdl": {
+          "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+          "engine": "sdl",
+          "path": "positive/nlbnavigator/state-log.jsonl",
+          "row": 210,
+          "screen": "finished",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation/sdl": {
+          "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+          "engine": "sdl",
+          "path": "diagnostic/nlbnavigator/state-log.jsonl",
+          "row": 194,
+          "screen": "finished",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": "images/42.jpg",
+      "choices": [
+        "Попробовать ещё раз"
+      ],
+      "histories": {
+        "p1-acceptance/wolfman-guard-low-wolfiness-escape/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+            59
+          ],
+          [
+            "5a8afdd9-5412-424e-b72e-1373d99795a2",
+            91
+          ],
+          [
+            "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+            111
+          ],
+          [
+            "ffa05a49-c979-4e9f-9b89-42936e21b81a",
+            135
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            187
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            215
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            227
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            235
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            275
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            291
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            303
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            311
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            319
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            335
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            343
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            359
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            367
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            383
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            407
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            423
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            439
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            451
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            459
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            467
+          ],
+          [
+            "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+            503
+          ]
+        ],
+        "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+            59
+          ],
+          [
+            "5a8afdd9-5412-424e-b72e-1373d99795a2",
+            91
+          ],
+          [
+            "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+            111
+          ],
+          [
+            "ffa05a49-c979-4e9f-9b89-42936e21b81a",
+            135
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            187
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            215
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            227
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            235
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            275
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            291
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            303
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            311
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            319
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            335
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            343
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            359
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            367
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            383
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            407
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            423
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            439
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            451
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            459
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            467
+          ],
+          [
+            "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+            503
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 2,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "p1-acceptance/wolfman-guard-low-wolfiness-escape/instead": {
+          "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+          "engine": "instead",
+          "path": "positive/instead/instead-state.tsv",
+          "row": 539,
+          "screen": "choices",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation/instead": {
+          "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+          "engine": "instead",
+          "path": "diagnostic/instead/instead-state.tsv",
+          "row": 539,
+          "screen": "choices",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    },
+    {
+      "background": "images/42.jpg",
+      "choices": [],
+      "histories": {
+        "p1-acceptance/wolfman-guard-low-wolfiness-escape/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+            59
+          ],
+          [
+            "5a8afdd9-5412-424e-b72e-1373d99795a2",
+            91
+          ],
+          [
+            "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+            111
+          ],
+          [
+            "ffa05a49-c979-4e9f-9b89-42936e21b81a",
+            135
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            187
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            215
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            227
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            235
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            275
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            291
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            303
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            311
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            319
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            335
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            343
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            359
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            367
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            383
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            407
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            423
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            439
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            451
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            459
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            467
+          ],
+          [
+            "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+            503
+          ]
+        ],
+        "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation/instead": [
+          [
+            "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+            2
+          ],
+          [
+            "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+            6
+          ],
+          [
+            "5b5d038f-ce4d-4cc8-8bee-81de8528b1a5",
+            59
+          ],
+          [
+            "5a8afdd9-5412-424e-b72e-1373d99795a2",
+            91
+          ],
+          [
+            "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+            111
+          ],
+          [
+            "ffa05a49-c979-4e9f-9b89-42936e21b81a",
+            135
+          ],
+          [
+            "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+            187
+          ],
+          [
+            "4a4652ec-a6c1-4619-b82e-d469e6227589",
+            215
+          ],
+          [
+            "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+            227
+          ],
+          [
+            "94e84eb0-0ba0-475f-b839-71da445fa595",
+            235
+          ],
+          [
+            "a470c96a-d30d-4944-80b4-4623c297afe3",
+            275
+          ],
+          [
+            "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+            291
+          ],
+          [
+            "e40f707a-3934-43b4-b302-9ea6b4461531",
+            303
+          ],
+          [
+            "05837065-8160-469f-8b29-e07d87549656",
+            311
+          ],
+          [
+            "58180cad-f8db-42f7-a04a-994e1c56f991",
+            319
+          ],
+          [
+            "e10b657b-d06c-4b34-be66-a7322266755c",
+            335
+          ],
+          [
+            "a27840f3-04f2-4156-8854-1abf0061e0c9",
+            343
+          ],
+          [
+            "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+            359
+          ],
+          [
+            "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+            367
+          ],
+          [
+            "433426b4-2e3f-4461-ab7a-e87119808471",
+            383
+          ],
+          [
+            "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+            407
+          ],
+          [
+            "e0d11a50-50d2-4521-be11-10267f8aab92",
+            423
+          ],
+          [
+            "bc738a80-9890-4416-bead-3bbc8f533412",
+            439
+          ],
+          [
+            "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+            451
+          ],
+          [
+            "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+            459
+          ],
+          [
+            "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+            467
+          ],
+          [
+            "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+            503
+          ]
+        ]
+      },
+      "inventory": null,
+      "page": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 2,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "witnesses": {
+        "p1-acceptance/wolfman-guard-low-wolfiness-escape/instead": {
+          "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+          "engine": "instead",
+          "path": "positive/instead/instead-state.tsv",
+          "row": 547,
+          "screen": "choices",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        },
+        "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation/instead": {
+          "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+          "engine": "instead",
+          "path": "diagnostic/instead/instead-state.tsv",
+          "row": 547,
+          "screen": "choices",
+          "variables": {
+            "barExit": true,
+            "forestExit": true,
+            "guardDone": true,
+            "hp": 2,
+            "wolfiness": 0,
+            "wolvesTalk": false
+          }
+        }
+      }
+    }
+  ],
+  "predicates": [
+    "!barExit",
+    "!forestExit",
+    "!guardDone",
+    "!wolvesTalk",
+    "barExit",
+    "forestExit",
+    "guardDone",
+    "hp <= 1",
+    "hp > 1",
+    "wolfiness < 1",
+    "wolfiness <= 0",
+    "wolfiness <= 1",
+    "wolfiness == 1",
+    "wolfiness == 2",
+    "wolfiness == 3",
+    "wolfiness > 0",
+    "wolfiness > 1",
+    "wolfiness >= 1",
+    "wolvesTalk"
+  ]
+}

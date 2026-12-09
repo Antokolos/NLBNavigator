@@ -1,0 +1,1 @@
+gh api repos/Antokolos/NLBNavigator/actions/runs/47829263010/jobs --paginate --jq \[.jobs\[\]\|\{name\,conclusion\}\] 

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/work/wolfman-p2.9VCp07Za/evidence/analysis/audit.py", line 406, in <module>
+    main()
+  File "/workspace/work/wolfman-p2.9VCp07Za/evidence/analysis/audit.py", line 274, in main
+    counts = validate_inventory(args.book, baseline, graph)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/wolfman-p2.9VCp07Za/evidence/analysis/graph.py", line 233, in validate_inventory
+    raise ValueError("Native link ID/path drift")
+ValueError: Native link ID/path drift

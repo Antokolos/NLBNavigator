@@ -1,0 +1,4169 @@
+{
+  "edge_followups": [
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "842d3b57-f58a-4115-a922-e3ab485b22a4",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 18,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "842d3b57-f58a-4115-a922-e3ab485b22a4",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "a9ba0ac9-1fcf-499c-a53c-6f41811649be",
+          "167bc539-44e2-41f0-83c9-78dee52b4602",
+          "d3349871-a508-4395-b090-292ff7c9cccc",
+          "99728ff5-bda0-47a1-9eec-886f276efee6",
+          "842d3b57-f58a-4115-a922-e3ab485b22a4"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "30f2da3a-76a3-40b2-84f0-41714eb48ae4",
+      "source_caption": "1.5 Теряет одну жизнь (подстрелили)",
+      "target": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+      "target_caption": "5."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "barExit",
+          "negate": false,
+          "path": "vars/98b29402-61fd-48f3-ba79-e69b8b8d1557/value",
+          "var_id": "98b29402-61fd-48f3-ba79-e69b8b8d1557"
+        }
+      ],
+      "id": "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+      "nearest_existing_routes": [],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+      "source_caption": "Бар для дальнобойщиков",
+      "target": "5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+      "target_caption": "Лес"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "179d0a83-813c-461c-8ae4-257bedeea33a",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 18,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "179d0a83-813c-461c-8ae4-257bedeea33a",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+      "source_caption": "13.",
+      "target": "46fc2603-670d-4e23-8ce1-618e20143ea2",
+      "target_caption": "9.  +1в"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-01",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+      "source_caption": "13.",
+      "target": "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+      "target_caption": "11.  +1ч"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness <= 0",
+          "negate": false,
+          "path": "pages/34e50ebc-ea2b-4714-81a1-ae8fca22c399/module/vars/b05e3d47-5e44-4095-bb65-2b673a901d08/value",
+          "var_id": "b05e3d47-5e44-4095-bb65-2b673a901d08"
+        },
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "92f84130-18ae-4133-a917-3e29fa6215c2",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 26,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "92f84130-18ae-4133-a917-3e29fa6215c2",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "36d93e4f-19f9-489d-94a4-7fc5ba630d7a",
+          "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "92f84130-18ae-4133-a917-3e29fa6215c2"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+      "source_caption": "7.",
+      "target": "94e84eb0-0ba0-475f-b839-71da445fa595",
+      "target_caption": "12. Лезет в Интернет, узнаёт про средство"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness > 0",
+          "negate": false,
+          "path": "pages/34e50ebc-ea2b-4714-81a1-ae8fca22c399/module/vars/4aa41a99-dd5f-4c5f-9a3c-cb83b104dba3/value",
+          "var_id": "4aa41a99-dd5f-4c5f-9a3c-cb83b104dba3"
+        },
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "7d7b63dc-40de-4479-aa22-5297c0445da9",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 20,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "7d7b63dc-40de-4479-aa22-5297c0445da9",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+      "source_caption": "7.",
+      "target": "b2f0838e-3068-4850-ad2f-4944075de38b",
+      "target_caption": "8."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "4c97b13a-c094-4bed-949f-820da1e77ac5",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 24,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "4c97b13a-c094-4bed-949f-820da1e77ac5",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+      "source_caption": "11.  +1ч",
+      "target": "e40f707a-3934-43b4-b302-9ea6b4461531",
+      "target_caption": "10. Узнав про волчью шкуру, он понял, кто его превратил, и пошёл к нему домой. А путь его пролегал через лес."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 18,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "46fc2603-670d-4e23-8ce1-618e20143ea2",
+      "source_caption": "9.  +1в",
+      "target": "e40f707a-3934-43b4-b302-9ea6b4461531",
+      "target_caption": "10. Узнав про волчью шкуру, он понял, кто его превратил, и пошёл к нему домой. А путь его пролегал через лес."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "a545e711-3f71-479c-af09-31951724f310",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 46,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "a545e711-3f71-479c-af09-31951724f310",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "4a4652ec-a6c1-4619-b82e-d469e6227589",
+      "source_caption": "6.",
+      "target": "2ff7b229-4eb9-4c30-8962-4d8ed95a490b",
+      "target_caption": "7."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "d2f008b5-ccf8-4bc6-9238-2af33f005ed5",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 26,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "d2f008b5-ccf8-4bc6-9238-2af33f005ed5",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "36d93e4f-19f9-489d-94a4-7fc5ba630d7a",
+          "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "92f84130-18ae-4133-a917-3e29fa6215c2",
+          "d2f008b5-ccf8-4bc6-9238-2af33f005ed5"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "94e84eb0-0ba0-475f-b839-71da445fa595",
+      "source_caption": "12. Лезет в Интернет, узнаёт про средство",
+      "target": "a470c96a-d30d-4944-80b4-4623c297afe3",
+      "target_caption": "13."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "f39496db-aea7-4694-9937-b261503b7bdc",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "f39496db-aea7-4694-9937-b261503b7bdc",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "36d93e4f-19f9-489d-94a4-7fc5ba630d7a",
+          "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "92f84130-18ae-4133-a917-3e29fa6215c2",
+          "d2f008b5-ccf8-4bc6-9238-2af33f005ed5",
+          "f39496db-aea7-4694-9937-b261503b7bdc"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "a470c96a-d30d-4944-80b4-4623c297afe3",
+      "source_caption": "13.",
+      "target": "46fc2603-670d-4e23-8ce1-618e20143ea2",
+      "target_caption": "9.  +1в"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 20,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "b2f0838e-3068-4850-ad2f-4944075de38b",
+      "source_caption": "8.",
+      "target": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+      "target_caption": "13."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "7b0086e0-4fca-4734-821f-85e383455811",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 22,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "7b0086e0-4fca-4734-821f-85e383455811",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "a9ba0ac9-1fcf-499c-a53c-6f41811649be",
+          "69073172-bc58-4080-90a2-b011140925f4",
+          "7b0086e0-4fca-4734-821f-85e383455811"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "5a8afdd9-5412-424e-b72e-1373d99795a2",
+      "source_caption": "1.2",
+      "target": "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+      "target_caption": "1.4. Зоопарк"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "forestExit",
+          "negate": false,
+          "path": "vars/b7e604e9-94d2-4a7c-a7c3-712a1b521eea/value",
+          "var_id": "b7e604e9-94d2-4a7c-a7c3-712a1b521eea"
+        }
+      ],
+      "id": "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+      "nearest_existing_routes": [],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+      "source_caption": "Лес",
+      "target": "b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+      "target_caption": "Волк-охранник"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!forestExit",
+          "negate": false,
+          "path": "vars/1cc49356-ab4c-4bf1-aca2-0082331a8c92/value",
+          "var_id": "1cc49356-ab4c-4bf1-aca2-0082331a8c92"
+        }
+      ],
+      "id": "0dc1918b-4190-4d6d-b053-51444ec00a63",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-forest-wolfiness-one-rowan-ending34",
+        "wolfman-forest-wolfiness-one-kalina-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 8,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 5,
+          "wolfiness": 3,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 5,
+          "wolfiness": 3,
+          "wolvesTalk": false
+        },
+        "edge": "0dc1918b-4190-4d6d-b053-51444ec00a63",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "97edec47-7e41-4e6d-886a-e3c29ddaaca4",
+          "012bbd53-638b-4d2b-8021-95c1b0e5e1eb",
+          "0dc1918b-4190-4d6d-b053-51444ec00a63"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0d9f5052-9f0a-4a5d-892b-05d8ac7f713f",
+      "source_caption": "20.  +1в",
+      "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+      "target_caption": "22."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!forestExit",
+          "negate": false,
+          "path": "vars/1cc49356-ab4c-4bf1-aca2-0082331a8c92/value",
+          "var_id": "1cc49356-ab4c-4bf1-aca2-0082331a8c92"
+        }
+      ],
+      "id": "93a2e5c6-177f-4c0d-8437-a6691403960b",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-forest-wolfiness-two-left",
+        "wolfman-forest-wolfiness-two-page18-bypass"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+      "source_caption": "",
+      "target": "67573c54-0976-4a54-a3c9-f70696f5feae",
+      "target_caption": "18."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!forestExit",
+          "negate": false,
+          "path": "vars/1cc49356-ab4c-4bf1-aca2-0082331a8c92/value",
+          "var_id": "1cc49356-ab4c-4bf1-aca2-0082331a8c92"
+        }
+      ],
+      "id": "8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+      "nearest_existing_routes": [],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+      "source_caption": "",
+      "target": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "target_caption": "Тут волки!"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness > 1",
+          "negate": false,
+          "path": "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/8bee9a84-d4f6-4ccd-857e-873bd07eb922/module/vars/fe2b4a34-ba0b-4e69-937f-810d55bac943/value",
+          "var_id": "fe2b4a34-ba0b-4e69-937f-810d55bac943"
+        }
+      ],
+      "id": "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 18,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "05837065-8160-469f-8b29-e07d87549656",
+      "source_caption": "15.",
+      "target": "3792ac23-4da9-4539-a393-95780a98771a",
+      "target_caption": "16. Запах так и манил направо"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness <= 1",
+          "negate": false,
+          "path": "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/8bee9a84-d4f6-4ccd-857e-873bd07eb922/module/vars/1226d2ed-3baa-4cbf-a290-dd19c365c54a/value",
+          "var_id": "1226d2ed-3baa-4cbf-a290-dd19c365c54a"
+        }
+      ],
+      "id": "98925442-a5d3-42df-8af0-61cbf4d132e6",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 24,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "98925442-a5d3-42df-8af0-61cbf4d132e6",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "05837065-8160-469f-8b29-e07d87549656",
+      "source_caption": "15.",
+      "target": "58180cad-f8db-42f7-a04a-994e1c56f991",
+      "target_caption": "17."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!forestExit",
+          "negate": false,
+          "path": "vars/1cc49356-ab4c-4bf1-aca2-0082331a8c92/value",
+          "var_id": "1cc49356-ab4c-4bf1-aca2-0082331a8c92"
+        }
+      ],
+      "id": "519d5725-52fa-4360-b454-286d4ad8c526",
+      "nearest_existing_routes": [
+        "wolfman-police-hospital-corpse-ending41",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "519d5725-52fa-4360-b454-286d4ad8c526",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "97edec47-7e41-4e6d-886a-e3c29ddaaca4",
+          "adf150b2-c8de-4dda-95ac-3ab56f281157",
+          "519d5725-52fa-4360-b454-286d4ad8c526"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "db1bdcfc-0184-46ea-8194-d7cdbbf3b8fb",
+      "source_caption": "21.  +1ч",
+      "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+      "target_caption": "22."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!forestExit",
+          "negate": false,
+          "path": "vars/1cc49356-ab4c-4bf1-aca2-0082331a8c92/value",
+          "var_id": "1cc49356-ab4c-4bf1-aca2-0082331a8c92"
+        }
+      ],
+      "id": "cc1a2ff4-84e8-4357-bbce-5dd14271a658",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-one-kalina-ending34",
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "source_caption": "Тут волки!",
+      "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab",
+      "target_caption": "19. Тут путник"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!forestExit",
+          "negate": false,
+          "path": "vars/1cc49356-ab4c-4bf1-aca2-0082331a8c92/value",
+          "var_id": "1cc49356-ab4c-4bf1-aca2-0082331a8c92"
+        }
+      ],
+      "id": "b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-one-kalina-ending34",
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "source_caption": "Тут волки!",
+      "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+      "target_caption": "22."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness > 1",
+          "negate": false,
+          "path": "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/f293bb53-86f5-4600-ac29-3b60e8da760e/module/vars/d7437408-b8b0-451d-acc4-ffec4aade399/value",
+          "var_id": "d7437408-b8b0-451d-acc4-ffec4aade399"
+        }
+      ],
+      "id": "92a30ce3-11ff-4f69-9cbc-99379ea94a87",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-page24-bypass",
+        "wolfman-guard-high-wolves-talk"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 8,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": true
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "92a30ce3-11ff-4f69-9cbc-99379ea94a87",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+          "enter:f293bb53-86f5-4600-ac29-3b60e8da760e",
+          "92a30ce3-11ff-4f69-9cbc-99379ea94a87"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "e10b657b-d06c-4b34-be66-a7322266755c",
+      "source_caption": "23.",
+      "target": "4d0291af-49a6-42ab-ae94-4e039cb15072",
+      "target_caption": "24."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness <= 1",
+          "negate": false,
+          "path": "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/f293bb53-86f5-4600-ac29-3b60e8da760e/module/vars/b432e862-58c1-4c5f-a6e3-8f44490cd6c8/value",
+          "var_id": "b432e862-58c1-4c5f-a6e3-8f44490cd6c8"
+        }
+      ],
+      "id": "8f110f38-809f-4cfa-85eb-03aa2d61e527",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-page25-bypass",
+        "wolfman-guard-low-wolfiness-escape"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 18,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "8f110f38-809f-4cfa-85eb-03aa2d61e527",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+          "enter:f293bb53-86f5-4600-ac29-3b60e8da760e",
+          "8f110f38-809f-4cfa-85eb-03aa2d61e527"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "e10b657b-d06c-4b34-be66-a7322266755c",
+      "source_caption": "23.",
+      "target": "a27840f3-04f2-4156-8854-1abf0061e0c9",
+      "target_caption": "25."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness > 0",
+          "negate": false,
+          "path": "vars/f9c149fb-84d0-4360-aade-7b0a0cf439a4/value",
+          "var_id": "f9c149fb-84d0-4360-aade-7b0a0cf439a4"
+        }
+      ],
+      "id": "99728ff5-bda0-47a1-9eec-886f276efee6",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 18,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "99728ff5-bda0-47a1-9eec-886f276efee6",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "a9ba0ac9-1fcf-499c-a53c-6f41811649be",
+          "167bc539-44e2-41f0-83c9-78dee52b4602",
+          "d3349871-a508-4395-b090-292ff7c9cccc",
+          "99728ff5-bda0-47a1-9eec-886f276efee6"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+      "source_caption": "1.4. Зоопарк",
+      "target": "30f2da3a-76a3-40b2-84f0-41714eb48ae4",
+      "target_caption": "1.5 Теряет одну жизнь (подстрелили)"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness <= 0",
+          "negate": false,
+          "path": "vars/ae24b29e-2a43-448d-b433-1a166a2d1938/value",
+          "var_id": "ae24b29e-2a43-448d-b433-1a166a2d1938"
+        }
+      ],
+      "id": "d2e40de8-538d-44bc-a807-f5ffc53c7681",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 22,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "d2e40de8-538d-44bc-a807-f5ffc53c7681",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "a9ba0ac9-1fcf-499c-a53c-6f41811649be",
+          "69073172-bc58-4080-90a2-b011140925f4",
+          "7b0086e0-4fca-4734-821f-85e383455811",
+          "d2e40de8-538d-44bc-a807-f5ffc53c7681"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+      "source_caption": "1.4. Зоопарк",
+      "target": "ffa05a49-c979-4e9f-9b89-42936e21b81a",
+      "target_caption": "1.6"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "d3349871-a508-4395-b090-292ff7c9cccc",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 18,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "d3349871-a508-4395-b090-292ff7c9cccc",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "a9ba0ac9-1fcf-499c-a53c-6f41811649be",
+          "167bc539-44e2-41f0-83c9-78dee52b4602",
+          "d3349871-a508-4395-b090-292ff7c9cccc"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "85d2e46d-074a-4925-b54d-4a52299d9d93",
+      "source_caption": "1.3",
+      "target": "5d3bc0dc-ad8f-48d9-ba6d-66a39afd9915",
+      "target_caption": "1.4. Зоопарк"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd",
+      "nearest_existing_routes": [
+        "wolfman-police-hospital-corpse",
+        "wolfman-police-hospital-corpse-ending41",
+        "wolfman-chase-robber"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 4,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "36d93e4f-19f9-489d-94a4-7fc5ba630d7a",
+          "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "a2b6a777-a95c-4518-8623-ec797a483c46",
+      "source_caption": "14. +1 к чел нав.",
+      "target": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+      "target_caption": "5."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+      "nearest_existing_routes": [
+        "wolfman-police-hospital-doctor",
+        "wolfman-police-hospital-corpse",
+        "wolfman-police-hospital-corpse-ending41"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 6,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "b12a01be-cd61-4dba-b427-1ce3afc06fc6",
+      "source_caption": "2. Подстрелили (теряет одну жизнь)",
+      "target": "8c1fa8c6-8027-43c8-8d8b-0bf454d5e717",
+      "target_caption": "3.Больница"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "guardDone",
+          "negate": false,
+          "path": "vars/4815c5f2-c9a9-4029-8f54-1aad86dbcee1/value",
+          "var_id": "4815c5f2-c9a9-4029-8f54-1aad86dbcee1"
+        }
+      ],
+      "id": "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+      "nearest_existing_routes": [],
+      "priority_group": "P2-02",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "2c710565-d9b7-4439-a29e-4d6a702994ab",
+          "e5d3f8a2-3df3-4a97-996f-420691a64f2a",
+          "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+          "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+      "source_caption": "Волк-охранник",
+      "target": "d5044b52-9786-43aa-b097-67a7b3220d6a",
+      "target_caption": "Злодей"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness >= 1",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/vars/095b3ee0-ce61-41a9-bcbd-8f812bf6035a/value",
+          "var_id": "095b3ee0-ce61-41a9-bcbd-8f812bf6035a"
+        },
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "c92edec5-e799-4393-bb58-bac32756f883",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "source_caption": "",
+      "target": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+      "target_caption": "31. Вы взяли рябину"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-police-hospital-corpse-ending41"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "source_caption": "",
+      "target": "bc738a80-9890-4416-bead-3bbc8f533412",
+      "target_caption": "33. Драка, победа, -1 жизнь"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness >= 1",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/vars/a61804fd-88c0-4476-a013-df049c25d040/value",
+          "var_id": "a61804fd-88c0-4476-a013-df049c25d040"
+        },
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-kalina-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "source_caption": "",
+      "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+      "target_caption": "32. Вы взяли калину"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness >= 1",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/pages/0848f12f-cff7-4d6d-b67a-b1b996eb6322/module/vars/2746c492-1275-4e49-aebc-9da58908da86/value",
+          "var_id": "2746c492-1275-4e49-aebc-9da58908da86"
+        }
+      ],
+      "id": "9d3c5397-4216-4f0c-a4c0-9235ef4436dc",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-rowan-ending34",
+        "wolfman-forest-wolfiness-one-kalina-ending34",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 6,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "9d3c5397-4216-4f0c-a4c0-9235ef4436dc",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "9d3c5397-4216-4f0c-a4c0-9235ef4436dc"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+      "source_caption": "1.9",
+      "target": "e307ea1f-9d44-45f0-aa58-15607482293b",
+      "target_caption": "29."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness < 1",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/pages/0848f12f-cff7-4d6d-b67a-b1b996eb6322/module/vars/6934c726-ee0b-4301-b585-f98cedd09570/value",
+          "var_id": "6934c726-ee0b-4301-b585-f98cedd09570"
+        }
+      ],
+      "id": "54d5d3a8-8101-4bd8-8080-6179d71925e5",
+      "nearest_existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-police-hospital-corpse-ending41",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 8,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "54d5d3a8-8101-4bd8-8080-6179d71925e5",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "36d93e4f-19f9-489d-94a4-7fc5ba630d7a",
+          "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "92f84130-18ae-4133-a917-3e29fa6215c2",
+          "d2f008b5-ccf8-4bc6-9238-2af33f005ed5",
+          "cb8d4efa-0386-4ceb-8e54-9b551048d9af",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "54d5d3a8-8101-4bd8-8080-6179d71925e5"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+      "source_caption": "1.9",
+      "target": "e0d11a50-50d2-4521-be11-10267f8aab92",
+      "target_caption": "30."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolvesTalk",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/vars/5f1219f2-c806-4410-a395-7887c7aa7595/value",
+          "var_id": "5f1219f2-c806-4410-a395-7887c7aa7595"
+        },
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "0aeea7ac-f655-42e6-8dac-d4027df8086e",
+      "nearest_existing_routes": [
+        "wolfman-guard-high-wolves-talk",
+        "wolfman-guard-high-wolves-talk-ending38",
+        "wolfman-forest-wolfiness-three-ending37"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 4,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": true
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": true
+        },
+        "edge": "0aeea7ac-f655-42e6-8dac-d4027df8086e",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+          "enter:f293bb53-86f5-4600-ac29-3b60e8da760e",
+          "92a30ce3-11ff-4f69-9cbc-99379ea94a87",
+          "return:4d0291af-49a6-42ab-ae94-4e039cb15072:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "0aeea7ac-f655-42e6-8dac-d4027df8086e"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0e3e04d8-03e7-459d-8136-e7c135100101",
+      "source_caption": "26.",
+      "target": "2eb72ffe-865a-4e51-aa9c-60af1b055fc3",
+      "target_caption": "27. Волк убежал"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!wolvesTalk",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/vars/77decbee-4a3d-4a6d-bf4c-cae9cbb0f607/value",
+          "var_id": "77decbee-4a3d-4a6d-bf4c-cae9cbb0f607"
+        },
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "2c710565-d9b7-4439-a29e-4d6a702994ab",
+      "nearest_existing_routes": [
+        "wolfman-guard-high-wolves-attack",
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-guard-high-wolves-talk"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 4,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "2c710565-d9b7-4439-a29e-4d6a702994ab",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "2c710565-d9b7-4439-a29e-4d6a702994ab"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0e3e04d8-03e7-459d-8136-e7c135100101",
+      "source_caption": "26.",
+      "target": "d45d6de2-e019-4a32-87f8-5f97ab2fcbf9",
+      "target_caption": "28. Драка"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "8a67a8b2-77a9-4244-8b89-51c046a3f6c7",
+      "nearest_existing_routes": [
+        "wolfman-guard-high-wolves-talk-ending38",
+        "wolfman-guard-high-wolves-talk",
+        "wolfman-forest-wolfiness-three-ending37"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": true
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": true
+        },
+        "edge": "8a67a8b2-77a9-4244-8b89-51c046a3f6c7",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+          "enter:f293bb53-86f5-4600-ac29-3b60e8da760e",
+          "92a30ce3-11ff-4f69-9cbc-99379ea94a87",
+          "return:4d0291af-49a6-42ab-ae94-4e039cb15072:b9cfbc2f-51dd-4e99-8a84-190ef08eb1c0",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "0aeea7ac-f655-42e6-8dac-d4027df8086e",
+          "8a67a8b2-77a9-4244-8b89-51c046a3f6c7"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "2eb72ffe-865a-4e51-aa9c-60af1b055fc3",
+      "source_caption": "27. Волк убежал",
+      "target": "d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+      "target_caption": "35a"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-one-kalina-ending34",
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "433426b4-2e3f-4461-ab7a-e87119808471",
+      "source_caption": "1.8 Вырвался и убежал",
+      "target": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "target_caption": ""
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness > 1",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/vars/72b8f1f3-15f3-4f89-a6fc-f22bc504c4f2/value",
+          "var_id": "72b8f1f3-15f3-4f89-a6fc-f22bc504c4f2"
+        },
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+      "nearest_existing_routes": [
+        "wolfman-guard-high-wolves-talk",
+        "wolfman-guard-high-wolves-attack",
+        "wolfman-guard-high-wolves-talk-ending38"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 8,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+      "source_caption": "1.7",
+      "target": "0e3e04d8-03e7-459d-8136-e7c135100101",
+      "target_caption": "26."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness <= 1",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/vars/84bbff5d-d752-4b80-a46e-81dce50dfc94/value",
+          "var_id": "84bbff5d-d752-4b80-a46e-81dce50dfc94"
+        },
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+      "nearest_existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-forest-wolfiness-one-rowan-ending34",
+        "wolfman-forest-wolfiness-one-kalina-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 14,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+      "source_caption": "1.7",
+      "target": "433426b4-2e3f-4461-ab7a-e87119808471",
+      "target_caption": "1.8 Вырвался и убежал"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "ac722891-f521-4a40-8f60-67eeb05f283f",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-kalina-ending34",
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "ac722891-f521-4a40-8f60-67eeb05f283f",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "9d3c5397-4216-4f0c-a4c0-9235ef4436dc",
+          "return:e307ea1f-9d44-45f0-aa58-15607482293b:57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+          "ac722891-f521-4a40-8f60-67eeb05f283f"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+      "source_caption": "32. Вы взяли калину",
+      "target": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "target_caption": "34. Драка, конец"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "6b91ac1c-6d81-401f-9653-e2b7d34c4a61",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-rowan-ending34",
+        "wolfman-forest-wolfiness-one-kalina-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "6b91ac1c-6d81-401f-9653-e2b7d34c4a61",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "9d3c5397-4216-4f0c-a4c0-9235ef4436dc",
+          "return:e307ea1f-9d44-45f0-aa58-15607482293b:c92edec5-e799-4393-bb58-bac32756f883",
+          "6b91ac1c-6d81-401f-9653-e2b7d34c4a61"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+      "source_caption": "31. Вы взяли рябину",
+      "target": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "target_caption": "34. Драка, конец"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "226eace2-ee40-4b22-a8d4-e8461d7427c1",
+      "nearest_existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-police-hospital-corpse-ending41"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 10,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "226eace2-ee40-4b22-a8d4-e8461d7427c1",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "9d3c5397-4216-4f0c-a4c0-9235ef4436dc",
+          "return:e307ea1f-9d44-45f0-aa58-15607482293b:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "226eace2-ee40-4b22-a8d4-e8461d7427c1"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "bc738a80-9890-4416-bead-3bbc8f533412",
+      "source_caption": "33. Драка, победа, -1 жизнь",
+      "target": "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+      "target_caption": "35b"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "e5d3f8a2-3df3-4a97-996f-420691a64f2a",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-guard-high-wolves-attack",
+        "wolfman-guard-high-wolves-talk-ending38"
+      ],
+      "priority_group": "P2-02",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "e5d3f8a2-3df3-4a97-996f-420691a64f2a",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "2c710565-d9b7-4439-a29e-4d6a702994ab",
+          "e5d3f8a2-3df3-4a97-996f-420691a64f2a"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "d45d6de2-e019-4a32-87f8-5f97ab2fcbf9",
+      "source_caption": "28. Драка",
+      "target": "d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+      "target_caption": "35a"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "f12451f7-6419-4026-b371-bc064e09b725",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "f12451f7-6419-4026-b371-bc064e09b725",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+      "source_caption": "5.",
+      "target": "34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+      "target_caption": "Бар для дальнобойщиков"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness == 3",
+          "negate": false,
+          "path": "pages/d5044b52-9786-43aa-b097-67a7b3220d6a/module/vars/2055abcb-db99-4388-829e-3929e0327105/value",
+          "var_id": "2055abcb-db99-4388-829e-3929e0327105"
+        }
+      ],
+      "id": "fee69761-91f3-4060-85dc-17ecc73cf524",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-guard-high-wolves-talk-ending38"
+      ],
+      "priority_group": "P2-03",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 5,
+          "wolfiness": 3,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 5,
+          "wolfiness": 3,
+          "wolvesTalk": false
+        },
+        "edge": "fee69761-91f3-4060-85dc-17ecc73cf524",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "97edec47-7e41-4e6d-886a-e3c29ddaaca4",
+          "012bbd53-638b-4d2b-8021-95c1b0e5e1eb",
+          "0dc1918b-4190-4d6d-b053-51444ec00a63",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "2c710565-d9b7-4439-a29e-4d6a702994ab",
+          "e5d3f8a2-3df3-4a97-996f-420691a64f2a",
+          "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+          "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+          "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+          "fee69761-91f3-4060-85dc-17ecc73cf524"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+      "source_caption": "36. Препятствия больше не было, и вы проникли в дом",
+      "target": "61f37b28-518b-4025-8913-5c278ba14bdb",
+      "target_caption": "37. Здесь волк. Убил врага, но человеком не стал"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness == 2",
+          "negate": false,
+          "path": "pages/d5044b52-9786-43aa-b097-67a7b3220d6a/module/vars/432569ec-e047-47cc-984c-3f555c5d16e3/value",
+          "var_id": "432569ec-e047-47cc-984c-3f555c5d16e3"
+        }
+      ],
+      "id": "aa535c0e-be02-476d-99ab-0fb3814216a6",
+      "nearest_existing_routes": [
+        "wolfman-guard-high-wolves-talk-ending38",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-three-ending37"
+      ],
+      "priority_group": "P2-03",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "aa535c0e-be02-476d-99ab-0fb3814216a6",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "2c710565-d9b7-4439-a29e-4d6a702994ab",
+          "e5d3f8a2-3df3-4a97-996f-420691a64f2a",
+          "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+          "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+          "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+          "aa535c0e-be02-476d-99ab-0fb3814216a6"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+      "source_caption": "36. Препятствия больше не было, и вы проникли в дом",
+      "target": "c195f996-3411-4120-a03d-1cbc25d871c7",
+      "target_caption": "38. Здесь волк. Кусает врага и убегает, т.к. захотел остаться волком."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness == 1",
+          "negate": false,
+          "path": "pages/d5044b52-9786-43aa-b097-67a7b3220d6a/module/vars/53c71bc3-ac1f-4392-aec0-26cac1db3196/value",
+          "var_id": "53c71bc3-ac1f-4392-aec0-26cac1db3196"
+        }
+      ],
+      "id": "58c88025-34cb-47f4-9d4e-286a46e6a9d8",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-guard-high-wolves-talk-ending38"
+      ],
+      "priority_group": "P2-03",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "58c88025-34cb-47f4-9d4e-286a46e6a9d8",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "9d3c5397-4216-4f0c-a4c0-9235ef4436dc",
+          "return:e307ea1f-9d44-45f0-aa58-15607482293b:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "226eace2-ee40-4b22-a8d4-e8461d7427c1",
+          "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+          "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+          "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+          "58c88025-34cb-47f4-9d4e-286a46e6a9d8"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+      "source_caption": "36. Препятствия больше не было, и вы проникли в дом",
+      "target": "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+      "target_caption": "39. Здесь человек. Спросил, за что превратил, просит расколдовать, тот отказывается."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness < 1",
+          "negate": false,
+          "path": "pages/d5044b52-9786-43aa-b097-67a7b3220d6a/module/vars/1161860d-58bb-42ba-9b5b-ec12c83e5094/value",
+          "var_id": "1161860d-58bb-42ba-9b5b-ec12c83e5094"
+        }
+      ],
+      "id": "fe87465e-80fd-415c-8d4f-33f6c0562504",
+      "nearest_existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-police-hospital-corpse-ending41",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39"
+      ],
+      "priority_group": "P2-03",
+      "published_projection_count": 8,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 1,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 1,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "fe87465e-80fd-415c-8d4f-33f6c0562504",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "36d93e4f-19f9-489d-94a4-7fc5ba630d7a",
+          "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "92f84130-18ae-4133-a917-3e29fa6215c2",
+          "d2f008b5-ccf8-4bc6-9238-2af33f005ed5",
+          "cb8d4efa-0386-4ceb-8e54-9b551048d9af",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "54d5d3a8-8101-4bd8-8080-6179d71925e5",
+          "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "226eace2-ee40-4b22-a8d4-e8461d7427c1",
+          "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+          "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+          "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+          "fe87465e-80fd-415c-8d4f-33f6c0562504"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+      "source_caption": "36. Препятствия больше не было, и вы проникли в дом",
+      "target": "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+      "target_caption": "40. Здесь человек. Разговаривает с врагом, узнаёт, за что он его превратил. Просит расколдовать."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "hp > 1",
+          "negate": false,
+          "path": "pages/d5044b52-9786-43aa-b097-67a7b3220d6a/module/vars/76e01dfa-9a57-4568-9cb1-1a9f16c5c444/value",
+          "var_id": "76e01dfa-9a57-4568-9cb1-1a9f16c5c444"
+        }
+      ],
+      "id": "5cd09acb-872e-42d2-bdcf-2e0dff9c05d1",
+      "nearest_existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-police-hospital-corpse-ending41"
+      ],
+      "priority_group": "P2-03",
+      "published_projection_count": 6,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "5cd09acb-872e-42d2-bdcf-2e0dff9c05d1",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "a9ba0ac9-1fcf-499c-a53c-6f41811649be",
+          "69073172-bc58-4080-90a2-b011140925f4",
+          "7b0086e0-4fca-4734-821f-85e383455811",
+          "d2e40de8-538d-44bc-a807-f5ffc53c7681",
+          "4ddd5cd9-d3e2-4107-a610-10fc2a595ee3",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "92f84130-18ae-4133-a917-3e29fa6215c2",
+          "d2f008b5-ccf8-4bc6-9238-2af33f005ed5",
+          "cb8d4efa-0386-4ceb-8e54-9b551048d9af",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "54d5d3a8-8101-4bd8-8080-6179d71925e5",
+          "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "226eace2-ee40-4b22-a8d4-e8461d7427c1",
+          "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+          "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+          "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+          "fe87465e-80fd-415c-8d4f-33f6c0562504",
+          "5cd09acb-872e-42d2-bdcf-2e0dff9c05d1"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+      "source_caption": "40. Здесь человек. Разговаривает с врагом, узнаёт, за что он его превратил. Просит расколдовать.",
+      "target": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "target_caption": "42.  и что-то ещё"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "hp <= 1",
+          "negate": false,
+          "path": "pages/d5044b52-9786-43aa-b097-67a7b3220d6a/module/vars/f523d1a6-e8eb-4b08-bc32-cc09d567e552/value",
+          "var_id": "f523d1a6-e8eb-4b08-bc32-cc09d567e552"
+        }
+      ],
+      "id": "4af3e3a9-2715-42db-a544-4a2be9673d74",
+      "nearest_existing_routes": [
+        "wolfman-police-hospital-corpse-ending41",
+        "wolfman-guard-low-wolfiness-escape"
+      ],
+      "priority_group": "P2-03",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 1,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 1,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "4af3e3a9-2715-42db-a544-4a2be9673d74",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "36d93e4f-19f9-489d-94a4-7fc5ba630d7a",
+          "0cb9c0eb-d92e-4632-86e5-e27b5809b0fd",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "92f84130-18ae-4133-a917-3e29fa6215c2",
+          "d2f008b5-ccf8-4bc6-9238-2af33f005ed5",
+          "cb8d4efa-0386-4ceb-8e54-9b551048d9af",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "54d5d3a8-8101-4bd8-8080-6179d71925e5",
+          "return:e0d11a50-50d2-4521-be11-10267f8aab92:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "226eace2-ee40-4b22-a8d4-e8461d7427c1",
+          "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+          "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+          "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+          "fe87465e-80fd-415c-8d4f-33f6c0562504",
+          "4af3e3a9-2715-42db-a544-4a2be9673d74"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+      "source_caption": "40. Здесь человек. Разговаривает с врагом, узнаёт, за что он его превратил. Просит расколдовать.",
+      "target": "eaa4f345-6237-416d-9764-f6f503028864",
+      "target_caption": "41. Т.к. ГГ слаб, злодей нападает на него. ГГ убивает его в драке."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+      "nearest_existing_routes": [
+        "wolfman-police-hospital-doctor",
+        "wolfman-chase-robber",
+        "wolfman-eat-robber"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 2,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "d937c5c1-766c-4581-a03e-736560b0cc8f",
+      "source_caption": "4. Восстанавливает одну жизнь +1 к волч нав.",
+      "target": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+      "target_caption": "5."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+      "nearest_existing_routes": [
+        "wolfman-opening",
+        "wolfman-eat-robber",
+        "wolfman-chase-robber"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 48,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 0,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "f7cb8bed-47a9-4ce2-b713-c9b53571c93f",
+      "source_caption": "For Ludum Dare #33 \"You are the Monster\"",
+      "target": "f12432d9-dd8f-40fc-97bd-f9a15cc21ff6",
+      "target_caption": "1. Очнулся на улице в ночи. Волк-волк! Все побежали и он побежал."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "4ddd5cd9-d3e2-4107-a610-10fc2a595ee3",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 22,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        },
+        "edge": "4ddd5cd9-d3e2-4107-a610-10fc2a595ee3",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "a9ba0ac9-1fcf-499c-a53c-6f41811649be",
+          "69073172-bc58-4080-90a2-b011140925f4",
+          "7b0086e0-4fca-4734-821f-85e383455811",
+          "d2e40de8-538d-44bc-a807-f5ffc53c7681",
+          "4ddd5cd9-d3e2-4107-a610-10fc2a595ee3"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "ffa05a49-c979-4e9f-9b89-42936e21b81a",
+      "source_caption": "1.6",
+      "target": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+      "target_caption": "5."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!barExit",
+          "negate": false,
+          "path": "vars/d5b04531-2d7d-4795-81af-b5983ed82930/value",
+          "var_id": "d5b04531-2d7d-4795-81af-b5983ed82930"
+        }
+      ],
+      "id": "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39"
+      ],
+      "priority_group": "P2-04",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+      "source_caption": "Бар для дальнобойщиков",
+      "target": "4a4652ec-a6c1-4619-b82e-d469e6227589",
+      "target_caption": "6."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right"
+      ],
+      "priority_group": "P2-04",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "e40f707a-3934-43b4-b302-9ea6b4461531",
+      "source_caption": "10. Узнав про волчью шкуру, он понял, кто его превратил, и пошёл к нему домой. А путь его пролегал через лес.",
+      "target": "34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+      "target_caption": "Бар для дальнобойщиков"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!forestExit",
+          "negate": false,
+          "path": "vars/1cc49356-ab4c-4bf1-aca2-0082331a8c92/value",
+          "var_id": "1cc49356-ab4c-4bf1-aca2-0082331a8c92"
+        }
+      ],
+      "id": "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+      "nearest_existing_routes": [],
+      "priority_group": "P2-04",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+      "source_caption": "Лес",
+      "target": "8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+      "target_caption": ""
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-two-page18-bypass",
+        "wolfman-forest-wolfiness-two-page24-bypass",
+        "wolfman-forest-wolfiness-zero-page18-bypass"
+      ],
+      "priority_group": "P2-04",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+      "source_caption": "22.",
+      "target": "5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+      "target_caption": "Лес"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+      "source_caption": "",
+      "target": "05837065-8160-469f-8b29-e07d87549656",
+      "target_caption": "15."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-two-left",
+        "wolfman-forest-wolfiness-two-page18-bypass",
+        "wolfman-guard-high-wolves-attack"
+      ],
+      "priority_group": "P2-04",
+      "published_projection_count": 8,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "3792ac23-4da9-4539-a393-95780a98771a",
+      "source_caption": "16. Запах так и манил направо",
+      "target": "67573c54-0976-4a54-a3c9-f70696f5feae",
+      "target_caption": "18."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "return:3792ac23-4da9-4539-a393-95780a98771a:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+      "nearest_existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-forest-wolfiness-two-right",
+        "wolfman-forest-wolfiness-two-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "return:3792ac23-4da9-4539-a393-95780a98771a:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:8c641e8f-9d6b-4d0d-8551-1092f4fe3808"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "3792ac23-4da9-4539-a393-95780a98771a",
+      "source_caption": "16. Запах так и манил направо",
+      "target": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "target_caption": "Тут волки!"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "return:58180cad-f8db-42f7-a04a-994e1c56f991:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+      "nearest_existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-zero-right",
+        "wolfman-forest-wolfiness-zero-left"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "return:58180cad-f8db-42f7-a04a-994e1c56f991:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:8c641e8f-9d6b-4d0d-8551-1092f4fe3808"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "58180cad-f8db-42f7-a04a-994e1c56f991",
+      "source_caption": "17.",
+      "target": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "target_caption": "Тут волки!"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "enter:f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-one-kalina-ending34",
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "enter:f293bb53-86f5-4600-ac29-3b60e8da760e",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+          "enter:f293bb53-86f5-4600-ac29-3b60e8da760e"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "source_caption": "Тут волки!",
+      "target": "e10b657b-d06c-4b34-be66-a7322266755c",
+      "target_caption": "23."
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "!guardDone",
+          "negate": false,
+          "path": "vars/dae363a4-c8ce-46ab-9721-233672ed82bb/value",
+          "var_id": "dae363a4-c8ce-46ab-9721-233672ed82bb"
+        }
+      ],
+      "id": "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-one-kalina-ending34",
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-04",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+      "source_caption": "Волк-охранник",
+      "target": "5848772f-134b-412e-9e5e-f9d2feedb3b0",
+      "target_caption": "1.7"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-one-kalina-ending34",
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "source_caption": "",
+      "target": "8c0da93f-8301-442b-a9fd-60d68d9610d0",
+      "target_caption": "1.9"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness >= 1",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/vars/095b3ee0-ce61-41a9-bcbd-8f812bf6035a/value",
+          "var_id": "095b3ee0-ce61-41a9-bcbd-8f812bf6035a"
+        }
+      ],
+      "id": "return:e0d11a50-50d2-4521-be11-10267f8aab92:c92edec5-e799-4393-bb58-bac32756f883",
+      "nearest_existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-police-hospital-corpse-ending41",
+        "wolfman-forest-wolfiness-one-rowan-ending34"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+      "source_caption": "30.",
+      "target": "b8eecad7-8e40-4397-87de-e794189f7bf5",
+      "target_caption": "31. Вы взяли рябину"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [
+        {
+          "expression": "wolfiness >= 1",
+          "negate": false,
+          "path": "pages/b45ff8f3-4052-467e-bffa-4a420b67a7b3/module/vars/a61804fd-88c0-4476-a013-df049c25d040/value",
+          "var_id": "a61804fd-88c0-4476-a013-df049c25d040"
+        }
+      ],
+      "id": "return:e0d11a50-50d2-4521-be11-10267f8aab92:57bfa54c-a18e-4322-b9ad-2eb6559c4298",
+      "nearest_existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-police-hospital-corpse-ending41",
+        "wolfman-forest-wolfiness-one-kalina-ending34"
+      ],
+      "priority_group": "P2-04",
+      "published_projection_count": 0,
+      "shortest_model_candidate": null,
+      "shortest_runtime_route": null,
+      "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+      "source_caption": "30.",
+      "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad",
+      "target_caption": "32. Вы взяли калину"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+      "nearest_existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-police-hospital-corpse-ending41"
+      ],
+      "priority_group": "P2-05",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "edge": "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+          "4c97b13a-c094-4bed-949f-820da1e77ac5",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "98925442-a5d3-42df-8af0-61cbf4d132e6",
+          "return:58180cad-f8db-42f7-a04a-994e1c56f991:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8a389e1a-ec93-4f5b-97af-f3b76bf2269a",
+          "096f8bc5-e7af-4847-aa0c-843de8967a5d",
+          "enter:0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+          "9d3c5397-4216-4f0c-a4c0-9235ef4436dc",
+          "return:e307ea1f-9d44-45f0-aa58-15607482293b:3552ac04-1e42-4cfb-bfef-9d7777d3b6b9",
+          "226eace2-ee40-4b22-a8d4-e8461d7427c1",
+          "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+      "source_caption": "35b",
+      "target": "b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+      "target_caption": "Волк-охранник"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+      "nearest_existing_routes": [
+        "wolfman-guard-high-wolves-talk-ending38",
+        "wolfman-forest-wolfiness-three-ending37"
+      ],
+      "priority_group": "P2-02",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "2c710565-d9b7-4439-a29e-4d6a702994ab",
+          "e5d3f8a2-3df3-4a97-996f-420691a64f2a",
+          "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+      "source_caption": "35a",
+      "target": "b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+      "target_caption": "Волк-охранник"
+    },
+    {
+      "check": "Capture selected link/synthetic ID, guard state, scope and source/target visit effect",
+      "confirmed_runtime_path_scope": "separate projected endpoints; see page-pairs.json",
+      "guard": [],
+      "id": "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+      "nearest_existing_routes": [
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-guard-high-wolves-talk-ending38"
+      ],
+      "priority_group": "P2-02",
+      "published_projection_count": 0,
+      "shortest_model_candidate": {
+        "after": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "before": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        },
+        "edge": "enter:d5044b52-9786-43aa-b097-67a7b3220d6a",
+        "path": [
+          "c03e8a93-1bcf-4b93-8762-f5ae9a0d6a74",
+          "dedde941-43c9-46c6-89f9-799e86c17e08",
+          "b2100bc1-9ce4-4a3a-b147-0784afafb411",
+          "ba3735f7-403c-429f-8934-af62231d8565",
+          "b1b343df-83f3-4732-a51d-b0be6e0d1164",
+          "f12451f7-6419-4026-b371-bc064e09b725",
+          "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+          "a545e711-3f71-479c-af09-31951724f310",
+          "7d7b63dc-40de-4479-aa22-5297c0445da9",
+          "e92ec248-3de8-4b63-aef5-e62ee6f97855",
+          "179d0a83-813c-461c-8ae4-257bedeea33a",
+          "340cf9f7-246d-44f0-91aa-2a9ea07f7d77",
+          "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+          "aba85d01-e4bf-4c0f-bea9-3a93948914ed",
+          "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+          "enter:8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+          "0ab9a14a-77a8-4e70-bd8a-a8aed3d0b51d",
+          "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+          "2fd1636c-29c5-42dc-bf75-bac572830904",
+          "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+          "f384cfbf-2e81-4500-b1fa-d94298ac3558",
+          "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+          "8c4fc707-979b-4a9d-8c85-ab71dccdc67d",
+          "2c710565-d9b7-4439-a29e-4d6a702994ab",
+          "e5d3f8a2-3df3-4a97-996f-420691a64f2a",
+          "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+          "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+          "enter:d5044b52-9786-43aa-b097-67a7b3220d6a"
+        ]
+      },
+      "shortest_runtime_route": null,
+      "source": "d5044b52-9786-43aa-b097-67a7b3220d6a",
+      "source_caption": "Злодей",
+      "target": "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa",
+      "target_caption": "36. Препятствия больше не было, и вы проникли в дом"
+    }
+  ],
+  "groups": [
+    {
+      "classification": "coverage gap or trace granularity; no defect reproduced",
+      "cost_and_api": "Низкая. Достаточно choose и expect в обоих движках. Проверка ID ребра потребует события.",
+      "edge_ids": [
+        "fab7dbf7-e99d-44d0-80dc-a1ddc04088db"
+      ],
+      "existing_routes": [
+        "wolfman-eat-robber",
+        "wolfman-chase-robber"
+      ],
+      "expected_check": "Переиспользовать префикс eat до положительной page13 и выбрать «Украсть еду с кухни». Проверить page11 при тех же hp/волчности, затем page10, установку barExit и выход из бара.",
+      "id": "P2-01",
+      "priority": "Высокий",
+      "title": "Кухня при положительной волчности"
+    },
+    {
+      "classification": "coverage gap or trace granularity; no defect reproduced",
+      "cost_and_api": "Средняя. События перехода mode/id, source/target и результат guard до входа.",
+      "edge_ids": [
+        "e5d3f8a2-3df3-4a97-996f-420691a64f2a",
+        "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+        "3a91363a-2df7-4b18-a7cc-d9f7dcaa893f",
+        "enter:d5044b52-9786-43aa-b097-67a7b3220d6a"
+      ],
+      "existing_routes": [
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-guard-high-wolves-attack"
+      ],
+      "expected_check": "На существующей трассе page28 при 3/4 и guardDone=false ведёт к page35a с guardDone=true. Между наблюдаемыми page35a и page36 отдельно установить возврат в контейнер, приоритет guardDone и вход к злодею. Дополнительный сюжетный маршрут для 3/4 избыточен.",
+      "id": "P2-02",
+      "priority": "Высокий для трассировки",
+      "title": "page28 → page35a и выход к page36"
+    },
+    {
+      "classification": "coverage gap or trace granularity; no defect reproduced",
+      "cost_and_api": "Средняя. Экспортировать прямой tag комнаты и снимок выбранного guard.",
+      "edge_ids": [
+        "fee69761-91f3-4060-85dc-17ecc73cf524",
+        "aa535c0e-be02-476d-99ab-0fb3814216a6",
+        "58c88025-34cb-47f4-9d4e-286a46e6a9d8",
+        "fe87465e-80fd-415c-8d4f-33f6c0562504",
+        "4af3e3a9-2715-42db-a544-4a2be9673d74",
+        "5cd09acb-872e-42d2-bdcf-2e0dff9c05d1"
+      ],
+      "existing_routes": [
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-guard-high-wolves-talk-ending38",
+        "wolfman-forest-wolfiness-three-ending37",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-police-hospital-corpse-ending41"
+      ],
+      "expected_check": "Пороги 0/1/2/3 на page36 и hp=1/2 на page40 уже имеют парные наблюдения. Для независимой проверки внутреннего состояния сопоставить tag HUMAN/WOLF, порядок SPUSH → ACT → POP → IF → TAG и выбор активной ссылки. Для >3 и отрицательной волчности подтверждённый путь неизвестен.",
+      "id": "P2-03",
+      "priority": "Средний",
+      "title": "page36 / 36b и альтернативные пороги"
+    },
+    {
+      "classification": "coverage gap or trace granularity; no defect reproduced",
+      "cost_and_api": "Средняя/высокая. Нужен точный ID родительской ссылки в событии return, scope/stack и причинный ID команды.",
+      "edge_ids": [
+        "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+        "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "enter:34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+        "enter:5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+        "enter:b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+        "return:3792ac23-4da9-4539-a393-95780a98771a:93a2e5c6-177f-4c0d-8437-a6691403960b",
+        "return:e0d11a50-50d2-4521-be11-10267f8aab92:57bfa54c-a18e-4322-b9ad-2eb6559c4298"
+      ],
+      "existing_routes": [
+        "wolfman-chase-robber",
+        "wolfman-forest-wolfiness-two-page18-bypass",
+        "wolfman-forest-wolfiness-one-hawthorn-ending39",
+        "wolfman-forest-wolfiness-one-kalina-ending34"
+      ],
+      "expected_check": "На существующих префиксах проверить завершение бара и леса и вложенные возвраты с use_mpl. Фиксировать false перед первым входом и true при возврате. При true ожидается выход через родительскую auto-ссылку вместо повторного входа. Минимумы для редких комбинаций отмечены как кандидаты либо неизвестны.",
+      "id": "P2-04",
+      "priority": "Высокий для трассировки",
+      "title": "Возвраты, повторный вход и родительские ссылки"
+    },
+    {
+      "classification": "coverage gap or trace granularity; no defect reproduced",
+      "cost_and_api": "Средняя. Для отдельных присваиваний хватит expect.variables; для служебных переходов нужна трассировка.",
+      "edge_ids": [],
+      "existing_routes": [
+        "wolfman-guard-high-wolves-talk",
+        "wolfman-guard-high-wolves-attack",
+        "wolfman-guard-low-wolfiness-escape",
+        "wolfman-forest-wolfiness-two-page24-bypass"
+      ],
+      "expected_check": "Сначала усилить наблюдаемость на известных префиксах. Для новых state-комбинаций использовать кратчайшего кандидата и перепроверить guards/effects из чистого старта; отсутствие кандидата оставить UNKNOWN.",
+      "id": "P2-05",
+      "priority": "Средний",
+      "title": "Другие исходы guard и ссылки без однозначного события"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+test_auto_chain_candidate_has_every_edge (test_audit.AuditTest.test_auto_chain_candidate_has_every_edge) ... ok
+test_auto_first_and_choice_fallback (test_audit.AuditTest.test_auto_first_and_choice_fallback) ... ok
+test_distinct_parallel_ids (test_audit.AuditTest.test_distinct_parallel_ids) ... ok
+test_guard_threshold_at_same_uuid (test_audit.AuditTest.test_guard_threshold_at_same_uuid) ... ok
+test_nested_return_clones_parent_order_and_target (test_audit.AuditTest.test_nested_return_clones_parent_order_and_target) ... ok
+test_pair_requires_same_case_and_state (test_audit.AuditTest.test_pair_requires_same_case_and_state) ... ok
+test_shared_label_at_different_source_does_not_map (test_audit.AuditTest.test_shared_label_at_different_source_does_not_map) ... ok
+test_unknown_intermediate_is_not_a_chosen_edge (test_audit.AuditTest.test_unknown_intermediate_is_not_a_chosen_edge) ... ok
+test_unresolved_target_stays_visible_and_removed_link_fails (test_audit.AuditTest.test_unresolved_target_stays_visible_and_removed_link_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.015s
+
+OK

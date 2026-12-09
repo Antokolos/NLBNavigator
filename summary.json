@@ -1,0 +1,66 @@
+{
+  "advance_until": 54,
+  "archive_cases": 24,
+  "asserted_distinct_page_state_patterns": 112,
+  "asserted_page_state_checkpoints": 680,
+  "declared_checkpoint_pairs": 99,
+  "declared_checkpoint_pairs_without_graph_edge": 8,
+  "declared_direct_edges": 7,
+  "declared_ui_endings": 6,
+  "declared_ui_routes": 7,
+  "guarded_edges": 58,
+  "guarded_edges_true_false_both_engines": 20,
+  "languages": {
+    "ru": 22
+  },
+  "native_non_auto_with_authored_labels": 21,
+  "pages": {
+    "ending": 6,
+    "module": 7,
+    "page": 38,
+    "return": 10
+  },
+  "predicates": 19,
+  "problems": [],
+  "proven_unreachable": 0,
+  "route_count": 22,
+  "runtime_displayed_edges": 30,
+  "runtime_exact_instead_edges": 22,
+  "runtime_exact_paired_edges": 21,
+  "runtime_exact_sdl_edges": 21,
+  "runtime_exact_union_edges": 22,
+  "runtime_observed_view_signatures": 289,
+  "runtime_projected_paired": 70,
+  "runtime_projected_pairs": 99,
+  "runtime_terminal_pages_instead": [
+    "61f37b28-518b-4025-8913-5c278ba14bdb",
+    "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+    "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+    "c195f996-3411-4120-a03d-1cbc25d871c7",
+    "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+    "eaa4f345-6237-416d-9764-f6f503028864"
+  ],
+  "runtime_terminal_pages_sdl": [
+    "61f37b28-518b-4025-8913-5c278ba14bdb",
+    "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+    "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+    "c195f996-3411-4120-a03d-1cbc25d871c7",
+    "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+    "eaa4f345-6237-416d-9764-f6f503028864"
+  ],
+  "runtime_unknown": 69,
+  "scalar_candidate_edges": 82,
+  "scalar_visited": 322,
+  "steps": 771,
+  "stock_advance_until_missing_pages": [],
+  "stock_unknown_page_ids": [],
+  "structure": {
+    "module-entry": 7,
+    "module-return": 4,
+    "module-return-mpl": 14,
+    "native-auto": 3,
+    "native-choice": 63
+  },
+  "trace_rows": 5641,
+  "unresolved_targets": 0
+}

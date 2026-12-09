@@ -1,0 +1,1 @@
+gh api repos/Antokolos/NLBNavigator/actions/runs/48301396488 --jq \{id\,run_number\,run_attempt\,head_sha\,status\,conclusion\,html_url\} 
