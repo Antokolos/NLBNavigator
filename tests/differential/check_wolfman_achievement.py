@@ -29,7 +29,9 @@ from run_route import load_route
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
-ROUTE = HERE / "routes/wolfman-guard-low-wolfiness-escape.json"
+STORY_ROUTE = HERE / "routes/wolfman-guard-low-wolfiness-escape.json"
+# report_results.py сверяет SHA маршрута из checkout CI для award и reaward.
+ROUTE = STORY_ROUTE.parent / "fragments" / STORY_ROUTE.name
 AWARD_STEP = "page40-to-page42-villain-punished"
 AWARD_PAGE = "c81126f6-4646-42b3-af03-aae3d6a9a0c2"
 PROBE_STEP = "page33-to-page35b"
@@ -44,6 +46,24 @@ AWARD_ROWS = {
 def require(condition, message):
     if not condition:
         raise RuntimeError(message)
+
+
+
+def prefix_through(route, step_id, page_id, step_count):
+    steps = route["steps"]
+    indices = [index for index, step in enumerate(steps) if step["id"] == step_id]
+    require(len(indices) == 1, f"В маршруте нужен ровно один шаг {step_id}")
+    end = indices[0]
+    require(end + 1 == step_count, f"Шаг {step_id} должен завершать префикс из {step_count} шагов")
+    expectation = steps[end].get("expect") or {}
+    require(expectation.get("page_id") == page_id, f"Шаг {step_id} должен вести на страницу {page_id}")
+    return dict(route, steps=steps[:end + 1])
+
+
+def prepare_probe_route(story, award):
+    expected_award = prefix_through(story, AWARD_STEP, AWARD_PAGE, 46)
+    require(award == expected_award, "Маршрут достижения расходится с исходными 46 шагами сюжетного маршрута")
+    return prefix_through(award, PROBE_STEP, PROBE_PAGE, 42)
 
 
 def rows_for(rows, name):
@@ -113,14 +133,13 @@ def main():
                         help="таймаут одного прогона, с (по умолчанию 90 + 5 шагов, не меньше 240)")
     args = parser.parse_args()
 
-    route = load_route(ROUTE)
-    full_steps = len(route["steps"])
-    probe_index = next(i for i, step in enumerate(route["steps"]) if step["id"] == PROBE_STEP)
-    route["steps"] = route["steps"][:probe_index + 1]
-    probe_steps = len(route["steps"])
+    award_route = load_route(ROUTE)
+    probe_route = prepare_probe_route(load_route(STORY_ROUTE), award_route)
+    full_steps = len(award_route["steps"])
+    probe_steps = len(probe_route["steps"])
     args.output.mkdir(parents=True, exist_ok=False)
     probe = args.output / "readback-route.json"
-    probe.write_text(json.dumps(route, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    probe.write_text(json.dumps(probe_route, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Итог по сценариям для артефактов CI: пишется до и после каждого сценария, поэтому при
     # падении в файле остаётся начатый сценарий с ok=false, а не пустота.
