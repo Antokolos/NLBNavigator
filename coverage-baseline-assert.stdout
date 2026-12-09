@@ -1,0 +1,38 @@
+{
+  "routes": 22,
+  "languages": {
+    "ru": 22
+  },
+  "expanded_steps": 762,
+  "advance_until": 53,
+  "terminal_routes": {
+    "wolfman-guard-high-wolves-talk-ending38": "c195f996-3411-4120-a03d-1cbc25d871c7",
+    "wolfman-forest-wolfiness-three-ending37": "61f37b28-518b-4025-8913-5c278ba14bdb",
+    "wolfman-forest-wolfiness-one-rowan-ending34": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+    "wolfman-forest-wolfiness-one-kalina-ending34": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+    "wolfman-forest-wolfiness-one-hawthorn-ending39": "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+    "wolfman-police-hospital-corpse-ending41": "eaa4f345-6237-416d-9764-f6f503028864"
+  },
+  "terminal_unique": 5,
+  "declared": {
+    "page": [
+      38,
+      38
+    ],
+    "return": [
+      10,
+      10
+    ],
+    "ending": [
+      6,
+      6
+    ],
+    "ending?": [
+      0,
+      0
+    ]
+  },
+  "denominator": 54,
+  "unknown": [],
+  "missing_expect_pages": []
+}

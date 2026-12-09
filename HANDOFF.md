@@ -1,0 +1,3 @@
+# Передача диагностики page42
+
+Ты — независимый Ревьюер NLBNavigator по issue #28. Сначала сверь main и полностью прочитай AGENTS.md и CLAUDE.md на проверенной базе 8986e01ac9791854fe1093d2dd6527400178897a. Диагностические доказательства относятся только к этой базе и опубликованному Tester v2. Проверь закреплённый текст, SDL JSONL, INSTEAD TSV, отчёт сравнения и переход с восьмой порции на отдельный терминальный экран. Первичные файлы передаются по AGENTS.md в отдельной evidence-ветке. Сверь SHA256SUMS.txt с байтами Git blobs. [Отчёт](REVIEW_REPORT.md) · [Наблюдения](page42-observed.json) · [Issue #28](https://github.com/Antokolos/NLBNavigator/issues/28)

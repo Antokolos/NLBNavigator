@@ -1,0 +1,39 @@
+[
+  {
+    "original_path": "diagnostic/instead/isolation/stdout.log",
+    "bytes": 394678,
+    "sha256": "f505ca5649aeedb9adc8b79e11c313e98aebc8d57d75d2983fc210bfbbac51ef",
+    "parts": [
+      "parts/diagnostic/instead/isolation/stdout.log/part-001.txt",
+      "parts/diagnostic/instead/isolation/stdout.log/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "diagnostic/instead/route-report.json",
+    "bytes": 381827,
+    "sha256": "b1f192e02ec0df7b9b4b6a10ddd9d2e3f69419c299bc4dcc6d522a5059951d43",
+    "parts": [
+      "parts/diagnostic/instead/route-report.json/part-001.txt",
+      "parts/diagnostic/instead/route-report.json/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "diagnostic/nlbnavigator/state-log.jsonl",
+    "bytes": 864083,
+    "sha256": "86776a344bdb7461176171db15524b6c0fcb09432900d66a93305e3efd922d01",
+    "parts": [
+      "parts/diagnostic/nlbnavigator/state-log.jsonl/part-001.txt",
+      "parts/diagnostic/nlbnavigator/state-log.jsonl/part-002.txt",
+      "parts/diagnostic/nlbnavigator/state-log.jsonl/part-003.txt"
+    ]
+  },
+  {
+    "original_path": "diagnostic/supervision/logs/instead/stdout.log",
+    "bytes": 394678,
+    "sha256": "f505ca5649aeedb9adc8b79e11c313e98aebc8d57d75d2983fc210bfbbac51ef",
+    "parts": [
+      "parts/diagnostic/supervision/logs/instead/stdout.log/part-001.txt",
+      "parts/diagnostic/supervision/logs/instead/stdout.log/part-002.txt"
+    ]
+  }
+]

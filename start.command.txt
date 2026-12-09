@@ -1,0 +1,1 @@
+command: bash --noprofile --norc /workspace/work/page42.pn8LWpsC/start-tester.sh

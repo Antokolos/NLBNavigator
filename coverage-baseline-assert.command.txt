@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/work/page42.pn8LWpsC/baseline-summary.py /workspace/work/page42.pn8LWpsC/checkout /workspace/work/page42.pn8LWpsC/baseline-evidence 22 762 5

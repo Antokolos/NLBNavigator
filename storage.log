@@ -1,0 +1,25 @@
+144 /workspace overlay
+Mounted on  1B-blocks       Used      Avail
+/workspace 8417406976 6970769408 1000366080
+Inodes IUsed  IFree Mounted on
+524288 32718 491570 /workspace
+144 /workspace overlay
+Mounted on  1B-blocks       Used      Avail
+/workspace 8417406976 6970769408 1000366080
+Inodes IUsed  IFree Mounted on
+524288 32718 491570 /workspace
+144 /workspace overlay
+Mounted on  1B-blocks       Used      Avail
+/workspace 8417406976 6970769408 1000366080
+Inodes IUsed  IFree Mounted on
+524288 32718 491570 /workspace
+149 /tmp overlay
+Mounted on  1B-blocks       Used      Avail
+/tmp       8417406976 6970769408 1000366080
+Inodes IUsed  IFree Mounted on
+524288 32718 491570 /tmp
+127 /dev/shm tmpfs
+Mounted on  1B-blocks  Used      Avail
+/dev/shm   5226217472     0 5226217472
+ Inodes IUsed   IFree Mounted on
+1275932    15 1275917 /dev/shm

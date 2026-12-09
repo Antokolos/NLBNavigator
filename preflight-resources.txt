@@ -1,0 +1,14 @@
+run=/workspace/nlb-cloud/runs/task.gpXbwsxI scratch=/dev/shm/nlb-page42-base.g0vWqD92
+Mounted on  1B-blocks       Used      Avail
+/tmp       8417406976 6978973696  992161792
+/workspace 8417406976 6978973696  992161792
+/dev/shm   5226217472       4096 5226213376
+/workspace 8417406976 6978973696  992161792
+ Inodes IUsed   IFree Mounted on
+ 524288 33529  490759 /tmp
+ 524288 33529  490759 /workspace
+1275932    20 1275912 /dev/shm
+ 524288 33529  490759 /workspace
+8589934592
+98086912
+200000 100000

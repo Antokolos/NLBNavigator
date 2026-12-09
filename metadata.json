@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "role": "Тестировщик",
+  "issue": 28,
+  "stage": "диагностика до изменений",
+  "tested_head": "8986e01ac9791854fe1093d2dd6527400178897a",
+  "repository": "Antokolos/NLBNavigator",
+  "recipe_ref": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "install_key": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "versions_log": "doctor.stdout",
+  "platform": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9hNGUxMDQ4Yjc4MTQ4MTkxOTcxZDdjNTFhOTYwZmQ5Mg",
+    "source_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "latest_published_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "observed_phase": "running",
+    "observations_current": true
+  },
+  "build": {
+    "head": "8986e01ac9791854fe1093d2dd6527400178897a",
+    "repo": "/workspace/work/page42.pn8LWpsC/checkout",
+    "environment": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+    "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434"
+  },
+  "locale": "ru",
+  "timezone": "Asia/Omsk",
+  "runtime_exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "client_date": "2026-12-09",
+  "evidence_branch": "evidence/issue-28-page42-diagnostic-8986e01"
+}

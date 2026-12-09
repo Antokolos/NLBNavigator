@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B tests/differential/run_route.py --route /workspace/work/page42.pn8LWpsC/baseline-evidence/diagnostic-route.json --check

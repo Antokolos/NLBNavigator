@@ -1,0 +1,1 @@
+command: bash tools/cloud/doctor.sh
