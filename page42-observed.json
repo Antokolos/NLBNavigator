@@ -1,0 +1,275 @@
+{
+  "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+  "portion_count": 8,
+  "portions": [
+    {
+      "index": 0,
+      "nlbnavigator": {
+        "count": 8,
+        "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+        "screen": "page",
+        "background": "42.png",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      },
+      "instead": {
+        "count": 8,
+        "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:\n",
+        "screen": "page",
+        "background": "images/42.jpg",
+        "variables": {
+          "wolfiness": "0",
+          "hp": "2",
+          "barExit": "true",
+          "forestExit": "true",
+          "wolvesTalk": "false",
+          "guardDone": "true"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nlbnavigator": {
+        "count": 8,
+        "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+        "screen": "page",
+        "background": "42.png",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      },
+      "instead": {
+        "count": 8,
+        "text": "— Если не снимешь это чёртово заклятье, я убью тебя!\n",
+        "screen": "page",
+        "background": "images/42.jpg",
+        "variables": {
+          "wolfiness": "0",
+          "hp": "2",
+          "barExit": "true",
+          "forestExit": "true",
+          "wolvesTalk": "false",
+          "guardDone": "true"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nlbnavigator": {
+        "count": 8,
+        "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+        "screen": "page",
+        "background": "42.png",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      },
+      "instead": {
+        "count": 8,
+        "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.\n",
+        "screen": "page",
+        "background": "images/42.jpg",
+        "variables": {
+          "wolfiness": "0",
+          "hp": "2",
+          "barExit": "true",
+          "forestExit": "true",
+          "wolvesTalk": "false",
+          "guardDone": "true"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "nlbnavigator": {
+        "count": 8,
+        "text": "-- Согласен, -- прохрипел он.",
+        "screen": "page",
+        "background": "42.png",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      },
+      "instead": {
+        "count": 8,
+        "text": "— Согласен, — прохрипел он.\n",
+        "screen": "page",
+        "background": "images/42.jpg",
+        "variables": {
+          "wolfiness": "0",
+          "hp": "2",
+          "barExit": "true",
+          "forestExit": "true",
+          "wolvesTalk": "false",
+          "guardDone": "true"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "nlbnavigator": {
+        "count": 8,
+        "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+        "screen": "page",
+        "background": "42.png",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      },
+      "instead": {
+        "count": 8,
+        "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.\n",
+        "screen": "page",
+        "background": "images/42.jpg",
+        "variables": {
+          "wolfiness": "0",
+          "hp": "2",
+          "barExit": "true",
+          "forestExit": "true",
+          "wolvesTalk": "false",
+          "guardDone": "true"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "nlbnavigator": {
+        "count": 8,
+        "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка.",
+        "screen": "page",
+        "background": "42.png",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      },
+      "instead": {
+        "count": 8,
+        "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка.\n",
+        "screen": "page",
+        "background": "images/42.jpg",
+        "variables": {
+          "wolfiness": "0",
+          "hp": "2",
+          "barExit": "true",
+          "forestExit": "true",
+          "wolvesTalk": "false",
+          "guardDone": "true"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "nlbnavigator": {
+        "count": 8,
+        "text": "Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+        "screen": "page",
+        "background": "42.png",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      },
+      "instead": {
+        "count": 8,
+        "text": "Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.\n",
+        "screen": "page",
+        "background": "images/42.jpg",
+        "variables": {
+          "wolfiness": "0",
+          "hp": "2",
+          "barExit": "true",
+          "forestExit": "true",
+          "wolvesTalk": "false",
+          "guardDone": "true"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "nlbnavigator": {
+        "count": 8,
+        "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+        "screen": "page",
+        "background": "42.png",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      },
+      "instead": {
+        "count": 8,
+        "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.\n",
+        "screen": "page",
+        "background": "images/42.jpg",
+        "variables": {
+          "wolfiness": "0",
+          "hp": "2",
+          "barExit": "true",
+          "forestExit": "true",
+          "wolvesTalk": "false",
+          "guardDone": "true"
+        }
+      }
+    }
+  ],
+  "variables": {
+    "wolfiness": 0,
+    "hp": 2,
+    "barExit": true,
+    "forestExit": true,
+    "wolvesTalk": false,
+    "guardDone": true
+  },
+  "terminal": {
+    "nlbnavigator": {
+      "screen": "finished",
+      "finished": true,
+      "background": "42.png"
+    },
+    "instead": {
+      "screen": "choices",
+      "end_screen": true,
+      "background": "images/42.jpg"
+    }
+  },
+  "all_text_matches_pinned_after_typography": true
+}

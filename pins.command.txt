@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B tools/cloud/common.py verify-data /workspace/nlb-cloud/v1/test-data /workspace/nlb-cloud/v1/ready.json

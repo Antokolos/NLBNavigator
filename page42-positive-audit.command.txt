@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/work/page42.pn8LWpsC/page42-observations.py /workspace/work/page42.pn8LWpsC/checkout /workspace/work/page42.pn8LWpsC/final-evidence/positive /workspace/work/page42.pn8LWpsC/baseline-evidence/pinned-page42-ru.txt

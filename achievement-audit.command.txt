@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/work/page42.pn8LWpsC/check-achievement.py /workspace/work/page42.pn8LWpsC/checkout /dev/shm/nlb-page42-final.nvxYjCaO/achievements 2c78be0d50a0a82a08e1ace6b4ffcc803b70d06d

@@ -1,0 +1,2583 @@
+                "text": "Вас словно стегнули кнутом.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [
+          {
+            "index": 0,
+            "text": "Далее",
+            "enabled": true,
+            "trivial": true,
+            "inlineLink": true,
+            "altText": ""
+          }
+        ],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": false,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page36-to-page40-low-wolfiness"
+    },
+    {
+      "schema": 1,
+      "index": 183,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page40-final-portion.png",
+      "ok": true,
+      "pageId": "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+      "screen": "page",
+      "finished": false,
+      "portion": {
+        "index": 7,
+        "count": 8,
+        "more": false,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вас словно стегнули кнутом.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "b5aa3b43-a7be-44b3-82d1-95925a213cd7",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "40.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Было темно. Только на втором этаже в одной из комнат горел свет. Вы неслышно приблизились к двери. Она оказалась не заперта. Вы решительно вошли в комнату.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- О, не ожидал тебя здесь увидеть, -- сказал наглец, -- не думал, что ты догадаешься.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- За что ты заколдовал меня? -- сурово спросили вы.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если честно, ни за что. Просто узнал новое интересное заклинание, надо было его на ком-то испробовать. А тут ты, сам напялил волчью шкуру. Как не воспользоваться моментом!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вас поразила бессердечность этого человека и бессмысленность происходящего.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Расколдуй меня, -- наконец сказали вы.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Нет, -- безразличным голосом произнёс он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вас словно стегнули кнутом.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Было темно. Только на втором этаже в одной из комнат горел свет. Вы неслышно приблизились к двери. Она оказалась не заперта. Вы решительно вошли в комнату.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- О, не ожидал тебя здесь увидеть, -- сказал наглец, -- не думал, что ты догадаешься.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- За что ты заколдовал меня? -- сурово спросили вы.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если честно, ни за что. Просто узнал новое интересное заклинание, надо было его на ком-то испробовать. А тут ты, сам напялил волчью шкуру. Как не воспользоваться моментом!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вас поразила бессердечность этого человека и бессмысленность происходящего.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Расколдуй меня, -- наконец сказали вы.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Нет, -- безразличным голосом произнёс он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вас словно стегнули кнутом.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [
+          {
+            "index": 0,
+            "text": "Далее",
+            "enabled": true,
+            "trivial": true,
+            "inlineLink": true,
+            "altText": ""
+          }
+        ],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": false,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page40-final-portion"
+    },
+    {
+      "schema": 1,
+      "index": 186,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page40-to-page42-villain-punished.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 0,
+        "count": 8,
+        "more": true,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page40-to-page42-villain-punished"
+    },
+    {
+      "schema": 1,
+      "index": 188,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-portion-1.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 0,
+        "count": 8,
+        "more": true,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-portion-1"
+    },
+    {
+      "schema": 1,
+      "index": 191,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-portion-2.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 1,
+        "count": 8,
+        "more": true,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-portion-2"
+    },
+    {
+      "schema": 1,
+      "index": 194,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-portion-3.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 2,
+        "count": 8,
+        "more": true,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-portion-3"
+    },
+    {
+      "schema": 1,
+      "index": 197,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-portion-4.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 3,
+        "count": 8,
+        "more": true,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-portion-4"
+    },
+    {
+      "schema": 1,
+      "index": 200,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-portion-5.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 4,
+        "count": 8,
+        "more": true,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-portion-5"
+    },
+    {
+      "schema": 1,
+      "index": 203,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-portion-6.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 5,
+        "count": 8,
+        "more": true,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-portion-6"
+    },
+    {
+      "schema": 1,
+      "index": 206,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-portion-7.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 6,
+        "count": 8,
+        "more": true,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-portion-7"
+    },
+    {
+      "schema": 1,
+      "index": 209,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-portion-8.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "page",
+      "finished": true,
+      "portion": {
+        "index": 7,
+        "count": 8,
+        "more": false,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-portion-8"
+    },
+    {
+      "schema": 1,
+      "index": 213,
+      "command": "shot:/dev/shm/nlb-page42-final.nvxYjCaO/positive/nlbnavigator/page42-end-screen.png",
+      "ok": true,
+      "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "screen": "finished",
+      "finished": true,
+      "portion": {
+        "index": 7,
+        "count": 8,
+        "more": false,
+        "visible": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ]
+      },
+      "variables": {
+        "wolfiness": 0,
+        "hp": 2,
+        "barExit": true,
+        "forestExit": true,
+        "wolvesTalk": false,
+        "guardDone": true
+      },
+      "model": {
+        "layout": "VisualNovel",
+        "pageId": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "caption": "",
+        "roomTitle": "",
+        "pageImage": {
+          "file": "42.png",
+          "framePattern": "",
+          "frameCount": 0,
+          "currentFrame": 0,
+          "looped": false
+        },
+        "imageIsBackground": false,
+        "forceDsc": false,
+        "pageText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "reactionText": [],
+        "roomText": [
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "-- Согласен, -- прохрипел он.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка. Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          },
+          {
+            "runs": [
+              {
+                "kind": "Plain",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+                "target": ""
+              }
+            ],
+            "joinPrevious": false
+          }
+        ],
+        "objectsText": [],
+        "modText": [],
+        "choices": [],
+        "sceneObjects": [],
+        "inventory": [
+          {
+            "id": "766dc293-6fcf-421e-8b99-ef09b92a98b2",
+            "parentId": "",
+            "label": "Волчность: 0    Жизнь: 2",
+            "icon": {
+              "file": "",
+              "framePattern": "",
+              "frameCount": 0,
+              "currentFrame": 0,
+              "looped": false
+            },
+            "active": false
+          }
+        ],
+        "style": {
+          "textGeometry": null,
+          "inventoryGeometry": null,
+          "textColor": null,
+          "inventoryColor": null
+        },
+        "timerActive": false,
+        "timerIntervalMs": 0,
+        "finished": true,
+        "canSave": true,
+        "externalGame": null
+      },
+      "step_id": "page42-end-screen",
+      "advance_sequence": [
+        {
+          "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+          "screen": "finished",
+          "finished": true,
+          "portion_index": 7,
+          "portion_count": 8,
+          "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка в",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      ]
+    }
+  ],
+  "state_log_validation": "ok: 214 записей",
+  "metadata": {
+    "route_id": "wolfman-guard-low-wolfiness-escape",
+    "route_sha256": "5b0ff83e4f7df06cea9bc25920dbd752d923c1c124939e11739a3ae5b68dc7da",
+    "runner_sha256": "0c993ce827b907dfa2a25046d6ecfa483c61305cae0fd22ba579fafca943df75",
+    "navigator_commit": "2c78be0d50a0a82a08e1ace6b4ffcc803b70d06d",
+    "book_commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+    "theme_commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+    "base_theme_commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e"
+  }
+}

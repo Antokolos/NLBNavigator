@@ -1,0 +1,15 @@
+{
+  "head": "2c78be0d50a0a82a08e1ace6b4ffcc803b70d06d",
+  "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434",
+  "route_sha256": "5b0ff83e4f7df06cea9bc25920dbd752d923c1c124939e11739a3ae5b68dc7da",
+  "runner_sha256": "0c993ce827b907dfa2a25046d6ecfa483c61305cae0fd22ba579fafca943df75",
+  "positive_steps": 55,
+  "terminating_clicks": 1,
+  "positive_exit": [
+    0,
+    0,
+    0
+  ],
+  "negative_exit": 1,
+  "clean": true
+}

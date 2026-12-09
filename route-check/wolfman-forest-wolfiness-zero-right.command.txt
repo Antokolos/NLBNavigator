@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B tests/differential/run_route.py --route tests/differential/routes/wolfman-forest-wolfiness-zero-right.json --check

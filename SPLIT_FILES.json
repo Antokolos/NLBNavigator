@@ -1,0 +1,118 @@
+[
+  {
+    "original_path": "achievements/award/state-log.jsonl",
+    "bytes": 808116,
+    "sha256": "b1a30416c7c8ac8530a7239e7e49df8b7256fd4d721b7132c0945b359c7e55c1",
+    "parts": [
+      "parts/achievements/award/state-log.jsonl/part-001.txt",
+      "parts/achievements/award/state-log.jsonl/part-002.txt",
+      "parts/achievements/award/state-log.jsonl/part-003.txt"
+    ]
+  },
+  {
+    "original_path": "achievements/clean/state-log.jsonl",
+    "bytes": 729523,
+    "sha256": "09057d54528853b62da35a8e1425339d4e160aee20cbf03243b2da3256289808",
+    "parts": [
+      "parts/achievements/clean/state-log.jsonl/part-001.txt",
+      "parts/achievements/clean/state-log.jsonl/part-002.txt",
+      "parts/achievements/clean/state-log.jsonl/part-003.txt"
+    ]
+  },
+  {
+    "original_path": "achievements/readback/state-log.jsonl",
+    "bytes": 729649,
+    "sha256": "5174ed71a160425d08c870c8cd753117bef96a07ffde46f48d93720b97562ff9",
+    "parts": [
+      "parts/achievements/readback/state-log.jsonl/part-001.txt",
+      "parts/achievements/readback/state-log.jsonl/part-002.txt",
+      "parts/achievements/readback/state-log.jsonl/part-003.txt"
+    ]
+  },
+  {
+    "original_path": "achievements/reaward/state-log.jsonl",
+    "bytes": 808208,
+    "sha256": "b1459d518004db025a7768e3620ff014a24e1b69f4e33fbe6bc771e5f78827ca",
+    "parts": [
+      "parts/achievements/reaward/state-log.jsonl/part-001.txt",
+      "parts/achievements/reaward/state-log.jsonl/part-002.txt",
+      "parts/achievements/reaward/state-log.jsonl/part-003.txt"
+    ]
+  },
+  {
+    "original_path": "negative/route-report.json",
+    "bytes": 390513,
+    "sha256": "a4bfc3b7274ab1b70e97780dcdda31d9f4d758c431301005f9ceec928e0c7c8b",
+    "parts": [
+      "parts/negative/route-report.json/part-001.txt",
+      "parts/negative/route-report.json/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "negative/state-log.jsonl",
+    "bytes": 944469,
+    "sha256": "563f8ff331d287c1fd3356d94e83989b819e93a39edd9a438080d98a417dab35",
+    "parts": [
+      "parts/negative/state-log.jsonl/part-001.txt",
+      "parts/negative/state-log.jsonl/part-002.txt",
+      "parts/negative/state-log.jsonl/part-003.txt",
+      "parts/negative/state-log.jsonl/part-004.txt"
+    ]
+  },
+  {
+    "original_path": "positive/instead/isolation/stdout.log",
+    "bytes": 426764,
+    "sha256": "f8b8c88548a6663a29a98c3e492134e4353c1e31008d1db406402b91ee67f724",
+    "parts": [
+      "parts/positive/instead/isolation/stdout.log/part-001.txt",
+      "parts/positive/instead/isolation/stdout.log/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "positive/instead/route-report.json",
+    "bytes": 411893,
+    "sha256": "d1a909b12338c2e1d47d1c01148919b967f8bf7885a794e1615fd7fec51d539e",
+    "parts": [
+      "parts/positive/instead/route-report.json/part-001.txt",
+      "parts/positive/instead/route-report.json/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "positive/nlbnavigator/route-report.json",
+    "bytes": 391906,
+    "sha256": "feb08dc89b103d36fb7c3b78cae04ff0cb35e05adab746cc3b901b099dacff66",
+    "parts": [
+      "parts/positive/nlbnavigator/route-report.json/part-001.txt",
+      "parts/positive/nlbnavigator/route-report.json/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "positive/nlbnavigator/state-log.jsonl",
+    "bytes": 945184,
+    "sha256": "58c6c0a98f569ef7b10d9bde7db21905941c58b878c81d71109fd406e44816b5",
+    "parts": [
+      "parts/positive/nlbnavigator/state-log.jsonl/part-001.txt",
+      "parts/positive/nlbnavigator/state-log.jsonl/part-002.txt",
+      "parts/positive/nlbnavigator/state-log.jsonl/part-003.txt",
+      "parts/positive/nlbnavigator/state-log.jsonl/part-004.txt"
+    ]
+  },
+  {
+    "original_path": "positive/supervision/logs/instead/stdout.log",
+    "bytes": 426764,
+    "sha256": "f8b8c88548a6663a29a98c3e492134e4353c1e31008d1db406402b91ee67f724",
+    "parts": [
+      "parts/positive/supervision/logs/instead/stdout.log/part-001.txt",
+      "parts/positive/supervision/logs/instead/stdout.log/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "positive/supervision/logs/nlbnavigator/stdout.log",
+    "bytes": 399569,
+    "sha256": "2902a4fdcfbaf16a007b88e67b37f261ab6925f6fdee640b767831ba7028ee4c",
+    "parts": [
+      "parts/positive/supervision/logs/nlbnavigator/stdout.log/part-001.txt",
+      "parts/positive/supervision/logs/nlbnavigator/stdout.log/part-002.txt"
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "expected_failure": "page42-portion-1: переменная hp=2, ожидалось 1",
+  "route_exit": 1,
+  "process": {
+    "exit": 1,
+    "pid": 7566,
+    "timed_out": false,
+    "cancelled": false,
+    "cancel_signal": null,
+    "supervisor_error": null,
+    "clean": true,
+    "leftover": false,
+    "signals": [],
+    "reaped": {
+      "7566": 1,
+      "7578": 0,
+      "7567": 0
+    },
+    "seconds": 233.4,
+    "monitor_pid": 7565,
+    "monitor_exit": 0
+  },
+  "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+  "actual_hp": 2
+}

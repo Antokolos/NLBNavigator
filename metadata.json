@@ -1,0 +1,453 @@
+{
+  "schema": 1,
+  "role": "Тестировщик",
+  "verdict": "PASS",
+  "issue": 28,
+  "repository": "Antokolos/NLBNavigator",
+  "main": "8986e01ac9791854fe1093d2dd6527400178897a",
+  "tested_head": "2c78be0d50a0a82a08e1ace6b4ffcc803b70d06d",
+  "candidate_branch": "test/issue-28-page42",
+  "evidence_branch": "evidence/issue-28-page42-acceptance-2c78be0",
+  "diagnostic_evidence": "fe44c8bcd93fa3ca7a4205fb50e2a171090e16df",
+  "publication_root": ".",
+  "recipe_ref": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "install_key": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "platform": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9hNGUxMDQ4Yjc4MTQ4MTkxOTcxZDdjNTFhOTYwZmQ5Mg",
+    "source_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "latest_published_config_version_id": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "observed_phase": "running",
+    "observations_current": true
+  },
+  "local_date": "2026-12-09",
+  "client_timezone": "Asia/Omsk",
+  "tool_versions_lock": {
+    "PYTHON_VERSION": "3.12.14",
+    "PILLOW_VERSION": "13.0.0",
+    "SDL_VERSION": "3.4.18",
+    "IMAGE_VERSION": "3.2.4",
+    "TTF_VERSION": "3.2.2",
+    "MIXER_VERSION": "3.2.4",
+    "INSTEAD_VERSION": "3.5.2",
+    "CORRETTO_VERSION": "21.0.13.1.2",
+    "MAVEN_VERSION": "3.9.9"
+  },
+  "doctor_versions": [
+    "gcc (Debian 14.2.0-19) 14.2.0",
+    "g++ (Debian 14.2.0-19) 14.2.0",
+    "cmake version 3.31.6",
+    "Python 3.12.14",
+    "Pillow 13.0.0",
+    "INSTEAD 3.5.2"
+  ],
+  "build": {
+    "head": "2c78be0d50a0a82a08e1ace6b4ffcc803b70d06d",
+    "repo": "/workspace/work/page42.pn8LWpsC/checkout",
+    "environment": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+    "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434"
+  },
+  "python": {
+    "total": 264,
+    "successful": 246,
+    "windows_skips": 18,
+    "skip_reasons": [
+      "проверка кадра — Windows",
+      "проверка кадра — Windows",
+      "завершение INSTEAD — Windows",
+      "завершение INSTEAD — Windows",
+      "завершение INSTEAD — Windows",
+      "завершение INSTEAD — Windows",
+      "завершение INSTEAD — Windows",
+      "Windows-драйвер проверяется только на win32",
+      "Windows-драйвер проверяется только на win32",
+      "Windows-драйвер проверяется только на win32",
+      "Windows-драйвер проверяется только на win32",
+      "Windows-драйвер проверяется только на win32",
+      "Windows-драйвер проверяется только на win32",
+      "Windows-драйвер проверяется только на win32",
+      "нужен Windows",
+      "нужен Windows",
+      "нужен Windows",
+      "нужен Windows"
+    ]
+  },
+  "coverage": {
+    "routes": 22,
+    "languages": {
+      "ru": 22
+    },
+    "expanded_steps": 771,
+    "advance_until": 54,
+    "terminal_routes": {
+      "wolfman-guard-low-wolfiness-escape": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "wolfman-guard-high-wolves-talk-ending38": "c195f996-3411-4120-a03d-1cbc25d871c7",
+      "wolfman-forest-wolfiness-three-ending37": "61f37b28-518b-4025-8913-5c278ba14bdb",
+      "wolfman-forest-wolfiness-one-rowan-ending34": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "wolfman-forest-wolfiness-one-kalina-ending34": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "wolfman-forest-wolfiness-one-hawthorn-ending39": "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+      "wolfman-police-hospital-corpse-ending41": "eaa4f345-6237-416d-9764-f6f503028864"
+    },
+    "terminal_unique": 6,
+    "declared": {
+      "page": [
+        38,
+        38
+      ],
+      "return": [
+        10,
+        10
+      ],
+      "ending": [
+        6,
+        6
+      ],
+      "ending?": [
+        0,
+        0
+      ]
+    },
+    "denominator": 54,
+    "unknown": [],
+    "missing_expect_pages": []
+  },
+  "page42": {
+    "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+    "portion_count": 8,
+    "portions": [
+      {
+        "index": 0,
+        "nlbnavigator": {
+          "count": 8,
+          "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+          "screen": "page",
+          "background": "42.png",
+          "variables": {
+            "wolfiness": 0,
+            "hp": 2,
+            "barExit": true,
+            "forestExit": true,
+            "wolvesTalk": false,
+            "guardDone": true
+          }
+        },
+        "instead": {
+          "count": 8,
+          "text": "Вы бросились на врага и, сдавив ему горло, пригрозили:\n",
+          "screen": "page",
+          "background": "images/42.jpg",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      },
+      {
+        "index": 1,
+        "nlbnavigator": {
+          "count": 8,
+          "text": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+          "screen": "page",
+          "background": "42.png",
+          "variables": {
+            "wolfiness": 0,
+            "hp": 2,
+            "barExit": true,
+            "forestExit": true,
+            "wolvesTalk": false,
+            "guardDone": true
+          }
+        },
+        "instead": {
+          "count": 8,
+          "text": "— Если не снимешь это чёртово заклятье, я убью тебя!\n",
+          "screen": "page",
+          "background": "images/42.jpg",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      },
+      {
+        "index": 2,
+        "nlbnavigator": {
+          "count": 8,
+          "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+          "screen": "page",
+          "background": "42.png",
+          "variables": {
+            "wolfiness": 0,
+            "hp": 2,
+            "barExit": true,
+            "forestExit": true,
+            "wolvesTalk": false,
+            "guardDone": true
+          }
+        },
+        "instead": {
+          "count": 8,
+          "text": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.\n",
+          "screen": "page",
+          "background": "images/42.jpg",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      },
+      {
+        "index": 3,
+        "nlbnavigator": {
+          "count": 8,
+          "text": "-- Согласен, -- прохрипел он.",
+          "screen": "page",
+          "background": "42.png",
+          "variables": {
+            "wolfiness": 0,
+            "hp": 2,
+            "barExit": true,
+            "forestExit": true,
+            "wolvesTalk": false,
+            "guardDone": true
+          }
+        },
+        "instead": {
+          "count": 8,
+          "text": "— Согласен, — прохрипел он.\n",
+          "screen": "page",
+          "background": "images/42.jpg",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      },
+      {
+        "index": 4,
+        "nlbnavigator": {
+          "count": 8,
+          "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+          "screen": "page",
+          "background": "42.png",
+          "variables": {
+            "wolfiness": 0,
+            "hp": 2,
+            "barExit": true,
+            "forestExit": true,
+            "wolvesTalk": false,
+            "guardDone": true
+          }
+        },
+        "instead": {
+          "count": 8,
+          "text": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.\n",
+          "screen": "page",
+          "background": "images/42.jpg",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      },
+      {
+        "index": 5,
+        "nlbnavigator": {
+          "count": 8,
+          "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка.",
+          "screen": "page",
+          "background": "42.png",
+          "variables": {
+            "wolfiness": 0,
+            "hp": 2,
+            "barExit": true,
+            "forestExit": true,
+            "wolvesTalk": false,
+            "guardDone": true
+          }
+        },
+        "instead": {
+          "count": 8,
+          "text": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка.\n",
+          "screen": "page",
+          "background": "images/42.jpg",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      },
+      {
+        "index": 6,
+        "nlbnavigator": {
+          "count": 8,
+          "text": "Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+          "screen": "page",
+          "background": "42.png",
+          "variables": {
+            "wolfiness": 0,
+            "hp": 2,
+            "barExit": true,
+            "forestExit": true,
+            "wolvesTalk": false,
+            "guardDone": true
+          }
+        },
+        "instead": {
+          "count": 8,
+          "text": "Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.\n",
+          "screen": "page",
+          "background": "images/42.jpg",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      },
+      {
+        "index": 7,
+        "nlbnavigator": {
+          "count": 8,
+          "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+          "screen": "page",
+          "background": "42.png",
+          "variables": {
+            "wolfiness": 0,
+            "hp": 2,
+            "barExit": true,
+            "forestExit": true,
+            "wolvesTalk": false,
+            "guardDone": true
+          }
+        },
+        "instead": {
+          "count": 8,
+          "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.\n",
+          "screen": "page",
+          "background": "images/42.jpg",
+          "variables": {
+            "wolfiness": "0",
+            "hp": "2",
+            "barExit": "true",
+            "forestExit": "true",
+            "wolvesTalk": "false",
+            "guardDone": "true"
+          }
+        }
+      }
+    ],
+    "variables": {
+      "wolfiness": 0,
+      "hp": 2,
+      "barExit": true,
+      "forestExit": true,
+      "wolvesTalk": false,
+      "guardDone": true
+    },
+    "terminal": {
+      "nlbnavigator": {
+        "screen": "finished",
+        "finished": true,
+        "background": "42.png"
+      },
+      "instead": {
+        "screen": "choices",
+        "end_screen": true,
+        "background": "images/42.jpg"
+      }
+    },
+    "all_text_matches_pinned_after_typography": true
+  },
+  "exit_codes": {
+    "head": 0,
+    "files": 0,
+    "commit-patch": 0,
+    "diff-live": 0,
+    "diff-pr": 0,
+    "ready": 0,
+    "pins": 0,
+    "validate-catalog": 0,
+    "route-check/wolfman-opening": 0,
+    "route-check/wolfman-eat-robber": 0,
+    "route-check/wolfman-chase-robber": 0,
+    "route-check/wolfman-forest-wolfiness-zero-right": 0,
+    "route-check/wolfman-forest-wolfiness-zero-left": 0,
+    "route-check/wolfman-forest-wolfiness-two-right": 0,
+    "route-check/wolfman-forest-wolfiness-two-left": 0,
+    "route-check/wolfman-forest-wolfiness-two-page18-bypass": 0,
+    "route-check/wolfman-forest-wolfiness-two-page24-bypass": 0,
+    "route-check/wolfman-forest-wolfiness-zero-page18-bypass": 0,
+    "route-check/wolfman-forest-wolfiness-zero-page25-bypass": 0,
+    "route-check/wolfman-guard-high-wolves-talk": 0,
+    "route-check/wolfman-guard-high-wolves-attack": 0,
+    "route-check/wolfman-guard-low-wolfiness-escape": 0,
+    "route-check/wolfman-police-hospital-doctor": 0,
+    "route-check/wolfman-police-hospital-corpse": 0,
+    "route-check/wolfman-guard-high-wolves-talk-ending38": 0,
+    "route-check/wolfman-forest-wolfiness-three-ending37": 0,
+    "route-check/wolfman-forest-wolfiness-one-rowan-ending34": 0,
+    "route-check/wolfman-forest-wolfiness-one-kalina-ending34": 0,
+    "route-check/wolfman-forest-wolfiness-one-hawthorn-ending39": 0,
+    "route-check/wolfman-police-hospital-corpse-ending41": 0,
+    "award-fixture-check": 0,
+    "python": 0,
+    "coverage.json": 0,
+    "coverage.md": 0,
+    "coverage-audit": 0,
+    "ci-selector": 0,
+    "build": 0,
+    "ctest": 0,
+    "negative-parse": 0,
+    "negative-nlbnavigator": 1,
+    "negative-assert": 0,
+    "positive-instead": 0,
+    "positive-nlbnavigator": 0,
+    "positive-compare": 0,
+    "page42-positive-audit": 0,
+    "achievement": 0,
+    "achievement-audit": 0,
+    "pins-after": 0,
+    "runtime-provenance": 0
+  }
+}

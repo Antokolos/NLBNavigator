@@ -1,0 +1,10 @@
+Живой Openbox подтвердил EWMH и startup-маркер
+award: runner exit=0, журнал /dev/shm/nlb-page42-final.nvxYjCaO/achievements/award.log
+award: подтверждены вызов площадки и строки id/granted
+readback: runner exit=0, журнал /dev/shm/nlb-page42-final.nvxYjCaO/achievements/readback.log
+readback: RIGHT_CHOICE записано, строк VILLAIN_PUNISHED: 2
+clean: runner exit=0, журнал /dev/shm/nlb-page42-final.nvxYjCaO/achievements/clean.log
+clean: RIGHT_CHOICE записано, строк VILLAIN_PUNISHED: 0
+reaward: runner exit=0, журнал /dev/shm/nlb-page42-final.nvxYjCaO/achievements/reaward.log
+reaward: обе строки VILLAIN_PUNISHED сохранены, повторных вызовов площадки нет
+Openbox wait=0

@@ -1,0 +1,17 @@
+{
+  "exit": 0,
+  "pid": 8207,
+  "timed_out": false,
+  "cancelled": false,
+  "cancel_signal": null,
+  "supervisor_error": null,
+  "clean": true,
+  "leftover": false,
+  "signals": [],
+  "reaped": {
+    "8207": 0
+  },
+  "seconds": 209.453,
+  "monitor_pid": 8206,
+  "monitor_exit": 0
+}

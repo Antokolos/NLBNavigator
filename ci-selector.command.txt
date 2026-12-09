@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B tests/differential/ci/select_routes.py --base 8986e01ac9791854fe1093d2dd6527400178897a --head 2c78be0d50a0a82a08e1ace6b4ffcc803b70d06d

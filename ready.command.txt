@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B tools/cloud/common.py ready-prefix /workspace/work/page42.pn8LWpsC/checkout /workspace/nlb-cloud/v1 /workspace/nlb-cloud/runs

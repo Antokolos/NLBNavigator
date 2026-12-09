@@ -1,0 +1,16 @@
+commit 2c78be0d50a0a82a08e1ace6b4ffcc803b70d06d
+Author:     NLBNavigator Tester <nlbnavigator-tester@users.noreply.github.com>
+AuthorDate: Wed Dec 9 13:53:38 2026 +0600
+Commit:     NLBNavigator Tester <nlbnavigator-tester@users.noreply.github.com>
+CommitDate: Wed Dec 9 13:53:38 2026 +0600
+
+    Проверить дочитывание page42 и терминальный экран Wolfman
+    
+    Сохраняем 46 исходных шагов. Добавляем проверки восьми порций page42 и отдельного перехода на экран конца в обоих движках. Закрепляем прежний префикс достижения и проверяем границы award, readback, clean и reaward.
+
+ tests/differential/TESTING_PROGRESS.md             |   28 +
+ tests/differential/check_wolfman_achievement.py    |   33 +-
+ .../wolfman-guard-low-wolfiness-escape.json        | 1488 ++++++++++++++++++++
+ .../routes/wolfman-guard-low-wolfiness-escape.json |  299 ++++
+ tests/differential/test_wolfman_achievement.py     |   58 +
+ 5 files changed, 1899 insertions(+), 7 deletions(-)

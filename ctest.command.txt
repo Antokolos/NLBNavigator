@@ -1,0 +1,1 @@
+command: ctest --test-dir /workspace/nlb-cloud/runs/task.0M4bcltO/build --output-on-failure

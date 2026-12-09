@@ -1,0 +1,20 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-B",
+  "/workspace/work/page42.pn8LWpsC/checkout/tests/differential/run_route.py",
+  "--runtime",
+  "instead",
+  "--route",
+  "/workspace/work/page42.pn8LWpsC/checkout/tests/differential/routes/wolfman-guard-low-wolfiness-escape.json",
+  "--output",
+  "/dev/shm/nlb-page42-final.nvxYjCaO/positive/instead",
+  "--isolated-x11",
+  "--timeout",
+  "600",
+  "--instead-binary",
+  "/workspace/nlb-cloud/v1/instead/bin/sdl-instead",
+  "--game",
+  "/workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn",
+  "--base-theme",
+  "/workspace/nlb-cloud/v1/test-data/instead/themes/default"
+]

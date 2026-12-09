@@ -1,0 +1,5 @@
+M	tests/differential/TESTING_PROGRESS.md
+M	tests/differential/check_wolfman_achievement.py
+A	tests/differential/routes/fragments/wolfman-guard-low-wolfiness-escape.json
+M	tests/differential/routes/wolfman-guard-low-wolfiness-escape.json
+A	tests/differential/test_wolfman_achievement.py

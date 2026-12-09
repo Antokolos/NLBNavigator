@@ -1,0 +1,42 @@
+{
+  "official_report_verify_achievement": "pass",
+  "cases": {
+    "award": {
+      "steps": 46,
+      "last_step": "page40-to-page42-villain-punished",
+      "award_calls": 1,
+      "right_choice_calls": 1,
+      "persisted_award_rows": [
+        "granted\tVILLAIN_PUNISHED",
+        "id\tVILLAIN_PUNISHED\tec437b19-13ab-4f4a-b851-185849a51249"
+      ]
+    },
+    "readback": {
+      "steps": 42,
+      "last_step": "page33-to-page35b",
+      "award_calls": 0,
+      "right_choice_calls": 1,
+      "persisted_award_rows": [
+        "granted\tVILLAIN_PUNISHED",
+        "id\tVILLAIN_PUNISHED\tec437b19-13ab-4f4a-b851-185849a51249"
+      ]
+    },
+    "clean": {
+      "steps": 42,
+      "last_step": "page33-to-page35b",
+      "award_calls": 0,
+      "right_choice_calls": 1,
+      "persisted_award_rows": []
+    },
+    "reaward": {
+      "steps": 46,
+      "last_step": "page40-to-page42-villain-punished",
+      "award_calls": 0,
+      "right_choice_calls": 1,
+      "persisted_award_rows": [
+        "granted\tVILLAIN_PUNISHED",
+        "id\tVILLAIN_PUNISHED\tec437b19-13ab-4f4a-b851-185849a51249"
+      ]
+    }
+  }
+}

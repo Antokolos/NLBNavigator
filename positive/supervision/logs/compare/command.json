@@ -1,0 +1,11 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-B",
+  "/workspace/work/page42.pn8LWpsC/checkout/tests/differential/run_route.py",
+  "--runtime",
+  "compare",
+  "--route",
+  "/workspace/work/page42.pn8LWpsC/checkout/tests/differential/routes/wolfman-guard-low-wolfiness-escape.json",
+  "--output",
+  "/dev/shm/nlb-page42-final.nvxYjCaO/positive"
+]

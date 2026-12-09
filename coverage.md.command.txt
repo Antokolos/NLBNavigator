@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B tests/differential/coverage_report.py /workspace/nlb-cloud/v1/test-data/wolfman --book-id wolfman

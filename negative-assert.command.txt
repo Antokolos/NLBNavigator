@@ -1,0 +1,1 @@
+command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/work/page42.pn8LWpsC/check-negative.py /workspace/work/page42.pn8LWpsC/final-evidence

@@ -1,0 +1,1 @@
+command: git rev-parse HEAD HEAD\^\{tree\}
