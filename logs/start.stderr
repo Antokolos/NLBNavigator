@@ -1,0 +1,18 @@
++ set -euo pipefail
++ export NLB_REPO=/workspace/NLBNavigator
++ NLB_REPO=/workspace/NLBNavigator
++ export NLB_CLOUD_ROOT=/workspace/nlb-cloud/v1
++ NLB_CLOUD_ROOT=/workspace/nlb-cloud/v1
++ export NLB_RUN_ROOT=/workspace/nlb-cloud/runs
++ NLB_RUN_ROOT=/workspace/nlb-cloud/runs
++ export NLB_CLOUD_RECIPE_REF=7908b0f0385e53e65a0256e815a8d31eff2b3d07
++ NLB_CLOUD_RECIPE_REF=7908b0f0385e53e65a0256e815a8d31eff2b3d07
++ cd /workspace/NLBNavigator
++ [[ 7908b0f0385e53e65a0256e815a8d31eff2b3d07 =~ ^[a-f0-9]{40}$ ]]
++ git cat-file -e '7908b0f0385e53e65a0256e815a8d31eff2b3d07^{commit}'
++ recipe_paths=(tools/cloud tests/differential/save_load_process.py tests/differential/instead_x11.py)
++ git diff --quiet 7908b0f0385e53e65a0256e815a8d31eff2b3d07 -- tools/cloud tests/differential/save_load_process.py tests/differential/instead_x11.py
+++ git --no-optional-locks status --porcelain -- tools/cloud tests/differential/save_load_process.py tests/differential/instead_x11.py tests/differential/catalog.json
++ test -z ''
++ bash tools/cloud/maintenance.sh --check tester
+SETUP FAILED stage=рецепт: готовый префикс отсутствует

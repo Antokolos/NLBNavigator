@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "bash",
+    "-ec",
+    "for path in /workspace/nlb-data-check.*/test-data/{wolfman,instead-am_i_a_monster_vn,instead}; do echo \"$path\"; git --no-optional-locks -C \"$path\" rev-parse HEAD; git --no-optional-locks -C \"$path\" status --porcelain; done"
+  ],
+  "cwd": "/workspace/work/Reviewer-v1.Jhrl5Zxo",
+  "start": "2026-12-09T14:06:18.662561+00:00",
+  "exit": 0,
+  "end": "2026-12-09T14:06:20.588989+00:00"
+}

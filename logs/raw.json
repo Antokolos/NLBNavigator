@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "/workspace/attachments/62f43858-7e85-4f22-b48d-7fdba2b8594a/audit_nlb_pr86_evidence(1).py",
+    "--parent",
+    "/workspace/work/Reviewer-v1.Jhrl5Zxo/raw"
+  ],
+  "cwd": "/workspace/work/Reviewer-v1.Jhrl5Zxo",
+  "start": "2026-12-09T13:57:20.693393+00:00",
+  "exit": 0,
+  "end": "2026-12-09T13:57:27.516962+00:00"
+}

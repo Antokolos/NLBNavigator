@@ -1,0 +1,21 @@
+file:outgoing.git/config	false
+audit-result.json: text: unspecified
+audit-result.json: eol: unspecified
+audit-result.json: filter: unspecified
+audit-result.json: ident: unspecified
+audit-result.json: working-tree-encoding: unspecified
+logs/raw.stdout: text: unspecified
+logs/raw.stdout: eol: unspecified
+logs/raw.stdout: filter: unspecified
+logs/raw.stdout: ident: unspecified
+logs/raw.stdout: working-tree-encoding: unspecified
+REVIEW_REPORT.md: text: unspecified
+REVIEW_REPORT.md: eol: unspecified
+REVIEW_REPORT.md: filter: unspecified
+REVIEW_REPORT.md: ident: unspecified
+REVIEW_REPORT.md: working-tree-encoding: unspecified
+HANDOFF.md: text: unspecified
+HANDOFF.md: eol: unspecified
+HANDOFF.md: filter: unspecified
+HANDOFF.md: ident: unspecified
+HANDOFF.md: working-tree-encoding: unspecified

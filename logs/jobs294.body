@@ -1,0 +1,758 @@
+{
+  "total_count": 8,
+  "jobs": [
+    {
+      "id": 148294330264,
+      "run_id": 48301396488,
+      "workflow_name": "NLB SDL differential test",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "run_attempt": 1,
+      "node_id": "CR_kwDONh5Yac8AAAAihwfnmA",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148294330264",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488/job/148294330264",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T12:25:17Z",
+      "started_at": "2026-12-09T12:25:20Z",
+      "completed_at": "2026-12-09T12:25:38Z",
+      "name": "Validate route definitions",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-09T12:25:20Z",
+          "completed_at": "2026-12-09T12:25:21Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-09T12:25:21Z",
+          "completed_at": "2026-12-09T12:25:22Z"
+        },
+        {
+          "name": "Static checks of catalog, routes and runner",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-09T12:25:22Z",
+          "completed_at": "2026-12-09T12:25:35Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-09T12:25:35Z",
+          "completed_at": "2026-12-09T12:25:35Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-09T12:25:35Z",
+          "completed_at": "2026-12-09T12:25:36Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/148294330264",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000003216,
+      "runner_name": "GitHub Actions 1000003216",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 148294330602,
+      "run_id": 48301396488,
+      "workflow_name": "NLB SDL differential test",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "run_attempt": 1,
+      "node_id": "CR_kwDONh5Yac8AAAAihwfo6g",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148294330602",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488/job/148294330602",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T12:25:17Z",
+      "started_at": "2026-12-09T12:25:20Z",
+      "completed_at": "2026-12-09T12:25:37Z",
+      "name": "Select routes",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-09T12:25:21Z",
+          "completed_at": "2026-12-09T12:25:23Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-09T12:25:23Z",
+          "completed_at": "2026-12-09T12:25:33Z"
+        },
+        {
+          "name": "Run case \"$EVENT\" in",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-09T12:25:33Z",
+          "completed_at": "2026-12-09T12:25:34Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-09T12:25:34Z",
+          "completed_at": "2026-12-09T12:25:34Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-09T12:25:34Z",
+          "completed_at": "2026-12-09T12:25:34Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/148294330602",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000003217,
+      "runner_name": "GitHub Actions 1000003217",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 148294539815,
+      "run_id": 48301396488,
+      "workflow_name": "NLB SDL differential test",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "run_attempt": 1,
+      "node_id": "CR_kwDONh5Yac8AAAAihwsaJw",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148294539815",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488/job/148294539815",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T12:25:37Z",
+      "started_at": "2026-12-09T12:25:40Z",
+      "completed_at": "2026-12-09T12:31:19Z",
+      "name": "Build nlb_sdl",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-09T12:25:40Z",
+          "completed_at": "2026-12-09T12:25:42Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-09T12:25:42Z",
+          "completed_at": "2026-12-09T12:25:46Z"
+        },
+        {
+          "name": "Install build tools and Linux graphics dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-09T12:25:46Z",
+          "completed_at": "2026-12-09T12:26:19Z"
+        },
+        {
+          "name": "Restore vcpkg binary cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-09T12:26:19Z",
+          "completed_at": "2026-12-09T12:26:19Z"
+        },
+        {
+          "name": "Install SDL3 dependencies with vcpkg",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-09T12:26:19Z",
+          "completed_at": "2026-12-09T12:30:45Z"
+        },
+        {
+          "name": "Configure and build nlb_sdl",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-09T12:30:45Z",
+          "completed_at": "2026-12-09T12:31:15Z"
+        },
+        {
+          "name": "Smoke-test executable",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-09T12:31:15Z",
+          "completed_at": "2026-12-09T12:31:15Z"
+        },
+        {
+          "name": "Record binary provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-09T12:31:15Z",
+          "completed_at": "2026-12-09T12:31:15Z"
+        },
+        {
+          "name": "Upload nlb_sdl",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-09T12:31:15Z",
+          "completed_at": "2026-12-09T12:31:16Z"
+        },
+        {
+          "name": "Post Restore vcpkg binary cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-09T12:31:16Z",
+          "completed_at": "2026-12-09T12:31:17Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-09T12:31:17Z",
+          "completed_at": "2026-12-09T12:31:17Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-09T12:31:17Z",
+          "completed_at": "2026-12-09T12:31:17Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/148294539815",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000003218,
+      "runner_name": "GitHub Actions 1000003218",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 148298010068,
+      "run_id": 48301396488,
+      "workflow_name": "NLB SDL differential test",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "run_attempt": 1,
+      "node_id": "CR_kwDONh5Yac8AAAAih0AN1A",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148298010068",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488/job/148298010068",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T12:31:19Z",
+      "started_at": "2026-12-09T12:31:22Z",
+      "completed_at": "2026-12-09T12:43:15Z",
+      "name": "Achievement persistence",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-09T12:31:23Z",
+          "completed_at": "2026-12-09T12:31:26Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-09T12:31:26Z",
+          "completed_at": "2026-12-09T12:31:30Z"
+        },
+        {
+          "name": "Install runtime dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-09T12:31:30Z",
+          "completed_at": "2026-12-09T12:32:04Z"
+        },
+        {
+          "name": "Download nlb_sdl",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-09T12:32:04Z",
+          "completed_at": "2026-12-09T12:32:06Z"
+        },
+        {
+          "name": "Restore test data",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-09T12:32:06Z",
+          "completed_at": "2026-12-09T12:32:14Z"
+        },
+        {
+          "name": "Fetch pinned test data",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-09T12:32:14Z",
+          "completed_at": "2026-12-09T12:32:14Z"
+        },
+        {
+          "name": "Run achievement persistence scenarios",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-09T12:32:15Z",
+          "completed_at": "2026-12-09T12:42:54Z"
+        },
+        {
+          "name": "Prepare compact diagnostic artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-09T12:42:54Z",
+          "completed_at": "2026-12-09T12:43:09Z"
+        },
+        {
+          "name": "Record achievement artifact provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-09T12:43:09Z",
+          "completed_at": "2026-12-09T12:43:09Z"
+        },
+        {
+          "name": "Upload achievement results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-09T12:43:09Z",
+          "completed_at": "2026-12-09T12:43:12Z"
+        },
+        {
+          "name": "Verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-09T12:43:12Z",
+          "completed_at": "2026-12-09T12:43:12Z"
+        },
+        {
+          "name": "Post Restore test data",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-09T12:43:12Z",
+          "completed_at": "2026-12-09T12:43:12Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-09T12:43:12Z",
+          "completed_at": "2026-12-09T12:43:12Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-09T12:43:12Z",
+          "completed_at": "2026-12-09T12:43:12Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/148298010068",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000003219,
+      "runner_name": "GitHub Actions 1000003219",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 148298010155,
+      "run_id": 48301396488,
+      "workflow_name": "NLB SDL differential test",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "run_attempt": 1,
+      "node_id": "CR_kwDONh5Yac8AAAAih0AOKw",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148298010155",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488/job/148298010155",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T12:31:19Z",
+      "started_at": "2026-12-09T12:31:22Z",
+      "completed_at": "2026-12-09T12:39:48Z",
+      "name": "wolfman-guard-low-wolfiness-escape",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-09T12:31:22Z",
+          "completed_at": "2026-12-09T12:31:25Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-09T12:31:25Z",
+          "completed_at": "2026-12-09T12:31:29Z"
+        },
+        {
+          "name": "Install runtime dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-09T12:31:29Z",
+          "completed_at": "2026-12-09T12:32:09Z"
+        },
+        {
+          "name": "Download nlb_sdl",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-09T12:32:09Z",
+          "completed_at": "2026-12-09T12:32:10Z"
+        },
+        {
+          "name": "Restore test data",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-09T12:32:10Z",
+          "completed_at": "2026-12-09T12:32:13Z"
+        },
+        {
+          "name": "Fetch pinned test data",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-09T12:32:13Z",
+          "completed_at": "2026-12-09T12:32:13Z"
+        },
+        {
+          "name": "Run in INSTEAD",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-09T12:32:13Z",
+          "completed_at": "2026-12-09T12:35:16Z"
+        },
+        {
+          "name": "Run in NLBNavigator",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-09T12:35:16Z",
+          "completed_at": "2026-12-09T12:38:32Z"
+        },
+        {
+          "name": "Compare INSTEAD and NLBNavigator",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-09T12:38:32Z",
+          "completed_at": "2026-12-09T12:39:34Z"
+        },
+        {
+          "name": "Prepare compact diagnostic artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-09T12:39:34Z",
+          "completed_at": "2026-12-09T12:39:45Z"
+        },
+        {
+          "name": "Record route artifact provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-09T12:39:45Z",
+          "completed_at": "2026-12-09T12:39:45Z"
+        },
+        {
+          "name": "Upload route results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-09T12:39:45Z",
+          "completed_at": "2026-12-09T12:39:47Z"
+        },
+        {
+          "name": "Verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-09T12:39:47Z",
+          "completed_at": "2026-12-09T12:39:47Z"
+        },
+        {
+          "name": "Post Restore test data",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-09T12:39:47Z",
+          "completed_at": "2026-12-09T12:39:47Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-09T12:39:47Z",
+          "completed_at": "2026-12-09T12:39:47Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-09T12:39:47Z",
+          "completed_at": "2026-12-09T12:39:47Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/148298010155",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000003220,
+      "runner_name": "GitHub Actions 1000003220",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 148298014379,
+      "run_id": 48301396488,
+      "workflow_name": "NLB SDL differential test",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "run_attempt": 1,
+      "node_id": "CR_kwDONh5Yac8AAAAih0Aeqw",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148298014379",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488/job/148298014379",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-09T12:31:19Z",
+      "started_at": "2026-12-09T12:31:19Z",
+      "completed_at": "2026-12-09T12:31:19Z",
+      "name": "Wolfman D1–D5",
+      "steps": [
+
+      ],
+      "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/148298014379",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    },
+    {
+      "id": 148305248658,
+      "run_id": 48301396488,
+      "workflow_name": "NLB SDL differential test",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "run_attempt": 1,
+      "node_id": "CR_kwDONh5Yac8AAAAih66Bkg",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148305248658",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488/job/148305248658",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T12:43:15Z",
+      "started_at": "2026-12-09T12:43:19Z",
+      "completed_at": "2026-12-09T12:43:40Z",
+      "name": "Report",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-09T12:43:20Z",
+          "completed_at": "2026-12-09T12:43:23Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-09T12:43:23Z",
+          "completed_at": "2026-12-09T12:43:28Z"
+        },
+        {
+          "name": "Download route results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-09T12:43:28Z",
+          "completed_at": "2026-12-09T12:43:31Z"
+        },
+        {
+          "name": "Download achievement results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-09T12:43:31Z",
+          "completed_at": "2026-12-09T12:43:33Z"
+        },
+        {
+          "name": "Download matrix evidence",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-09T12:43:33Z",
+          "completed_at": "2026-12-09T12:43:33Z"
+        },
+        {
+          "name": "Verify and aggregate planned artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-09T12:43:33Z",
+          "completed_at": "2026-12-09T12:43:35Z"
+        },
+        {
+          "name": "Upload nlb-sdl-test-logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-09T12:43:35Z",
+          "completed_at": "2026-12-09T12:43:38Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-09T12:43:38Z",
+          "completed_at": "2026-12-09T12:43:38Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-09T12:43:38Z",
+          "completed_at": "2026-12-09T12:43:38Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/148305248658",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000003221,
+      "runner_name": "GitHub Actions 1000003221",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 148305510300,
+      "run_id": 48301396488,
+      "workflow_name": "NLB SDL differential test",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "run_attempt": 1,
+      "node_id": "CR_kwDONh5Yac8AAAAih7J_nA",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "url": "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148305510300",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488/job/148305510300",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T12:43:41Z",
+      "started_at": "2026-12-09T12:43:44Z",
+      "completed_at": "2026-12-09T12:43:56Z",
+      "name": "Differential gate",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-09T12:43:45Z",
+          "completed_at": "2026-12-09T12:43:46Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-09T12:43:47Z",
+          "completed_at": "2026-12-09T12:43:52Z"
+        },
+        {
+          "name": "Summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-09T12:43:52Z",
+          "completed_at": "2026-12-09T12:43:52Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-09T12:43:52Z",
+          "completed_at": "2026-12-09T12:43:52Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-09T12:43:52Z",
+          "completed_at": "2026-12-09T12:43:53Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Antokolos/NLBNavigator/check-runs/148305510300",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000003222,
+      "runner_name": "GitHub Actions 1000003222",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

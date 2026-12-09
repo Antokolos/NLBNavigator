@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "bash",
+    "-ec",
+    "git --git-dir=outgoing.git remote get-url --all origin; git --git-dir=outgoing.git remote get-url --push --all origin"
+  ],
+  "cwd": "/workspace/work/Reviewer-v1.Jhrl5Zxo",
+  "start": "2026-12-09T14:04:23.864460+00:00",
+  "exit": 0,
+  "end": "2026-12-09T14:04:23.871392+00:00"
+}

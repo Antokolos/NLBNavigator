@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "curl",
+    "-sS",
+    "-L",
+    "--max-time",
+    "45",
+    "--max-redirs",
+    "5",
+    "-o",
+    "/workspace/work/Reviewer-v1.Jhrl5Zxo/evidence/pr86.body",
+    "-w",
+    "%{http_code}\\n",
+    "https://api.github.com/repos/Antokolos/NLBNavigator/pulls/86"
+  ],
+  "cwd": "/workspace",
+  "start": "2026-12-09T13:57:29.836089+00:00",
+  "exit": 0,
+  "end": "2026-12-09T13:57:30.512481+00:00"
+}

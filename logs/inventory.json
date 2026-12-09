@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "bash",
+    "-c",
+    "pwd; git remote get-url origin; git --no-optional-locks status --branch --porcelain; git show -s --format=\"%H %T %P %D\"; git rev-parse --is-shallow-repository; git rev-parse HEAD:AGENTS.md HEAD:CLAUDE.md; git --version; python3 -V; . tools/cloud/dependencies.lock; \"$PYTHON_HOME/bin/python3\" -B -c \"import sys,PIL; print(sys.version,PIL.__version__)\"; gcc -dumpfullversion; cat /etc/os-release; for f in /workspace/nlb-cloud /workspace/nlb-cloud/v1/ready.json /workspace/nlb-cloud/runs; do stat \"$f\"; done"
+  ],
+  "cwd": "/workspace/NLBNavigator",
+  "start": "2026-12-09T13:57:11.825735+00:00",
+  "exit": 1,
+  "end": "2026-12-09T13:57:11.966841+00:00"
+}

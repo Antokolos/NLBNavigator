@@ -1,0 +1,78 @@
+{
+  "source_commit": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+  "tree": "44d24df0c2540c1bf69de041def9685b10673a08",
+  "role": "Reviewer",
+  "environment": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl8wNTQyYTFjNjI5MDg4MTkxYjVmNzdjZTc4ZDY5ZmQzMg",
+    "source_config_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfg_ddea46f747fc819b8da5edec1d0b78d1",
+    "source_config_version_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfgver_6b195c2ef834819bbf116930eb568230",
+    "spec_revision": "1",
+    "observed_spec_revision": "1",
+    "observations_current": true,
+    "provider": "cloud",
+    "observed_phase": "running",
+    "failure": null,
+    "connectivity": "connected",
+    "latest_published_config_version_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfgver_6b195c2ef834819bbf116930eb568230",
+    "network": {
+      "state": "enforced",
+      "mode": "restricted",
+      "allowed_hosts": [
+        "api.github.com",
+        "codeload.github.com",
+        "github.com",
+        "raw.githubusercontent.com",
+        "snapshot.debian.org"
+      ],
+      "presets": [
+        "package_managers"
+      ]
+    }
+  },
+  "model_family": "Codex/GPT-6",
+  "exact_model": null,
+  "reasoning_effort": null,
+  "expected_profile": "tester",
+  "recipe": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "configured_prefix": "/workspace/nlb-cloud/v1",
+  "configured_run_root": "/workspace/nlb-cloud/runs",
+  "expected_install_key": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "observed_install_key": null,
+  "catalog_pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "installed_pins": null,
+  "tools": {
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "git": "2.56.1",
+    "gcc": "14.2.0",
+    "sdl": null,
+    "instead": null
+  },
+  "player_sha256": null,
+  "raw_pr86": "PASS",
+  "raw_result_sha256": "a4b86e992bf33b15e5c264ef75cc8dac6e76d1580023a8953b8e69bc684740dc",
+  "start_exit": 2,
+  "maintenance_exit": 2,
+  "doctor_exit": 1,
+  "setup_install_exit": null,
+  "runtime": "BLOCKED",
+  "verdict": "PARTIAL/BLOCKED",
+  "authorized_branch": "evidence/reviewer-v1-entry-6320d47",
+  "environment_label_from_owner": "NLB Reviewer v1",
+  "environment_display_name_verified": false,
+  "partial_setup_ref_observed": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+  "installation_failure_cause": null
+}

@@ -1,0 +1,45 @@
+path / exists True link False directory True
+path /workspace exists True link False directory True
+path /workspace/nlb-cloud exists False link False directory False
+path /workspace/nlb-cloud/v1 exists False link False directory False
+path /workspace/nlb-cloud/runs exists False link False directory False
+path /workspace/nlb-environment exists False link False directory False
+path /workspace/nlb-developer-env-v1 exists False link False directory False
+path /tmp/nlb-cloud-env-v1 exists False link False directory False
+alternate /workspace/nlb-setup-check.cJIN53if/v1/profile exists True tester
+alternate /workspace/nlb-setup-check.cJIN53if/v1/recipe-ref exists True 6320d47c3ba55ffb7250af7ae80efd2c15a99871
+alternate /workspace/nlb-setup-check.cJIN53if/v1/manifest.json exists True key 6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5
+alternate /workspace/nlb-setup-check.cJIN53if/v1/activate.sh exists True 
+alternate /workspace/nlb-setup-check.cJIN53if/v1/ready.json exists False 
+alternate /workspace/nlb-setup-check.cJIN53if/v1/base-packages.tsv exists True 
+alternate /workspace/nlb-setup-check.cJIN53if/v1/debian-packages.tsv exists False 
+alternate /workspace/nlb-setup-check.cJIN53if/v1/bin/nlb_sdl exists False 
+alternate /workspace/nlb-setup-check.cJIN53if/v1/instead/bin/sdl-instead exists False 
+/workspace/nlb-setup-check.cJIN53if/v1/src regular_files 0
+/workspace/nlb-setup-check.cJIN53if/v1/build regular_files 0
+/workspace/nlb-setup-check.cJIN53if/v1/debian regular_files 0
+/workspace/nlb-setup-check.cJIN53if/v1/apt/lists regular_files 0
+/workspace/nlb-setup-check.cJIN53if/v1/apt/archives regular_files 0
+existing-check nlb-archive-check.2cJ2tO7J ['instead.tar.gz', 'mixer.tar.gz', 'sdl.tar.gz']
+existing-check nlb-core-check.xQwOp1hN ['build', 'build.log', 'cache', 'home', 'venv', 'wolfman-info.log']
+existing-check nlb-data-check.6cLIvGuq ['manifest.json', 'test-data']
+existing-check nlb-guards-check.WuRH8pEN ['cloud-guards.xyg66_00']
+existing-check nlb-setup-check.cJIN53if ['runs', 'v1']
+existing-check nlb-static-check.LVTc1anN ['matrix-check']
+inherited-PATH sdl-instead None
+inherited-PATH nlb_sdl None
+inherited-PATH cmake None
+inherited-PATH ctest None
+inherited-PATH ninja None
+inherited-PATH Xvfb None
+inherited-PATH xdotool None
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/changed-activation/prefix/ready.json
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/changed-activation/prefix/recipe-ref
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/invalid-ready/prefix/ready.json
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/invalid-ready/prefix/recipe-ref
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/maven-overlap/prefix/ready.json
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/maven-overlap/prefix/recipe-ref
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/symlinked-prefix/ready.json
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/symlinked-prefix/prefix/ready.json
+marker-or-binary /workspace/nlb-guards-check.WuRH8pEN/cloud-guards.xyg66_00/symlinked-prefix/prefix/recipe-ref
+marker-or-binary /workspace/nlb-setup-check.cJIN53if/v1/recipe-ref

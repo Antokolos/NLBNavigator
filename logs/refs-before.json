@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "git",
+    "ls-remote",
+    "--exit-code",
+    "--refs",
+    "origin",
+    "refs/heads/main",
+    "refs/heads/UE",
+    "refs/pull/86/head",
+    "refs/heads/evidence/issue-28-page42-diagnostic-8986e01",
+    "refs/heads/evidence/issue-28-page42-acceptance-2c78be0"
+  ],
+  "cwd": "/workspace/NLBNavigator",
+  "start": "2026-12-09T13:57:11.789389+00:00",
+  "exit": 0,
+  "end": "2026-12-09T13:57:12.819199+00:00"
+}

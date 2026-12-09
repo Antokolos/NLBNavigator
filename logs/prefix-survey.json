@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "/workspace/work/Reviewer-v1.Jhrl5Zxo/evidence/inspect-prefix.py"
+  ],
+  "cwd": "/workspace/NLBNavigator",
+  "start": "2026-12-09T14:05:33.011028+00:00",
+  "exit": 0,
+  "end": "2026-12-09T14:05:33.567392+00:00"
+}

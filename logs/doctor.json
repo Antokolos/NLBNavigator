@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "env",
+    "NLB_REPO=/workspace/NLBNavigator",
+    "NLB_CLOUD_ROOT=/workspace/nlb-cloud/v1",
+    "NLB_RUN_ROOT=/workspace/nlb-cloud/runs",
+    "NLB_CLOUD_RECIPE_REF=7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+    "bash",
+    "tools/cloud/doctor.sh"
+  ],
+  "cwd": "/workspace/NLBNavigator",
+  "start": "2026-12-09T14:01:40.953613+00:00",
+  "exit": 1,
+  "end": "2026-12-09T14:01:41.024371+00:00"
+}

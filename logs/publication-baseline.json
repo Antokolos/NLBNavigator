@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "git",
+    "--git-dir=outgoing.git",
+    "ls-remote",
+    "--refs",
+    "origin",
+    "refs/heads/main",
+    "refs/heads/UE",
+    "refs/heads/test/issue-28-page42",
+    "refs/pull/86/head",
+    "refs/heads/evidence/issue-28-page42-*"
+  ],
+  "cwd": "/workspace/work/Reviewer-v1.Jhrl5Zxo",
+  "start": "2026-12-09T14:04:23.953645+00:00",
+  "exit": 0,
+  "end": "2026-12-09T14:04:25.259848+00:00"
+}

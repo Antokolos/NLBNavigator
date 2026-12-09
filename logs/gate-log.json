@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "curl",
+    "-sS",
+    "-L",
+    "--max-time",
+    "45",
+    "--max-redirs",
+    "5",
+    "-o",
+    "/workspace/work/Reviewer-v1.Jhrl5Zxo/evidence/gate-log.body",
+    "-w",
+    "%{http_code}\\n",
+    "https://api.github.com/repos/Antokolos/NLBNavigator/actions/jobs/148305510300/logs"
+  ],
+  "cwd": "/workspace",
+  "start": "2026-12-09T13:57:29.806508+00:00",
+  "exit": 56,
+  "end": "2026-12-09T13:57:30.689358+00:00"
+}

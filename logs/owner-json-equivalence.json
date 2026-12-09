@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "-c",
+    "import json,hashlib,sys,pathlib; b=pathlib.Path(sys.argv[1]).read_bytes(); d=json.loads(b); dump=lambda j:(json.dumps(j,ensure_ascii=False,indent=2)+\"\\n\").encode(); assert dump(d)==b; d[\"work\"]=r\"D:\\GitBackups\\NLBNavigator-pr86-review-zx4642pj\"; h=hashlib.sha256(dump(d)).hexdigest(); print(len(dump(d)), h); assert h==\"d50b653b8559119e903cdf589f0001686cb399292294ab73092f8fd8696934d2\"",
+    "raw/NLBNavigator-pr86-review-nrh8wxce/audit-result.json"
+  ],
+  "cwd": "/workspace/work/Reviewer-v1.Jhrl5Zxo",
+  "start": "2026-12-09T13:59:31.886498+00:00",
+  "exit": 0,
+  "end": "2026-12-09T13:59:31.928049+00:00"
+}

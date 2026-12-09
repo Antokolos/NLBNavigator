@@ -1,0 +1,12 @@
+{
+  "ci294.body": {
+    "original_sha256": "468852b3cb2e8a3bf282e1a4d2ebf5f90e1d8debeaabddb798d777983eeba5d0",
+    "submitted_sha256": "1cf379011b12409b639810c01caceafed4dbb8e1a465f7f03958c1405e2b0821",
+    "redacted_fields": 2
+  },
+  "ue-api.body": {
+    "original_sha256": "bd783f523bfb7bd12370ba13403828206e3a000b068197dadc35fd9e2f146c49",
+    "submitted_sha256": "9c8079be56efd89d28456a7f75deaa63d344cc8ea89fdc895e98330c03ec76d3",
+    "redacted_fields": 2
+  }
+}

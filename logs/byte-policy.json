@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "bash",
+    "-ec",
+    "git --git-dir=outgoing.git config --show-origin --get core.autocrlf; git --git-dir=outgoing.git check-attr --cached text eol filter ident working-tree-encoding -- audit-result.json logs/raw.stdout REVIEW_REPORT.md HANDOFF.md"
+  ],
+  "cwd": "/workspace/work/Reviewer-v1.Jhrl5Zxo",
+  "start": "2026-12-09T14:04:23.910508+00:00",
+  "exit": 0,
+  "end": "2026-12-09T14:04:23.918187+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "bash",
+    "-ec",
+    "s=$(realpath -e \"/workspace/attachments/62f43858-7e85-4f22-b48d-7fdba2b8594a/audit_nlb_pr86_evidence(1).py\"); p=/workspace/work/Reviewer-v1.Jhrl5Zxo/raw; [[ \"$s\" == \"/workspace/attachments/62f43858-7e85-4f22-b48d-7fdba2b8594a/audit_nlb_pr86_evidence(1).py\" && \"$p\" == \"$(realpath -e \"$p\")\" && \"$p\" == /workspace/work/Reviewer-v1.*/raw && -O \"$p\" ]]; for loc in \"$s\" \"$p\"; do findmnt -n -T \"$loc\" -o TARGET,FSTYPE; [[ \"$(findmnt -n -T \"$loc\" -o TARGET)\" == /workspace ]]; done; sha256sum /workspace/attachments/*/*; [[ \"$(sha256sum \"$s\" | cut -d\" \" -f1)\" == d28398c25820b38920b4fb6ef796df9f1beb8d396d11dfb8814fa6ee49bf64f0 ]]; stat -c \"%n %a %U\" \"$p\" \"$s\""
+  ],
+  "cwd": "/workspace/NLBNavigator",
+  "start": "2026-12-09T13:57:11.790787+00:00",
+  "exit": 0,
+  "end": "2026-12-09T13:57:11.874674+00:00"
+}

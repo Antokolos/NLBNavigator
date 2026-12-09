@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "/workspace/work/Reviewer-v1.Jhrl5Zxo/evidence/verify-result.py",
+    "/workspace/work/Reviewer-v1.Jhrl5Zxo/raw/NLBNavigator-pr86-review-nrh8wxce/audit-result.json"
+  ],
+  "cwd": "/workspace/NLBNavigator",
+  "start": "2026-12-09T13:59:16.174789+00:00",
+  "exit": 0,
+  "end": "2026-12-09T13:59:16.213620+00:00"
+}
