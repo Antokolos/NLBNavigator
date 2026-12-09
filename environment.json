@@ -1,0 +1,26 @@
+{
+  "environment_id": "ccarenv_b64_Y2NhcmVudl8zYzU0NTVhMWRiOTg4MTkxODQ4YTkxMWM1YTE1NDU5NA",
+  "source_config_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfg_ddea46f747fc819b8da5edec1d0b78d1",
+  "source_config_version_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfgver_6b1983dda7a8819b96eb9b869a2801ed",
+  "latest_published_config_version_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfgver_6b1983dda7a8819b96eb9b869a2801ed",
+  "spec_revision": "1",
+  "observed_spec_revision": "1",
+  "observations_current": true,
+  "observed_phase": "running",
+  "connectivity": "connected",
+  "provider": "cloud",
+  "network_policy": {
+    "mode": "restricted",
+    "allowed_hosts": [
+      "api.github.com",
+      "codeload.github.com",
+      "github.com",
+      "raw.githubusercontent.com",
+      "snapshot.debian.org"
+    ],
+    "state": "enforced",
+    "presets": [
+      "package_managers"
+    ]
+  }
+}

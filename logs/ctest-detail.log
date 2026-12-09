@@ -1,0 +1,317 @@
+Start testing: Dec 10 00:23 +06
+----------------------------------------------------------
+1/19 Testing: save_portion.advance_save
+1/19 Test: save_portion.advance_save
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "advance_save" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.advance_save" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+advance_save: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/advance_save-1790894586"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.advance_save" end time: Dec 10 00:23 +06
+"save_portion.advance_save" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/19 Testing: save_portion.load_save
+2/19 Test: save_portion.load_save
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "load_save" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.load_save" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+load_save: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/load_save-1982872394"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.load_save" end time: Dec 10 00:23 +06
+"save_portion.load_save" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/19 Testing: save_portion.snapshot
+3/19 Test: save_portion.snapshot
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "snapshot" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.snapshot" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+snapshot: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/snapshot-3596338666"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.snapshot" end time: Dec 10 00:23 +06
+"save_portion.snapshot" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/19 Testing: save_portion.restart
+4/19 Test: save_portion.restart
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "restart" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.restart" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+restart: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/restart-2266222973"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.restart" end time: Dec 10 00:23 +06
+"save_portion.restart" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/19 Testing: save_portion.failed_load
+5/19 Test: save_portion.failed_load
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "failed_load" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.failed_load" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+failed_load: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/failed_load-52455331"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.failed_load" end time: Dec 10 00:23 +06
+"save_portion.failed_load" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/19 Testing: save_portion.legacy
+6/19 Test: save_portion.legacy
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "legacy" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.legacy" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+legacy: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/legacy-1571159258"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.legacy" end time: Dec 10 00:23 +06
+"save_portion.legacy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/19 Testing: save_portion.invalid
+7/19 Test: save_portion.invalid
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "invalid" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.invalid" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+Обработано некорректное значение: []
+Обработано некорректное значение: [12abc]
+Обработано некорректное значение: [-1]
+Обработано некорректное значение: [+1]
+Обработано некорректное значение: [18446744073709551616]
+Обработано некорректное значение: [текст]
+invalid: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/invalid-1230396066"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.invalid" end time: Dec 10 00:23 +06
+"save_portion.invalid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/19 Testing: save_portion.clamp
+8/19 Test: save_portion.clamp
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "clamp" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.clamp" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+clamp: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/clamp-2955282289"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.clamp" end time: Dec 10 00:23 +06
+"save_portion.clamp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/19 Testing: save_portion.standard
+9/19 Test: save_portion.standard
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "standard" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.standard" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+standard: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/standard-4118456886"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.standard" end time: Dec 10 00:23 +06
+"save_portion.standard" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/19 Testing: save_portion.timer
+10/19 Test: save_portion.timer
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "timer" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.timer" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+timer: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/timer-2114331133"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.timer" end time: Dec 10 00:23 +06
+"save_portion.timer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/19 Testing: save_portion.choices_menu
+11/19 Test: save_portion.choices_menu
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "choices_menu" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.choices_menu" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+choices_menu: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/choices_menu-2710597934"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_menu" end time: Dec 10 00:23 +06
+"save_portion.choices_menu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/19 Testing: save_portion.choices_restore
+12/19 Test: save_portion.choices_restore
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "choices_restore" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.choices_restore" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+choices_restore: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/choices_restore-379131464"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_restore" end time: Dec 10 00:23 +06
+"save_portion.choices_restore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/19 Testing: save_portion.choices_errors
+13/19 Test: save_portion.choices_errors
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "choices_errors" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.choices_errors" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+choices_errors: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/choices_errors-93784030"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_errors" end time: Dec 10 00:23 +06
+"save_portion.choices_errors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/19 Testing: save_portion.choices_lifecycle
+14/19 Test: save_portion.choices_lifecycle
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "choices_lifecycle" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.choices_lifecycle" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+choices_lifecycle: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/choices_lifecycle-3341106024"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_lifecycle" end time: Dec 10 00:23 +06
+"save_portion.choices_lifecycle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/19 Testing: save_portion.choices_invalid
+15/19 Test: save_portion.choices_invalid
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "choices_invalid" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.choices_invalid" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+choices_invalid: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/choices_invalid-862178920"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_invalid" end time: Dec 10 00:23 +06
+"save_portion.choices_invalid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/19 Testing: save_portion.choices_eligibility
+16/19 Test: save_portion.choices_eligibility
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "choices_eligibility" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.choices_eligibility" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+choices_eligibility: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/choices_eligibility-3364279637"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_eligibility" end time: Dec 10 00:23 +06
+"save_portion.choices_eligibility" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/19 Testing: save_portion.ending_restore
+17/19 Test: save_portion.ending_restore
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "ending_restore" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.ending_restore" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+ending_restore: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/ending_restore-3665342980"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.ending_restore" end time: Dec 10 00:23 +06
+"save_portion.ending_restore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/19 Testing: save_portion.choices_failed_pending
+18/19 Test: save_portion.choices_failed_pending
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "choices_failed_pending" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.choices_failed_pending" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+Отказ: файл сохранения не найден
+Слот до update(0): choices, после: choices
+choices_failed_pending: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/choices_failed_pending-1654752382"
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.choices_failed_pending" end time: Dec 10 00:23 +06
+"save_portion.choices_failed_pending" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/19 Testing: save_portion.portion_failed_pending
+19/19 Test: save_portion.portion_failed_pending
+Command: "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/nlb_save_portion_test" "portion_failed_pending" "/workspace/nlb-cloud/runs/task.YqxQwMCF/build"
+Directory: /workspace/nlb-cloud/runs/task.YqxQwMCF/build
+"save_portion.portion_failed_pending" start time: Dec 10 00:23 +06
+Output:
+----------------------------------------------------------
+Отказ: это не файл сохранения NLBNavigator
+Источник start 1/3, до загрузки на экране next 0/2, после update(0) порция 1/3
+portion_failed_pending: OK, "/workspace/nlb-cloud/runs/task.YqxQwMCF/build/portion_failed_pending-461009722"
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"save_portion.portion_failed_pending" end time: Dec 10 00:23 +06
+"save_portion.portion_failed_pending" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 10 00:23 +06

@@ -1,0 +1,8 @@
+step	page	screen	portion_index/count	hp	wolfiness	choices
+title	f7cb8bed-47a9-4ce2-b713-c9b53571c93f	page	0/0	0	0	
+opening	f12432d9-dd8f-40fc-97bd-f9a15cc21ff6	page	0/10	3	0	
+opening-next-portion	f12432d9-dd8f-40fc-97bd-f9a15cc21ff6	page	1/10	3	0	
+opening-choices	f12432d9-dd8f-40fc-97bd-f9a15cc21ff6	choices	9/10	3	0	Попытаться прорваться сквозь полицию | Перепрыгнуть через забор
+jump-over-fence	5b5d038f-ce4d-4cc8-8bee-81de8528b1a5	page	0/5	3	0	
+robbery-final-portion	5b5d038f-ce4d-4cc8-8bee-81de8528b1a5	page	4/5	3	0	
+robbery-choices	5b5d038f-ce4d-4cc8-8bee-81de8528b1a5	choices	4/5	3	0	Съесть грабителя | Прогнать грабителя

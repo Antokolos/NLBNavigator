@@ -1,0 +1,23 @@
+{
+  "pull": {
+    "number": 86,
+    "merged": true,
+    "merge_commit_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/pull/86"
+  },
+  "issue": {
+    "number": 28,
+    "state": "open",
+    "html_url": "https://github.com/Antokolos/NLBNavigator/issues/28"
+  },
+  "previous_commit": "5fe06a5a3386b030c49b9bb1b0bd8276b375dcaf",
+  "workflows": [
+    {
+      "run_number": 294,
+      "conclusion": "success",
+      "status": "completed",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488"
+    }
+  ]
+}

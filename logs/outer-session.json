@@ -1,0 +1,9 @@
+{
+  "command_session": 91798,
+  "test": "python-cloud-guards",
+  "tool_outer_exit": 1,
+  "test_process_exit": 0,
+  "test_stdout_stderr": "guards.log",
+  "direct_confirmation_tool_exit": 0,
+  "direct_confirmation_stdout_stderr": "guards-confirmation.log"
+}

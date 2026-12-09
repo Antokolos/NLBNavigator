@@ -1,0 +1,3 @@
+core.autocrlf
+file:.git/config	false
+raw staging: git hash-object --no-filters; git update-index --cacheinfo

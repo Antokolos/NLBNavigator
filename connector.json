@@ -1,0 +1,30 @@
+[
+  {
+    "path": "AGENTS.md",
+    "sha": "b041a3d016ffab1ec7e98c68f9e07b3bc58912c4",
+    "url": "https://github.com/Antokolos/NLBNavigator/blob/6320d47c3ba55ffb7250af7ae80efd2c15a99871/AGENTS.md",
+    "length": 20905,
+    "error": false
+  },
+  {
+    "path": "CLAUDE.md",
+    "sha": "ca3b4c957f3b5206ad4b436a3acfac8c3e026fa4",
+    "url": "https://github.com/Antokolos/NLBNavigator/blob/6320d47c3ba55ffb7250af7ae80efd2c15a99871/CLAUDE.md",
+    "length": 10372,
+    "error": false
+  },
+  {
+    "path": "REVIEW_REPORT.md",
+    "sha": "8514783c62003bccad479c1d89a062c515a0e490",
+    "url": "https://github.com/Antokolos/NLBNavigator/blob/5fe06a5a3386b030c49b9bb1b0bd8276b375dcaf/REVIEW_REPORT.md",
+    "length": 11002,
+    "error": false
+  },
+  {
+    "path": "audit-result.json",
+    "sha": "ae1cfd72107cf93e66cc7ccfe0f5763dff0b3578",
+    "url": "https://github.com/Antokolos/NLBNavigator/blob/5fe06a5a3386b030c49b9bb1b0bd8276b375dcaf/audit-result.json",
+    "length": 186498,
+    "error": false
+  }
+]

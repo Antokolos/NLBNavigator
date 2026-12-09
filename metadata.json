@@ -1,0 +1,95 @@
+{
+  "role": "NLB Reviewer v1",
+  "result": "PASS",
+  "repository": "Antokolos/NLBNavigator",
+  "tested_head": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+  "tree": "44d24df0c2540c1bf69de041def9685b10673a08",
+  "branch_local": "work",
+  "source_branch": "main",
+  "evidence_branch": "evidence/reviewer-v1-entry-retry-6320d47",
+  "package_root": ".",
+  "prior_evidence": "5fe06a5a3386b030c49b9bb1b0bd8276b375dcaf",
+  "recipe": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "install_key": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "profile": "tester",
+  "data_pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "player_sha256": "f5772e357fd4dc972e5d53847c1da0925122299d577d85c28c58f0950f73b434",
+  "ready_sha256": "d78869b2e64551882374873ef007497cd81524d08e5c2582396d73bed4850ab9",
+  "base": {
+    "arch": "x86_64",
+    "dpkg_status": "71bf0781a0129b4ac338677f87af5c05dc313a075d93d600d627684b56c0d2f6",
+    "glibc": "glibc 2.41",
+    "os_release": "e249e69c32d81350fdd6b05ac5575255f14e380ba14b8454acea14e49f088bfa"
+  },
+  "cloud": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl8zYzU0NTVhMWRiOTg4MTkxODQ4YTkxMWM1YTE1NDU5NA",
+    "source_config_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfg_ddea46f747fc819b8da5edec1d0b78d1",
+    "source_config_version_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfgver_6b1983dda7a8819b96eb9b869a2801ed",
+    "latest_published_config_version_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfgver_6b1983dda7a8819b96eb9b869a2801ed",
+    "spec_revision": "1",
+    "observed_spec_revision": "1",
+    "observations_current": true,
+    "observed_phase": "running",
+    "connectivity": "connected",
+    "provider": "cloud",
+    "network_policy": {
+      "mode": "restricted",
+      "allowed_hosts": [
+        "api.github.com",
+        "codeload.github.com",
+        "github.com",
+        "raw.githubusercontent.com",
+        "snapshot.debian.org"
+      ],
+      "state": "enforced",
+      "presets": [
+        "package_managers"
+      ]
+    }
+  },
+  "tools": {
+    "git": "2.56.1",
+    "gcc": "14.2.0",
+    "cmake": "3.31.6",
+    "ninja": "1.12.1",
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "SDL3": "3.4.18",
+    "SDL3_image": "3.2.4",
+    "SDL3_ttf": "3.2.2",
+    "SDL3_mixer": "3.2.4",
+    "INSTEAD": "3.5.2"
+  },
+  "snapshot_origin": {
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9jYzYxNTk3YWI3OGM4MTkxOWYxNWFjYmM1N2NhOGI0Nw",
+    "source_config_version_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfgver_6b195c2ef834819bbf116930eb568230",
+    "latest_published_config_version_id": "e34d1922ef9624e5fc15251fad2eb16e06d10b939455c7537bac4e051ac3e98d~cecfgver_6b195c2ef834819bbf116930eb568230",
+    "observed_spec_revision": "4",
+    "observations_current": true,
+    "allowed_hosts": [
+      "api.github.com",
+      "codeload.github.com",
+      "github.com",
+      "raw.githubusercontent.com",
+      "snapshot.debian.org"
+    ],
+    "presets": [
+      "package_managers"
+    ],
+    "network_state": "enforced"
+  },
+  "open_pr_for_this_run": null
+}
