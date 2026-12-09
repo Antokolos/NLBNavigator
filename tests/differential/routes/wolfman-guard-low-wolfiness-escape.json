@@ -1482,6 +1482,305 @@
           "guardDone": true
         }
       }
+    },
+    {
+      "id": "page42-portion-1",
+      "action": {
+        "type": "capture"
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-portion-1.png",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "page",
+        "instead_screen_kind": "page",
+        "portion_index": 0,
+        "portion_count": 8,
+        "instead_portion_index": 0,
+        "instead_portion_count": 8,
+        "text_contains": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+        "instead_text_contains": "Вы бросились на врага и, сдавив ему горло, пригрозили:",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
+    },
+    {
+      "id": "page42-portion-2",
+      "action": {
+        "type": "click",
+        "x_ratio": 0.5,
+        "y_ratio": 0.5
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-portion-2.png",
+      "visual_change_from": "page42-portion-1",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "page",
+        "instead_screen_kind": "page",
+        "portion_index": 1,
+        "portion_count": 8,
+        "instead_portion_index": 1,
+        "instead_portion_count": 8,
+        "text_contains": "-- Если не снимешь это чёртово заклятье, я убью тебя!",
+        "instead_text_contains": "— Если не снимешь это чёртово заклятье, я убью тебя!",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
+    },
+    {
+      "id": "page42-portion-3",
+      "action": {
+        "type": "click",
+        "x_ratio": 0.5,
+        "y_ratio": 0.5
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-portion-3.png",
+      "visual_change_from": "page42-portion-2",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "page",
+        "instead_screen_kind": "page",
+        "portion_index": 2,
+        "portion_count": 8,
+        "instead_portion_index": 2,
+        "instead_portion_count": 8,
+        "text_contains": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+        "instead_text_contains": "Негодяй беспомощно барахтался, выпучив глаза. Его лицо уже начало синеть, когда вы ослабили хватку.",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
+    },
+    {
+      "id": "page42-portion-4",
+      "action": {
+        "type": "click",
+        "x_ratio": 0.5,
+        "y_ratio": 0.5
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-portion-4.png",
+      "visual_change_from": "page42-portion-3",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "page",
+        "instead_screen_kind": "page",
+        "portion_index": 3,
+        "portion_count": 8,
+        "instead_portion_index": 3,
+        "instead_portion_count": 8,
+        "text_contains": "-- Согласен, -- прохрипел он.",
+        "instead_text_contains": "— Согласен, — прохрипел он.",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
+    },
+    {
+      "id": "page42-portion-5",
+      "action": {
+        "type": "click",
+        "x_ratio": 0.5,
+        "y_ratio": 0.5
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-portion-5.png",
+      "visual_change_from": "page42-portion-4",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "page",
+        "instead_screen_kind": "page",
+        "portion_index": 4,
+        "portion_count": 8,
+        "instead_portion_index": 4,
+        "instead_portion_count": 8,
+        "text_contains": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+        "instead_text_contains": "Вы отпустили его. Трясущимися руками он открыл старую книгу, и отыскав нужное заклинание, быстро прочитал его. Презрительно взглянув на жалкого человечишку, вы удалились.",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
+    },
+    {
+      "id": "page42-portion-6",
+      "action": {
+        "type": "click",
+        "x_ratio": 0.5,
+        "y_ratio": 0.5
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-portion-6.png",
+      "visual_change_from": "page42-portion-5",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "page",
+        "instead_screen_kind": "page",
+        "portion_index": 5,
+        "portion_count": 8,
+        "instead_portion_index": 5,
+        "instead_portion_count": 8,
+        "text_contains": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка.",
+        "instead_text_contains": "Добравшись до города, вы сразу позвонили в полицию, заявив, что знаете адрес человека, бегавшего по городу в облике волка.",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
+    },
+    {
+      "id": "page42-portion-7",
+      "action": {
+        "type": "click",
+        "x_ratio": 0.5,
+        "y_ratio": 0.5
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-portion-7.png",
+      "visual_change_from": "page42-portion-6",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "page",
+        "instead_screen_kind": "page",
+        "portion_index": 6,
+        "portion_count": 8,
+        "instead_portion_index": 6,
+        "instead_portion_count": 8,
+        "text_contains": "Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+        "instead_text_contains": "Вы знали, что охота на этих животных запрещена, а в его доме хранилось несколько, добытых им лично, волчьих шкур.",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
+    },
+    {
+      "id": "page42-portion-8",
+      "action": {
+        "type": "click",
+        "x_ratio": 0.5,
+        "y_ratio": 0.5
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-portion-8.png",
+      "visual_change_from": "page42-portion-7",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "page",
+        "instead_screen_kind": "page",
+        "portion_index": 7,
+        "portion_count": 8,
+        "instead_portion_index": 7,
+        "instead_portion_count": 8,
+        "text_contains": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+        "instead_text_contains": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон.",
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
+    },
+    {
+      "id": "page42-end-screen",
+      "action": {
+        "type": "advance_until",
+        "until": "end_screen",
+        "max_clicks": 1,
+        "x_ratio": 0.5,
+        "y_ratio": 0.5,
+        "expect_pages": [
+          {
+            "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+            "portion_count": 8
+          }
+        ]
+      },
+      "settle_ms": 2000,
+      "screenshot": "page42-end-screen.png",
+      "visual_change_from": "page42-portion-8",
+      "expect": {
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "finished": true,
+        "screen": "finished",
+        "instead_screen_kind": "choices",
+        "instead_choices_contains": [
+          "Попробовать ещё раз"
+        ],
+        "variables": {
+          "wolfiness": 0,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": true,
+          "wolvesTalk": false,
+          "guardDone": true
+        }
+      }
     }
   ],
   "notes": "Clean-state low-wolfiness route: page25 / wolvesTalk=false → page22 → guard module → page1.7 → page1.8 → page1.9 → page30 → select hawthorn → page33 → page35b → page36 (HUMAN background) → page40. CI #130 verified the hawthorn choice/page33, CI #131 verified page35b/RIGHT_CHOICE, and CI #132 verified page36.png / images/36.jpg for wolfiness=0. CI #133 checks automatic routing from page36 to the low-wolfiness villain dialogue page40; its runtime paginator count is intentionally left to the trace."
