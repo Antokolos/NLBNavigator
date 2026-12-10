@@ -1,0 +1,19 @@
+{
+  "protocol_version": 2,
+  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000003",
+  "task_id": "fixture.nlb.protocol-87",
+  "type": "status",
+  "sender": "developer",
+  "recipient": "reviewer",
+  "repositories": [
+    {
+      "repository": "Antokolos/NLBNavigator",
+      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
+    }
+  ],
+  "payload": {
+    "state": "working",
+    "summary": "Checking the pinned canonical revision."
+  },
+  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001"
+}

@@ -1,0 +1,626 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "token": {
+      "type": "string",
+      "maxLength": 128,
+      "pattern": "^[a-z0-9][a-z0-9._-]*(?![\\s\\S])"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "owner",
+        "reviewer",
+        "developer",
+        "tester"
+      ]
+    },
+    "gitSha": {
+      "type": "string",
+      "minLength": 40,
+      "maxLength": 40,
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "sha256": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "repositoryName": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+(?![\\s\\S])"
+    },
+    "messageId": {
+      "type": "string",
+      "minLength": 36,
+      "maxLength": 36,
+      "pattern": "^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$"
+    },
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "base_sha"
+      ],
+      "properties": {
+        "repository": {
+          "$ref": "#/$defs/repositoryName"
+        },
+        "base_sha": {
+          "$ref": "#/$defs/gitSha"
+        },
+        "expected_target_sha": {
+          "$ref": "#/$defs/gitSha"
+        },
+        "result_sha": {
+          "$ref": "#/$defs/gitSha"
+        }
+      }
+    },
+    "evidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "repository",
+            "commit_sha",
+            "path",
+            "sha256"
+          ],
+          "properties": {
+            "kind": {
+              "const": "git_blob"
+            },
+            "repository": {
+              "$ref": "#/$defs/repositoryName"
+            },
+            "commit_sha": {
+              "$ref": "#/$defs/gitSha"
+            },
+            "path": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[^\\\\:\\x00-\\x1F\\x7F]+(?![\\s\\S])"
+            },
+            "sha256": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "name",
+            "sha256"
+          ],
+          "properties": {
+            "kind": {
+              "const": "portable_file"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[^\\\\:\\x00-\\x1F\\x7F]+(?![\\s\\S])"
+            },
+            "sha256": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        }
+      ]
+    },
+    "assignmentPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "purpose",
+        "instructions",
+        "scope"
+      ],
+      "properties": {
+        "purpose": {
+          "type": "string",
+          "enum": [
+            "implement",
+            "review",
+            "accept"
+          ]
+        },
+        "instructions": {
+          "$ref": "#/$defs/text"
+        },
+        "scope": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "resultPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "outcome",
+        "summary"
+      ],
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "completed",
+            "partial",
+            "blocked"
+          ]
+        },
+        "summary": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "statusPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "summary"
+      ],
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": [
+            "queued",
+            "working",
+            "waiting"
+          ]
+        },
+        "summary": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "questionPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question"
+      ],
+      "properties": {
+        "question": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "blockerPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reason",
+        "needed"
+      ],
+      "properties": {
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "needed": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "reviewPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verdict",
+        "summary",
+        "findings"
+      ],
+      "properties": {
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "changes_requested",
+            "blocked"
+          ]
+        },
+        "summary": {
+          "$ref": "#/$defs/text"
+        },
+        "findings": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "repository",
+              "detail"
+            ],
+            "properties": {
+              "repository": {
+                "$ref": "#/$defs/repositoryName"
+              },
+              "detail": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          },
+          "uniqueItems": false
+        }
+      }
+    },
+    "approval_requestPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "reason"
+      ],
+      "properties": {
+        "scope": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "approvalPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision",
+        "scope"
+      ],
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "granted",
+            "denied"
+          ]
+        },
+        "scope": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "handoffPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "pending",
+        "receipt_checkpoint"
+      ],
+      "properties": {
+        "summary": {
+          "$ref": "#/$defs/text"
+        },
+        "pending": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "receipt_checkpoint": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "key",
+            "sha256"
+          ],
+          "properties": {
+            "key": {
+              "$ref": "#/$defs/token"
+            },
+            "sha256": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        }
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol_version",
+    "message_id",
+    "task_id",
+    "type",
+    "sender",
+    "recipient",
+    "repositories",
+    "payload"
+  ],
+  "properties": {
+    "protocol_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "message_id": {
+      "$ref": "#/$defs/messageId"
+    },
+    "task_id": {
+      "$ref": "#/$defs/token"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "assignment",
+        "result",
+        "status",
+        "question",
+        "blocker",
+        "review",
+        "approval_request",
+        "approval",
+        "handoff"
+      ]
+    },
+    "sender": {
+      "$ref": "#/$defs/role"
+    },
+    "recipient": {
+      "$ref": "#/$defs/role"
+    },
+    "repositories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/repository"
+      },
+      "uniqueItems": false
+    },
+    "payload": {
+      "type": "object"
+    },
+    "reply_to": {
+      "$ref": "#/$defs/messageId"
+    },
+    "depends_on": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/messageId"
+      },
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "uniqueItems": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "assignment"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/assignmentPayload"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "result"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/resultPayload"
+          }
+        },
+        "required": [
+          "reply_to"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "status"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/statusPayload"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "question"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/questionPayload"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "blocker"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/blockerPayload"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "review"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/reviewPayload"
+          },
+          "repositories": {
+            "items": {
+              "required": [
+                "expected_target_sha"
+              ]
+            }
+          },
+          "sender": {
+            "const": "reviewer"
+          }
+        },
+        "required": [
+          "reply_to"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "approval_request"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/approval_requestPayload"
+          },
+          "repositories": {
+            "items": {
+              "required": [
+                "expected_target_sha"
+              ]
+            }
+          },
+          "sender": {
+            "type": "string",
+            "enum": [
+              "reviewer",
+              "developer",
+              "tester"
+            ]
+          },
+          "recipient": {
+            "const": "owner"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "approval"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/approvalPayload"
+          },
+          "repositories": {
+            "items": {
+              "required": [
+                "expected_target_sha"
+              ]
+            }
+          },
+          "sender": {
+            "const": "owner"
+          },
+          "recipient": {
+            "type": "string",
+            "enum": [
+              "reviewer",
+              "developer",
+              "tester"
+            ]
+          }
+        },
+        "required": [
+          "reply_to"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "handoff"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/handoffPayload"
+          }
+        }
+      }
+    }
+  ]
+}
