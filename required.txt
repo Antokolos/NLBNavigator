@@ -1,0 +1,17 @@
+REVIEW_REPORT.md
+HANDOFF.md
+metadata.json
+integrity.json
+observations.json
+sdl-excerpt.jsonl
+sdl-playthrough-excerpt.log
+instead-excerpt.tsv
+source-sizes.tsv
+refs.txt
+exit-codes.tsv
+extract.py
+extraction.stdout
+README.md
+required.txt
+evidence-bytes.py
+SHA256SUMS.txt

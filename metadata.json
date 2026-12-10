@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "issue": 28,
+  "phase": "P2-02",
+  "role": "Тестировщик NLBNavigator v2",
+  "base": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+  "matrix_evidence": "c3c6fc9aa996971fc3c9713d79fec053d70ed977",
+  "original_runtime_evidence": "300cc5a4b0598757420a156e2c964ee87f2ab18b",
+  "archived_sdl_head": "7c67fc5cd3c2befbbde1be1018539bd39bed5849",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "p2_01_context_evidence": "b29f8e4e0203a7a79aa231240bda1127b7bc82c8",
+  "scenario": "wolfman-forest-wolfiness-two-right",
+  "scope": "existing archival logs and static source inspection",
+  "proposed_evidence_branch": "evidence/issue-28-p2-02-page16-return-6320d47",
+  "review_pending": true
+}

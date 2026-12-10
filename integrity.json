@@ -1,0 +1,161 @@
+{
+  "base": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+  "book_file_values": {
+    "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/8bee9a84-d4f6-4ccd-857e-873bd07eb922/links/8c641e8f-9d6b-4d0d-8551-1092f4fe3808/target": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+    "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/8bee9a84-d4f6-4ccd-857e-873bd07eb922/links/8c641e8f-9d6b-4d0d-8551-1092f4fe3808/text/ru": "Направо",
+    "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/8bee9a84-d4f6-4ccd-857e-873bd07eb922/links/93a2e5c6-177f-4c0d-8437-a6691403960b/target": "67573c54-0976-4a54-a3c9-f70696f5feae",
+    "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/8bee9a84-d4f6-4ccd-857e-873bd07eb922/links/93a2e5c6-177f-4c0d-8437-a6691403960b/text/ru": "Налево",
+    "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/8bee9a84-d4f6-4ccd-857e-873bd07eb922/lnkorder": "93a2e5c6-177f-4c0d-8437-a6691403960b\n8c641e8f-9d6b-4d0d-8551-1092f4fe3808",
+    "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/8bee9a84-d4f6-4ccd-857e-873bd07eb922/module/pages/3792ac23-4da9-4539-a393-95780a98771a/use_mpl": "true",
+    "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/f293bb53-86f5-4600-ac29-3b60e8da760e/autotrav": "true",
+    "pages/5ce20904-0ac9-422b-b8c6-ad6dbc89d981/module/pages/f293bb53-86f5-4600-ac29-3b60e8da760e/module/startpoint": "e10b657b-d06c-4b34-be66-a7322266755c"
+  },
+  "excerpts": {
+    "instead-excerpt.tsv": "catalog-runtime/wolfman-forest-wolfiness-two-right/instead/instead-state.tsv#L1 and #L347-L357",
+    "sdl-excerpt.jsonl": "indices 122–125; original anchors in observations.json",
+    "sdl-playthrough-excerpt.log": "catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/playthrough.log#L206-L224"
+  },
+  "lua": {
+    "path": "module_ru.lua",
+    "sha256": "9938d7ddfebe723e77d2d872ed869f8be7048bb3093878307ad90ccecddac5d9"
+  },
+  "matrix": {
+    "files": {
+      "SPLIT_FILES.json": {
+        "sha256": "b5f963399354ae2267a1fe8203acd36897a8c5a8941148245c2b0d15ba175c43",
+        "size": 2512,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/c3c6fc9aa996971fc3c9713d79fec053d70ed977/SPLIT_FILES.json"
+      },
+      "page-pairs.json": {
+        "expected_size_from_index": 1762547,
+        "parts": [
+          "parts/page-pairs.json/part-001.txt",
+          "parts/page-pairs.json/part-002.txt",
+          "parts/page-pairs.json/part-003.txt",
+          "parts/page-pairs.json/part-004.txt",
+          "parts/page-pairs.json/part-005.txt",
+          "parts/page-pairs.json/part-006.txt"
+        ],
+        "sha256": "63e7995e1818411a56ee0db93af4104f553a06bbfc0e219ce71d91c016d3701c",
+        "size": 1762547,
+        "split_index": "SPLIT_FILES.json"
+      },
+      "parts/page-pairs.json/part-001.txt": {
+        "sha256": "7bc413b497850214dbed49617ed793f6916e0bba442364cbb5161c73a342a36b",
+        "size": 299985,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/c3c6fc9aa996971fc3c9713d79fec053d70ed977/parts/page-pairs.json/part-001.txt"
+      },
+      "parts/page-pairs.json/part-002.txt": {
+        "sha256": "c2b8934053d97cbdc1f11c7d726e0d47342ce1c86b7986f1f981660042e605cc",
+        "size": 299983,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/c3c6fc9aa996971fc3c9713d79fec053d70ed977/parts/page-pairs.json/part-002.txt"
+      },
+      "parts/page-pairs.json/part-003.txt": {
+        "sha256": "fd5a0780c09608f13b80d274abedab19f2504a47d766d90f7f5dcf6be4c694a7",
+        "size": 299948,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/c3c6fc9aa996971fc3c9713d79fec053d70ed977/parts/page-pairs.json/part-003.txt"
+      },
+      "parts/page-pairs.json/part-004.txt": {
+        "sha256": "b56c3c0c7bb439d2d49769e27ea517f98c9f76c759dccdd20845846f865541b2",
+        "size": 299979,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/c3c6fc9aa996971fc3c9713d79fec053d70ed977/parts/page-pairs.json/part-004.txt"
+      },
+      "parts/page-pairs.json/part-005.txt": {
+        "sha256": "de5ca9407041addb81bb2afbaf1a64f659b774f7fb4b6e424ea0439689e2a861",
+        "size": 299985,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/c3c6fc9aa996971fc3c9713d79fec053d70ed977/parts/page-pairs.json/part-005.txt"
+      },
+      "parts/page-pairs.json/part-006.txt": {
+        "sha256": "c41209a65514530320ad6cfddb710bf3d7a7a9dcd3d55ca0c89c2e906a8481b0",
+        "size": 262667,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/c3c6fc9aa996971fc3c9713d79fec053d70ed977/parts/page-pairs.json/part-006.txt"
+      },
+      "transitions.json": {
+        "sha256": "f0fe09df6338d9ccddc0e1ffc32fcb21d35813f6221409e217f86b7ce0958b16",
+        "size": 242312,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/c3c6fc9aa996971fc3c9713d79fec053d70ed977/transitions.json"
+      }
+    },
+    "manifest_sha256": "d267ecd431b69ebc23b6b306e5c94c408fbc51d66c1db37b20baf7fd6041a145",
+    "sha": "c3c6fc9aa996971fc3c9713d79fec053d70ed977"
+  },
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "route_sha256": "b8c03946590c16e04895e276c3c665a5d49e865bbdc78b55d11d4ba2bfa7bc29",
+  "runner_sha256": "0c993ce827b907dfa2a25046d6ecfa483c61305cae0fd22ba579fafca943df75",
+  "runtime": {
+    "files": {
+      "catalog-runtime/wolfman-forest-wolfiness-two-right/instead/instead-state.tsv": {
+        "sha256": "1d63e974529bc69143290ff9dcfb69e6eaa7ebc4a49dc881441f2ae6d42b04e9",
+        "size": 135841,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/catalog-runtime/wolfman-forest-wolfiness-two-right/instead/instead-state.tsv"
+      },
+      "catalog-runtime/wolfman-forest-wolfiness-two-right/instead/route-report.json": {
+        "sha256": "8d526bf831c995c4751423e7e2e6821a68e484e1a23eececd8c54ebbb84e18d7",
+        "size": 303934,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/catalog-runtime/wolfman-forest-wolfiness-two-right/instead/route-report.json"
+      },
+      "catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/playthrough.log": {
+        "sha256": "b0ed5648964077b47fa3111639777a50cf7c93000fede1f65adaef1dac859f81",
+        "size": 22220,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/playthrough.log"
+      },
+      "catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/route-report.json": {
+        "sha256": "093ab882e95d70c9b13829955d6d35d664acfda4ecd92a326b6e8e67d7ece603",
+        "size": 257944,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/route-report.json"
+      },
+      "catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl": {
+        "expected_size_from_index": null,
+        "parts": [
+          "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-001.txt",
+          "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-002.txt",
+          "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-003.txt"
+        ],
+        "sha256": "c48d049e684334bd1422a2732ce58b7ab0afa7a269c74fbccece68552c7ffa54",
+        "size": 791113,
+        "split_index": "large-text-parts/index.json"
+      },
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-001.txt": {
+        "sha256": "979541e6a936c776c990a96c3f61c8170c1319bc827c51226a7a981aa9cd910c",
+        "size": 294494,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-001.txt"
+      },
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-002.txt": {
+        "sha256": "c8a3ef8df8cc8f549592d0ae4a103e82378cbafa8ff16f5a658b6af575f8e669",
+        "size": 293836,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-002.txt"
+      },
+      "large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-003.txt": {
+        "sha256": "ad3daaceeb69aad5277b70cfadcc199cf60e77af2ce8ded56e0a7f9ccd05bb53",
+        "size": 202783,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/large-text-parts/catalog-runtime/wolfman-forest-wolfiness-two-right/nlbnavigator/state-log.jsonl/part-003.txt"
+      },
+      "large-text-parts/index.json": {
+        "sha256": "0565ca9194492bc6c41945e01969a11139c53ad761d94a9cc53c465530635e67",
+        "size": 13074,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/large-text-parts/index.json"
+      },
+      "metadata.json": {
+        "sha256": "30d9944f54cab080f430e5489c4b7de76e5c5ac0c1f9af400286e58d9b41f971",
+        "size": 5716,
+        "url": "https://github.com/Antokolos/NLBNavigator/blob/300cc5a4b0598757420a156e2c964ee87f2ab18b/metadata.json"
+      }
+    },
+    "manifest_sha256": "c61ef6c338bf98636a6c692c6e48039526083156e1354a972721a1d17ca2bac3",
+    "sha": "300cc5a4b0598757420a156e2c964ee87f2ab18b",
+    "tested_navigator": "7c67fc5cd3c2befbbde1be1018539bd39bed5849"
+  }
+}
