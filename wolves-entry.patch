@@ -1,0 +1,390 @@
+From 1bb09eae84159944b37fc343814ee5ba89fe36a9 Mon Sep 17 00:00:00 2001
+From: NLB Developer <nlb-developer@users.noreply.github.com>
+Date: Fri, 11 Dec 2026 00:26:57 +0600
+Subject: [PATCH] =?UTF-8?q?=D0=97=D0=B0=D0=BF=D0=B8=D1=81=D0=B0=D1=82?=
+ =?UTF-8?q?=D1=8C=20=D1=83=D1=81=D0=BF=D0=B5=D1=88=D0=BD=D1=8B=D0=B9=20?=
+ =?UTF-8?q?=D0=B0=D0=B2=D1=82=D0=BE=D0=B2=D1=85=D0=BE=D0=B4=20WolvesDlg=20?=
+ =?UTF-8?q?=D0=B2=20=D0=BB=D0=BE=D0=BA=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=D1=85?=
+ =?UTF-8?q?=20=D1=82=D1=80=D0=B0=D1=81=D1=81=D0=B0=D1=85?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Отдельная диагностика привязывает вход к фактическому снимку команды SDL или сцены INSTEAD. Проверены парный выбор Направо и два снимка page23 в каждом движке.
+---
+ .../Private/nlb/domain/PlayerEngine.cpp       |   7 +
+ .../Public/nlb/domain/PlayerEngine.h          |   5 +
+ Source/NLBSdl/SdlPlayer.cpp                   |  63 +++++++-
+ Source/NLBSdl/SdlPlayer.h                     |   3 +
+ tests/differential/instead_trace.lua          | 137 +++++++++++++++++-
+ 5 files changed, 205 insertions(+), 10 deletions(-)
+
+diff --git a/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp b/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp
+index 2800fff..704bdf1 100644
+--- a/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp
++++ b/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp
+@@ -619,7 +619,14 @@ void PlayerEngine::followLink(const PlayerLink& link, bool fromPageContext) {
+     const auto gotoTarget = m_context->takeGoto();
+     // enter(s, f): f.autowired истинно, только если переход совершает сама autowired-страница
+     const bool fromAutowired = fromPageContext && page->isAutowire();
++    const int previousTransitions = m_transitions;
+     walkTo(gotoTarget ? *gotoTarget : link.target, fromAutowired);
++    // Вложенный GOTO в enterPage тоже может привести на исходную цель.
++    if (m_autoTraverseObserver && fromPageContext && link.autoFlag && link.kind == LinkKind::Traverse
++        && !gotoTarget && m_transitions == previousTransitions + 1
++        && m_page && m_page != page && m_page->getId() == link.target) {
++        m_autoTraverseObserver(page->getId(), m_page->getId());
++    }
+ }
+ 
+ // ============================================================================ переходы
+diff --git a/Source/NLBReader/Public/nlb/domain/PlayerEngine.h b/Source/NLBReader/Public/nlb/domain/PlayerEngine.h
+index c46d310..b4fbc1a 100644
+--- a/Source/NLBReader/Public/nlb/domain/PlayerEngine.h
++++ b/Source/NLBReader/Public/nlb/domain/PlayerEngine.h
+@@ -146,6 +146,10 @@ public:
+         std::string returnPageId;  ///< страница, на которую вернётся новелла
+     };
+     /// Какие имена считаются внешними играми; по умолчанию — никакие (будет предупреждение)
++    // Диагностика успешного автоматического входа в модуль.
++    void setAutoTraverseObserver(std::function<void(const std::string&, const std::string&)> observer) {
++        m_autoTraverseObserver = std::move(observer);
++    }
+     void setExternalGameFilter(std::function<bool(const std::string&)> isExternalGame);
+     const std::optional<ExternalGame>& externalGame() const { return m_externalGame; }
+     /// Завершить внешнюю игру: как walk(_returnto) в INSTEAD — возврат на страницу вызова
+@@ -393,6 +397,7 @@ private:
+     /// Ставит игру в состояние из проверенного сохранения (или снимка) и показывает страницу
+     void applySave(const std::vector<std::vector<std::string>>& records);
+     std::function<bool(const std::string&)> m_isExternalGame;
++    std::function<void(const std::string&, const std::string&)> m_autoTraverseObserver;
+     void startPendingExternalGame();
+     Placement objPlacement(const std::string& instanceId) const;
+     /// Показанные картинки: страницы (ключ — id страницы) и объектов на ней
+diff --git a/Source/NLBSdl/SdlPlayer.cpp b/Source/NLBSdl/SdlPlayer.cpp
+index b6eb5d9..9996c79 100644
+--- a/Source/NLBSdl/SdlPlayer.cpp
++++ b/Source/NLBSdl/SdlPlayer.cpp
+@@ -8,6 +8,9 @@
+ #include <algorithm>
+ #include <cmath>
+ #include <cstdio>
++#include <cstdlib>
++#include <filesystem>
++#include <utility>
+ #include <fstream>
+ #include <iostream>
+ 
+@@ -22,6 +25,9 @@ using namespace nlb::presentation;
+ 
+ namespace {
+ 
++constexpr char wolvesContainer[] = "f293bb53-86f5-4600-ac29-3b60e8da760e";
++constexpr char wolvesEntryPage[] = "e10b657b-d06c-4b34-be66-a7322266755c";
++
+ /// Шрифт по умолчанию: свой каталог fonts/, затем системные шрифты с кириллицей
+ std::string findFont(const std::string& bookPath) {
+     std::vector<std::string> candidates;
+@@ -549,6 +555,14 @@ bool SdlPlayer::saveScreenshot(const std::string& path) {
+ }
+ 
+ bool SdlPlayer::scriptCommand(const std::string& line) {
++    struct CommandEntries {
++        size_t count = 0;
++        size_t*& active;
++        size_t* parent;
++        explicit CommandEntries(size_t*& slot) : active(slot), parent(std::exchange(slot, &count)) {}
++        ~CommandEntries() { active = parent; }
++    } entries(m_scriptEntryCount);
++
+     auto starts = [&](const char* p) { return line.rfind(p, 0) == 0; };
+     PlayerEngine& engine = m_session->engine();
+     auto findObj = [&](const std::vector<PlayerEngine::ObjectView>& list, const std::string& label) {
+@@ -728,7 +742,9 @@ bool SdlPlayer::scriptCommand(const std::string& line) {
+         m_screen->afterCommand();
+     }
+     std::cout << (ok ? "" : "[НЕ ВЫПОЛНЕНО] ") << line << std::endl;
+-    writeState(++m_commandIndex, line, ok);
++    const size_t index = ++m_commandIndex;
++    if (entries.count) writeAutoEntries(index, entries.count);
++    writeState(index, line, ok);
+     return ok;
+ }
+ 
+@@ -785,11 +801,48 @@ void SdlPlayer::writeState(size_t index, const std::string& command, bool ok) {
+     r += "},\"model\":" + json::screenModel(screen) + "}";
+     m_stateLog << r << '\n';
+     m_stateLog.flush();
++    if (m_autoEntryLog.is_open() && !m_stateLog) {
++        throw std::ios_base::failure("Не записан снимок --state-log");
++    }
++}
++
++void SdlPlayer::writeAutoEntries(size_t index, size_t count) {
++    const auto ref = json::str("sdl:index:" + std::to_string(index));
++    const auto source = json::str(wolvesContainer);
++    const auto target = json::str(wolvesEntryPage);
++    const auto edge = json::str(std::string("enter:") + wolvesContainer);
++    for (size_t i = 0; i < count; ++i) {
++        m_autoEntryLog << "{\"event\":\"edge_followed\",\"input_ref\":" << ref
++                       << ",\"edge_id\":" << edge << ",\"source_page\":" << source
++                       << ",\"target_page\":" << target << ",\"trigger\":\"auto\"}\n";
++    }
++    m_autoEntryLog.flush();
++    if (!m_autoEntryLog) throw std::ios_base::failure("Не записан edge_followed");
++    m_autoEntryLog << "{\"event\":\"snapshot_begin\",\"input_ref\":" << ref << "}\n";
++    m_autoEntryLog.flush();
++    if (!m_autoEntryLog) throw std::ios_base::failure("Не записан snapshot_begin");
+ }
+ 
+-bool SdlPlayer::runScript() {
++bool SdlPlayer::runScript() try {
+     std::ifstream in(FileUtils::nativePath(m_options.scriptPath));
+     if (!in) { std::cerr << "Нет сценария: " << m_options.scriptPath << std::endl; return false; }
++    const char* entryPath = std::getenv("NLB_TEST_SDL_AUTO_ENTRY_LOG");
++    if (entryPath && *entryPath) {
++        const auto destination = std::filesystem::path(FileUtils::nativePath(entryPath));
++        const auto snapshot = std::filesystem::path(FileUtils::nativePath(m_options.stateLogPath));
++        if (snapshot.empty() || std::filesystem::exists(std::filesystem::symlink_status(destination))
++            || std::filesystem::weakly_canonical(destination) == std::filesystem::weakly_canonical(snapshot)) {
++            std::cerr << "Для NLB_TEST_SDL_AUTO_ENTRY_LOG нужен новый отдельный файл и --state-log\n";
++            return false;
++        }
++        m_autoEntryLog.open(destination, std::ios::binary);
++        if (!m_autoEntryLog) throw std::ios_base::failure("Не открыть NLB_TEST_SDL_AUTO_ENTRY_LOG");
++        m_session->engine().setAutoTraverseObserver([this](const std::string& source, const std::string& target) {
++            if (m_scriptEntryCount && source == wolvesContainer && target == wolvesEntryPage) {
++                ++*m_scriptEntryCount;
++            }
++        });
++    }
+     if (!m_options.stateLogPath.empty()) {
+         m_stateLog.open(FileUtils::nativePath(m_options.stateLogPath), std::ios::binary | std::ios::trunc);
+         // запрошенный снимок не пишется — сценарий не выполняется: иначе тест прошёл бы без
+@@ -809,4 +862,10 @@ bool SdlPlayer::runScript() {
+         if (m_screen->quitRequested()) { std::cout << "ВЫХОД" << std::endl; break; }
+     }
+     return all;
++} catch (const std::ios_base::failure& error) {
++    std::cerr << error.what() << '\n';
++    return false;
++} catch (const std::filesystem::filesystem_error& error) {
++    std::cerr << error.what() << '\n';
++    return false;
+ }
+diff --git a/Source/NLBSdl/SdlPlayer.h b/Source/NLBSdl/SdlPlayer.h
+index 92c2f05..462c012 100644
+--- a/Source/NLBSdl/SdlPlayer.h
++++ b/Source/NLBSdl/SdlPlayer.h
+@@ -96,6 +96,9 @@ private:
+     /// Строка --state-log после команды сценария (index — номер команды, с 1; 0 — начало)
+     void writeState(size_t index, const std::string& command, bool ok);
+     std::ofstream m_stateLog;
++    std::ofstream m_autoEntryLog;
++    size_t* m_scriptEntryCount = nullptr;
++    void writeAutoEntries(size_t index, size_t count);
+     size_t m_commandIndex = 0;
+     bool saveScreenshot(const std::string& path);
+ 
+diff --git a/tests/differential/instead_trace.lua b/tests/differential/instead_trace.lua
+index 30fd1c4..5374da6 100644
+--- a/tests/differential/instead_trace.lua
++++ b/tests/differential/instead_trace.lua
+@@ -52,6 +52,46 @@ if state.path ~= trace_path then
+     state.path, state.sequence = trace_path, last_seq
+ end
+ 
++-- Узкая диагностика P2-02. Отдельный новый файл на процесс, вне профиля игры.
++local entry_path = os.getenv("NLB_TEST_INSTEAD_AUTO_ENTRY_LOG")
++local wolves_id = "f293bb53-86f5-4600-ac29-3b60e8da760e"
++local target_id = "e10b657b-d06c-4b34-be66-a7322266755c"
++local wolves, target, page16_choices
++if entry_path and entry_path ~= "" then
++    wolves = rawget(_G, "v_f293bb53_86f5_4600_ac29_3b60e8da760e")
++    target = rawget(_G, "v_e10b657b_d06c_4b34_be66_a7322266755c")
++    page16_choices = rawget(_G, "v_3792ac23_4da9_4539_a393_95780a98771a_choices")
++    assert(wolves and target and page16_choices, "P2-02: не найдены комнаты закреплённого экспорта")
++    if state.entry_path ~= entry_path then
++        local existing = io.open(entry_path, "rb")
++        if existing then
++            existing:close()
++            error("P2-02: для событий нужен новый отдельный файл")
++        end
++        local file = assert(io.open(entry_path, "wb"))
++        assert(file:close())
++        state.entry_path = entry_path
++    end
++else
++    entry_path = nil
++end
++
++local function entry_line(line)
++    assert(append_line(entry_path, line), "P2-02: не записана диагностика автовхода")
++end
++
++local function write_entries(frame, kind, sequence)
++    if not frame or frame.entries == 0 then return end
++    assert(kind == "scene", "P2-02: у выбора с автовходом отсутствует итоговая сцена")
++    local ref = '"instead:seq:' .. sequence .. '"'
++    for _ = 1, frame.entries do
++        entry_line('{"event":"edge_followed","input_ref":' .. ref
++            .. ',"edge_id":"enter:' .. wolves_id .. '","source_page":"' .. wolves_id
++            .. '","target_page":"' .. target_id .. '","trigger":"auto"}')
++    end
++    entry_line('{"event":"snapshot_begin","input_ref":' .. ref .. '}')
++end
++
+ -- Состояние отрисовки публикуется отдельно от семантических строк и seq.
+ -- Проверка только читает флаги экспорта и никогда не завершает анимацию.
+ local readiness_path = os.getenv("NLB_TEST_READINESS")
+@@ -101,7 +141,9 @@ local function split_location_id(name)
+     return "", false
+ end
+ 
+-local function snapshot(command, kind, arguments, rendered, room_text, action_text, objects_text, player_text)
++local function snapshot(command, kind, arguments, rendered, room_text, action_text, objects_text, player_text, frame)
++    local sequence = state.sequence + 1
++    write_entries(frame, kind, sequence)
+     local location = safe_value(function() return nlb:curloc() end)
+     local room = safe_value(function() return here() end)
+     local location_name = location and id_by_object[location] or ""
+@@ -169,7 +211,6 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
+         more = not pg._last
+     end
+ 
+-    local sequence = state.sequence + 1
+     local fields = {
+         sequence, kind, command, arguments, rendered, page_id, location_name, room_name,
+         screen_kind, page_name, background, portion_index, portion_count, more,
+@@ -182,6 +223,8 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
+     if append_line(state.path, table.concat(encoded, "\t")) then
+         state.sequence = sequence
+         if kind == "scene" then state.last_scene = sequence end
++    elseif entry_path then
++        error("P2-02: не записана строка основной трассы")
+     end
+ end
+ 
+@@ -201,8 +244,9 @@ local function record(...)
+     if current and current.snapshot then current.snapshot(...) end
+ end
+ 
+-local function install(key, make_wrapper)
+-    local original = iface[key]
++local function install(key, make_wrapper, owner)
++    owner = owner or iface
++    local original = owner[key]
+     if type(original) ~= "function" then
+         state.active[key] = nil
+         return
+@@ -211,9 +255,78 @@ local function install(key, make_wrapper)
+         local wrapper
+         wrapper = make_wrapper(original, function() return is_active(key, wrapper) end)
+         state.wrapped[wrapper] = true
+-        iface[key] = wrapper
++        owner[key] = wrapper
+     end
+-    state.active[key] = iface[key]
++    state.active[key] = owner[key]
++end
++
++-- При ошибке восстанавливаем область вызова и передаём исходную ошибку.
++local function scoped(key, value, fn, ...)
++    local previous = state[key]
++    state[key] = value
++    local result = pack(pcall(fn, ...))
++    state[key] = previous
++    if not result[1] then error(result[2], 0) end
++    return unpack_values(result, 2, result.n)
++end
++
++if entry_path then
++    install("autos", function(original, active)
++        return function(self, ...)
++            if not active() or self ~= wolves then return original(self, ...) end
++            return scoped("wolves_autos", self, original, self, ...)
++        end
++    end, wolves)
++
++    install("go", function(original, active)
++        return function(player, destination, ...)
++            local probe = active() and state.wolves_walk
++            if probe then
++                probe.calls = probe.calls + 1
++                if probe.calls == 1 then probe.destination = stead.ref(destination) end
++            end
++            return original(player, destination, ...)
++        end
++    end, stead)
++
++    install("enter", function(original, active)
++        return function(self, ...)
++            local probe = active() and state.wolves_walk
++            local result = pack(original(self, ...))
++            if probe and self == target then
++                probe.enters = probe.enters + 1
++                -- Условие отказа в активном stead2/walk.lua для API 2.3.0.
++                probe.rejected = result[2] == false or (result[1] == false and result[2] == nil)
++            end
++            return unpack_values(result, 1, result.n)
++        end
++    end, target)
++
++    install("nlbwalk", function(original, active)
++        return function(self, source, destination, technical, ...)
++            if not active() or state.wolves_autos ~= wolves or self ~= nlb
++                or source ~= wolves or destination ~= target or technical ~= true then
++                return original(self, source, destination, technical, ...)
++            end
++            if state.wolves_walk then
++                -- Сохраняем внешний probe, чтобы вложенный stead.go был виден.
++                return original(self, source, destination, technical, ...)
++            end
++            local before = stead.here()
++            local probe = { calls = 0, enters = 0 }
++            local result = pack(scoped("wolves_walk", probe, original, self, source, destination, technical, ...))
++            if before == wolves and stead.here() == target and probe.calls == 1
++                and probe.destination == target and probe.enters == 1 and not probe.rejected then
++                local frame = state.choice_command
++                if frame then
++                    frame.entries = frame.entries + 1
++                else
++                    entry_line('{"event":"edge_attribution_gap","edge_id":"enter:' .. wolves_id .. '"}')
++                end
++            end
++            return unpack_values(result, 1, result.n)
++        end
++    end, nlb)
+ end
+ 
+ -- iface.fmt остаётся диагностическим источником для STANDARD.
+@@ -235,8 +348,16 @@ install("cmd", function(original, active)
+     return function(self, command, ...)
+         local log = active()
+         local arguments = pack(...)
+-        local returns = pack(original(self, command, ...))
+         local command_name = tostring(command)
++        local frame, returns
++        if log and entry_path then
++            if command_name:match("^act%s+0*2$") and stead.here() == page16_choices then
++                frame = { entries = 0 }
++            end
++            returns = pack(scoped("choice_command", frame, original, self, command, ...))
++        else
++            returns = pack(original(self, command, ...))
++        end
+         if log and command_name ~= "user_timer" then
+             local result = returns[1]
+             local kind = command_name == "inv" and "inventory"
+@@ -245,7 +366,7 @@ install("cmd", function(original, active)
+                 or "event"
+             local argument_text = {}
+             for index = 1, arguments.n do argument_text[index] = tostring(arguments[index]) end
+-            record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil)
++            record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil, frame)
+         end
+         local current = rawget(_G, "__nlb_trace_state")
+         if log and current and current.report_readiness then current.report_readiness() end
+-- 
+2.56.1
+

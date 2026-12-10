@@ -1,0 +1,4 @@
+historical rows: 151 automatic entry not observed
+historical rows: 431 automatic entry not observed
+c48d049e684334bd1422a2732ce58b7ab0afa7a269c74fbccece68552c7ffa54  ../historical/state-log.jsonl
+1d63e974529bc69143290ff9dcfb69e6eaa7ebc4a49dc881441f2ae6d42b04e9  ../historical/instead-state.tsv

@@ -1,0 +1,6 @@
++ timeout 210 xvfb-run -a -s '-screen 0 1920x1080x24' -e /dev/shm/nlb-wolves.5qPA2Ewt/evidence/sdl.xvfb.log dbus-run-session -- python3 tests/differential/run_route.py --runtime nlbnavigator --player /dev/shm/nlb-wolves.5qPA2Ewt/build/nlb_sdl --book /workspace/nlb-cloud/v1/test-data/wolfman --theme /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default --route /dev/shm/nlb-wolves.5qPA2Ewt/evidence/route.json --output /dev/shm/nlb-wolves.5qPA2Ewt/evidence/sdl --base-theme /workspace/nlb-cloud/v1/test-data/instead/themes/default --timeout 190
+[ERROR] /dev/shm/nlb-wolves.5qPA2Ewt/evidence/route.json: p2-redraw-1: portion_index=0 после 0; индекс должен строго увеличиваться; /dev/shm/nlb-wolves.5qPA2Ewt/evidence/route.json: p2-redraw-1: instead_portion_index=0 после 0; индекс должен строго увеличиваться; /dev/shm/nlb-wolves.5qPA2Ewt/evidence/route.json: p2-redraw-2: portion_index=0 после 0; индекс должен строго увеличиваться; /dev/shm/nlb-wolves.5qPA2Ewt/evidence/route.json: p2-redraw-2: instead_portion_index=0 после 0; индекс должен строго увеличиваться
++ result=1
++ echo exit=1
+exit=1
++ exit 1

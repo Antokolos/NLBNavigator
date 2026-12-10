@@ -1,0 +1,13 @@
++ timeout 210 xvfb-run -a -s '-screen 0 1920x1080x24' -e /dev/shm/nlb-wolves.5qPA2Ewt/evidence/instead.xvfb.log dbus-run-session -- python3 tests/differential/run_route.py --runtime instead --game /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn --instead-binary /workspace/nlb-cloud/v1/instead/bin/sdl-instead --route /dev/shm/nlb-wolves.5qPA2Ewt/evidence/route.json --output /dev/shm/nlb-wolves.5qPA2Ewt/evidence/instead --base-theme /workspace/nlb-cloud/v1/test-data/instead/themes/default --timeout 190
+[INSTEAD] starting step 1/30: title
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: sending SIGTERM to process group 57091
+[INSTEAD] cleanup player: exited after SIGTERM with status 0
+[INSTEAD] cleanup openbox: sending SIGTERM to process group 57051
+[INSTEAD] cleanup openbox: exited after SIGTERM with status 0
+[INSTEAD] cleanup: process logs closed
+[ERROR] INSTEAD не завершил отрисовку сцены seq=0
++ result=1
++ echo exit=1
+exit=1
++ exit 1

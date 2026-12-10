@@ -1,0 +1,8 @@
++ export NLB_TEST_SDL_AUTO_ENTRY_LOG=/dev/shm/nlb-wolves.5qPA2Ewt/write-check/no-such-dir/events.jsonl
++ NLB_TEST_SDL_AUTO_ENTRY_LOG=/dev/shm/nlb-wolves.5qPA2Ewt/write-check/no-such-dir/events.jsonl
++ xvfb-run -a /dev/shm/nlb-wolves.5qPA2Ewt/build/nlb_sdl /workspace/nlb-cloud/v1/test-data/wolfman explore vn --no-sound --theme /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default --base-theme /workspace/nlb-cloud/v1/test-data/instead/themes/default --lang ru --window 1920x1080 --script /dev/shm/nlb-wolves.5qPA2Ewt/write-check/route.script --state-log /dev/shm/nlb-wolves.5qPA2Ewt/write-check/state-log.jsonl
+Оформление: тема игры: /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default; базовая тема: /workspace/nlb-cloud/v1/test-data/instead/themes/default; фон страниц STANDARD (gfx/bg.jpg): /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default/gfx/bg.jpg; scr.gfx.bg: нет; шрифт текста: /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default/fonts/sans.ttf; щелчок (snd.click): /workspace/nlb-cloud/v1/test-data/instead/themes/default/click.wav
+Не открыть NLB_TEST_SDL_AUTO_ENTRY_LOG: iostream error
++ result=2
++ set +x
+exit=2

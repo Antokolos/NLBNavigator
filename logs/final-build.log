@@ -1,0 +1,177 @@
+[1/3] Building CXX object CMakeFiles/NLBReader.dir/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp.o
+In file included from /dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/thirdparty/cparse/shunting-yard.h:180,
+                 from /dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Public/nlb/domain/PlayerContext.h:13,
+                 from /dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Public/nlb/domain/PlayerEngine.h:16,
+                 from /dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/thirdparty/cparse/./containers.h: In copy constructor ‘cparse::TokenMap::TokenMap(const cparse::TokenMap&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/thirdparty/cparse/./containers.h:105:3: warning: base class ‘struct cparse::Iterable’ should be explicitly initialized in the copy constructor [-Wextra]
+  105 |   TokenMap(const TokenMap& other) : Container(other) {
+      |   ^~~~~~~~
+In file included from /dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:13:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBConsistencyException::NLBConsistencyException(const std::string&, const std::string&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:10:86: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   10 |     explicit NLBConsistencyException(const std::string& message1, const std::string& message2)
+      |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBExportException::NLBExportException(const std::string&, const std::string&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:18:81: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   18 |     explicit NLBExportException(const std::string& message1, const std::string& message2)
+      |                                                              ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBIOException::NLBIOException(const std::string&, const std::string&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:26:77: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   26 |     explicit NLBIOException(const std::string& message1, const std::string& message2)
+      |                                                          ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBVCSException::NLBVCSException(const std::string&, const std::string&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:34:78: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   34 |     explicit NLBVCSException(const std::string& message1, const std::string& message2)
+      |                                                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘NLBFileManipulationException::NLBFileManipulationException(const std::string&, const std::string&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:42:91: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   42 |     explicit NLBFileManipulationException(const std::string& message1, const std::string& message2)
+      |                                                                        ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h: In constructor ‘DecisionException::DecisionException(const std::string&, const std::string&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBCore/Public/nlb/exception/NLBExceptions.h:50:80: warning: unused parameter ‘message2’ [-Wunused-parameter]
+   50 |     explicit DecisionException(const std::string& message1, const std::string& message2)
+      |                                                             ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::restart()’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:158:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  158 |         m_events.push_back({Event::Kind::Music, ""});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:158:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:158:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::walkTo(const std::string&, bool)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:637:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  637 |         m_events.push_back({Event::Kind::Info, "Страница не найдена: " + pageId});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:637:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:637:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::applySave(const std::vector<std::vector<std::__cxx11::basic_string<char> > >&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:958:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  958 |         m_events.push_back({Event::Kind::Music, music});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:958:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:958:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:965:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  965 |         m_events.push_back({Event::Kind::ExternalGame, m_externalGame->name});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:965:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:965:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:967:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+  967 |         m_events.push_back({Event::Kind::Finish, ""});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:967:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:967:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::refreshSceneImages()’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1012:31: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+ 1012 |             m_events.push_back({kind, image->text, image->frames, ""});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1012:31: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::settle(bool)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1058:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1058 |         m_events.push_back({Event::Kind::Finish, ""});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1058:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1058:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::startPendingExternalGame()’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1072:23: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1072 |     m_events.push_back({Event::Kind::ExternalGame, m_externalGame->name});
+      |     ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1072:23: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1072:23: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::renderPage()’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1179:55: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1179 |         if (!trim(caption).empty()) m_events.push_back({Event::Kind::PageCaption, caption});
+      |                                     ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1179:55: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1179:55: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1183:27: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1183 |         m_events.push_back({Event::Kind::PageText, text});
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1183:27: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1183:27: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1196:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1196 |         if (!trim(dsc).empty()) m_events.push_back({Event::Kind::ObjectText, dsc});
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1196:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1196:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1202:31: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1202 |             m_events.push_back({Event::Kind::AltText, displayText(m_interpreter->expandText(link.altText))});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1202:31: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1202:31: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1212:35: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1212 |                 m_events.push_back({Event::Kind::Text, text});
+      |                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1212:35: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1212:35: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1219:31: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1219 |             m_events.push_back({Event::Kind::Info, item.text});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1219:31: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1219:31: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1225:56: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1225 |             Event e{Event::Kind::Achievement, item.text};
+      |                                                        ^
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1225:56: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1225:56: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::flushOutput(bool)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1241:35: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1241 |                 m_events.push_back({Event::Kind::Text, text});
+      |                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1241:35: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1241:35: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1250:31: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1250 |             m_events.push_back({Event::Kind::Info, item.text});
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1250:31: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1250:31: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1256:56: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1256 |             Event e{Event::Kind::Achievement, item.text};
+      |                                                        ^
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1256:56: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1256:56: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘void PlayerEngine::appendMediaEvents(const std::vector<PlayerContext::OutputItem>&)’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1268:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1268 |             case OK::Image:     m_events.push_back({Event::Kind::Image, item.text}); break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1268:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1268:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1269:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1269 |             case OK::Animation: m_events.push_back({Event::Kind::Animation, item.text, item.frames}); break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1269:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1269:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1270:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1270 |             case OK::Sound:     m_events.push_back({Event::Kind::Sound, item.text}); break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1270:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1270:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1271:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1271 |             case OK::Voice:     m_events.push_back({Event::Kind::Voice, item.text}); break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1271:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1271:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1272:51: warning: missing initializer for member ‘PlayerEngine::Event::id’ [-Wmissing-field-initializers]
+ 1272 |             case OK::Music:     m_events.push_back({Event::Kind::Music, item.text}); m_currentMusic = item.text; break;
+      |                                 ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1272:51: warning: missing initializer for member ‘PlayerEngine::Event::subject’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1272:51: warning: missing initializer for member ‘PlayerEngine::Event::position’ [-Wmissing-field-initializers]
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘std::vector<nlb::presentation::Paragraph> PlayerEngine::objectsText(const std::vector<std::__cxx11::basic_string<char> >&) const’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1366:42: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1366 |         else result.back().runs.push_back({TextRun::Kind::Plain, " ", ""});
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘PlayerEngine::PageView PlayerEngine::view() const’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1583:97: warning: missing initializer for member ‘PlayerEngine::ObjectView::placement’ [-Wmissing-field-initializers]
+ 1583 |             ObjectView view{instanceId, label, obj->isTakable(), active, objPosition(instanceId)};
+      |                                                                                                 ^
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1598:34: warning: missing initializer for member ‘PlayerEngine::ObjectView::placement’ [-Wmissing-field-initializers]
+ 1598 |             v.inventory.push_back({instanceId, objDisp(instanceId), false, active, objPosition(instanceId)});
+      |             ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp: In member function ‘std::vector<nlb::presentation::TextRun> PlayerEngine::textRuns(const std::string&, const std::string&) const’:
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1815:27: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1815 |             runs.push_back({nlb::presentation::TextRun::Kind::Plain, text.substr(pos), ""});
+      |             ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/dev/shm/nlb-wolves.5qPA2Ewt/repo/Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp:1818:39: warning: missing initializer for member ‘nlb::presentation::TextRun::image’ [-Wmissing-field-initializers]
+ 1818 |         if (open > pos) runs.push_back({nlb::presentation::TextRun::Kind::Plain, text.substr(pos, open - pos), ""});
+      |                         ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[2/3] Linking CXX static library libNLBReader.a
+[3/3] Linking CXX executable nlb_sdl

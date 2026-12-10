@@ -1,0 +1,19 @@
+base=6320d47c3ba55ffb7250af7ae80efd2c15a99871
+candidate=1bb09eae84159944b37fc343814ee5ba89fe36a9
+tree=9e4f903b4a4490a9a6ec48f62a92cdf1837ca217
+author_date=2026-12-11T00:26:57+06:00
+committer_date=2026-12-11T00:28:18+06:00
+tool: cmake version 3.31.6
+tool: c++ (Debian 14.2.0-19) 14.2.0
+tool: 3.5.2
+tool: Python 3.12.14
+recipe-ref=d0a4b7cd843dc073f4944eca404cb9cf58390f24
+256211943559cb2c47c586224aae04684fcbb18e5a6de29453f501ab5bce962b  ../build/nlb_sdl
+6118240a0e67d61c8923c9795e9b1b9c88cc504e03e9f77847252845be8c8c61  ../wolves-entry.patch
+refs: 6320d47c3ba55ffb7250af7ae80efd2c15a99871	refs/heads/main
+data: wolfman
+888b4b7a7a564693274f53341728ee9f3b4c2879
+data: instead-am_i_a_monster_vn
+0db8d2c611faa596987baaf041763ef6c9282484
+data: instead
+1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e
