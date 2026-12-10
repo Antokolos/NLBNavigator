@@ -1,0 +1,11 @@
+sdl sdl:index:124
+sdl rejected: missing or duplicate primary snapshot
+sdl rejected: SDL input mismatch
+sdl redraw evidence: ['p2-redraw-1', 'p2-redraw-2']
+instead instead:seq:355
+instead rejected: missing or duplicate primary snapshot
+instead rejected: wrong INSTEAD scene
+instead redraw evidence: ['p2-redraw-1', 'p2-redraw-2']
+nested sdl:index:98
+SDL cancellation: p2Attempt true, actual page WolvesDlg, zero events
+INSTEAD cancellation: target callback returned false, actual room WolvesDlg, zero events

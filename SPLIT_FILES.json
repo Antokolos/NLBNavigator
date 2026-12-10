@@ -1,0 +1,58 @@
+[
+  {
+    "original_path": "disabled-sdl/state-log.jsonl",
+    "bytes": 789243,
+    "sha256": "e7cf5aa529cf46e01f6b6f7241b7313be5b0092893ba9cd9e8083320a4a6bd52",
+    "parts": [
+      "parts/disabled-sdl/state-log.jsonl/part-001.txt",
+      "parts/disabled-sdl/state-log.jsonl/part-002.txt",
+      "parts/disabled-sdl/state-log.jsonl/part-003.txt"
+    ]
+  },
+  {
+    "original_path": "positive-sdl/state-log.jsonl",
+    "bytes": 697097,
+    "sha256": "c20ab0e28d2bc6171afda388133652f49948efa655c045a761331a820a6846fa",
+    "parts": [
+      "parts/positive-sdl/state-log.jsonl/part-001.txt",
+      "parts/positive-sdl/state-log.jsonl/part-002.txt",
+      "parts/positive-sdl/state-log.jsonl/part-003.txt"
+    ]
+  },
+  {
+    "original_path": "sdl-cancel/state-log.jsonl",
+    "bytes": 560379,
+    "sha256": "6f20288c0ee60487ea7640f40c26674f28e1c7d9557a16f788251371c53e8ddb",
+    "parts": [
+      "parts/sdl-cancel/state-log.jsonl/part-001.txt",
+      "parts/sdl-cancel/state-log.jsonl/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "sdl-diagnostic-write-failure/state-log.jsonl",
+    "bytes": 557213,
+    "sha256": "e28e45ed9f1465a6efff608ccad8e98921234edf6110a6da1e63b09abfcb2dc2",
+    "parts": [
+      "parts/sdl-diagnostic-write-failure/state-log.jsonl/part-001.txt",
+      "parts/sdl-diagnostic-write-failure/state-log.jsonl/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "sdl-nested/state-log.jsonl",
+    "bytes": 562301,
+    "sha256": "49d697cbb2569996065e42ccc078fe4aa88fe4e04314631129c66a675c460d62",
+    "parts": [
+      "parts/sdl-nested/state-log.jsonl/part-001.txt",
+      "parts/sdl-nested/state-log.jsonl/part-002.txt"
+    ]
+  },
+  {
+    "original_path": "sdl-nested-diagnostic-failure/state-log.jsonl",
+    "bytes": 557213,
+    "sha256": "e28e45ed9f1465a6efff608ccad8e98921234edf6110a6da1e63b09abfcb2dc2",
+    "parts": [
+      "parts/sdl-nested-diagnostic-failure/state-log.jsonl/part-001.txt",
+      "parts/sdl-nested-diagnostic-failure/state-log.jsonl/part-002.txt"
+    ]
+  }
+]

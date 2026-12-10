@@ -1,0 +1,1 @@
+ldd /dev/shm/nlb-wolves-accept.0g4mszIn/build/nlb_sdl 

@@ -1,0 +1,1 @@
+python3 -B - /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn /dev/shm/nlb-wolves-accept.0g4mszIn/actual-instead-redraw/game /workspace/work/wolfman-wolves-accept.NkAm1XGp/redraw.lua 

@@ -1,0 +1,34 @@
+Opening game: /dev/shm/nlb-wolves-accept.0g4mszIn/actual-instead-redraw/runtime/instead-game-overlay
+Using own themes directory...
+Video mode: 1920x1080@32bpp (opengl)
+DPI scale: 1.000000
+Initializing API...
+
+API initialized.
+
+Initializing API...
+
+Already initialized!
+
+Setting achievement 'THE_ZOO'...
+
+Achievement set.
+
+Initializing API...
+
+Already initialized!
+
+Setting achievement 'THE_BAR'...
+
+Achievement set.
+
+Initializing API...
+
+Already initialized!
+
+Setting achievement 'PHILOSOPHER_CONVERSATION'...
+
+Achievement set.
+
+ACCEPT_REDRAW 1 seq=358 actual=page23
+ACCEPT_REDRAW 2 seq=363 actual=page23

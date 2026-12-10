@@ -1,0 +1,1 @@
+git -C /dev/shm/nlb-wolves-accept.0g4mszIn/repo rev-parse HEAD HEAD\^ HEAD\^\{tree\} 

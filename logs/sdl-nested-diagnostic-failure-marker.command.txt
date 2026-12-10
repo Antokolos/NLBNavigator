@@ -1,0 +1,1 @@
+grep -F ACCEPT_FAULT\ snapshot_begin\ write\ to\ open\ diagnostic\ fd\ returned\ ENOSPC /workspace/work/wolfman-wolves-accept.NkAm1XGp/evidence/logs/sdl-nested-diagnostic-failure.stderr 

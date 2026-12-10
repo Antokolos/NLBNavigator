@@ -1,0 +1,1 @@
+cmake --build /dev/shm/nlb-wolves-accept.0g4mszIn/build --target nlb_sdl --parallel 2 

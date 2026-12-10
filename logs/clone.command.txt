@@ -1,0 +1,1 @@
+git clone -q --shared --no-checkout /workspace/work/wolfman-p2.9VCp07Za/checkout /dev/shm/nlb-wolves-accept.0g4mszIn/repo 

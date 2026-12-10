@@ -1,0 +1,1 @@
+Exit 1 before checkout: findmnt emitted two identical tmpfs mount rows. The filesystem check now uses stat -f. No candidate runtime ran.

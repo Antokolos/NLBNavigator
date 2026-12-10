@@ -1,0 +1,1 @@
+git ls-remote --refs https://github.com/Antokolos/NLBNavigator.git refs/heads/main refs/heads/UE refs/heads/evidence/issue-28-wolves-entry-1bb09ea 

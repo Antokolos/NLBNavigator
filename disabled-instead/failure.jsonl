@@ -1,0 +1,1 @@
+{"phase": "openbox_ready", "step": null, "time_s": 0.13909789200261002, "type": "RuntimeError", "message": "Openbox завершился при запуске с кодом 1", "cleanup_errors": []}

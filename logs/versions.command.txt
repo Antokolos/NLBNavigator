@@ -1,0 +1,1 @@
+bash -c python3\ --version\ \&\&\ cmake\ --version\ \&\&\ ninja\ --version\ \&\&\ sdl-instead\ -version 

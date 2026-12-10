@@ -1,0 +1,1 @@
+cmp /workspace/work/wolfman-wolves-accept.NkAm1XGp/evidence/logs/remote-refs.stdout /workspace/work/wolfman-wolves-accept.NkAm1XGp/evidence/logs/refs-final.stdout 

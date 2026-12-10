@@ -1,0 +1,5 @@
+M	Source/NLBReader/Private/nlb/domain/PlayerEngine.cpp
+M	Source/NLBReader/Public/nlb/domain/PlayerEngine.h
+M	Source/NLBSdl/SdlPlayer.cpp
+M	Source/NLBSdl/SdlPlayer.h
+M	tests/differential/instead_trace.lua

@@ -1,0 +1,1 @@
+sha256sum -c /workspace/work/wolfman-wolves-accept.NkAm1XGp/evidence/logs/player-sha.stdout 

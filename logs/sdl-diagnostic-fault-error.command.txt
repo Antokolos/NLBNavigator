@@ -1,0 +1,1 @@
+grep -F Не\ записан\ snapshot_begin /workspace/work/wolfman-wolves-accept.NkAm1XGp/evidence/logs/sdl-diagnostic-write-failure.stderr 

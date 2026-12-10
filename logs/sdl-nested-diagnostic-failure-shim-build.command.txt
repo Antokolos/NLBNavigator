@@ -1,0 +1,1 @@
+gcc -shared -fPIC -Wall -Wextra -o /dev/shm/nlb-wolves-accept.0g4mszIn/sdl-nested-diagnostic-failure/write-fault.so /workspace/work/wolfman-wolves-accept.NkAm1XGp/write-fault.c 

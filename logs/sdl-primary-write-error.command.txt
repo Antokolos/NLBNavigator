@@ -1,0 +1,1 @@
+grep -F Не\ записан\ снимок\ --state-log /workspace/work/wolfman-wolves-accept.NkAm1XGp/evidence/logs/sdl-primary-write-failure.stderr 

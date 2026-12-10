@@ -1,0 +1,4 @@
++ timeout 210 xvfb-run -a -s '-screen 0 1920x1080x24' -e /dev/shm/nlb-wolves-accept.0g4mszIn/evidence/sdl.xvfb.log dbus-run-session -- python3 tests/differential/run_route.py --runtime nlbnavigator --player /dev/shm/nlb-wolves-accept.0g4mszIn/build/nlb_sdl --book /workspace/nlb-cloud/v1/test-data/wolfman --theme /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default --route /dev/shm/nlb-wolves-accept.0g4mszIn/evidence/route.json --output /dev/shm/nlb-wolves-accept.0g4mszIn/evidence/sdl --base-theme /workspace/nlb-cloud/v1/test-data/instead/themes/default --timeout 190
++ result=0
++ echo exit=0
++ exit 0

@@ -1,0 +1,1 @@
+Initial controls wrapper exited 1 before launching either engine because the common profiles directory already existed. Wrapper corrected to reuse the common directory and still require fresh per-case subdirectories.

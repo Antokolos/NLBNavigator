@@ -1,0 +1,87 @@
+{
+  "disabled-instead-retry": {
+    "event_file": false,
+    "primary_rows": 431,
+    "route_steps": 34
+  },
+  "disabled-sdl": {
+    "event_file": false,
+    "primary_rows": 151,
+    "route_steps": 34
+  },
+  "instead": {
+    "before": 347,
+    "command": "act 02",
+    "entry_events": 1,
+    "input": 355,
+    "negative_controls_rejected": {
+      "duplicate": "missing or duplicate primary snapshot",
+      "missing": "missing or duplicate primary snapshot",
+      "wrong_command": "INSTEAD command, actual room or logical page mismatch",
+      "wrong_target": "INSTEAD command, actual room or logical page mismatch"
+    },
+    "primary_match_count": 1,
+    "redraw_capture_records": [
+      355,
+      355
+    ],
+    "ref": "instead:seq:355"
+  },
+  "instead_active_redraw": {
+    "additional_entry_events": 0,
+    "input": 355,
+    "redraws": [
+      358,
+      363
+    ]
+  },
+  "instead_cancel": {
+    "attempted": true,
+    "before": 347,
+    "entry_events": 0,
+    "input": 355,
+    "logical_location": "v_e10b657b_d06c_4b34_be66_a7322266755c",
+    "logical_page": "e10b657b-d06c-4b34-be66-a7322266755c",
+    "restored_room": "v_f293bb53_86f5_4600_ac29_3b60e8da760e"
+  },
+  "nested": {
+    "child": 98,
+    "event_ref": "sdl:index:98",
+    "parent": 99
+  },
+  "sdl": {
+    "before": 123,
+    "command": "clickchoice:1",
+    "entry_events": 1,
+    "input": 124,
+    "negative_controls_rejected": {
+      "duplicate": "missing or duplicate primary snapshot",
+      "missing": "missing or duplicate primary snapshot",
+      "wrong_command": "SDL command, success or target mismatch",
+      "wrong_target": "SDL command, success or target mismatch"
+    },
+    "primary_match_count": 1,
+    "redraw_capture_records": [
+      127,
+      128
+    ],
+    "ref": "sdl:index:124"
+  },
+  "sdl-diagnostic-write-failure": {
+    "last_primary_index": 96,
+    "partial_event_input": 97,
+    "rejected": "expected exactly one committed entry before its snapshot marker"
+  },
+  "sdl-nested-diagnostic-failure": {
+    "last_primary_index": 96,
+    "partial_event_input": 97,
+    "rejected": "expected exactly one committed entry before its snapshot marker"
+  },
+  "sdl_cancel": {
+    "attempted": true,
+    "before": 97,
+    "entry_events": 0,
+    "input": 98,
+    "restored_page": "f293bb53-86f5-4600-ac29-3b60e8da760e"
+  }
+}

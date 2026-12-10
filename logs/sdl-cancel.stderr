@@ -1,0 +1,6 @@
++ set +e
++ timeout 210 xvfb-run -a -s '-screen 0 1920x1080x24' -e /dev/shm/nlb-wolves-accept.0g4mszIn/sdl-cancel/xvfb.log dbus-run-session -- /dev/shm/nlb-wolves-accept.0g4mszIn/build/nlb_sdl /dev/shm/nlb-wolves-accept.0g4mszIn/fixtures/wolfman-cancel explore vn --no-sound --theme /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default --base-theme /workspace/nlb-cloud/v1/test-data/instead/themes/default --lang ru --window 1920x1080 --script /dev/shm/nlb-wolves-accept.0g4mszIn/sdl-cancel/route.script --state-log /dev/shm/nlb-wolves-accept.0g4mszIn/sdl-cancel/state-log.jsonl --state-vars p2Attempt,wolfiness
+Оформление: тема игры: /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default; базовая тема: /workspace/nlb-cloud/v1/test-data/instead/themes/default; фон страниц STANDARD (gfx/bg.jpg): /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default/gfx/bg.jpg; scr.gfx.bg: нет; шрифт текста: /workspace/nlb-cloud/v1/test-data/instead-am_i_a_monster_vn/themes/default/fonts/sans.ttf; щелчок (snd.click): /workspace/nlb-cloud/v1/test-data/instead/themes/default/click.wav
++ result=0
++ echo exit=0
++ exit 0

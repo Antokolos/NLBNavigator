@@ -1,0 +1,4 @@
+[INSTEAD] cleanup: begin
+[INSTEAD] cleanup player: not started
+[INSTEAD] cleanup openbox: already exited with status 1
+[INSTEAD] cleanup: process logs closed
