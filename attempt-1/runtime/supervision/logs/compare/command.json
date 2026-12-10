@@ -1,0 +1,11 @@
+[
+  "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "-B",
+  "/workspace/work/wolfman-positive-kitchen.SyFxI7cB/checkout/tests/differential/run_route.py",
+  "--runtime",
+  "compare",
+  "--route",
+  "/workspace/work/wolfman-positive-kitchen.SyFxI7cB/checkout/tests/differential/routes/wolfman-positive-kitchen-exit.json",
+  "--output",
+  "/workspace/work/wolfman-positive-kitchen.SyFxI7cB/attempt-1/pair"
+]

@@ -1,0 +1,1 @@
+bash tools/cloud/build.sh /workspace/work/wolfman-positive-kitchen.SyFxI7cB/build-accepted 

@@ -1,0 +1,259 @@
+{
+  "edge_id": "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+  "edge_path": "pages/34e50ebc-ea2b-4714-81a1-ae8fca22c399/module/pages/0f773e1b-130f-465d-a8e5-3cabc8bfc1d1/links/fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+  "label": "Украсть еду с кухни",
+  "route_sha256": "de476710b78ae01b21bbcc6af2c7540273f6eefdf158cdcd3e897a31e48cd7e3",
+  "checkpoints": {
+    "page13-positive-choices": {
+      "nlbnavigator": {
+        "path": "attempt-1/runtime/nlbnavigator/state-log.jsonl",
+        "line": 109,
+        "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "screen": "choices",
+        "index": 108,
+        "command": "shot:/workspace/work/wolfman-positive-kitchen.SyFxI7cB/attempt-1/pair/nlbnavigator/21-page13-positive-choices.png",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": false,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        },
+        "labels": [
+          {
+            "slot": 0,
+            "label": "Съесть философа"
+          },
+          {
+            "slot": 1,
+            "label": "Украсть еду с кухни"
+          }
+        ]
+      },
+      "instead": {
+        "path": "attempt-1/runtime/instead/instead-state.tsv",
+        "line": 308,
+        "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "screen": "choices",
+        "seq": 307,
+        "command": "click true,1,960,540",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": false,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        },
+        "labels": [
+          {
+            "slot": 1,
+            "label": "Съесть философа"
+          },
+          {
+            "slot": 2,
+            "label": "Украсть еду с кухни"
+          }
+        ]
+      }
+    },
+    "steal-food-from-kitchen": {
+      "nlbnavigator": {
+        "path": "attempt-1/runtime/nlbnavigator/state-log.jsonl",
+        "line": 112,
+        "page": "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+        "screen": "page",
+        "index": 111,
+        "command": "shot:/workspace/work/wolfman-positive-kitchen.SyFxI7cB/attempt-1/pair/nlbnavigator/22-steal-food-from-kitchen.png",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": false,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        }
+      },
+      "instead": {
+        "path": "attempt-1/runtime/instead/instead-state.tsv",
+        "line": 316,
+        "page": "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+        "screen": "page",
+        "seq": 315,
+        "command": "act 02",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": false,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        }
+      }
+    },
+    "page10-after-kitchen": {
+      "nlbnavigator": {
+        "path": "attempt-1/runtime/nlbnavigator/state-log.jsonl",
+        "line": 120,
+        "page": "e40f707a-3934-43b4-b302-9ea6b4461531",
+        "screen": "page",
+        "index": 119,
+        "command": "shot:/workspace/work/wolfman-positive-kitchen.SyFxI7cB/attempt-1/pair/nlbnavigator/24-page10-after-kitchen.png",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        }
+      },
+      "instead": {
+        "path": "attempt-1/runtime/instead/instead-state.tsv",
+        "line": 328,
+        "page": "e40f707a-3934-43b4-b302-9ea6b4461531",
+        "screen": "page",
+        "seq": 327,
+        "command": "click true,1,960,540",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        }
+      }
+    },
+    "forest-entry-wolfiness-one": {
+      "nlbnavigator": {
+        "path": "attempt-1/runtime/nlbnavigator/state-log.jsonl",
+        "line": 124,
+        "page": "05837065-8160-469f-8b29-e07d87549656",
+        "screen": "page",
+        "index": 123,
+        "command": "shot:/workspace/work/wolfman-positive-kitchen.SyFxI7cB/attempt-1/pair/nlbnavigator/25-forest-entry-wolfiness-one.png",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        }
+      },
+      "instead": {
+        "path": "attempt-1/runtime/instead/instead-state.tsv",
+        "line": 336,
+        "page": "05837065-8160-469f-8b29-e07d87549656",
+        "screen": "page",
+        "seq": 335,
+        "command": "click true,1,960,540",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": true,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        }
+      }
+    }
+  },
+  "choice": {
+    "nlbnavigator": {
+      "before": {
+        "path": "attempt-1/runtime/nlbnavigator/state-log.jsonl",
+        "line": 109,
+        "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "screen": "choices",
+        "index": 108,
+        "command": "shot:/workspace/work/wolfman-positive-kitchen.SyFxI7cB/attempt-1/pair/nlbnavigator/21-page13-positive-choices.png",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": false,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        },
+        "labels": [
+          {
+            "slot": 0,
+            "label": "Съесть философа"
+          },
+          {
+            "slot": 1,
+            "label": "Украсть еду с кухни"
+          }
+        ]
+      },
+      "after": {
+        "path": "attempt-1/runtime/nlbnavigator/state-log.jsonl",
+        "line": 110,
+        "page": "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+        "screen": "page",
+        "index": 109,
+        "command": "clickchoice:text=Украсть еду с кухни",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": false,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        }
+      }
+    },
+    "instead": {
+      "before": {
+        "path": "attempt-1/runtime/instead/instead-state.tsv",
+        "line": 308,
+        "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "screen": "choices",
+        "seq": 307,
+        "command": "click true,1,960,540",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": false,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        },
+        "labels": [
+          {
+            "slot": 1,
+            "label": "Съесть философа"
+          },
+          {
+            "slot": 2,
+            "label": "Украсть еду с кухни"
+          }
+        ]
+      },
+      "after": {
+        "path": "attempt-1/runtime/instead/instead-state.tsv",
+        "line": 316,
+        "page": "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+        "screen": "page",
+        "seq": 315,
+        "command": "act 02",
+        "variables": {
+          "wolfiness": 1,
+          "hp": 2,
+          "barExit": false,
+          "forestExit": false,
+          "wolvesTalk": false,
+          "guardDone": false
+        }
+      }
+    }
+  },
+  "strict_semantic_comparisons": [
+    "steal-food-final-portion",
+    "page10-after-kitchen",
+    "forest-entry-wolfiness-one"
+  ]
+}

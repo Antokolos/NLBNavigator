@@ -1,0 +1,1 @@
+cmp /workspace/work/wolfman-positive-kitchen.SyFxI7cB/evidence/refs-before.stdout /workspace/work/wolfman-positive-kitchen.SyFxI7cB/evidence/refs-after.stdout 

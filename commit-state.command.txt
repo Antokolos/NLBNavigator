@@ -1,0 +1,1 @@
+git rev-parse HEAD HEAD\^ HEAD\^\{tree\} HEAD:AGENTS.md HEAD:CLAUDE.md 

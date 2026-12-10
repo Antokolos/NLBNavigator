@@ -1,0 +1,1 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/work/wolfman-positive-kitchen.SyFxI7cB/trace-check.py /workspace/work/wolfman-positive-kitchen.SyFxI7cB/checkout /workspace/work/wolfman-positive-kitchen.SyFxI7cB/evidence /workspace/nlb-cloud/v1/test-data/wolfman attempt-1 

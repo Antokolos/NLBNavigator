@@ -1,0 +1,1 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B tests/differential/run_route.py --route /workspace/work/wolfman-positive-kitchen.SyFxI7cB/checkout/tests/differential/routes/wolfman-positive-kitchen-exit.json --check 
