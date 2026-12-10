@@ -1,0 +1,12 @@
+step	exit
+source-raw	0
+tests	0
+analyzer-a	0
+gaps-a	0
+analyzer-b	0
+gaps-b	0
+reproducibility	0
+negative	1
+negative-verify	0
+reconcile-first	1
+reconcile	0

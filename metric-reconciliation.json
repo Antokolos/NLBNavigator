@@ -1,0 +1,733 @@
+{
+  "accepted_metrics": {
+    "archive_cases": 24,
+    "declared_checkpoint_pairs": 70,
+    "declared_checkpoint_pairs_without_graph_edge": 8,
+    "projected_pairs_declared_only": [],
+    "projected_pairs_observed_only": [],
+    "projected_pairs_sets_equal": true,
+    "proven_unreachable": 0,
+    "runtime_available_sdl_model_edges": 30,
+    "runtime_displayed_both_choices_edges": 26,
+    "runtime_displayed_instead_choices_edges": 26,
+    "runtime_displayed_sdl_choices_edges": 26,
+    "runtime_exact_instead_edges": 22,
+    "runtime_exact_paired_edges": 21,
+    "runtime_exact_sdl_edges": 21,
+    "runtime_exact_union_edges": 22,
+    "runtime_projected_paired": 70,
+    "runtime_projected_pairs": 70,
+    "runtime_unknown": 69,
+    "scalar_candidate_edges": 82,
+    "scalar_visited": 322,
+    "trace_rows": 5641
+  },
+  "new_projection_status_without_observation": 0,
+  "old_empty_pair_count": 29,
+  "old_projection_status_without_observation": 29,
+  "original_commit": "9897355482e213f797e72bc54ea469f91e5fa15b",
+  "positive_kitchen": {
+    "case": "pr84/wolfman-eat-robber",
+    "edge_id": "fab7dbf7-e99d-44d0-80dc-a1ddc04088db",
+    "executed_instead_witness": {
+      "attributed": "179d0a83-813c-461c-8ae4-257bedeea33a",
+      "before": {
+        "barExit": false,
+        "forestExit": false,
+        "guardDone": false,
+        "hp": 2,
+        "wolfiness": 1,
+        "wolvesTalk": false
+      },
+      "before_row": 307,
+      "before_screen": "choices",
+      "case": "pr84/wolfman-eat-robber",
+      "command": "act 01",
+      "engine": "instead",
+      "path": "catalog-runtime/wolfman-eat-robber/instead/instead-state.tsv",
+      "row": 315,
+      "screen": "page",
+      "source": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+      "target": "46fc2603-670d-4e23-8ce1-618e20143ea2",
+      "variables": {
+        "barExit": false,
+        "forestExit": false,
+        "guardDone": false,
+        "hp": 3,
+        "wolfiness": 2,
+        "wolvesTalk": false
+      }
+    },
+    "executed_other_edge_id": "179d0a83-813c-461c-8ae4-257bedeea33a",
+    "executed_paired_page_projection": {
+      "instead": {
+        "attributed": "179d0a83-813c-461c-8ae4-257bedeea33a",
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before_row": 307,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-eat-robber",
+        "command": "act 01",
+        "engine": "instead",
+        "path": "catalog-runtime/wolfman-eat-robber/instead/instead-state.tsv",
+        "row": 315,
+        "screen": "page",
+        "source": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "target": "46fc2603-670d-4e23-8ce1-618e20143ea2",
+        "variables": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        }
+      },
+      "sdl": {
+        "attributed": null,
+        "before": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        },
+        "before_row": 108,
+        "before_screen": "choices",
+        "case": "pr84/wolfman-eat-robber",
+        "command": "click:499,238",
+        "engine": "sdl",
+        "path": "catalog-runtime/wolfman-eat-robber/nlbnavigator/state-log.jsonl",
+        "row": 109,
+        "screen": "page",
+        "source": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "target": "46fc2603-670d-4e23-8ce1-618e20143ea2",
+        "variables": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        }
+      }
+    },
+    "executed_sdl_row": {
+      "background": {
+        "currentFrame": 0,
+        "file": "9.png",
+        "frameCount": 0,
+        "framePattern": "",
+        "looped": false
+      },
+      "choices": [
+        {
+          "altText": "",
+          "enabled": true,
+          "index": 0,
+          "inlineLink": true,
+          "text": "Далее",
+          "trivial": true
+        }
+      ],
+      "command": "click:499,238",
+      "finished": false,
+      "inventory": [
+        null
+      ],
+      "ok": true,
+      "page": "46fc2603-670d-4e23-8ce1-618e20143ea2",
+      "portion": {
+        "count": 1,
+        "index": 0,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "Бородач повернулся лицом к стене и застыл на месте, очевидно, справляя малую нужду.  Бесшумно подкравшись к нему, вы дождались, пока он повернётся, и, бросившись любителю чая на грудь, загрызли прежде, чем он успел пикнуть."
+              }
+            ]
+          }
+        ]
+      },
+      "row": 109,
+      "screen": "page",
+      "variables": {
+        "barExit": false,
+        "forestExit": false,
+        "guardDone": false,
+        "hp": 3,
+        "wolfiness": 2,
+        "wolvesTalk": false
+      }
+    },
+    "instead_path": "catalog-runtime/wolfman-eat-robber/instead/instead-state.tsv",
+    "instead_row": {
+      "background": "images/13.jpg",
+      "choices": [
+        {
+          "enabled": true,
+          "index": 1,
+          "text": "Съесть философа"
+        },
+        {
+          "enabled": true,
+          "index": 2,
+          "text": "Украсть еду с кухни"
+        }
+      ],
+      "command": "click true,1,960,540",
+      "finished": false,
+      "location": "v_0f773e1b_130f_465d_a8e5_3cabc8bfc1d1",
+      "ok": true,
+      "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+      "portion": {
+        "count": 1,
+        "index": 0,
+        "more": false
+      },
+      "room": "v_0f773e1b_130f_465d_a8e5_3cabc8bfc1d1_choices",
+      "row": 307,
+      "screen": "choices",
+      "variables": {
+        "barExit": false,
+        "forestExit": false,
+        "guardDone": false,
+        "hp": 2,
+        "wolfiness": 1,
+        "wolvesTalk": false
+      }
+    },
+    "primary_commit": "300cc5a4b0598757420a156e2c964ee87f2ab18b",
+    "sdl_path": "catalog-runtime/wolfman-eat-robber/nlbnavigator/state-log.jsonl",
+    "sdl_rows": [
+      {
+        "background": {
+          "currentFrame": 0,
+          "file": "13.png",
+          "frameCount": 0,
+          "framePattern": "",
+          "looped": false
+        },
+        "choices": [
+          {
+            "altText": "",
+            "enabled": true,
+            "index": 0,
+            "inlineLink": false,
+            "text": "Съесть философа",
+            "trivial": false
+          },
+          {
+            "altText": "",
+            "enabled": true,
+            "index": 1,
+            "inlineLink": false,
+            "text": "Украсть еду с кухни",
+            "trivial": false
+          }
+        ],
+        "command": "click:960,540",
+        "finished": false,
+        "inventory": [
+          null
+        ],
+        "ok": true,
+        "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "portion": {
+          "count": 1,
+          "index": 0,
+          "more": false,
+          "visible": [
+            {
+              "joinPrevious": false,
+              "runs": [
+                {
+                  "kind": "Plain",
+                  "target": "",
+                  "text": "Когда вы покинули царство Морфея, уже стемнело. Жутко хотелось есть. Выбравшись из укрытия, вы заметили как из бара вышел философ. Гнев захватил вас, словно водоворот."
+                }
+              ]
+            }
+          ]
+        },
+        "row": 103,
+        "screen": "page",
+        "variables": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "background": {
+          "currentFrame": 0,
+          "file": "13.png",
+          "frameCount": 0,
+          "framePattern": "",
+          "looped": false
+        },
+        "choices": [
+          {
+            "altText": "",
+            "enabled": true,
+            "index": 0,
+            "inlineLink": false,
+            "text": "Съесть философа",
+            "trivial": false
+          },
+          {
+            "altText": "",
+            "enabled": true,
+            "index": 1,
+            "inlineLink": false,
+            "text": "Украсть еду с кухни",
+            "trivial": false
+          }
+        ],
+        "command": "click:960,540",
+        "finished": false,
+        "inventory": [
+          null
+        ],
+        "ok": true,
+        "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "portion": {
+          "count": 1,
+          "index": 0,
+          "more": false,
+          "visible": [
+            {
+              "joinPrevious": false,
+              "runs": [
+                {
+                  "kind": "Plain",
+                  "target": "",
+                  "text": "Когда вы покинули царство Морфея, уже стемнело. Жутко хотелось есть. Выбравшись из укрытия, вы заметили как из бара вышел философ. Гнев захватил вас, словно водоворот."
+                }
+              ]
+            }
+          ]
+        },
+        "row": 106,
+        "screen": "choices",
+        "variables": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "background": {
+          "currentFrame": 0,
+          "file": "13.png",
+          "frameCount": 0,
+          "framePattern": "",
+          "looped": false
+        },
+        "choices": [
+          {
+            "altText": "",
+            "enabled": true,
+            "index": 0,
+            "inlineLink": false,
+            "text": "Съесть философа",
+            "trivial": false
+          },
+          {
+            "altText": "",
+            "enabled": true,
+            "index": 1,
+            "inlineLink": false,
+            "text": "Украсть еду с кухни",
+            "trivial": false
+          }
+        ],
+        "command": "settle:2000",
+        "finished": false,
+        "inventory": [
+          null
+        ],
+        "ok": true,
+        "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "portion": {
+          "count": 1,
+          "index": 0,
+          "more": false,
+          "visible": [
+            {
+              "joinPrevious": false,
+              "runs": [
+                {
+                  "kind": "Plain",
+                  "target": "",
+                  "text": "Когда вы покинули царство Морфея, уже стемнело. Жутко хотелось есть. Выбравшись из укрытия, вы заметили как из бара вышел философ. Гнев захватил вас, словно водоворот."
+                }
+              ]
+            }
+          ]
+        },
+        "row": 107,
+        "screen": "choices",
+        "variables": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      },
+      {
+        "background": {
+          "currentFrame": 0,
+          "file": "13.png",
+          "frameCount": 0,
+          "framePattern": "",
+          "looped": false
+        },
+        "choices": [
+          {
+            "altText": "",
+            "enabled": true,
+            "index": 0,
+            "inlineLink": false,
+            "text": "Съесть философа",
+            "trivial": false
+          },
+          {
+            "altText": "",
+            "enabled": true,
+            "index": 1,
+            "inlineLink": false,
+            "text": "Украсть еду с кухни",
+            "trivial": false
+          }
+        ],
+        "command": "shot:/workspace/nlb-cloud/runs/task.IrCxVvfc/catalog-runtime/wolfman-eat-robber/nlbnavigator/21-page13-positive-choices.png",
+        "finished": false,
+        "inventory": [
+          null
+        ],
+        "ok": true,
+        "page": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+        "portion": {
+          "count": 1,
+          "index": 0,
+          "more": false,
+          "visible": [
+            {
+              "joinPrevious": false,
+              "runs": [
+                {
+                  "kind": "Plain",
+                  "target": "",
+                  "text": "Когда вы покинули царство Морфея, уже стемнело. Жутко хотелось есть. Выбравшись из укрытия, вы заметили как из бара вышел философ. Гнев захватил вас, словно водоворот."
+                }
+              ]
+            }
+          ]
+        },
+        "row": 108,
+        "screen": "choices",
+        "variables": {
+          "barExit": false,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 2,
+          "wolfiness": 1,
+          "wolvesTalk": false
+        }
+      }
+    ]
+  },
+  "removed_empty_pairs": [
+    {
+      "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad"
+    },
+    {
+      "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "target": "8c0da93f-8301-442b-a9fd-60d68d9610d0"
+    },
+    {
+      "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "target": "b8eecad7-8e40-4397-87de-e794189f7bf5"
+    },
+    {
+      "source": "0848f12f-cff7-4d6d-b67a-b1b996eb6322",
+      "target": "bc738a80-9890-4416-bead-3bbc8f533412"
+    },
+    {
+      "source": "0f773e1b-130f-465d-a8e5-3cabc8bfc1d1",
+      "target": "338bd8d1-fc55-42c0-8e67-65f58628a5c0"
+    },
+    {
+      "source": "34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+      "target": "4a4652ec-a6c1-4619-b82e-d469e6227589"
+    },
+    {
+      "source": "34e50ebc-ea2b-4714-81a1-ae8fca22c399",
+      "target": "5ce20904-0ac9-422b-b8c6-ad6dbc89d981"
+    },
+    {
+      "source": "3792ac23-4da9-4539-a393-95780a98771a",
+      "target": "f293bb53-86f5-4600-ac29-3b60e8da760e"
+    },
+    {
+      "source": "433426b4-2e3f-4461-ab7a-e87119808471",
+      "target": "0848f12f-cff7-4d6d-b67a-b1b996eb6322"
+    },
+    {
+      "source": "58180cad-f8db-42f7-a04a-994e1c56f991",
+      "target": "f293bb53-86f5-4600-ac29-3b60e8da760e"
+    },
+    {
+      "source": "5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+      "target": "8bee9a84-d4f6-4ccd-857e-873bd07eb922"
+    },
+    {
+      "source": "5ce20904-0ac9-422b-b8c6-ad6dbc89d981",
+      "target": "b45ff8f3-4052-467e-bffa-4a420b67a7b3"
+    },
+    {
+      "source": "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+      "target": "b45ff8f3-4052-467e-bffa-4a420b67a7b3"
+    },
+    {
+      "source": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+      "target": "5ce20904-0ac9-422b-b8c6-ad6dbc89d981"
+    },
+    {
+      "source": "8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+      "target": "05837065-8160-469f-8b29-e07d87549656"
+    },
+    {
+      "source": "8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+      "target": "67573c54-0976-4a54-a3c9-f70696f5feae"
+    },
+    {
+      "source": "8bee9a84-d4f6-4ccd-857e-873bd07eb922",
+      "target": "f293bb53-86f5-4600-ac29-3b60e8da760e"
+    },
+    {
+      "source": "a470c96a-d30d-4944-80b4-4623c297afe3",
+      "target": "46fc2603-670d-4e23-8ce1-618e20143ea2"
+    },
+    {
+      "source": "b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+      "target": "5848772f-134b-412e-9e5e-f9d2feedb3b0"
+    },
+    {
+      "source": "b45ff8f3-4052-467e-bffa-4a420b67a7b3",
+      "target": "d5044b52-9786-43aa-b097-67a7b3220d6a"
+    },
+    {
+      "source": "c28ae684-785a-4442-8756-8f5a7e9fb0c1",
+      "target": "34e50ebc-ea2b-4714-81a1-ae8fca22c399"
+    },
+    {
+      "source": "d5044b52-9786-43aa-b097-67a7b3220d6a",
+      "target": "0aa69b7f-274b-42ee-a758-4d3c2f98e3aa"
+    },
+    {
+      "source": "d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+      "target": "b45ff8f3-4052-467e-bffa-4a420b67a7b3"
+    },
+    {
+      "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+      "target": "7e4ded08-354b-4c76-b876-2e8ac335fdad"
+    },
+    {
+      "source": "e0d11a50-50d2-4521-be11-10267f8aab92",
+      "target": "b8eecad7-8e40-4397-87de-e794189f7bf5"
+    },
+    {
+      "source": "e40f707a-3934-43b4-b302-9ea6b4461531",
+      "target": "34e50ebc-ea2b-4714-81a1-ae8fca22c399"
+    },
+    {
+      "source": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "target": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31"
+    },
+    {
+      "source": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "target": "e10b657b-d06c-4b34-be66-a7322266755c"
+    },
+    {
+      "source": "f293bb53-86f5-4600-ac29-3b60e8da760e",
+      "target": "f87e0749-c4b3-4a3f-878b-47964d1994ab"
+    }
+  ],
+  "returns_in_model_only": [
+    {
+      "edge_id": "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+      "primary_witness": {
+        "case": "pr84/wolfman-guard-low-wolfiness-escape",
+        "choice_index": 0,
+        "edge_id": "return:6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+        "engine": "sdl",
+        "index": 166,
+        "page": "6e8c1c0f-abd8-4e5c-83a5-7e3e003c7f46",
+        "path": "catalog-runtime/wolfman-guard-low-wolfiness-escape/nlbnavigator/state-log.jsonl",
+        "row": 166,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      }
+    },
+    {
+      "edge_id": "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+      "primary_witness": {
+        "case": "pr84/wolfman-forest-wolfiness-two-page18-bypass",
+        "choice_index": 0,
+        "edge_id": "return:86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "engine": "sdl",
+        "index": 130,
+        "page": "86893ac1-6506-4fdd-bbfc-8008d6ad6b31",
+        "path": "catalog-runtime/wolfman-forest-wolfiness-two-page18-bypass/nlbnavigator/state-log.jsonl",
+        "row": 130,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        }
+      }
+    },
+    {
+      "edge_id": "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+      "primary_witness": {
+        "case": "pr84/wolfman-guard-high-wolves-talk-ending38",
+        "choice_index": 0,
+        "edge_id": "return:d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+        "engine": "sdl",
+        "index": 169,
+        "page": "d6b53c8e-e4ae-492c-8489-89a67cf8d41e",
+        "path": "catalog-runtime/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl",
+        "row": 169,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 3,
+          "wolfiness": 2,
+          "wolvesTalk": true
+        }
+      }
+    },
+    {
+      "edge_id": "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+      "primary_witness": {
+        "case": "pr84/wolfman-eat-robber",
+        "choice_index": 0,
+        "edge_id": "return:e40f707a-3934-43b4-b302-9ea6b4461531",
+        "engine": "sdl",
+        "index": 112,
+        "page": "e40f707a-3934-43b4-b302-9ea6b4461531",
+        "path": "catalog-runtime/wolfman-eat-robber/nlbnavigator/state-log.jsonl",
+        "row": 112,
+        "screen": "page",
+        "text": "Далее",
+        "variables": {
+          "barExit": true,
+          "forestExit": false,
+          "guardDone": false,
+          "hp": 3,
+          "wolfiness": 2,
+          "wolvesTalk": false
+        }
+      }
+    }
+  ],
+  "zero_kitchen_paired_witness": {
+    "instead": {
+      "attributed": "cb8d4efa-0386-4ceb-8e54-9b551048d9af",
+      "before": {
+        "barExit": false,
+        "forestExit": false,
+        "guardDone": false,
+        "hp": 3,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "before_row": 283,
+      "before_screen": "choices",
+      "case": "pr84/wolfman-chase-robber",
+      "command": "act 02",
+      "engine": "instead",
+      "path": "catalog-runtime/wolfman-chase-robber/instead/instead-state.tsv",
+      "row": 291,
+      "screen": "page",
+      "source": "a470c96a-d30d-4944-80b4-4623c297afe3",
+      "target": "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+      "variables": {
+        "barExit": false,
+        "forestExit": false,
+        "guardDone": false,
+        "hp": 3,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      }
+    },
+    "sdl": {
+      "attributed": "cb8d4efa-0386-4ceb-8e54-9b551048d9af",
+      "before": {
+        "barExit": false,
+        "forestExit": false,
+        "guardDone": false,
+        "hp": 3,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      },
+      "before_row": 102,
+      "before_screen": "choices",
+      "case": "pr84/wolfman-chase-robber",
+      "command": "clickchoice:1",
+      "engine": "sdl",
+      "path": "catalog-runtime/wolfman-chase-robber/nlbnavigator/state-log.jsonl",
+      "row": 103,
+      "screen": "page",
+      "source": "a470c96a-d30d-4944-80b4-4623c297afe3",
+      "target": "338bd8d1-fc55-42c0-8e67-65f58628a5c0",
+      "variables": {
+        "barExit": false,
+        "forestExit": false,
+        "guardDone": false,
+        "hp": 3,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/work/wolfman-p2-fix.xQyy8VG3/package/analysis/verify-metrics.py", line 110, in <module>
+    other = next(e for e in edges.values()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

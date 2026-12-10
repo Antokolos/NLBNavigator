@@ -1,0 +1,94 @@
+{
+  "agents_blob": "b041a3d016ffab1ec7e98c68f9e07b3bc58912c4",
+  "ci": [
+    {
+      "conclusion": "success",
+      "head_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/48301396488",
+      "id": 48301396488,
+      "run_attempt": 1,
+      "run_number": 294,
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "dfd0fc787a1d6c6f493aed10fd7395f28caadeb8",
+      "html_url": "https://github.com/Antokolos/NLBNavigator/actions/runs/47829263010",
+      "id": 47829263010,
+      "run_attempt": 1,
+      "run_number": 290,
+      "status": "completed"
+    }
+  ],
+  "claude_blob": "ca3b4c957f3b5206ad4b436a3acfac8c3e026fa4",
+  "client_timezone": "Asia/Omsk",
+  "date_client": "2026-12-10",
+  "fresh_story_runtime": false,
+  "install_key": "6b4695cc4b231fc9bb15078c01893d7e1c5a2313f5fdc5b22779e80bdeaaccc5",
+  "issue": 28,
+  "main": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+  "original_evidence": "9897355482e213f797e72bc54ea469f91e5fa15b",
+  "pins": {
+    "instead": {
+      "commit": "1a07e0ffc0a1e8402b9d47a104d88d3f33204a7e",
+      "repository": "instead-hub/instead"
+    },
+    "instead-am_i_a_monster_vn": {
+      "commit": "0db8d2c611faa596987baaf041763ef6c9282484",
+      "repository": "nlbproject/instead-am_i_a_monster_vn"
+    },
+    "wolfman": {
+      "commit": "888b4b7a7a564693274f53341728ee9f3b4c2879",
+      "repository": "nlbproject/wolfman"
+    }
+  },
+  "platform": {
+    "config_version": "cecfgver_6b142e7e20488199b17762b68ca95ee2",
+    "environment_id": "ccarenv_b64_Y2NhcmVudl9hNGUxMDQ4Yjc4MTQ4MTkxOTcxZDdjNTFhOTYwZmQ5Mg",
+    "java_layer": false,
+    "latest_published_equals_source": true,
+    "observed_phase": "running",
+    "source_config_version": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2"
+  },
+  "pr86": {
+    "accepted_head": "2c78be0d50a0a82a08e1ace6b4ffcc803b70d06d",
+    "number": 86
+  },
+  "primary_sources": {
+    "p1_acceptance": "c2e618c03094cb8e6990ec5e836742aff5196962",
+    "p1_diagnostic": "fe44c8bcd93fa3ca7a4205fb50e2a171090e16df",
+    "pr84_runtime": "300cc5a4b0598757420a156e2c964ee87f2ab18b"
+  },
+  "profile": "tester",
+  "published": false,
+  "recipe": "7908b0f0385e53e65a0256e815a8d31eff2b3d07",
+  "recipe_files": {
+    "tests/differential/instead_x11.py": "ed5fbb9805f4432e41a4ea1b917bddc55e6c394f44349a421483c9411c2f0a67",
+    "tests/differential/save_load_process.py": "5546cec6971ab8b6cc5353789441c7e742aeb2aaea4aecd4e513e0c19522c35d",
+    "tools/cloud/activate.sh": "6daf7644f53a4278be48296b08520aa1177449b1b3514650fd954dcd88a8fb4a",
+    "tools/cloud/activation-guard.sh": "1ae752951820965b8a3f99f65f2c2f19a9fbf6a6eb40d0dc2229b1ee5cf80063",
+    "tools/cloud/build.sh": "48278c6797a7bc608522454e214ad0023f2ee5215b8ca4b97b9ef92f991a682a",
+    "tools/cloud/check-lua.sh": "222dc18e1b1690122c07424d36ef2d624d2316d1ee14be02b74e2c060298765b",
+    "tools/cloud/check-x11.py": "c8bbf2aa84e93823d2dd6de0c6de69b2a63f5f3fd1ebe486ee3360f757043f47",
+    "tools/cloud/common.py": "8e25b4dd4a18e1ea701702f11dc0df3dcb85560677936770a2855753a0a4f5c5",
+    "tools/cloud/dependencies.lock": "0c6dc190c2b0039496f34864ff09915580349aa8b48a1ff7b5b282d74bca8592",
+    "tools/cloud/doctor.sh": "6e2b08b1533c1b2fa07bf3fbba334c14f64ccfae9932890668e1947b36dabc6a",
+    "tools/cloud/lua-run.c": "b5c3cf8e8a6a2a7e5d672ebd810f7f28884c660dfcbd5e7cfcf9825b8d92a5f0",
+    "tools/cloud/maintenance.sh": "759ac922e6beda4524d94234cbc0f25c6a40651c5a576903d7e05463c4af12f8",
+    "tools/cloud/maven-profile.py": "d83fe595c75df8ffd90644c0efe1dbc7aec1ada4a7f2a05d28919528bb4decfc",
+    "tools/cloud/nlb-maven.sh": "33751e0695fd24faf49104c555b2994b06ba799353fcad2fe3437087e999d134",
+    "tools/cloud/setup.sh": "8891f4f11ba399d443347b74cb6e1a1008664dd51fae691f729b5f238f93edda",
+    "tools/cloud/smoke.py": "9ec3e5a4b82efb0c78159dac6fe02f5d50c7ad1c0b9e6a65e3148f437d13758e",
+    "tools/cloud/smoke.sh": "8a9089d55c7fcfd34773fe74d5f97c64de5f33fd40d5906f37d2b7273ad892a1",
+    "tools/cloud/wolfman-pins.py": "95f22a81e91b825eb9f5e6719e887169ea0a494266ace0b532394d53d9dfb5d5"
+  },
+  "repository": "Antokolos/NLBNavigator",
+  "review_state": "awaiting independent review",
+  "role": "Тестировщик NLBNavigator",
+  "schema": 1,
+  "stage": "P2 correction",
+  "tree": "44d24df0c2540c1bf69de041def9685b10673a08",
+  "ue": "67f7de82bf8007c680908d98d0c8033517a52cde",
+  "verdict": "PARTIAL",
+  "why_partial": "Precise attribution remains unknown for 69 structural edges. The two metric corrections are locally verified."
+}

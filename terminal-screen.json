@@ -1,0 +1,608 @@
+{
+  "declared": [
+    {
+      "assertion": {
+        "image_suffix": "42.png",
+        "instead_background_suffix": "images/42.jpg",
+        "instead_choices_contains": [
+          "Попробовать ещё раз"
+        ],
+        "instead_screen_kind": "choices",
+        "page_id": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+        "screen": "finished",
+        "variables": {
+          "barExit": true,
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 2,
+          "wolfiness": 0,
+          "wolvesTalk": false
+        }
+      },
+      "language": "ru",
+      "page": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "route": "wolfman-guard-low-wolfiness-escape",
+      "step": "page42-end-screen"
+    },
+    {
+      "assertion": {
+        "instead_screen_kind": "choices",
+        "page_id": "c195f996-3411-4120-a03d-1cbc25d871c7",
+        "screen": "finished",
+        "variables": {
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 3,
+          "wolfiness": 2,
+          "wolvesTalk": true
+        }
+      },
+      "language": "ru",
+      "page": "c195f996-3411-4120-a03d-1cbc25d871c7",
+      "route": "wolfman-guard-high-wolves-talk-ending38",
+      "step": "page36-to-ending38-end-screen"
+    },
+    {
+      "assertion": {
+        "instead_screen_kind": "choices",
+        "page_id": "61f37b28-518b-4025-8913-5c278ba14bdb",
+        "screen": "finished",
+        "variables": {
+          "forestExit": true,
+          "guardDone": true,
+          "hp": 4,
+          "wolfiness": 3,
+          "wolvesTalk": false
+        }
+      },
+      "language": "ru",
+      "page": "61f37b28-518b-4025-8913-5c278ba14bdb",
+      "route": "wolfman-forest-wolfiness-three-ending37",
+      "step": "page36-to-ending37-end-screen"
+    },
+    {
+      "assertion": {
+        "instead_screen_kind": "choices",
+        "page_id": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+        "screen": "finished",
+        "variables": {
+          "hp": 4,
+          "wolfiness": 1
+        }
+      },
+      "language": "ru",
+      "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "route": "wolfman-forest-wolfiness-one-rowan-ending34",
+      "step": "page31-to-ending34-end-screen"
+    },
+    {
+      "assertion": {
+        "instead_screen_kind": "choices",
+        "page_id": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+        "screen": "finished",
+        "variables": {
+          "hp": 4,
+          "wolfiness": 1
+        }
+      },
+      "language": "ru",
+      "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "route": "wolfman-forest-wolfiness-one-kalina-ending34",
+      "step": "page32-to-ending34-end-screen"
+    },
+    {
+      "assertion": {
+        "instead_screen_kind": "choices",
+        "page_id": "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+        "screen": "finished",
+        "variables": {
+          "guardDone": true,
+          "hp": 3,
+          "wolfiness": 1
+        }
+      },
+      "language": "ru",
+      "page": "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+      "route": "wolfman-forest-wolfiness-one-hawthorn-ending39",
+      "step": "page36-to-ending39-end-screen"
+    },
+    {
+      "assertion": {
+        "instead_screen_kind": "choices",
+        "page_id": "eaa4f345-6237-416d-9764-f6f503028864",
+        "screen": "finished",
+        "variables": {
+          "guardDone": true,
+          "hp": 1,
+          "wolfiness": 0
+        }
+      },
+      "language": "ru",
+      "page": "eaa4f345-6237-416d-9764-f6f503028864",
+      "route": "wolfman-police-hospital-corpse-ending41",
+      "step": "page40-to-ending41-end-screen"
+    }
+  ],
+  "trace_observations": [
+    {
+      "case": "pr84/wolfman-guard-high-wolves-talk-ending38",
+      "command": "click:960,540",
+      "engine": "sdl",
+      "page": "c195f996-3411-4120-a03d-1cbc25d871c7",
+      "path": "catalog-runtime/wolfman-guard-high-wolves-talk-ending38/nlbnavigator/state-log.jsonl",
+      "previous_portion": {
+        "count": 6,
+        "index": 5,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "Прокусив руку противника, вы убежали в лес. Пусть на своей шкуре испытает то, что вы пережили по его вине. Это было справедливо."
+              }
+            ]
+          }
+        ]
+      },
+      "previous_row": 185,
+      "previous_screen": "page",
+      "row": 186,
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 3,
+        "wolfiness": 2,
+        "wolvesTalk": true
+      }
+    },
+    {
+      "case": "pr84/wolfman-guard-high-wolves-talk-ending38",
+      "command": "click true,1,960,540",
+      "engine": "instead",
+      "page": "c195f996-3411-4120-a03d-1cbc25d871c7",
+      "path": "catalog-runtime/wolfman-guard-high-wolves-talk-ending38/instead/instead-state.tsv",
+      "previous_portion": {
+        "count": 6,
+        "index": 5,
+        "more": false
+      },
+      "previous_row": 538,
+      "previous_screen": "page",
+      "row": 543,
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 3,
+        "wolfiness": 2,
+        "wolvesTalk": true
+      }
+    },
+    {
+      "case": "pr84/wolfman-forest-wolfiness-three-ending37",
+      "command": "click:960,540",
+      "engine": "sdl",
+      "page": "61f37b28-518b-4025-8913-5c278ba14bdb",
+      "path": "catalog-runtime/wolfman-forest-wolfiness-three-ending37/nlbnavigator/state-log.jsonl",
+      "previous_portion": {
+        "count": 5,
+        "index": 4,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "Дождавшись утра, вы нашли в доме штаны, рубашку, ботинки и, одевшись, отправились домой. К сожалению, на следующую ночь вы вновь превратились в волка."
+              }
+            ]
+          }
+        ]
+      },
+      "previous_row": 181,
+      "previous_screen": "page",
+      "row": 182,
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 4,
+        "wolfiness": 3,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-forest-wolfiness-three-ending37",
+      "command": "click true,1,960,540",
+      "engine": "instead",
+      "page": "61f37b28-518b-4025-8913-5c278ba14bdb",
+      "path": "catalog-runtime/wolfman-forest-wolfiness-three-ending37/instead/instead-state.tsv",
+      "previous_portion": {
+        "count": 5,
+        "index": 4,
+        "more": false
+      },
+      "previous_row": 506,
+      "previous_screen": "page",
+      "row": 511,
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 4,
+        "wolfiness": 3,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+      "command": "click:960,540",
+      "engine": "sdl",
+      "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/nlbnavigator/state-log.jsonl",
+      "previous_portion": {
+        "count": 3,
+        "index": 2,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "Оборотень кинулся на вас. Вы резко выбросили из-за спины руку с зажатым в ней колом. Охранник, не успев остановиться, налетел грудью прямо на острую палку. Он заревел от боли и бросился на вас. Из его смертельных объятий вам уже не суждено было выбраться."
+              }
+            ]
+          }
+        ]
+      },
+      "previous_row": 176,
+      "previous_screen": "page",
+      "row": 177,
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": false,
+        "hp": 4,
+        "wolfiness": 1,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-forest-wolfiness-one-rowan-ending34",
+      "command": "click true,1,960,540",
+      "engine": "instead",
+      "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "path": "catalog-runtime/wolfman-forest-wolfiness-one-rowan-ending34/instead/instead-state.tsv",
+      "previous_portion": {
+        "count": 3,
+        "index": 2,
+        "more": false
+      },
+      "previous_row": 482,
+      "previous_screen": "page",
+      "row": 487,
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": false,
+        "hp": 4,
+        "wolfiness": 1,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+      "command": "click:960,540",
+      "engine": "sdl",
+      "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/nlbnavigator/state-log.jsonl",
+      "previous_portion": {
+        "count": 3,
+        "index": 2,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "Оборотень кинулся на вас. Вы резко выбросили из-за спины руку с зажатым в ней колом. Охранник, не успев остановиться, налетел грудью прямо на острую палку. Он заревел от боли и бросился на вас. Из его смертельных объятий вам уже не суждено было выбраться."
+              }
+            ]
+          }
+        ]
+      },
+      "previous_row": 176,
+      "previous_screen": "page",
+      "row": 177,
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": false,
+        "hp": 4,
+        "wolfiness": 1,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-forest-wolfiness-one-kalina-ending34",
+      "command": "click true,1,960,540",
+      "engine": "instead",
+      "page": "9a78cd0b-cc2b-4c46-bf73-e807ed71189c",
+      "path": "catalog-runtime/wolfman-forest-wolfiness-one-kalina-ending34/instead/instead-state.tsv",
+      "previous_portion": {
+        "count": 3,
+        "index": 2,
+        "more": false
+      },
+      "previous_row": 482,
+      "previous_screen": "page",
+      "row": 487,
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": false,
+        "hp": 4,
+        "wolfiness": 1,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+      "command": "click:960,540",
+      "engine": "sdl",
+      "page": "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+      "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/nlbnavigator/state-log.jsonl",
+      "previous_portion": {
+        "count": 12,
+        "index": 11,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "Ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон."
+              }
+            ]
+          }
+        ]
+      },
+      "previous_row": 194,
+      "previous_screen": "page",
+      "row": 195,
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 3,
+        "wolfiness": 1,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-forest-wolfiness-one-hawthorn-ending39",
+      "command": "click true,1,960,540",
+      "engine": "instead",
+      "page": "8a8ee4b3-7744-4fe5-a3e0-6a5a5eb91f82",
+      "path": "catalog-runtime/wolfman-forest-wolfiness-one-hawthorn-ending39/instead/instead-state.tsv",
+      "previous_portion": {
+        "count": 12,
+        "index": 11,
+        "more": false
+      },
+      "previous_row": 538,
+      "previous_screen": "page",
+      "row": 543,
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 3,
+        "wolfiness": 1,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-police-hospital-corpse-ending41",
+      "command": "click:960,540",
+      "engine": "sdl",
+      "page": "eaa4f345-6237-416d-9764-f6f503028864",
+      "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/nlbnavigator/state-log.jsonl",
+      "previous_portion": {
+        "count": 7,
+        "index": 6,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "С трепетом вы ожидали ночи. Но ваши страхи оказались напрасны. В волка вы больше не превращались."
+              }
+            ]
+          }
+        ]
+      },
+      "previous_row": 212,
+      "previous_screen": "page",
+      "row": 213,
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "pr84/wolfman-police-hospital-corpse-ending41",
+      "command": "click true,1,960,540",
+      "engine": "instead",
+      "page": "eaa4f345-6237-416d-9764-f6f503028864",
+      "path": "catalog-runtime/wolfman-police-hospital-corpse-ending41/instead/instead-state.tsv",
+      "previous_portion": {
+        "count": 7,
+        "index": 6,
+        "more": false
+      },
+      "previous_row": 502,
+      "previous_screen": "page",
+      "row": 507,
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 1,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+      "command": "click:960,540",
+      "engine": "sdl",
+      "page": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "path": "diagnostic/nlbnavigator/state-log.jsonl",
+      "previous_portion": {
+        "count": 8,
+        "index": 7,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон."
+              }
+            ]
+          }
+        ]
+      },
+      "previous_row": 193,
+      "previous_screen": "page",
+      "row": 194,
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 2,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "p1-diagnostic/wolfman-guard-low-wolfiness-escape-page42-observation",
+      "command": "click true,1,960,540",
+      "engine": "instead",
+      "page": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "path": "diagnostic/instead/instead-state.tsv",
+      "previous_portion": {
+        "count": 8,
+        "index": 7,
+        "more": false
+      },
+      "previous_row": 534,
+      "previous_screen": "page",
+      "row": 539,
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 2,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+      "command": "click:960,540",
+      "engine": "sdl",
+      "page": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "path": "positive/nlbnavigator/state-log.jsonl",
+      "previous_portion": {
+        "count": 8,
+        "index": 7,
+        "more": false,
+        "visible": [
+          {
+            "joinPrevious": false,
+            "runs": [
+              {
+                "kind": "Plain",
+                "target": "",
+                "text": "Вскоре ваша жизнь вернулась в прежнее русло, а те несколько дней в шкуре волка вы постарались забыть как страшный сон."
+              }
+            ]
+          }
+        ]
+      },
+      "previous_row": 209,
+      "previous_screen": "page",
+      "row": 210,
+      "screen": "finished",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 2,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      }
+    },
+    {
+      "case": "p1-acceptance/wolfman-guard-low-wolfiness-escape",
+      "command": "click true,1,960,540",
+      "engine": "instead",
+      "page": "c81126f6-4646-42b3-af03-aae3d6a9a0c2",
+      "path": "positive/instead/instead-state.tsv",
+      "previous_portion": {
+        "count": 8,
+        "index": 7,
+        "more": false
+      },
+      "previous_row": 534,
+      "previous_screen": "page",
+      "row": 539,
+      "screen": "choices",
+      "variables": {
+        "barExit": true,
+        "forestExit": true,
+        "guardDone": true,
+        "hp": 2,
+        "wolfiness": 0,
+        "wolvesTalk": false
+      }
+    }
+  ]
+}

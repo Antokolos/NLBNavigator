@@ -1,0 +1,1 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/work/wolfman-p2-fix.xQyy8VG3/package/analysis/evidence-bytes.py verify /workspace/work/wolfman-p2.9VCp07Za/publication/readback.git 9897355482e213f797e72bc54ea469f91e5fa15b /workspace/work/wolfman-p2-fix.xQyy8VG3/input/analysis/required.txt 

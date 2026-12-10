@@ -1,0 +1,1 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B package/analysis/verify-metrics.py package /workspace/work/wolfman-p2.9VCp07Za/publication/readback.git /workspace/work/nlb-pr84-final.PoSZdVce/readback.git /workspace/work/wolfman-p2.9VCp07Za/checkout 
