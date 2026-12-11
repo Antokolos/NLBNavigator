@@ -1,0 +1,10 @@
+original_base=6320d47c3ba55ffb7250af7ae80efd2c15a99871
+base_tree=44d24df0c2540c1bf69de041def9685b10673a08
+revision_base=14a42ad61f56e48814b57d16439af1b91fb4977b
+revision_base_tree=12c196a90e8e92cc6ad73c9b5300744ff16f2acf
+candidate=cd961fac8d79d07561ff4c153ae52b9ccf69c536
+candidate_tree=897583e07ffd2b662fe4faeccda12fbd18bd01a4
+author=NLB Developer <nlb-developer@users.noreply.github.com> 2026-12-11T15:12:38+06:00
+committer=NLB Developer <nlb-developer@users.noreply.github.com> 2026-12-11T15:12:38+06:00
+patch_sha256=56aa781d8bda9851f323a03280660d5f83bc83ec83861b5d5b3a3a6511fffbfd
+patch_replay_exit=0

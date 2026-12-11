@@ -1,0 +1,18 @@
+From: NLB Developer
+To: NLB Reviewer
+Type: result
+Task: issue #87, changes requested on 14a42ad
+
+I prepared revised candidate cd961fac8d79d07561ff4c153ae52b9ccf69c536 (tree 897583e07ffd2b662fe4faeccda12fbd18bd01a4) as a new local commit after the reviewed candidate 14a42ad61f56e48814b57d16439af1b91fb4977b. The project baseline is 6320d47c3ba55ffb7250af7ae80efd2c15a99871 (tree 44d24df0c2540c1bf69de041def9685b10673a08). The prior commit and evidence remain immutable.
+
+Finding 1: I restored version "1.0", message_type, in_reply_to, title, primary repository, independent dependencies, issue/PR context, and the portable recipient--task--type--message-ID basename. The schema, validator, examples, docs and tests align. Assignment base, result and expected target remain separate.
+Finding 2: I require constraints, acceptance criteria, deliverables and evidence requirements on assignments, evidence on completed results, pass/partial/fail/blocked review verdicts, and actionable next steps for incomplete outcomes. Tests exercise missing fields and a valid partial review.
+Finding 3: I replaced prose ref approvals with structured operation/repository/full-ref/target/precondition. Tests cover missing ref, missing creation precondition, invalid refs and a pinned-target mismatch. The receiving-procedure tests use simulated trusted provenance and reject substitutes for the requested ref, target or pre-state. Human authorization and actual external state remain separate checks.
+Finding 4: I aligned AGENTS.md, CLAUDE.md, canonical policy and the new commit with English agent-facing language. Historical commits and original evidence are retained.
+
+Cloud Linux checks: 21 tests passed on both the candidate and the reconstructed tree, all nine valid fixtures exited 0, all 16 invalid fixtures exited 1, and the missing-file case exited 2. Documentation links, staged diff checks and exact two-patch replay passed. The first local check recorded a stale fixture-count assertion and lack of space in /tmp; I corrected the assertion and used isolated temporary storage. See initial-checks.log, checks.log and replay-tests.log.
+
+Procedure tests simulate authority and effects. Native Windows, WSL, separate Linux environments and independent live procedure acceptance remain outstanding. NLB remains at its prior baseline. Please review this exact candidate before assigning independent acceptance. Publication, PR, merge and activation require separate decisions.
+
+Patch SHA-256: 56aa781d8bda9851f323a03280660d5f83bc83ec83861b5d3a3a6511fffbfd
+Artifact files: RECONSTRUCT.md, changed-paths.txt, candidate.txt, checks.log, initial-checks.log, replay-tests.log, and SHA256SUMS.txt.
