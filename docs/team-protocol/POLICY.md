@@ -18,8 +18,8 @@ Roles speak in the first person about their own work. Report what was observed s
 ## Addressing and forwarding
 
 - Use concise Russian with the Owner, normally five to ten lines. Lead with the conclusion, then changes, next step and any decision needed. Surface failed checks and uncertainty. Link details instead of embedding several tasks in the summary.
-- Use English for standalone agent messages, reports and new agent-facing GitHub material. Preserve original quotations, game wording and evidence bytes. Existing repository requirements for commit messages and historical material still apply.
-- Before Owner activation, send one standalone, copyable English text artifact per recipient. After activation use one portable JSON attachment per recipient. If attachment is unavailable, put each complete payload in a separate copyable block. Keep the Owner-facing commentary outside all payloads.
+- Use English for standalone agent messages, reports and new agent-facing GitHub material. Preserve original quotations, game wording and evidence bytes. Write new commit messages in English. Preserve historical commit messages, original evidence and quotations.
+- Before Owner activation, send one standalone, copyable English text artifact per recipient. After activation use one portable JSON attachment per recipient with the recipient--task_id--message_type--message_id.json basename. If attachment is unavailable, put each complete payload in a separate copyable block. Keep the Owner-facing commentary outside all payloads.
 - Put the exact Russian label above the corresponding artifact. Replace the role placeholder with the actual role. Forward each selected artifact whole, including its explicit sender, recipient and type. The examples show one addressed artifact per file.
 
 | Artifact | Owner-facing label |

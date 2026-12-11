@@ -126,7 +126,11 @@
       "required": [
         "purpose",
         "instructions",
-        "scope"
+        "scope",
+        "constraints",
+        "acceptance_criteria",
+        "deliverables",
+        "evidence_requirements"
       ],
       "properties": {
         "purpose": {
@@ -141,6 +145,38 @@
           "$ref": "#/$defs/text"
         },
         "scope": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "constraints": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "acceptance_criteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "deliverables": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "evidence_requirements": {
           "type": "array",
           "minItems": 1,
           "items": {
@@ -168,6 +204,14 @@
         },
         "summary": {
           "$ref": "#/$defs/text"
+        },
+        "next_steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
         }
       }
     },
@@ -233,7 +277,8 @@
           "type": "string",
           "enum": [
             "pass",
-            "changes_requested",
+            "partial",
+            "fail",
             "blocked"
           ]
         },
@@ -260,6 +305,14 @@
             }
           },
           "uniqueItems": false
+        },
+        "next_steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
         }
       }
     },
@@ -272,12 +325,7 @@
       ],
       "properties": {
         "scope": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "$ref": "#/$defs/text"
-          },
-          "uniqueItems": true
+          "$ref": "#/$defs/approvalScope"
         },
         "reason": {
           "$ref": "#/$defs/text"
@@ -300,12 +348,7 @@
           ]
         },
         "scope": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "$ref": "#/$defs/text"
-          },
-          "uniqueItems": true
+          "$ref": "#/$defs/approvalScope"
         }
       }
     },
@@ -346,6 +389,134 @@
           }
         }
       }
+    },
+    "absentPrecondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state"
+      ],
+      "properties": {
+        "state": {
+          "const": "absent"
+        }
+      }
+    },
+    "shaPrecondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "sha"
+      ],
+      "properties": {
+        "state": {
+          "const": "matches_sha"
+        },
+        "sha": {
+          "$ref": "#/$defs/gitSha"
+        }
+      }
+    },
+    "gitRefScope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "operation",
+        "repository",
+        "ref",
+        "target_sha",
+        "precondition"
+      ],
+      "properties": {
+        "operation": {
+          "type": "string",
+          "enum": [
+            "create_ref",
+            "update_ref",
+            "delete_ref"
+          ]
+        },
+        "repository": {
+          "$ref": "#/$defs/repositoryName"
+        },
+        "ref": {
+          "type": "string",
+          "pattern": "^refs/(heads|tags)/"
+        },
+        "target_sha": {
+          "$ref": "#/$defs/gitSha"
+        },
+        "precondition": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/absentPrecondition"
+            },
+            {
+              "$ref": "#/$defs/shaPrecondition"
+            }
+          ]
+        }
+      },
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "create_ref"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "precondition": {
+            "$ref": "#/$defs/absentPrecondition"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "precondition": {
+            "$ref": "#/$defs/shaPrecondition"
+          }
+        }
+      }
+    },
+    "nonRefScope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "operation",
+        "repository",
+        "target_sha",
+        "action",
+        "expected_state"
+      ],
+      "properties": {
+        "operation": {
+          "const": "non_ref_action"
+        },
+        "repository": {
+          "$ref": "#/$defs/repositoryName"
+        },
+        "target_sha": {
+          "$ref": "#/$defs/gitSha"
+        },
+        "action": {
+          "$ref": "#/$defs/text"
+        },
+        "expected_state": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "approvalScope": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/gitRefScope"
+        },
+        {
+          "$ref": "#/$defs/nonRefScope"
+        }
+      ]
     }
   },
   "type": "object",
@@ -354,16 +525,17 @@
     "protocol_version",
     "message_id",
     "task_id",
-    "type",
+    "message_type",
     "sender",
     "recipient",
-    "repositories",
-    "payload"
+    "repository",
+    "payload",
+    "title"
   ],
   "properties": {
     "protocol_version": {
-      "type": "integer",
-      "const": 1
+      "type": "string",
+      "const": "1.0"
     },
     "message_id": {
       "$ref": "#/$defs/messageId"
@@ -371,7 +543,7 @@
     "task_id": {
       "$ref": "#/$defs/token"
     },
-    "type": {
+    "message_type": {
       "type": "string",
       "enum": [
         "assignment",
@@ -391,18 +563,13 @@
     "recipient": {
       "$ref": "#/$defs/role"
     },
-    "repositories": {
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "$ref": "#/$defs/repository"
-      },
-      "uniqueItems": false
+    "repository": {
+      "$ref": "#/$defs/repository"
     },
     "payload": {
       "type": "object"
     },
-    "reply_to": {
+    "in_reply_to": {
       "$ref": "#/$defs/messageId"
     },
     "depends_on": {
@@ -420,13 +587,31 @@
         "$ref": "#/$defs/evidence"
       },
       "uniqueItems": true
+    },
+    "title": {
+      "$ref": "#/$defs/text"
+    },
+    "dependencies": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/repository"
+      }
+    },
+    "issue_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "pr_number": {
+      "type": "integer",
+      "minimum": 1
     }
   },
   "allOf": [
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "assignment"
           }
         }
@@ -442,7 +627,7 @@
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "result"
           }
         }
@@ -454,14 +639,39 @@
           }
         },
         "required": [
-          "reply_to"
-        ]
+          "in_reply_to"
+        ],
+        "if": {
+          "properties": {
+            "payload": {
+              "properties": {
+                "outcome": {
+                  "const": "completed"
+                }
+              }
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "evidence"
+          ]
+        },
+        "else": {
+          "properties": {
+            "payload": {
+              "required": [
+                "next_steps"
+              ]
+            }
+          }
+        }
       }
     },
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "status"
           }
         }
@@ -477,7 +687,7 @@
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "question"
           }
         }
@@ -493,7 +703,7 @@
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "blocker"
           }
         }
@@ -509,7 +719,7 @@
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "review"
           }
         }
@@ -519,26 +729,51 @@
           "payload": {
             "$ref": "#/$defs/reviewPayload"
           },
-          "repositories": {
+          "sender": {
+            "const": "reviewer"
+          },
+          "repository": {
+            "required": [
+              "expected_target_sha"
+            ]
+          },
+          "dependencies": {
             "items": {
               "required": [
                 "expected_target_sha"
               ]
             }
-          },
-          "sender": {
-            "const": "reviewer"
           }
         },
         "required": [
-          "reply_to"
-        ]
+          "in_reply_to"
+        ],
+        "if": {
+          "properties": {
+            "payload": {
+              "properties": {
+                "verdict": {
+                  "const": "pass"
+                }
+              }
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "payload": {
+              "required": [
+                "next_steps"
+              ]
+            }
+          }
+        }
       }
     },
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "approval_request"
           }
         }
@@ -548,13 +783,6 @@
           "payload": {
             "$ref": "#/$defs/approval_requestPayload"
           },
-          "repositories": {
-            "items": {
-              "required": [
-                "expected_target_sha"
-              ]
-            }
-          },
           "sender": {
             "type": "string",
             "enum": [
@@ -565,6 +793,18 @@
           },
           "recipient": {
             "const": "owner"
+          },
+          "repository": {
+            "required": [
+              "expected_target_sha"
+            ]
+          },
+          "dependencies": {
+            "items": {
+              "required": [
+                "expected_target_sha"
+              ]
+            }
           }
         }
       }
@@ -572,7 +812,7 @@
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "approval"
           }
         }
@@ -582,13 +822,6 @@
           "payload": {
             "$ref": "#/$defs/approvalPayload"
           },
-          "repositories": {
-            "items": {
-              "required": [
-                "expected_target_sha"
-              ]
-            }
-          },
           "sender": {
             "const": "owner"
           },
@@ -599,17 +832,29 @@
               "developer",
               "tester"
             ]
+          },
+          "repository": {
+            "required": [
+              "expected_target_sha"
+            ]
+          },
+          "dependencies": {
+            "items": {
+              "required": [
+                "expected_target_sha"
+              ]
+            }
           }
         },
         "required": [
-          "reply_to"
+          "in_reply_to"
         ]
       }
     },
     {
       "if": {
         "properties": {
-          "type": {
+          "message_type": {
             "const": "handoff"
           }
         }

@@ -15,7 +15,7 @@ From the repository root on Linux, WSL and Cloud:
 
 ~~~sh
 python3 -m pip install --no-index --find-links /path/to/wheelhouse -r docs/team-protocol/v1/requirements.txt
-python3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/valid/assignment-cross-project.json
+python3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--assignment--f67ef1d8-f523-4dc6-a6c3-000000000001.json
 python3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/invalid/duplicate-key.json
 python3 -B -m unittest discover -s docs/team-protocol/v1/tests -v
 ~~~
@@ -24,7 +24,7 @@ From the repository root on Windows PowerShell:
 
 ~~~powershell
 py -3 -m pip install --no-index --find-links C:\path\to\wheelhouse -r docs/team-protocol/v1/requirements.txt
-py -3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/valid/assignment-cross-project.json
+py -3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--assignment--f67ef1d8-f523-4dc6-a6c3-000000000001.json
 py -3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/invalid/duplicate-key.json
 py -3 -B -m unittest discover -s docs/team-protocol/v1/tests -v
 ~~~
@@ -34,7 +34,7 @@ Use an already provisioned interpreter or an isolated environment for installati
 | CLI exit | Meaning |
 | --- | --- |
 | 0 | Message conformance passed. Output includes the message ID and SHA-256 of the original bytes. |
-| 1 | Input bytes fail UTF-8, JSON, version, schema or intrinsic invariants. |
+| 1 | Input bytes fail UTF-8, JSON, version, schema or intrinsic invariants, or the filename differs from the portable name. |
 | 2 | Invocation, file read or validator setup failed. |
 
 Exit 0 is evidence of conformance only. Preserve the standalone wire artifact's bytes through transfer. On Windows, prefix manual digest checks with Get-FileHash -Algorithm SHA256 and pass the file path, or read the file in binary mode. Avoid PowerShell text pipelines for raw hashing.

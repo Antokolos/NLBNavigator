@@ -11,11 +11,21 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from validate import InvalidMessage, load_validator, parse_message
+from validate import InvalidMessage, load_validator, parse_message, portable_filename
 
 
 def fixture(name):
-    return (ROOT / "examples" / "valid" / f"{name}.json").read_bytes()
+    return fixture_path(name).read_bytes()
+
+
+def fixture_path(name):
+    kind = {"assignment-cross-project": "assignment", "approval-request": "approval_request"}.get(name, name)
+    path, = (ROOT / "examples" / "valid").glob(f"*--{kind}--*.json")
+    return path
+
+
+def pins(message):
+    return [message["repository"], *message.get("dependencies", [])]
 
 
 def encode(message):
@@ -33,13 +43,13 @@ class ProtocolTests(unittest.TestCase):
 
 class WireTests(ProtocolTests):
     def test_all_message_types(self):
-        types = {self.parse(path.read_bytes())["type"] for path in (ROOT / "examples/valid").glob("*.json")}
+        types = {parse_message(path.read_bytes(), self.validator, filename=path.name)["message_type"] for path in (ROOT / "examples/valid").glob("*.json")}
         self.assertEqual(types, {"assignment", "result", "status", "question", "blocker", "review",
                                  "approval_request", "approval", "handoff"})
 
     def test_invalid_files(self):
         cases = sorted((ROOT / "examples/invalid").glob("*.json"))
-        self.assertEqual(len(cases), 9)
+        self.assertEqual(len(cases), 16)
         for case in cases:
             with self.subTest(case=case.name), self.assertRaises(InvalidMessage):
                 self.parse(case.read_bytes())
@@ -50,10 +60,85 @@ class WireTests(ProtocolTests):
             with self.subTest(data=data), self.assertRaises(InvalidMessage):
                 self.parse(data)
 
-    def test_version_must_use_integer_notation(self):
-        for invalid in (b"true", b"1.0", b'"1"'):
+    def test_version_and_obsolete_envelope_spellings(self):
+        for invalid in (1, 1.0, "1", "2.0", True):
+            msg = self.parse(fixture("status"))
+            msg["protocol_version"] = invalid
             with self.assertRaises(InvalidMessage):
-                self.parse(fixture("status").replace(b'"protocol_version": 1', b'"protocol_version": ' + invalid))
+                self.parse(encode(msg))
+        for old, current in (("type", "message_type"), ("reply_to", "in_reply_to"),
+                             ("repositories", "repository")):
+            msg = self.parse(fixture("status"))
+            msg[old] = msg.pop(current)
+            with self.assertRaises(InvalidMessage):
+                self.parse(encode(msg))
+
+    def test_filename_matches_all_four_fields(self):
+        raw = fixture("status")
+        message = self.parse(raw)
+        self.assertEqual(portable_filename(message), fixture_path("status").name)
+        for field, value in (("recipient", "tester"), ("task_id", "other"), ("message_type", "review"),
+                             ("message_id", "2" * 36)):
+            with self.subTest(field=field), self.assertRaises(InvalidMessage):
+                parse_message(raw, self.validator, filename=portable_filename(dict(message, **{field: value})))
+
+    def test_assignment_required_information(self):
+        for field in ("constraints", "acceptance_criteria", "deliverables", "evidence_requirements"):
+            msg = self.parse(fixture("assignment-cross-project"))
+            del msg["payload"][field]
+            with self.subTest(field=field), self.assertRaises(InvalidMessage):
+                self.parse(encode(msg))
+
+    def test_incomplete_results_need_next_steps(self):
+        msg = self.parse(fixture("result"))
+        del msg["evidence"]
+        with self.assertRaises(InvalidMessage):
+            self.parse(encode(msg))
+        for outcome in ("partial", "blocked"):
+            msg["payload"]["outcome"] = outcome
+            with self.assertRaises(InvalidMessage):
+                self.parse(encode(msg))
+        msg["payload"]["next_steps"] = ["Supply the missing raw evidence"]
+        self.assertEqual(self.parse(encode(msg)), msg)
+
+    def test_review_verdicts_and_target_context(self):
+        msg = self.parse(fixture("review"))
+        self.assertEqual(msg["payload"]["verdict"], "partial")
+        self.assertEqual(msg["pr_number"], 101)
+        for verdict in ("pass", "partial", "fail", "blocked"):
+            msg["payload"]["verdict"] = verdict
+            self.assertEqual(self.parse(encode(msg)), msg)
+        for invalid in ("changes_requested", "completed"):
+            msg["payload"]["verdict"] = invalid
+            with self.assertRaises(InvalidMessage):
+                self.parse(encode(msg))
+
+    def test_git_approval_validates_ref_precondition_and_target(self):
+        for name in ("approval", "approval-request"):
+            for field in ("ref", "precondition"):
+                msg = self.parse(fixture(name))
+                del msg["payload"]["scope"][field]
+                with self.subTest(name=name, field=field), self.assertRaises(InvalidMessage):
+                    self.parse(encode(msg))
+            for ref in ("evidence/test", "refs/heads/../unsafe", "refs/heads/", "refs/tags/x.lock"):
+                msg = self.parse(fixture(name))
+                msg["payload"]["scope"]["ref"] = ref
+                with self.subTest(ref=ref), self.assertRaises(InvalidMessage):
+                    self.parse(encode(msg))
+        msg = self.parse(fixture("approval"))
+        scope = msg["payload"]["scope"]
+        scope["target_sha"] = "9" * 40
+        with self.assertRaisesRegex(InvalidMessage, "expected repository target"):
+            self.parse(encode(msg))
+        scope["target_sha"] = msg["repository"]["expected_target_sha"]
+        scope["precondition"] = {"state": "matches_sha", "sha": "2" * 40}
+        with self.assertRaises(InvalidMessage):
+            self.parse(encode(msg))
+        scope["operation"] = "update_ref"
+        self.assertEqual(self.parse(encode(msg)), msg)
+        scope["operation"] = "delete_ref"
+        with self.assertRaisesRegex(InvalidMessage, "deletion target"):
+            self.parse(encode(msg))
 
     def test_rejects_extra_fields(self):
         for key in ("session_id", "transport"):
@@ -99,9 +184,10 @@ class WireTests(ProtocolTests):
 
     def test_cli_exit_codes_and_raw_hash(self):
         command = [sys.executable, "-B", str(ROOT / "validate.py")]
-        for path, expected in (("valid/result.json", 0), ("invalid/duplicate-key.json", 1), ("missing.json", 2)):
+        for file, expected in ((fixture_path("result"), 0),
+                               (ROOT / "examples/invalid/duplicate-key.json", 1),
+                               (ROOT / "examples/missing.json", 2)):
             with self.subTest(exit=expected):
-                file = ROOT / "examples" / path
                 completed = subprocess.run([*command, str(file)], capture_output=True, text=True, check=False)
                 self.assertEqual(completed.returncode, expected, completed.stderr)
                 if expected == 0:
@@ -114,7 +200,7 @@ class ProcedureExamples(ProtocolTests):
     def setUp(self):
         self.assignment = fixture("assignment-cross-project")
         self.message = self.parse(self.assignment)
-        self.refs = {pin["repository"]: pin["base_sha"] for pin in self.message["repositories"]}
+        self.refs = {pin["repository"]: pin["base_sha"] for pin in pins(self.message)}
 
     def eligibility(self, raw, *, role, trusted_sender):
         try:
@@ -123,8 +209,8 @@ class ProcedureExamples(ProtocolTests):
             return "context-only"
         if msg["recipient"] != role or msg["sender"] != trusted_sender:
             return "blocked"
-        if msg["type"] == "assignment" and any(
-            self.refs.get(pin["repository"]) != pin["base_sha"] for pin in msg["repositories"]
+        if msg["message_type"] == "assignment" and any(
+            self.refs.get(pin["repository"]) != pin["base_sha"] for pin in pins(msg)
         ):
             return "stale"
         return "eligible"
@@ -145,21 +231,28 @@ class ProcedureExamples(ProtocolTests):
         self.assertEqual(self.eligibility(raw, role="developer", trusted_sender="owner"), "eligible")
 
         def matches_request(response):
-            return (response["reply_to"] == request["message_id"]
+            return (response["in_reply_to"] == request["message_id"]
                     and response["task_id"] == request["task_id"]
-                    and response["repositories"] == request["repositories"]
+                    and pins(response) == pins(request)
                     and response["payload"]["scope"] == request["payload"]["scope"])
 
         self.assertTrue(matches_request(approval))
-        substitute = deepcopy(approval)
-        substitute["repositories"][0]["expected_target_sha"] = "9" * 40
-        self.assertEqual(self.eligibility(encode(substitute), role="developer", trusted_sender="owner"), "eligible")
-        self.assertFalse(matches_request(substitute))
+        altered_ref = deepcopy(approval)
+        altered_ref["payload"]["scope"]["ref"] += "-substituted"
+        altered_target = deepcopy(approval)
+        altered_target["repository"]["expected_target_sha"] = "9" * 40
+        altered_target["payload"]["scope"]["target_sha"] = "9" * 40
+        altered_pre_state = deepcopy(approval)
+        altered_pre_state["payload"]["scope"].update(
+            operation="update_ref", precondition={"state": "matches_sha", "sha": "7" * 40})
+        for substitute in (altered_ref, altered_target, altered_pre_state):
+            self.assertEqual(self.eligibility(encode(substitute), role="developer", trusted_sender="owner"), "eligible")
+            self.assertFalse(matches_request(substitute))
 
     def test_mixed_forward_and_standalone_control(self):
         foreign = deepcopy(self.message)
         foreign["recipient"], foreign["payload"]["purpose"] = "tester", "accept"
-        for pin in foreign["repositories"]:
+        for pin in pins(foreign):
             pin["expected_target_sha"] = "a" * 40
         self.parse(encode(foreign))
         fence = b"\x60" * 3

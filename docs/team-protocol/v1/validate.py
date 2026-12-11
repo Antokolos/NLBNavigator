@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 import sys
 
@@ -54,14 +55,15 @@ def check_unicode(value):
 
 def check_intrinsic(message):
     sender, recipient = message["sender"], message["recipient"]
-    kind, payload = message["type"], message["payload"]
+    kind, payload = message["message_type"], message["payload"]
     require(sender != recipient, "sender and recipient must differ")
     own_id = message["message_id"]
-    require(own_id != message.get("reply_to") and own_id not in message.get("depends_on", []),
+    require(own_id != message.get("in_reply_to") and own_id not in message.get("depends_on", []),
             "a message cannot reference itself")
 
-    repositories = message["repositories"]
-    names = {pin["repository"].casefold() for pin in repositories}
+    repositories = [message["repository"], *message.get("dependencies", [])]
+    pins = {pin["repository"].casefold(): pin for pin in repositories}
+    names = pins.keys()
     require(len(names) == len(repositories), "repository pins must be unique, ignoring case")
     for pin in repositories:
         require(pin["repository"].split("/")[1] not in (".", ".."), "invalid repository name")
@@ -80,8 +82,10 @@ def check_intrinsic(message):
     elif kind == "review":
         require(all(item["repository"].casefold() in names for item in payload["findings"]),
                 "review finding names an unpinned repository")
-        require(payload["verdict"] != "changes_requested" or bool(payload["findings"]),
-                "requested changes require a finding")
+        require(payload["verdict"] != "fail" or bool(payload["findings"]),
+                "a failed review requires a finding")
+    elif kind in ("approval", "approval_request"):
+        check_scope(payload["scope"], pins)
 
     for evidence in message.get("evidence", []):
         if evidence["kind"] == "git_blob":
@@ -94,21 +98,44 @@ def check_intrinsic(message):
                 "evidence path must be canonical and relative")
 
 
-def parse_message(raw, schema_validator):
+def check_scope(scope, pins):
+    pin = pins.get(scope["repository"].casefold())
+    require(pin is not None and pin.get("expected_target_sha") == scope["target_sha"],
+            "approval scope must match an expected repository target")
+    operation = scope["operation"]
+    if operation == "non_ref_action":
+        return
+    ref = scope["ref"]
+    require(not re.search(r"[\x00-\x20\x7f~^:?*\[\\]", ref) and ".." not in ref
+            and "@{" not in ref and not ref.endswith(".")
+            and all(part and not part.startswith(".") and not part.endswith(".lock")
+                    for part in ref.split("/")),
+            "approval requires a valid full Git ref")
+    if operation == "delete_ref":
+        require(scope["precondition"]["sha"] == scope["target_sha"],
+                "deletion target must match the required current SHA")
+
+
+def portable_filename(message):
+    return "--".join(message[key] for key in ("recipient", "task_id", "message_type", "message_id")) + ".json"
+
+
+def parse_message(raw, schema_validator, *, filename=None):
     """Validate original bytes without authenticating the sender or acting on the payload."""
     try:
         message = json.loads(raw.decode("utf-8", errors="strict"), object_pairs_hook=unique_object,
                              parse_constant=invalid_constant, parse_float=finite_float)
         check_unicode(message)
         require(isinstance(message, dict), "message must be a JSON object")
-        version = message.get("protocol_version")
-        require(type(version) is int and version == 1, "missing or unsupported protocol_version")
+        require(message.get("protocol_version") == "1.0", "missing or unsupported protocol_version")
         error = next(schema_validator.iter_errors(message), None)
         if error is not None:
             location = ".".join(map(str, error.absolute_path)) or "<message>"
             # Do not echo potentially large or sensitive payload fields.
             raise InvalidMessage(f"{location}: schema constraint {error.validator!r} failed")
         check_intrinsic(message)
+        if filename is not None:
+            require(filename == portable_filename(message), "filename does not match recipient, task, type and message ID")
         return message
     except InvalidMessage:
         raise
@@ -139,7 +166,7 @@ def main(argv=None):
         print(f"ERROR: {error}", file=sys.stderr)
         return 2
     try:
-        message = parse_message(raw, validator)
+        message = parse_message(raw, validator, filename=args.message.name)
     except InvalidMessage as error:
         print(f"INVALID: {error}", file=sys.stderr)
         return 1
