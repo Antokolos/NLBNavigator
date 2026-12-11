@@ -1,0 +1,19 @@
+{
+  "logical_role": "NLB Tester",
+  "trusted_initialization": "Owner instruction in this chat directing me to execute the exact linked Reviewer assignment",
+  "author_observed_via_github_api": "Antokolos",
+  "author_association": "OWNER",
+  "task_id": "nlb.protocol-87",
+  "assignment_id": "5c71824d-40f8-4820-86c8-593bf4caa915",
+  "raw_sha256": "fcb30550b90ff7a619154849a1c58c6f038a8366b672023706b17a6952875108",
+  "base": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+  "target": "cd961fac8d79d07561ff4c153ae52b9ccf69c536",
+  "origin": "https://github.com/Antokolos/NLBNavigator/issues/87#issuecomment-7615881837",
+  "purpose": "accept",
+  "delivery": "manual exact-link assignment in the present session",
+  "state": "observed_complete",
+  "eligible_assignments_observed": 1,
+  "completion": "local PARTIAL acceptance and local evidence",
+  "trusted_live_approval_fixture_available": false,
+  "fresh_live_agent_session_established": false
+}

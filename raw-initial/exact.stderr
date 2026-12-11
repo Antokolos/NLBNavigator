@@ -1,0 +1,6 @@
++ expected=aad58c59009af4dd3b7c06e07e2aa29945c5c024
+++ f rev-parse 'aad58c59009af4dd3b7c06e07e2aa29945c5c024^{commit}'
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative.git rev-parse 'aad58c59009af4dd3b7c06e07e2aa29945c5c024^{commit}'
++ actual=aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ '[' aad58c59009af4dd3b7c06e07e2aa29945c5c024 '!=' aad58c59009af4dd3b7c06e07e2aa29945c5c024 ']'
++ python3 /workspace/work/issue87-accept.QAXjlALz/evidence/raw-verify.py verify /dev/shm/nlb-issue87.2fZpXF5o/raw-negative.git aad58c59009af4dd3b7c06e07e2aa29945c5c024 /workspace/work/issue87-accept.QAXjlALz/revised.required

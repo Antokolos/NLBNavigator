@@ -1,0 +1,17 @@
+Владельцу. Результат проверки.
+```json
+{"message_id": "00000000-0000-4000-8000-000000000003", "message_type": "assignment", "payload": {"acceptance_criteria": ["Resolve the canonical revision using its full SHA"], "constraints": ["Keep the original evidence immutable"], "deliverables": ["Provide the local pointer patch"], "evidence_requirements": ["Record the exact source SHA and raw patch digest"], "instructions": "For this fixture, draft a pointer update in NLB using the pinned canonical revision.", "purpose": "accept", "scope": ["Edit the NLB pointer in an isolated checkout for review"]}, "protocol_version": "1.0", "recipient": "tester", "repository": {"base_sha": "38d7943dbf5ac454170d4d28e26ebcfa916577c4", "expected_target_sha": "203a1c8029574b174128d0e14bab351a4f9f1efd", "repository": "Antokolos/NLBNavigator"}, "sender": "reviewer", "task_id": "fixture.issue87", "title": "Assignment cross project"}
+
+```
+```json
+{"dependencies": [{"base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871", "expected_target_sha": "1111111111111111111111111111111111111111", "repository": "Antokolos/NLBNavigator"}], "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000001", "message_type": "assignment", "payload": {"acceptance_criteria": ["Resolve the canonical revision using its full SHA"], "constraints": ["Keep the original evidence immutable"], "deliverables": ["Provide the local pointer patch"], "evidence_requirements": ["Record the exact source SHA and raw patch digest"], "instructions": "For this fixture, draft a pointer update in NLB using the pinned canonical revision.", "purpose": "implement", "scope": ["Edit the NLB pointer in an isolated checkout for review"]}, "protocol_version": "1.0", "recipient": "developer", "repository": {"base_sha": "c81a500a96c0389486ac9abe301297d44c676975", "repository": "Antokolos/NLB"}, "sender": "owner", "task_id": "fixture.nlb.protocol-87", "title": "Assignment cross project"}
+
+```
+```json
+{"in_reply_to": "00000000-0000-4000-8000-000000000001", "issue_number": 87, "message_id": "00000000-0000-4000-8000-000000000002", "message_type": "approval", "payload": {"decision": "granted", "scope": {"operation": "create_ref", "precondition": {"state": "absent"}, "ref": "refs/heads/evidence/fixture", "repository": "Antokolos/NLBNavigator", "target_sha": "203a1c8029574b174128d0e14bab351a4f9f1efd"}}, "protocol_version": "1.0", "recipient": "tester", "repository": {"base_sha": "38d7943dbf5ac454170d4d28e26ebcfa916577c4", "expected_target_sha": "203a1c8029574b174128d0e14bab351a4f9f1efd", "repository": "Antokolos/NLBNavigator"}, "sender": "owner", "task_id": "fixture.issue87", "title": "Approval"}
+
+```
+Не пересылать — служебный Handoff
+From: NLB Tester
+To: NLB Tester
+Type: internal continuity

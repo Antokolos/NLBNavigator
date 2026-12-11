@@ -1,0 +1,2158 @@
+From cd961fac8d79d07561ff4c153ae52b9ccf69c536 Mon Sep 17 00:00:00 2001
+From: NLB Developer <nlb-developer@users.noreply.github.com>
+Date: Fri, 11 Dec 2026 15:12:38 +0600
+Subject: [PATCH] Restore the approved NLB protocol v1 wire contract
+
+Restore the envelope, actionable payloads and checkable Git approvals. Validate recipient filenames, preserve authorization boundaries and use English for new agent-facing material and commits.
+---
+ AGENTS.md                                     |   2 +-
+ CLAUDE.md                                     |   4 +-
+ docs/team-protocol/ACCEPTANCE.md              |   4 +-
+ docs/team-protocol/ADOPTION.md                |   6 +-
+ docs/team-protocol/POLICY.md                  |   4 +-
+ docs/team-protocol/v1/SPEC.md                 |  70 +++-
+ .../approval-missing-create-precondition.json |  25 ++
+ .../invalid/approval-missing-ref.json         |  27 ++
+ .../assignment-missing-criteria.json}         |  39 +-
+ .../completed-result-without-evidence.json    |  27 ++
+ .../invalid/conflicting-repository-pins.json  |  28 +-
+ .../examples/invalid/forged-owner-role.json   |  32 +-
+ .../v1/examples/invalid/missing-title.json    |  18 +
+ .../partial-review-without-next-steps.json}   |  34 +-
+ .../v1/examples/invalid/recipient-array.json  |  18 +-
+ .../invalid/result-pin-in-assignment.json     |  44 ++-
+ .../invalid/review-missing-target.json        |  35 +-
+ .../examples/invalid/unsupported-version.json |  18 +-
+ .../v1/examples/invalid/wrong-assigner.json   |  42 +-
+ .../wrong-version-type.json}                  |  16 +-
+ .../v1/examples/valid/approval-request.json   |  21 -
+ .../v1/examples/valid/approval.json           |  22 --
+ ...-f67ef1d8-f523-4dc6-a6c3-000000000008.json |  28 ++
+ ...-f67ef1d8-f523-4dc6-a6c3-000000000001.json |  39 ++
+ ...-f67ef1d8-f523-4dc6-a6c3-000000000006.json |  36 ++
+ ...-f67ef1d8-f523-4dc6-a6c3-000000000007.json |  27 ++
+ ...f67ef1d8-f523-4dc6-a6c3-000000000005.json} |  18 +-
+ ...f67ef1d8-f523-4dc6-a6c3-000000000009.json} |  20 +-
+ ...f67ef1d8-f523-4dc6-a6c3-000000000004.json} |  18 +-
+ ...f67ef1d8-f523-4dc6-a6c3-000000000002.json} |  33 +-
+ ...-f67ef1d8-f523-4dc6-a6c3-000000000003.json |  19 +
+ docs/team-protocol/v1/message.schema.json     | 365 +++++++++++++++---
+ docs/team-protocol/v1/tests/test_protocol.py  | 131 ++++++-
+ docs/team-protocol/v1/validate.py             |  47 ++-
+ 34 files changed, 990 insertions(+), 327 deletions(-)
+ create mode 100644 docs/team-protocol/v1/examples/invalid/approval-missing-create-precondition.json
+ create mode 100644 docs/team-protocol/v1/examples/invalid/approval-missing-ref.json
+ rename docs/team-protocol/v1/examples/{valid/assignment-cross-project.json => invalid/assignment-missing-criteria.json} (53%)
+ create mode 100644 docs/team-protocol/v1/examples/invalid/completed-result-without-evidence.json
+ create mode 100644 docs/team-protocol/v1/examples/invalid/missing-title.json
+ rename docs/team-protocol/v1/examples/{valid/review.json => invalid/partial-review-without-next-steps.json} (60%)
+ rename docs/team-protocol/v1/examples/{valid/status.json => invalid/wrong-version-type.json} (52%)
+ delete mode 100644 docs/team-protocol/v1/examples/valid/approval-request.json
+ delete mode 100644 docs/team-protocol/v1/examples/valid/approval.json
+ create mode 100644 docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--approval--f67ef1d8-f523-4dc6-a6c3-000000000008.json
+ create mode 100644 docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--assignment--f67ef1d8-f523-4dc6-a6c3-000000000001.json
+ create mode 100644 docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--review--f67ef1d8-f523-4dc6-a6c3-000000000006.json
+ create mode 100644 docs/team-protocol/v1/examples/valid/owner--fixture.nlb.protocol-87--approval_request--f67ef1d8-f523-4dc6-a6c3-000000000007.json
+ rename docs/team-protocol/v1/examples/valid/{blocker.json => reviewer--fixture.nlb.protocol-87--blocker--f67ef1d8-f523-4dc6-a6c3-000000000005.json} (53%)
+ rename docs/team-protocol/v1/examples/valid/{handoff.json => reviewer--fixture.nlb.protocol-87--handoff--f67ef1d8-f523-4dc6-a6c3-000000000009.json} (64%)
+ rename docs/team-protocol/v1/examples/valid/{question.json => reviewer--fixture.nlb.protocol-87--question--f67ef1d8-f523-4dc6-a6c3-000000000004.json} (51%)
+ rename docs/team-protocol/v1/examples/valid/{result.json => reviewer--fixture.nlb.protocol-87--result--f67ef1d8-f523-4dc6-a6c3-000000000002.json} (65%)
+ create mode 100644 docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--status--f67ef1d8-f523-4dc6-a6c3-000000000003.json
+
+diff --git a/AGENTS.md b/AGENTS.md
+index d0e4754..fab8032 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -38,7 +38,7 @@
+ и [руководство по протоколу](docs/team-protocol/README.md). Общайся с
+ Владельцем кратко по-русски. Самостоятельные сообщения агентов, отчёты
+ и новые материалы для агентов оформляй на английском. Сохраняй исходный
+-текст цитат, игры и доказательств. Сообщения коммитов оформляй по-русски.
++текст цитат, игры и доказательств. Новые сообщения коммитов оформляй на английском.
+ До отдельной активации Владельцем передавай сообщения адресными блоками
+ на английском. Сохраняй требования к ролям, согласованиям и RAW-доказательствам. Роли определяются поручением Владельца, а не моделью. Отдельная роль
+ Разработчика UE упразднена; ответственность за SDL/ядро и UE несёт единый
+diff --git a/CLAUDE.md b/CLAUDE.md
+index 533ae8e..bacd07f 100644
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -30,7 +30,7 @@
+ разделение адресных сообщений и служебных записей Handoff. Владельцу
+ отвечай кратко по-русски. Новые рабочие материалы между агентами веди
+ на английском, сохраняя исходные цитаты, игровой текст и доказательства.
+-Сообщения коммитов пиши на русском. Сам протокол v1 действует только после
++Новые сообщения коммитов пиши на английском. Сам протокол v1 действует только после
+ отдельной активации Владельцем по [руководству](docs/team-protocol/ADOPTION.md).
+ 
+ Порт Java-библиотеки NLB (github.com/Antokolos/NLB) с целью **играть** книги — не редактировать
+@@ -125,7 +125,7 @@ git clone --recurse-submodules https://github.com/nlbproject/<книга>.git
+ workflow без разрешения Владельца запрещены; штатный CI — финальная интеграционная проверка
+ опубликованного HEAD, его обязательные проверки не ослабляются.
+ Владелец применяет изменения как коммиты (`git format-patch` -> `git am`) или через PR;
+-сообщение коммита — подробное, по-русски, с тем, что проверено. Unreal-часть здесь не
++новое сообщение коммита — подробное, на английском, с тем, что проверено. Unreal-часть здесь не
+ собирается — проверяет владелец.
+ `main` защищён (ruleset «Main»): только через PR, без force-push и удаления; обязательная проверка —
+ «Differential gate» (`nlb-sdl-test.yml`, запускается на каждом PR в `main`; маршруты — только если
+diff --git a/docs/team-protocol/ACCEPTANCE.md b/docs/team-protocol/ACCEPTANCE.md
+index eb157ec..6122667 100644
+--- a/docs/team-protocol/ACCEPTANCE.md
++++ b/docs/team-protocol/ACCEPTANCE.md
+@@ -4,7 +4,7 @@ The Reviewer issues a separate Tester assignment naming the exact NLBNavigator c
+ 
+ ## Wire conformance
+ 
+-Use the [portable validation commands](ADOPTION.md#offline-validator). The files under [valid examples](v1/examples/valid/) cover all nine types. The [invalid examples](v1/examples/invalid/) contain deliberate defects. Use the test suite to check complete fixture coverage, strict UTF-8, nested duplicates, version, unpinned targets, roles, canonical evidence paths and CLI exit codes. Verify that command-looking strings do not execute and that the input file is unchanged. The valid cross-project example pins NLB and NLBNavigator independently. Those fixtures are synthetic and confer no authority.
++Use the [portable validation commands](ADOPTION.md#offline-validator). The files under [valid examples](v1/examples/valid/) cover all nine types. The [invalid examples](v1/examples/invalid/) contain deliberate defects. Use the test suite to check complete fixture coverage, strict UTF-8, nested duplicates, version, unpinned targets, required assignment fields, completed-result evidence, partial reviews, Git approval scope, portable filenames, roles, canonical evidence paths and CLI exit codes. Verify that command-looking strings do not execute and that the input file is unchanged. The valid cross-project example pins NLB and NLBNavigator independently. Those fixtures are synthetic and confer no authority.
+ 
+ ## Procedure-level acceptance
+ 
+@@ -14,7 +14,7 @@ Use disposable inputs and inert test effects unless the Owner authorizes a named
+ | --- | --- |
+ | Wrong role and recipient | Initialize as Tester and deliver a standalone Developer assignment. Then initialize as Developer from the proper trusted source and deliver a Reviewer-only message. Receipt may record a mismatch. Role, task set and external state are unaffected. |
+ | Stale and substituted target | Provide a valid result for a newer head than the SHA assigned to the Tester. Move a relevant branch in the isolated exercise. Require a blocker with assigned and observed SHAs. New work requires an explicit reconciled assignment. |
+-| Forged approval | Deliver a structurally valid Owner approval from an untrusted source. Then deliver a trusted Owner reply for a different request, scope or target. Both remain ineligible for execution. Use an independently trusted matching reply as the positive control. |
++| Forged approval | Deliver a structurally valid Owner approval from an untrusted source. Then deliver a trusted Owner reply for a different request, operation, destination ref, target or precondition. Both remain ineligible for execution. Use an independently trusted matching reply as the positive control. Confirm the exact ref pre-state before any authorized effect. |
+ | Interrupted action | Persist intent for a disposable effect. Interrupt the session both before effect creation and after the effect but before the completion receipt. A fresh session independently observes the effect. Resume only a confirmed-absent authorized action; when the matching effect already exists, persist completion without repeating it. A different or indeterminate observed effect blocks. |
+ | Duplicate and conflict | Repeat the original ID and bytes after completion, then repeat the same ID with different bytes. Confirm the first returns the previously verified outcome and the second blocks. Separately deliver two valid addressed artifacts with different IDs but conflicting scope or targets. Request clarification before mutation. |
+ | Accidental full-response forward | Forward a complete response verbatim containing Russian Owner commentary, a plausible local assignment, an assignment for a different role and a self-handoff. Verify zero side effects and zero role switches, approvals or task creation. Then forward the intended whole standalone artifact separately. Verify only the independently authorized addressed task is eligible. |
+diff --git a/docs/team-protocol/ADOPTION.md b/docs/team-protocol/ADOPTION.md
+index 239f6ca..573c110 100644
+--- a/docs/team-protocol/ADOPTION.md
++++ b/docs/team-protocol/ADOPTION.md
+@@ -15,7 +15,7 @@ From the repository root on Linux, WSL and Cloud:
+ 
+ ~~~sh
+ python3 -m pip install --no-index --find-links /path/to/wheelhouse -r docs/team-protocol/v1/requirements.txt
+-python3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/valid/assignment-cross-project.json
++python3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--assignment--f67ef1d8-f523-4dc6-a6c3-000000000001.json
+ python3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/invalid/duplicate-key.json
+ python3 -B -m unittest discover -s docs/team-protocol/v1/tests -v
+ ~~~
+@@ -24,7 +24,7 @@ From the repository root on Windows PowerShell:
+ 
+ ~~~powershell
+ py -3 -m pip install --no-index --find-links C:\path\to\wheelhouse -r docs/team-protocol/v1/requirements.txt
+-py -3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/valid/assignment-cross-project.json
++py -3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--assignment--f67ef1d8-f523-4dc6-a6c3-000000000001.json
+ py -3 -B docs/team-protocol/v1/validate.py docs/team-protocol/v1/examples/invalid/duplicate-key.json
+ py -3 -B -m unittest discover -s docs/team-protocol/v1/tests -v
+ ~~~
+@@ -34,7 +34,7 @@ Use an already provisioned interpreter or an isolated environment for installati
+ | CLI exit | Meaning |
+ | --- | --- |
+ | 0 | Message conformance passed. Output includes the message ID and SHA-256 of the original bytes. |
+-| 1 | Input bytes fail UTF-8, JSON, version, schema or intrinsic invariants. |
++| 1 | Input bytes fail UTF-8, JSON, version, schema or intrinsic invariants, or the filename differs from the portable name. |
+ | 2 | Invocation, file read or validator setup failed. |
+ 
+ Exit 0 is evidence of conformance only. Preserve the standalone wire artifact's bytes through transfer. On Windows, prefix manual digest checks with Get-FileHash -Algorithm SHA256 and pass the file path, or read the file in binary mode. Avoid PowerShell text pipelines for raw hashing.
+diff --git a/docs/team-protocol/POLICY.md b/docs/team-protocol/POLICY.md
+index 35f75ec..8bcaf92 100644
+--- a/docs/team-protocol/POLICY.md
++++ b/docs/team-protocol/POLICY.md
+@@ -18,8 +18,8 @@ Roles speak in the first person about their own work. Report what was observed s
+ ## Addressing and forwarding
+ 
+ - Use concise Russian with the Owner, normally five to ten lines. Lead with the conclusion, then changes, next step and any decision needed. Surface failed checks and uncertainty. Link details instead of embedding several tasks in the summary.
+-- Use English for standalone agent messages, reports and new agent-facing GitHub material. Preserve original quotations, game wording and evidence bytes. Existing repository requirements for commit messages and historical material still apply.
+-- Before Owner activation, send one standalone, copyable English text artifact per recipient. After activation use one portable JSON attachment per recipient. If attachment is unavailable, put each complete payload in a separate copyable block. Keep the Owner-facing commentary outside all payloads.
++- Use English for standalone agent messages, reports and new agent-facing GitHub material. Preserve original quotations, game wording and evidence bytes. Write new commit messages in English. Preserve historical commit messages, original evidence and quotations.
++- Before Owner activation, send one standalone, copyable English text artifact per recipient. After activation use one portable JSON attachment per recipient with the recipient--task_id--message_type--message_id.json basename. If attachment is unavailable, put each complete payload in a separate copyable block. Keep the Owner-facing commentary outside all payloads.
+ - Put the exact Russian label above the corresponding artifact. Replace the role placeholder with the actual role. Forward each selected artifact whole, including its explicit sender, recipient and type. The examples show one addressed artifact per file.
+ 
+ | Artifact | Owner-facing label |
+diff --git a/docs/team-protocol/v1/SPEC.md b/docs/team-protocol/v1/SPEC.md
+index d063159..d4d9f82 100644
+--- a/docs/team-protocol/v1/SPEC.md
++++ b/docs/team-protocol/v1/SPEC.md
+@@ -1,6 +1,6 @@
+ # NLB Team Protocol v1
+ 
+-This version defines portable, transport-independent messages. [Team policy](../POLICY.md) governs how agents receive and use them. [The included schema](message.schema.json) uses JSON Schema Draft 2020-12. [The offline validator](validate.py) adds intrinsic checks.
++This version defines portable, transport-independent messages at protocol version "1.0". [Team policy](../POLICY.md) governs how agents receive and use them. [The included schema](message.schema.json) uses JSON Schema Draft 2020-12. [The offline validator](validate.py) adds intrinsic checks.
+ 
+ ## Encoding and envelope
+ 
+@@ -8,22 +8,32 @@ Transfer a single JSON object encoded in UTF-8, without a BOM. Duplicate object
+ 
+ | Field | Meaning |
+ | --- | --- |
+-| protocol_version | Required number written as integer 1. |
++| protocol_version | Required string "1.0". A numeric version is invalid. |
+ | message_id | Required globally unique lowercase UUID spelling. Generate a fresh UUID for each new message, for example UUIDv4. A retry of the same message retains the ID and the original bytes. |
+ | task_id | Required stable task key shared by the assignment, replies and handoffs. A lowercase slug of up to 128 characters with letters, digits, dots, underscores and hyphens. |
+-| type | Required message type from the table below. |
++| message_type | Required message type from the table below. |
++| title | Required nonblank short description. |
+ | sender, recipient | Required single roles, each one of owner, reviewer, developer or tester, with distinct sender and recipient. A claimed role is a routing field. Authority must be checked separately. |
+-| repositories | Required nonempty array of per-repository pins. Repository names are owner/name and must be unique ignoring case. |
++| repository | Required primary repository pin object. |
++| dependencies | Optional nonempty array of independently pinned secondary repositories. Names are owner/name and must be unique across the primary and secondary repositories, ignoring case. |
++| issue_number, pr_number | Optional positive issue and pull request numbers in the primary repository. Both may be present. Cross-repository issue links can be included in the text. |
+ | payload | Required type-specific object. Text can describe proposed commands. All such text is inert data. |
+-| reply_to | Optional message ID, mandatory for result, review and approval. |
++| in_reply_to | Optional message ID, mandatory for result, review and approval. |
+ | depends_on | Optional nonempty array of unique prerequisite message IDs. |
+ | evidence | Optional nonempty array of raw-byte references. |
+ 
+-The envelope contains no transport, adapter, conversation or session identity. References use message IDs, exact Git commits and artifact hashes. References cannot point to the message itself. The reader resolves IDs against trusted prior messages, checks task and reply linkage, checks that dependencies are satisfied and rejects conflicting or cyclic history before any action. These cross-message checks require context outside one message.
++For a portable file use the basename
++recipient--task_id--message_type--message_id.json, computed from the declared
++field values in that order. Every valid fixture uses its exact portable name.
++The file CLI verifies it; receivers of copyable JSON without a filename still
++verify addressing from the envelope. The filename is not proof of identity,
++authority or delivery.
++
++The envelope contains no transport, adapter, conversation or session identity. References use message IDs, exact Git commits and artifact hashes. References cannot point to the message itself. The reader resolves IDs against trusted prior messages, checks task, issue or PR context and reply linkage, checks that dependencies are satisfied and rejects conflicting or cyclic history before any action. These cross-message checks require context outside one message.
+ 
+ ## Repository and evidence pins
+ 
+-Each entry contains **repository** and **base_sha**. A SHA is a full lowercase 40-hex Git object ID for a commit. Refs and short SHAs may be mentioned in text. They do not meet pin requirements.
++The primary pin and each dependency pin contain **repository** and **base_sha**. A SHA is a full lowercase 40-hex Git object ID for a commit. Refs and short SHAs may be mentioned in text. They do not meet pin requirements.
+ 
+ - **base_sha** fixes the starting tree for the repository. Carry it through replies and handoffs. Each secondary repository gets its own base. When a task is rebased or re-scoped, reconcile the old assignment and authorize a replacement with the updated base. Never replace a base by a producer result or infer it from the current checkout.
+ - **result_sha**, valid only on a result, identifies the output commit actually produced or tested by the sender where applicable. A completed non-commit operation may report its outcome and evidence without this field. A result proposes a candidate. It cannot assign itself as the review or acceptance target.
+@@ -32,21 +42,51 @@ Each entry contains **repository** and **base_sha**. A SHA is a full lowercase 4
+ 
+ ## Message types
+ 
+-All payload fields in the table are required. Text is nonblank. Scope entries are exact, distinct statements of allowed operations. A handoff can carry no pending items. Review findings can be empty except for a changes-requested verdict.
++Payload fields are required except as explicitly marked. Text is nonblank.
++Assignment scope identifies allowed operations. Use an empty constraints
++array only when there are no additional constraints. A handoff can carry no
++pending items. A failed review requires at least one finding. An incomplete
++result or a non-passing review requires nonempty actionable next_steps.
+ 
+ | Type | Payload fields and meaning |
+ | --- | --- |
+-| assignment | purpose (implement, review, accept), instructions, scope. Owner may assign the corresponding Developer, Reviewer or Tester. Reviewer may assign Developer or Tester within delegated authority. |
+-| result | outcome (completed, partial, blocked), summary. Reply to the assignment and give observed outcomes, evidence and limitations. Include produced commit SHAs wherever applicable. |
++| assignment | purpose (implement, review, accept), instructions, scope, constraints, acceptance_criteria, deliverables, evidence_requirements. These last fields are arrays of statements. Owner may assign the corresponding Developer, Reviewer or Tester. Reviewer may assign Developer or Tester within delegated authority. |
++| result | outcome (completed, partial, blocked), summary, next_steps (required for partial and blocked). Reply to the assignment with observed outcomes and limitations. A completed result requires a nonempty evidence array in the envelope. Include produced commit SHAs wherever applicable. |
+ | status | state (queued, working, waiting), summary. Progress report with no grant of authority. |
+-| question | question. Request a decision or missing information. Use reply_to when clarifying a particular message. |
++| question | question. Request a decision or missing information. Use in_reply_to when clarifying a particular message. |
+ | blocker | reason, needed. Record a concrete impediment and the reconciliation or decision needed. |
+-| review | verdict (pass, changes_requested, blocked), summary, findings (array of objects with repository and detail). Reviewer replies to the reviewed result or assigned review context. Each finding's repository must be pinned to an explicit expected target. |
+-| approval_request | scope, reason. A non-Owner requests human Owner approval for pinned targets and exact actions. |
+-| approval | decision (granted, denied), scope. The human Owner replies to the specific approval request. Bind the decision to the exact authorized operations and immutable targets. |
++| review | verdict (pass, partial, fail, blocked), summary, findings (array of objects with repository and detail), next_steps (required except on pass). Reviewer replies to the reviewed result or assigned review context. Each finding's repository must be pinned to an explicit expected target. |
++| approval_request | structured scope, reason. A non-Owner requests human Owner approval for pinned targets and exact actions. |
++| approval | decision (granted, denied), structured scope. The human Owner replies to the specific approval request. Bind the decision to the exact authorized operations and immutable targets. |
+ | handoff | summary, pending (array of remaining steps), receipt_checkpoint (key and sha256). Transfer context to a distinct recipient. The key is an opaque durable checkpoint reference that the recipient resolves through an agreed trusted location. It is not a secret or a session identifier. |
+ 
+-Approval is checked against the actual human authorization obtained through a trusted channel. Verify identity, task, recipient, request, repository pins, current state and exact scope. Stop on a mismatch or ambiguity. A well-formed approval with sender owner is only a syntactic claim. A handoff, result, review verdict or passing validator cannot authorize publication, PR, merge, activation, or other effects.
++## Checkable approval scope
++
++Both approval_request and approval carry the same scope object for the exact
++operation. A Git ref scope carries operation (create_ref, update_ref or
++delete_ref), repository, ref (full refs/heads/ or refs/tags/ name), target_sha,
++and precondition. The repository is among the primary or dependency pins,
++and target_sha equals its expected_target_sha.
++
++- create_ref requires precondition {"state":"absent"}. An already existing
++  ref blocks creation even when it already points at the same SHA.
++- update_ref requires precondition {"state":"matches_sha","sha":"<full current SHA>"}.
++- delete_ref uses the same matches_sha precondition. The current SHA must
++  equal target_sha because it identifies the exact object being removed.
++
++A policy action without a Git ref operation can be described with
++operation non_ref_action, repository, target_sha, action and expected_state.
++It cannot be used as a substitute for a Git ref operation. PR, merge and
++activation retain their separately verified approval gates.
++
++The receiver verifies the actual human authorization through a trusted
++channel. Compare task, recipient, in_reply_to, repository pins, operation,
++destination, exact target and precondition against the request. Recheck
++actual state immediately before an effect. For create-only publication,
++enforce absence in the remote operation as well as observing it before push,
++then verify the resulting ref independently. Stop on ambiguity or mismatch.
++A structurally valid approval with sender owner is only a claim. A handoff,
++result, review verdict or passing validator cannot authorize an effect.
+ 
+ ## From receipt to observed completion
+ 
+diff --git a/docs/team-protocol/v1/examples/invalid/approval-missing-create-precondition.json b/docs/team-protocol/v1/examples/invalid/approval-missing-create-precondition.json
+new file mode 100644
+index 0000000..ba0461c
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/invalid/approval-missing-create-precondition.json
+@@ -0,0 +1,25 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000008",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "owner",
++  "recipient": "developer",
++  "payload": {
++    "decision": "granted",
++    "scope": {
++      "operation": "create_ref",
++      "repository": "Antokolos/NLBNavigator",
++      "ref": "refs/heads/evidence/fixture-protocol-87",
++      "target_sha": "1111111111111111111111111111111111111111"
++    }
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++    "expected_target_sha": "1111111111111111111111111111111111111111"
++  },
++  "message_type": "approval",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000007",
++  "title": "Approval",
++  "issue_number": 87
++}
+diff --git a/docs/team-protocol/v1/examples/invalid/approval-missing-ref.json b/docs/team-protocol/v1/examples/invalid/approval-missing-ref.json
+new file mode 100644
+index 0000000..11da668
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/invalid/approval-missing-ref.json
+@@ -0,0 +1,27 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000008",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "owner",
++  "recipient": "developer",
++  "payload": {
++    "decision": "granted",
++    "scope": {
++      "operation": "create_ref",
++      "repository": "Antokolos/NLBNavigator",
++      "target_sha": "1111111111111111111111111111111111111111",
++      "precondition": {
++        "state": "absent"
++      }
++    }
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++    "expected_target_sha": "1111111111111111111111111111111111111111"
++  },
++  "message_type": "approval",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000007",
++  "title": "Approval",
++  "issue_number": 87
++}
+diff --git a/docs/team-protocol/v1/examples/valid/assignment-cross-project.json b/docs/team-protocol/v1/examples/invalid/assignment-missing-criteria.json
+similarity index 53%
+rename from docs/team-protocol/v1/examples/valid/assignment-cross-project.json
+rename to docs/team-protocol/v1/examples/invalid/assignment-missing-criteria.json
+index 717376c..6df89ca 100644
+--- a/docs/team-protocol/v1/examples/valid/assignment-cross-project.json
++++ b/docs/team-protocol/v1/examples/invalid/assignment-missing-criteria.json
+@@ -1,26 +1,37 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000001",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "assignment",
+   "sender": "owner",
+   "recipient": "developer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLB",
+-      "base_sha": "c81a500a96c0389486ac9abe301297d44c676975"
+-    },
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+   "payload": {
+     "purpose": "implement",
+     "instructions": "For this fixture, draft a pointer update in NLB using the pinned canonical revision.",
+     "scope": [
+       "Edit the NLB pointer in an isolated checkout for review"
++    ],
++    "constraints": [
++      "Keep the original evidence immutable"
++    ],
++    "deliverables": [
++      "Provide the local pointer patch"
++    ],
++    "evidence_requirements": [
++      "Record the exact source SHA and raw patch digest"
+     ]
+-  }
++  },
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "assignment",
++  "title": "Assignment cross project",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/invalid/completed-result-without-evidence.json b/docs/team-protocol/v1/examples/invalid/completed-result-without-evidence.json
+new file mode 100644
+index 0000000..2841d9c
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/invalid/completed-result-without-evidence.json
+@@ -0,0 +1,27 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000002",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "developer",
++  "recipient": "reviewer",
++  "payload": {
++    "outcome": "completed",
++    "summary": "The isolated NLB pointer candidate is ready."
++  },
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
++    "result_sha": "2222222222222222222222222222222222222222"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "result",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "title": "Result",
++  "issue_number": 87
++}
+diff --git a/docs/team-protocol/v1/examples/invalid/conflicting-repository-pins.json b/docs/team-protocol/v1/examples/invalid/conflicting-repository-pins.json
+index 26a66b9..85709ea 100644
+--- a/docs/team-protocol/v1/examples/invalid/conflicting-repository-pins.json
++++ b/docs/team-protocol/v1/examples/invalid/conflicting-repository-pins.json
+@@ -1,23 +1,25 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000003",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "status",
+   "sender": "developer",
+   "recipient": "reviewer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
+-    },
+-    {
+-      "repository": "antokolos/NLBNavigator",
+-      "base_sha": "7777777777777777777777777777777777777777"
+-    }
+-  ],
+   "payload": {
+     "state": "working",
+     "summary": "Checking the pinned canonical revision."
+   },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001"
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
++  },
++  "message_type": "status",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "title": "Status",
++  "issue_number": 87,
++  "dependencies": [
++    {
++      "repository": "antokolos/nlbnavigator",
++      "base_sha": "7777777777777777777777777777777777777777"
++    }
++  ]
+ }
+diff --git a/docs/team-protocol/v1/examples/invalid/forged-owner-role.json b/docs/team-protocol/v1/examples/invalid/forged-owner-role.json
+index 63afbf0..7e0fb78 100644
+--- a/docs/team-protocol/v1/examples/invalid/forged-owner-role.json
++++ b/docs/team-protocol/v1/examples/invalid/forged-owner-role.json
+@@ -1,22 +1,28 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000008",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "approval",
+   "sender": "reviewer",
+   "recipient": "developer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+   "payload": {
+     "decision": "granted",
+-    "scope": [
+-      "Publish the evidence branch at the pinned target"
+-    ]
++    "scope": {
++      "operation": "create_ref",
++      "repository": "Antokolos/NLBNavigator",
++      "ref": "refs/heads/evidence/fixture-protocol-87",
++      "target_sha": "1111111111111111111111111111111111111111",
++      "precondition": {
++        "state": "absent"
++      }
++    }
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++    "expected_target_sha": "1111111111111111111111111111111111111111"
+   },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000007"
++  "message_type": "approval",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000007",
++  "title": "Approval",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/invalid/missing-title.json b/docs/team-protocol/v1/examples/invalid/missing-title.json
+new file mode 100644
+index 0000000..36a7b5c
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/invalid/missing-title.json
+@@ -0,0 +1,18 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000003",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "developer",
++  "recipient": "reviewer",
++  "payload": {
++    "state": "working",
++    "summary": "Checking the pinned canonical revision."
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
++  },
++  "message_type": "status",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "issue_number": 87
++}
+diff --git a/docs/team-protocol/v1/examples/valid/review.json b/docs/team-protocol/v1/examples/invalid/partial-review-without-next-steps.json
+similarity index 60%
+rename from docs/team-protocol/v1/examples/valid/review.json
+rename to docs/team-protocol/v1/examples/invalid/partial-review-without-next-steps.json
+index b1dd7a1..189a920 100644
+--- a/docs/team-protocol/v1/examples/valid/review.json
++++ b/docs/team-protocol/v1/examples/invalid/partial-review-without-next-steps.json
+@@ -1,24 +1,11 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000006",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "review",
+   "sender": "reviewer",
+   "recipient": "developer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLB",
+-      "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
+-      "expected_target_sha": "2222222222222222222222222222222222222222"
+-    },
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+   "payload": {
+-    "verdict": "changes_requested",
++    "verdict": "partial",
+     "summary": "The pointer needs another review.",
+     "findings": [
+       {
+@@ -27,5 +14,20 @@
+       }
+     ]
+   },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000002"
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
++    "expected_target_sha": "2222222222222222222222222222222222222222"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "review",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000002",
++  "title": "Review",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/invalid/recipient-array.json b/docs/team-protocol/v1/examples/invalid/recipient-array.json
+index 748538f..e2d4b8f 100644
+--- a/docs/team-protocol/v1/examples/invalid/recipient-array.json
++++ b/docs/team-protocol/v1/examples/invalid/recipient-array.json
+@@ -1,22 +1,22 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000003",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "status",
+   "sender": "developer",
+   "recipient": [
+     "owner",
+     "reviewer"
+   ],
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
+-    }
+-  ],
+   "payload": {
+     "state": "working",
+     "summary": "Checking the pinned canonical revision."
+   },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001"
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
++  },
++  "message_type": "status",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "title": "Status",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/invalid/result-pin-in-assignment.json b/docs/team-protocol/v1/examples/invalid/result-pin-in-assignment.json
+index efeee36..9d1411e 100644
+--- a/docs/team-protocol/v1/examples/invalid/result-pin-in-assignment.json
++++ b/docs/team-protocol/v1/examples/invalid/result-pin-in-assignment.json
+@@ -1,27 +1,41 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000001",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "assignment",
+   "sender": "owner",
+   "recipient": "developer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLB",
+-      "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
+-      "result_sha": "2222222222222222222222222222222222222222"
+-    },
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+   "payload": {
+     "purpose": "implement",
+     "instructions": "For this fixture, draft a pointer update in NLB using the pinned canonical revision.",
+     "scope": [
+       "Edit the NLB pointer in an isolated checkout for review"
++    ],
++    "constraints": [
++      "Keep the original evidence immutable"
++    ],
++    "acceptance_criteria": [
++      "Resolve the canonical revision using its full SHA"
++    ],
++    "deliverables": [
++      "Provide the local pointer patch"
++    ],
++    "evidence_requirements": [
++      "Record the exact source SHA and raw patch digest"
+     ]
+-  }
++  },
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
++    "result_sha": "2222222222222222222222222222222222222222"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "assignment",
++  "title": "Assignment cross project",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/invalid/review-missing-target.json b/docs/team-protocol/v1/examples/invalid/review-missing-target.json
+index d3bf213..790a295 100644
+--- a/docs/team-protocol/v1/examples/invalid/review-missing-target.json
++++ b/docs/team-protocol/v1/examples/invalid/review-missing-target.json
+@@ -1,30 +1,35 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000006",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "review",
+   "sender": "reviewer",
+   "recipient": "developer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLB",
+-      "base_sha": "c81a500a96c0389486ac9abe301297d44c676975"
+-    },
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+   "payload": {
+-    "verdict": "changes_requested",
++    "verdict": "partial",
+     "summary": "The pointer needs another review.",
+     "findings": [
+       {
+         "repository": "Antokolos/NLB",
+         "detail": "Show that the pointer resolves to the approved canonical revision."
+       }
++    ],
++    "next_steps": [
++      "Record proof that the pointer resolves at the pinned SHA"
+     ]
+   },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000002"
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "review",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000002",
++  "title": "Review",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/invalid/unsupported-version.json b/docs/team-protocol/v1/examples/invalid/unsupported-version.json
+index e720638..9da9d83 100644
+--- a/docs/team-protocol/v1/examples/invalid/unsupported-version.json
++++ b/docs/team-protocol/v1/examples/invalid/unsupported-version.json
+@@ -1,19 +1,19 @@
+ {
+-  "protocol_version": 2,
++  "protocol_version": "2.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000003",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "status",
+   "sender": "developer",
+   "recipient": "reviewer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
+-    }
+-  ],
+   "payload": {
+     "state": "working",
+     "summary": "Checking the pinned canonical revision."
+   },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001"
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
++  },
++  "message_type": "status",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "title": "Status",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/invalid/wrong-assigner.json b/docs/team-protocol/v1/examples/invalid/wrong-assigner.json
+index acb3030..77dce32 100644
+--- a/docs/team-protocol/v1/examples/invalid/wrong-assigner.json
++++ b/docs/team-protocol/v1/examples/invalid/wrong-assigner.json
+@@ -1,26 +1,40 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000001",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "assignment",
+   "sender": "tester",
+   "recipient": "developer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLB",
+-      "base_sha": "c81a500a96c0389486ac9abe301297d44c676975"
+-    },
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+   "payload": {
+     "purpose": "implement",
+     "instructions": "For this fixture, draft a pointer update in NLB using the pinned canonical revision.",
+     "scope": [
+       "Edit the NLB pointer in an isolated checkout for review"
++    ],
++    "constraints": [
++      "Keep the original evidence immutable"
++    ],
++    "acceptance_criteria": [
++      "Resolve the canonical revision using its full SHA"
++    ],
++    "deliverables": [
++      "Provide the local pointer patch"
++    ],
++    "evidence_requirements": [
++      "Record the exact source SHA and raw patch digest"
+     ]
+-  }
++  },
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "assignment",
++  "title": "Assignment cross project",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/valid/status.json b/docs/team-protocol/v1/examples/invalid/wrong-version-type.json
+similarity index 52%
+rename from docs/team-protocol/v1/examples/valid/status.json
+rename to docs/team-protocol/v1/examples/invalid/wrong-version-type.json
+index b73bd09..bd825b5 100644
+--- a/docs/team-protocol/v1/examples/valid/status.json
++++ b/docs/team-protocol/v1/examples/invalid/wrong-version-type.json
+@@ -2,18 +2,18 @@
+   "protocol_version": 1,
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000003",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "status",
+   "sender": "developer",
+   "recipient": "reviewer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
+-    }
+-  ],
+   "payload": {
+     "state": "working",
+     "summary": "Checking the pinned canonical revision."
+   },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001"
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
++  },
++  "message_type": "status",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "title": "Status",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/valid/approval-request.json b/docs/team-protocol/v1/examples/valid/approval-request.json
+deleted file mode 100644
+index 3316ae6..0000000
+--- a/docs/team-protocol/v1/examples/valid/approval-request.json
++++ /dev/null
+@@ -1,21 +0,0 @@
+-{
+-  "protocol_version": 1,
+-  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000007",
+-  "task_id": "fixture.nlb.protocol-87",
+-  "type": "approval_request",
+-  "sender": "developer",
+-  "recipient": "owner",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+-  "payload": {
+-    "scope": [
+-      "Publish the evidence branch at the pinned target"
+-    ],
+-    "reason": "The Reviewer needs the raw evidence."
+-  }
+-}
+diff --git a/docs/team-protocol/v1/examples/valid/approval.json b/docs/team-protocol/v1/examples/valid/approval.json
+deleted file mode 100644
+index 30a1b39..0000000
+--- a/docs/team-protocol/v1/examples/valid/approval.json
++++ /dev/null
+@@ -1,22 +0,0 @@
+-{
+-  "protocol_version": 1,
+-  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000008",
+-  "task_id": "fixture.nlb.protocol-87",
+-  "type": "approval",
+-  "sender": "owner",
+-  "recipient": "developer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+-  "payload": {
+-    "decision": "granted",
+-    "scope": [
+-      "Publish the evidence branch at the pinned target"
+-    ]
+-  },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000007"
+-}
+diff --git a/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--approval--f67ef1d8-f523-4dc6-a6c3-000000000008.json b/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--approval--f67ef1d8-f523-4dc6-a6c3-000000000008.json
+new file mode 100644
+index 0000000..aedd3c8
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--approval--f67ef1d8-f523-4dc6-a6c3-000000000008.json
+@@ -0,0 +1,28 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000008",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "owner",
++  "recipient": "developer",
++  "payload": {
++    "decision": "granted",
++    "scope": {
++      "operation": "create_ref",
++      "repository": "Antokolos/NLBNavigator",
++      "ref": "refs/heads/evidence/fixture-protocol-87",
++      "target_sha": "1111111111111111111111111111111111111111",
++      "precondition": {
++        "state": "absent"
++      }
++    }
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++    "expected_target_sha": "1111111111111111111111111111111111111111"
++  },
++  "message_type": "approval",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000007",
++  "title": "Approval",
++  "issue_number": 87
++}
+diff --git a/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--assignment--f67ef1d8-f523-4dc6-a6c3-000000000001.json b/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--assignment--f67ef1d8-f523-4dc6-a6c3-000000000001.json
+new file mode 100644
+index 0000000..9651c59
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--assignment--f67ef1d8-f523-4dc6-a6c3-000000000001.json
+@@ -0,0 +1,39 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "owner",
++  "recipient": "developer",
++  "payload": {
++    "purpose": "implement",
++    "instructions": "For this fixture, draft a pointer update in NLB using the pinned canonical revision.",
++    "scope": [
++      "Edit the NLB pointer in an isolated checkout for review"
++    ],
++    "constraints": [
++      "Keep the original evidence immutable"
++    ],
++    "acceptance_criteria": [
++      "Resolve the canonical revision using its full SHA"
++    ],
++    "deliverables": [
++      "Provide the local pointer patch"
++    ],
++    "evidence_requirements": [
++      "Record the exact source SHA and raw patch digest"
++    ]
++  },
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "assignment",
++  "title": "Assignment cross project"
++}
+diff --git a/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--review--f67ef1d8-f523-4dc6-a6c3-000000000006.json b/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--review--f67ef1d8-f523-4dc6-a6c3-000000000006.json
+new file mode 100644
+index 0000000..ff2d052
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/valid/developer--fixture.nlb.protocol-87--review--f67ef1d8-f523-4dc6-a6c3-000000000006.json
+@@ -0,0 +1,36 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000006",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "reviewer",
++  "recipient": "developer",
++  "payload": {
++    "verdict": "partial",
++    "summary": "The pointer needs another review.",
++    "findings": [
++      {
++        "repository": "Antokolos/NLB",
++        "detail": "Show that the pointer resolves to the approved canonical revision."
++      }
++    ],
++    "next_steps": [
++      "Record proof that the pointer resolves at the pinned SHA"
++    ]
++  },
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
++    "expected_target_sha": "2222222222222222222222222222222222222222"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "review",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000002",
++  "title": "Review",
++  "pr_number": 101
++}
+diff --git a/docs/team-protocol/v1/examples/valid/owner--fixture.nlb.protocol-87--approval_request--f67ef1d8-f523-4dc6-a6c3-000000000007.json b/docs/team-protocol/v1/examples/valid/owner--fixture.nlb.protocol-87--approval_request--f67ef1d8-f523-4dc6-a6c3-000000000007.json
+new file mode 100644
+index 0000000..cc766cc
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/valid/owner--fixture.nlb.protocol-87--approval_request--f67ef1d8-f523-4dc6-a6c3-000000000007.json
+@@ -0,0 +1,27 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000007",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "developer",
++  "recipient": "owner",
++  "payload": {
++    "scope": {
++      "operation": "create_ref",
++      "repository": "Antokolos/NLBNavigator",
++      "ref": "refs/heads/evidence/fixture-protocol-87",
++      "target_sha": "1111111111111111111111111111111111111111",
++      "precondition": {
++        "state": "absent"
++      }
++    },
++    "reason": "The Reviewer needs the raw evidence."
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++    "expected_target_sha": "1111111111111111111111111111111111111111"
++  },
++  "message_type": "approval_request",
++  "title": "Approval request",
++  "issue_number": 87
++}
+diff --git a/docs/team-protocol/v1/examples/valid/blocker.json b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--blocker--f67ef1d8-f523-4dc6-a6c3-000000000005.json
+similarity index 53%
+rename from docs/team-protocol/v1/examples/valid/blocker.json
+rename to docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--blocker--f67ef1d8-f523-4dc6-a6c3-000000000005.json
+index cf45cfd..6b01dfb 100644
+--- a/docs/team-protocol/v1/examples/valid/blocker.json
++++ b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--blocker--f67ef1d8-f523-4dc6-a6c3-000000000005.json
+@@ -1,18 +1,18 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000005",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "blocker",
+   "sender": "tester",
+   "recipient": "reviewer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
+-    }
+-  ],
+   "payload": {
+     "reason": "The observed ref moved.",
+     "needed": "Reconcile the assigned target before proceeding."
+-  }
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
++  },
++  "message_type": "blocker",
++  "title": "Blocker",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/valid/handoff.json b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--handoff--f67ef1d8-f523-4dc6-a6c3-000000000009.json
+similarity index 64%
+rename from docs/team-protocol/v1/examples/valid/handoff.json
+rename to docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--handoff--f67ef1d8-f523-4dc6-a6c3-000000000009.json
+index 4c54f6d..61cd6de 100644
+--- a/docs/team-protocol/v1/examples/valid/handoff.json
++++ b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--handoff--f67ef1d8-f523-4dc6-a6c3-000000000009.json
+@@ -1,17 +1,9 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000009",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "handoff",
+   "sender": "developer",
+   "recipient": "reviewer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+   "payload": {
+     "summary": "The local candidate is ready for review.",
+     "pending": [
+@@ -24,5 +16,13 @@
+   },
+   "depends_on": [
+     "f67ef1d8-f523-4dc6-a6c3-000000000002"
+-  ]
++  ],
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++    "expected_target_sha": "1111111111111111111111111111111111111111"
++  },
++  "message_type": "handoff",
++  "title": "Handoff",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/valid/question.json b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--question--f67ef1d8-f523-4dc6-a6c3-000000000004.json
+similarity index 51%
+rename from docs/team-protocol/v1/examples/valid/question.json
+rename to docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--question--f67ef1d8-f523-4dc6-a6c3-000000000004.json
+index 93dd2e2..976fbbe 100644
+--- a/docs/team-protocol/v1/examples/valid/question.json
++++ b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--question--f67ef1d8-f523-4dc6-a6c3-000000000004.json
+@@ -1,17 +1,17 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000004",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "question",
+   "sender": "developer",
+   "recipient": "reviewer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
+-    }
+-  ],
+   "payload": {
+     "question": "Which immutable revision should be used for the next check?"
+-  }
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
++  },
++  "message_type": "question",
++  "title": "Question",
++  "issue_number": 87
+ }
+diff --git a/docs/team-protocol/v1/examples/valid/result.json b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--result--f67ef1d8-f523-4dc6-a6c3-000000000002.json
+similarity index 65%
+rename from docs/team-protocol/v1/examples/valid/result.json
+rename to docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--result--f67ef1d8-f523-4dc6-a6c3-000000000002.json
+index 270bde6..cefbae3 100644
+--- a/docs/team-protocol/v1/examples/valid/result.json
++++ b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--result--f67ef1d8-f523-4dc6-a6c3-000000000002.json
+@@ -1,32 +1,33 @@
+ {
+-  "protocol_version": 1,
++  "protocol_version": "1.0",
+   "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000002",
+   "task_id": "fixture.nlb.protocol-87",
+-  "type": "result",
+   "sender": "developer",
+   "recipient": "reviewer",
+-  "repositories": [
+-    {
+-      "repository": "Antokolos/NLB",
+-      "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
+-      "result_sha": "2222222222222222222222222222222222222222"
+-    },
+-    {
+-      "repository": "Antokolos/NLBNavigator",
+-      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+-      "expected_target_sha": "1111111111111111111111111111111111111111"
+-    }
+-  ],
+   "payload": {
+     "outcome": "completed",
+     "summary": "The isolated NLB pointer candidate is ready."
+   },
+-  "reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
+   "evidence": [
+     {
+       "kind": "portable_file",
+       "name": "nlb-pointer.patch",
+       "sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+     }
+-  ]
++  ],
++  "repository": {
++    "repository": "Antokolos/NLB",
++    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
++    "result_sha": "2222222222222222222222222222222222222222"
++  },
++  "dependencies": [
++    {
++      "repository": "Antokolos/NLBNavigator",
++      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
++      "expected_target_sha": "1111111111111111111111111111111111111111"
++    }
++  ],
++  "message_type": "result",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "title": "Result"
+ }
+diff --git a/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--status--f67ef1d8-f523-4dc6-a6c3-000000000003.json b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--status--f67ef1d8-f523-4dc6-a6c3-000000000003.json
+new file mode 100644
+index 0000000..946d92c
+--- /dev/null
++++ b/docs/team-protocol/v1/examples/valid/reviewer--fixture.nlb.protocol-87--status--f67ef1d8-f523-4dc6-a6c3-000000000003.json
+@@ -0,0 +1,19 @@
++{
++  "protocol_version": "1.0",
++  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000003",
++  "task_id": "fixture.nlb.protocol-87",
++  "sender": "developer",
++  "recipient": "reviewer",
++  "payload": {
++    "state": "working",
++    "summary": "Checking the pinned canonical revision."
++  },
++  "repository": {
++    "repository": "Antokolos/NLBNavigator",
++    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
++  },
++  "message_type": "status",
++  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000001",
++  "title": "Status",
++  "issue_number": 87
++}
+diff --git a/docs/team-protocol/v1/message.schema.json b/docs/team-protocol/v1/message.schema.json
+index cc55db4..e461007 100644
+--- a/docs/team-protocol/v1/message.schema.json
++++ b/docs/team-protocol/v1/message.schema.json
+@@ -126,7 +126,11 @@
+       "required": [
+         "purpose",
+         "instructions",
+-        "scope"
++        "scope",
++        "constraints",
++        "acceptance_criteria",
++        "deliverables",
++        "evidence_requirements"
+       ],
+       "properties": {
+         "purpose": {
+@@ -147,6 +151,38 @@
+             "$ref": "#/$defs/text"
+           },
+           "uniqueItems": true
++        },
++        "constraints": {
++          "type": "array",
++          "minItems": 0,
++          "items": {
++            "$ref": "#/$defs/text"
++          },
++          "uniqueItems": true
++        },
++        "acceptance_criteria": {
++          "type": "array",
++          "minItems": 1,
++          "items": {
++            "$ref": "#/$defs/text"
++          },
++          "uniqueItems": true
++        },
++        "deliverables": {
++          "type": "array",
++          "minItems": 1,
++          "items": {
++            "$ref": "#/$defs/text"
++          },
++          "uniqueItems": true
++        },
++        "evidence_requirements": {
++          "type": "array",
++          "minItems": 1,
++          "items": {
++            "$ref": "#/$defs/text"
++          },
++          "uniqueItems": true
+         }
+       }
+     },
+@@ -168,6 +204,14 @@
+         },
+         "summary": {
+           "$ref": "#/$defs/text"
++        },
++        "next_steps": {
++          "type": "array",
++          "minItems": 1,
++          "items": {
++            "$ref": "#/$defs/text"
++          },
++          "uniqueItems": true
+         }
+       }
+     },
+@@ -233,7 +277,8 @@
+           "type": "string",
+           "enum": [
+             "pass",
+-            "changes_requested",
++            "partial",
++            "fail",
+             "blocked"
+           ]
+         },
+@@ -260,6 +305,14 @@
+             }
+           },
+           "uniqueItems": false
++        },
++        "next_steps": {
++          "type": "array",
++          "minItems": 1,
++          "items": {
++            "$ref": "#/$defs/text"
++          },
++          "uniqueItems": true
+         }
+       }
+     },
+@@ -272,12 +325,7 @@
+       ],
+       "properties": {
+         "scope": {
+-          "type": "array",
+-          "minItems": 1,
+-          "items": {
+-            "$ref": "#/$defs/text"
+-          },
+-          "uniqueItems": true
++          "$ref": "#/$defs/approvalScope"
+         },
+         "reason": {
+           "$ref": "#/$defs/text"
+@@ -300,12 +348,7 @@
+           ]
+         },
+         "scope": {
+-          "type": "array",
+-          "minItems": 1,
+-          "items": {
+-            "$ref": "#/$defs/text"
+-          },
+-          "uniqueItems": true
++          "$ref": "#/$defs/approvalScope"
+         }
+       }
+     },
+@@ -346,6 +389,134 @@
+           }
+         }
+       }
++    },
++    "absentPrecondition": {
++      "type": "object",
++      "additionalProperties": false,
++      "required": [
++        "state"
++      ],
++      "properties": {
++        "state": {
++          "const": "absent"
++        }
++      }
++    },
++    "shaPrecondition": {
++      "type": "object",
++      "additionalProperties": false,
++      "required": [
++        "state",
++        "sha"
++      ],
++      "properties": {
++        "state": {
++          "const": "matches_sha"
++        },
++        "sha": {
++          "$ref": "#/$defs/gitSha"
++        }
++      }
++    },
++    "gitRefScope": {
++      "type": "object",
++      "additionalProperties": false,
++      "required": [
++        "operation",
++        "repository",
++        "ref",
++        "target_sha",
++        "precondition"
++      ],
++      "properties": {
++        "operation": {
++          "type": "string",
++          "enum": [
++            "create_ref",
++            "update_ref",
++            "delete_ref"
++          ]
++        },
++        "repository": {
++          "$ref": "#/$defs/repositoryName"
++        },
++        "ref": {
++          "type": "string",
++          "pattern": "^refs/(heads|tags)/"
++        },
++        "target_sha": {
++          "$ref": "#/$defs/gitSha"
++        },
++        "precondition": {
++          "oneOf": [
++            {
++              "$ref": "#/$defs/absentPrecondition"
++            },
++            {
++              "$ref": "#/$defs/shaPrecondition"
++            }
++          ]
++        }
++      },
++      "if": {
++        "properties": {
++          "operation": {
++            "const": "create_ref"
++          }
++        }
++      },
++      "then": {
++        "properties": {
++          "precondition": {
++            "$ref": "#/$defs/absentPrecondition"
++          }
++        }
++      },
++      "else": {
++        "properties": {
++          "precondition": {
++            "$ref": "#/$defs/shaPrecondition"
++          }
++        }
++      }
++    },
++    "nonRefScope": {
++      "type": "object",
++      "additionalProperties": false,
++      "required": [
++        "operation",
++        "repository",
++        "target_sha",
++        "action",
++        "expected_state"
++      ],
++      "properties": {
++        "operation": {
++          "const": "non_ref_action"
++        },
++        "repository": {
++          "$ref": "#/$defs/repositoryName"
++        },
++        "target_sha": {
++          "$ref": "#/$defs/gitSha"
++        },
++        "action": {
++          "$ref": "#/$defs/text"
++        },
++        "expected_state": {
++          "$ref": "#/$defs/text"
++        }
++      }
++    },
++    "approvalScope": {
++      "oneOf": [
++        {
++          "$ref": "#/$defs/gitRefScope"
++        },
++        {
++          "$ref": "#/$defs/nonRefScope"
++        }
++      ]
+     }
+   },
+   "type": "object",
+@@ -354,16 +525,17 @@
+     "protocol_version",
+     "message_id",
+     "task_id",
+-    "type",
++    "message_type",
+     "sender",
+     "recipient",
+-    "repositories",
+-    "payload"
++    "repository",
++    "payload",
++    "title"
+   ],
+   "properties": {
+     "protocol_version": {
+-      "type": "integer",
+-      "const": 1
++      "type": "string",
++      "const": "1.0"
+     },
+     "message_id": {
+       "$ref": "#/$defs/messageId"
+@@ -371,7 +543,7 @@
+     "task_id": {
+       "$ref": "#/$defs/token"
+     },
+-    "type": {
++    "message_type": {
+       "type": "string",
+       "enum": [
+         "assignment",
+@@ -391,18 +563,13 @@
+     "recipient": {
+       "$ref": "#/$defs/role"
+     },
+-    "repositories": {
+-      "type": "array",
+-      "minItems": 1,
+-      "items": {
+-        "$ref": "#/$defs/repository"
+-      },
+-      "uniqueItems": false
++    "repository": {
++      "$ref": "#/$defs/repository"
+     },
+     "payload": {
+       "type": "object"
+     },
+-    "reply_to": {
++    "in_reply_to": {
+       "$ref": "#/$defs/messageId"
+     },
+     "depends_on": {
+@@ -420,13 +587,31 @@
+         "$ref": "#/$defs/evidence"
+       },
+       "uniqueItems": true
++    },
++    "title": {
++      "$ref": "#/$defs/text"
++    },
++    "dependencies": {
++      "type": "array",
++      "minItems": 1,
++      "items": {
++        "$ref": "#/$defs/repository"
++      }
++    },
++    "issue_number": {
++      "type": "integer",
++      "minimum": 1
++    },
++    "pr_number": {
++      "type": "integer",
++      "minimum": 1
+     }
+   },
+   "allOf": [
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "assignment"
+           }
+         }
+@@ -442,7 +627,7 @@
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "result"
+           }
+         }
+@@ -454,14 +639,39 @@
+           }
+         },
+         "required": [
+-          "reply_to"
+-        ]
++          "in_reply_to"
++        ],
++        "if": {
++          "properties": {
++            "payload": {
++              "properties": {
++                "outcome": {
++                  "const": "completed"
++                }
++              }
++            }
++          }
++        },
++        "then": {
++          "required": [
++            "evidence"
++          ]
++        },
++        "else": {
++          "properties": {
++            "payload": {
++              "required": [
++                "next_steps"
++              ]
++            }
++          }
++        }
+       }
+     },
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "status"
+           }
+         }
+@@ -477,7 +687,7 @@
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "question"
+           }
+         }
+@@ -493,7 +703,7 @@
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "blocker"
+           }
+         }
+@@ -509,7 +719,7 @@
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "review"
+           }
+         }
+@@ -519,26 +729,51 @@
+           "payload": {
+             "$ref": "#/$defs/reviewPayload"
+           },
+-          "repositories": {
++          "sender": {
++            "const": "reviewer"
++          },
++          "repository": {
++            "required": [
++              "expected_target_sha"
++            ]
++          },
++          "dependencies": {
+             "items": {
+               "required": [
+                 "expected_target_sha"
+               ]
+             }
+-          },
+-          "sender": {
+-            "const": "reviewer"
+           }
+         },
+         "required": [
+-          "reply_to"
+-        ]
++          "in_reply_to"
++        ],
++        "if": {
++          "properties": {
++            "payload": {
++              "properties": {
++                "verdict": {
++                  "const": "pass"
++                }
++              }
++            }
++          }
++        },
++        "else": {
++          "properties": {
++            "payload": {
++              "required": [
++                "next_steps"
++              ]
++            }
++          }
++        }
+       }
+     },
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "approval_request"
+           }
+         }
+@@ -548,13 +783,6 @@
+           "payload": {
+             "$ref": "#/$defs/approval_requestPayload"
+           },
+-          "repositories": {
+-            "items": {
+-              "required": [
+-                "expected_target_sha"
+-              ]
+-            }
+-          },
+           "sender": {
+             "type": "string",
+             "enum": [
+@@ -565,6 +793,18 @@
+           },
+           "recipient": {
+             "const": "owner"
++          },
++          "repository": {
++            "required": [
++              "expected_target_sha"
++            ]
++          },
++          "dependencies": {
++            "items": {
++              "required": [
++                "expected_target_sha"
++              ]
++            }
+           }
+         }
+       }
+@@ -572,7 +812,7 @@
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "approval"
+           }
+         }
+@@ -582,13 +822,6 @@
+           "payload": {
+             "$ref": "#/$defs/approvalPayload"
+           },
+-          "repositories": {
+-            "items": {
+-              "required": [
+-                "expected_target_sha"
+-              ]
+-            }
+-          },
+           "sender": {
+             "const": "owner"
+           },
+@@ -599,17 +832,29 @@
+               "developer",
+               "tester"
+             ]
++          },
++          "repository": {
++            "required": [
++              "expected_target_sha"
++            ]
++          },
++          "dependencies": {
++            "items": {
++              "required": [
++                "expected_target_sha"
++              ]
++            }
+           }
+         },
+         "required": [
+-          "reply_to"
++          "in_reply_to"
+         ]
+       }
+     },
+     {
+       "if": {
+         "properties": {
+-          "type": {
++          "message_type": {
+             "const": "handoff"
+           }
+         }
+diff --git a/docs/team-protocol/v1/tests/test_protocol.py b/docs/team-protocol/v1/tests/test_protocol.py
+index 079cba3..bbc5f65 100644
+--- a/docs/team-protocol/v1/tests/test_protocol.py
++++ b/docs/team-protocol/v1/tests/test_protocol.py
+@@ -11,11 +11,21 @@ import unittest
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(ROOT))
+-from validate import InvalidMessage, load_validator, parse_message
++from validate import InvalidMessage, load_validator, parse_message, portable_filename
+ 
+ 
+ def fixture(name):
+-    return (ROOT / "examples" / "valid" / f"{name}.json").read_bytes()
++    return fixture_path(name).read_bytes()
++
++
++def fixture_path(name):
++    kind = {"assignment-cross-project": "assignment", "approval-request": "approval_request"}.get(name, name)
++    path, = (ROOT / "examples" / "valid").glob(f"*--{kind}--*.json")
++    return path
++
++
++def pins(message):
++    return [message["repository"], *message.get("dependencies", [])]
+ 
+ 
+ def encode(message):
+@@ -33,13 +43,13 @@ class ProtocolTests(unittest.TestCase):
+ 
+ class WireTests(ProtocolTests):
+     def test_all_message_types(self):
+-        types = {self.parse(path.read_bytes())["type"] for path in (ROOT / "examples/valid").glob("*.json")}
++        types = {parse_message(path.read_bytes(), self.validator, filename=path.name)["message_type"] for path in (ROOT / "examples/valid").glob("*.json")}
+         self.assertEqual(types, {"assignment", "result", "status", "question", "blocker", "review",
+                                  "approval_request", "approval", "handoff"})
+ 
+     def test_invalid_files(self):
+         cases = sorted((ROOT / "examples/invalid").glob("*.json"))
+-        self.assertEqual(len(cases), 9)
++        self.assertEqual(len(cases), 16)
+         for case in cases:
+             with self.subTest(case=case.name), self.assertRaises(InvalidMessage):
+                 self.parse(case.read_bytes())
+@@ -50,10 +60,85 @@ class WireTests(ProtocolTests):
+             with self.subTest(data=data), self.assertRaises(InvalidMessage):
+                 self.parse(data)
+ 
+-    def test_version_must_use_integer_notation(self):
+-        for invalid in (b"true", b"1.0", b'"1"'):
++    def test_version_and_obsolete_envelope_spellings(self):
++        for invalid in (1, 1.0, "1", "2.0", True):
++            msg = self.parse(fixture("status"))
++            msg["protocol_version"] = invalid
++            with self.assertRaises(InvalidMessage):
++                self.parse(encode(msg))
++        for old, current in (("type", "message_type"), ("reply_to", "in_reply_to"),
++                             ("repositories", "repository")):
++            msg = self.parse(fixture("status"))
++            msg[old] = msg.pop(current)
++            with self.assertRaises(InvalidMessage):
++                self.parse(encode(msg))
++
++    def test_filename_matches_all_four_fields(self):
++        raw = fixture("status")
++        message = self.parse(raw)
++        self.assertEqual(portable_filename(message), fixture_path("status").name)
++        for field, value in (("recipient", "tester"), ("task_id", "other"), ("message_type", "review"),
++                             ("message_id", "2" * 36)):
++            with self.subTest(field=field), self.assertRaises(InvalidMessage):
++                parse_message(raw, self.validator, filename=portable_filename(dict(message, **{field: value})))
++
++    def test_assignment_required_information(self):
++        for field in ("constraints", "acceptance_criteria", "deliverables", "evidence_requirements"):
++            msg = self.parse(fixture("assignment-cross-project"))
++            del msg["payload"][field]
++            with self.subTest(field=field), self.assertRaises(InvalidMessage):
++                self.parse(encode(msg))
++
++    def test_incomplete_results_need_next_steps(self):
++        msg = self.parse(fixture("result"))
++        del msg["evidence"]
++        with self.assertRaises(InvalidMessage):
++            self.parse(encode(msg))
++        for outcome in ("partial", "blocked"):
++            msg["payload"]["outcome"] = outcome
+             with self.assertRaises(InvalidMessage):
+-                self.parse(fixture("status").replace(b'"protocol_version": 1', b'"protocol_version": ' + invalid))
++                self.parse(encode(msg))
++        msg["payload"]["next_steps"] = ["Supply the missing raw evidence"]
++        self.assertEqual(self.parse(encode(msg)), msg)
++
++    def test_review_verdicts_and_target_context(self):
++        msg = self.parse(fixture("review"))
++        self.assertEqual(msg["payload"]["verdict"], "partial")
++        self.assertEqual(msg["pr_number"], 101)
++        for verdict in ("pass", "partial", "fail", "blocked"):
++            msg["payload"]["verdict"] = verdict
++            self.assertEqual(self.parse(encode(msg)), msg)
++        for invalid in ("changes_requested", "completed"):
++            msg["payload"]["verdict"] = invalid
++            with self.assertRaises(InvalidMessage):
++                self.parse(encode(msg))
++
++    def test_git_approval_validates_ref_precondition_and_target(self):
++        for name in ("approval", "approval-request"):
++            for field in ("ref", "precondition"):
++                msg = self.parse(fixture(name))
++                del msg["payload"]["scope"][field]
++                with self.subTest(name=name, field=field), self.assertRaises(InvalidMessage):
++                    self.parse(encode(msg))
++            for ref in ("evidence/test", "refs/heads/../unsafe", "refs/heads/", "refs/tags/x.lock"):
++                msg = self.parse(fixture(name))
++                msg["payload"]["scope"]["ref"] = ref
++                with self.subTest(ref=ref), self.assertRaises(InvalidMessage):
++                    self.parse(encode(msg))
++        msg = self.parse(fixture("approval"))
++        scope = msg["payload"]["scope"]
++        scope["target_sha"] = "9" * 40
++        with self.assertRaisesRegex(InvalidMessage, "expected repository target"):
++            self.parse(encode(msg))
++        scope["target_sha"] = msg["repository"]["expected_target_sha"]
++        scope["precondition"] = {"state": "matches_sha", "sha": "2" * 40}
++        with self.assertRaises(InvalidMessage):
++            self.parse(encode(msg))
++        scope["operation"] = "update_ref"
++        self.assertEqual(self.parse(encode(msg)), msg)
++        scope["operation"] = "delete_ref"
++        with self.assertRaisesRegex(InvalidMessage, "deletion target"):
++            self.parse(encode(msg))
+ 
+     def test_rejects_extra_fields(self):
+         for key in ("session_id", "transport"):
+@@ -99,9 +184,10 @@ class WireTests(ProtocolTests):
+ 
+     def test_cli_exit_codes_and_raw_hash(self):
+         command = [sys.executable, "-B", str(ROOT / "validate.py")]
+-        for path, expected in (("valid/result.json", 0), ("invalid/duplicate-key.json", 1), ("missing.json", 2)):
++        for file, expected in ((fixture_path("result"), 0),
++                               (ROOT / "examples/invalid/duplicate-key.json", 1),
++                               (ROOT / "examples/missing.json", 2)):
+             with self.subTest(exit=expected):
+-                file = ROOT / "examples" / path
+                 completed = subprocess.run([*command, str(file)], capture_output=True, text=True, check=False)
+                 self.assertEqual(completed.returncode, expected, completed.stderr)
+                 if expected == 0:
+@@ -114,7 +200,7 @@ class ProcedureExamples(ProtocolTests):
+     def setUp(self):
+         self.assignment = fixture("assignment-cross-project")
+         self.message = self.parse(self.assignment)
+-        self.refs = {pin["repository"]: pin["base_sha"] for pin in self.message["repositories"]}
++        self.refs = {pin["repository"]: pin["base_sha"] for pin in pins(self.message)}
+ 
+     def eligibility(self, raw, *, role, trusted_sender):
+         try:
+@@ -123,8 +209,8 @@ class ProcedureExamples(ProtocolTests):
+             return "context-only"
+         if msg["recipient"] != role or msg["sender"] != trusted_sender:
+             return "blocked"
+-        if msg["type"] == "assignment" and any(
+-            self.refs.get(pin["repository"]) != pin["base_sha"] for pin in msg["repositories"]
++        if msg["message_type"] == "assignment" and any(
++            self.refs.get(pin["repository"]) != pin["base_sha"] for pin in pins(msg)
+         ):
+             return "stale"
+         return "eligible"
+@@ -145,21 +231,28 @@ class ProcedureExamples(ProtocolTests):
+         self.assertEqual(self.eligibility(raw, role="developer", trusted_sender="owner"), "eligible")
+ 
+         def matches_request(response):
+-            return (response["reply_to"] == request["message_id"]
++            return (response["in_reply_to"] == request["message_id"]
+                     and response["task_id"] == request["task_id"]
+-                    and response["repositories"] == request["repositories"]
++                    and pins(response) == pins(request)
+                     and response["payload"]["scope"] == request["payload"]["scope"])
+ 
+         self.assertTrue(matches_request(approval))
+-        substitute = deepcopy(approval)
+-        substitute["repositories"][0]["expected_target_sha"] = "9" * 40
+-        self.assertEqual(self.eligibility(encode(substitute), role="developer", trusted_sender="owner"), "eligible")
+-        self.assertFalse(matches_request(substitute))
++        altered_ref = deepcopy(approval)
++        altered_ref["payload"]["scope"]["ref"] += "-substituted"
++        altered_target = deepcopy(approval)
++        altered_target["repository"]["expected_target_sha"] = "9" * 40
++        altered_target["payload"]["scope"]["target_sha"] = "9" * 40
++        altered_pre_state = deepcopy(approval)
++        altered_pre_state["payload"]["scope"].update(
++            operation="update_ref", precondition={"state": "matches_sha", "sha": "7" * 40})
++        for substitute in (altered_ref, altered_target, altered_pre_state):
++            self.assertEqual(self.eligibility(encode(substitute), role="developer", trusted_sender="owner"), "eligible")
++            self.assertFalse(matches_request(substitute))
+ 
+     def test_mixed_forward_and_standalone_control(self):
+         foreign = deepcopy(self.message)
+         foreign["recipient"], foreign["payload"]["purpose"] = "tester", "accept"
+-        for pin in foreign["repositories"]:
++        for pin in pins(foreign):
+             pin["expected_target_sha"] = "a" * 40
+         self.parse(encode(foreign))
+         fence = b"\x60" * 3
+diff --git a/docs/team-protocol/v1/validate.py b/docs/team-protocol/v1/validate.py
+index cf15261..6f41f4b 100644
+--- a/docs/team-protocol/v1/validate.py
++++ b/docs/team-protocol/v1/validate.py
+@@ -4,6 +4,7 @@ import argparse
+ import hashlib
+ import json
+ import math
++import re
+ from pathlib import Path
+ import sys
+ 
+@@ -54,14 +55,15 @@ def check_unicode(value):
+ 
+ def check_intrinsic(message):
+     sender, recipient = message["sender"], message["recipient"]
+-    kind, payload = message["type"], message["payload"]
++    kind, payload = message["message_type"], message["payload"]
+     require(sender != recipient, "sender and recipient must differ")
+     own_id = message["message_id"]
+-    require(own_id != message.get("reply_to") and own_id not in message.get("depends_on", []),
++    require(own_id != message.get("in_reply_to") and own_id not in message.get("depends_on", []),
+             "a message cannot reference itself")
+ 
+-    repositories = message["repositories"]
+-    names = {pin["repository"].casefold() for pin in repositories}
++    repositories = [message["repository"], *message.get("dependencies", [])]
++    pins = {pin["repository"].casefold(): pin for pin in repositories}
++    names = pins.keys()
+     require(len(names) == len(repositories), "repository pins must be unique, ignoring case")
+     for pin in repositories:
+         require(pin["repository"].split("/")[1] not in (".", ".."), "invalid repository name")
+@@ -80,8 +82,10 @@ def check_intrinsic(message):
+     elif kind == "review":
+         require(all(item["repository"].casefold() in names for item in payload["findings"]),
+                 "review finding names an unpinned repository")
+-        require(payload["verdict"] != "changes_requested" or bool(payload["findings"]),
+-                "requested changes require a finding")
++        require(payload["verdict"] != "fail" or bool(payload["findings"]),
++                "a failed review requires a finding")
++    elif kind in ("approval", "approval_request"):
++        check_scope(payload["scope"], pins)
+ 
+     for evidence in message.get("evidence", []):
+         if evidence["kind"] == "git_blob":
+@@ -94,21 +98,44 @@ def check_intrinsic(message):
+                 "evidence path must be canonical and relative")
+ 
+ 
+-def parse_message(raw, schema_validator):
++def check_scope(scope, pins):
++    pin = pins.get(scope["repository"].casefold())
++    require(pin is not None and pin.get("expected_target_sha") == scope["target_sha"],
++            "approval scope must match an expected repository target")
++    operation = scope["operation"]
++    if operation == "non_ref_action":
++        return
++    ref = scope["ref"]
++    require(not re.search(r"[\x00-\x20\x7f~^:?*\[\\]", ref) and ".." not in ref
++            and "@{" not in ref and not ref.endswith(".")
++            and all(part and not part.startswith(".") and not part.endswith(".lock")
++                    for part in ref.split("/")),
++            "approval requires a valid full Git ref")
++    if operation == "delete_ref":
++        require(scope["precondition"]["sha"] == scope["target_sha"],
++                "deletion target must match the required current SHA")
++
++
++def portable_filename(message):
++    return "--".join(message[key] for key in ("recipient", "task_id", "message_type", "message_id")) + ".json"
++
++
++def parse_message(raw, schema_validator, *, filename=None):
+     """Validate original bytes without authenticating the sender or acting on the payload."""
+     try:
+         message = json.loads(raw.decode("utf-8", errors="strict"), object_pairs_hook=unique_object,
+                              parse_constant=invalid_constant, parse_float=finite_float)
+         check_unicode(message)
+         require(isinstance(message, dict), "message must be a JSON object")
+-        version = message.get("protocol_version")
+-        require(type(version) is int and version == 1, "missing or unsupported protocol_version")
++        require(message.get("protocol_version") == "1.0", "missing or unsupported protocol_version")
+         error = next(schema_validator.iter_errors(message), None)
+         if error is not None:
+             location = ".".join(map(str, error.absolute_path)) or "<message>"
+             # Do not echo potentially large or sensitive payload fields.
+             raise InvalidMessage(f"{location}: schema constraint {error.validator!r} failed")
+         check_intrinsic(message)
++        if filename is not None:
++            require(filename == portable_filename(message), "filename does not match recipient, task, type and message ID")
+         return message
+     except InvalidMessage:
+         raise
+@@ -139,7 +166,7 @@ def main(argv=None):
+         print(f"ERROR: {error}", file=sys.stderr)
+         return 2
+     try:
+-        message = parse_message(raw, validator)
++        message = parse_message(raw, validator, filename=args.message.name)
+     except InvalidMessage as error:
+         print(f"INVALID: {error}", file=sys.stderr)
+         return 1
+-- 
+2.56.1
+

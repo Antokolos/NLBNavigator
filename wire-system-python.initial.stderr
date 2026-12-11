@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/work/issue87-accept.QAXjlALz/evidence/wire-probe.py", line 71, in <module>
+    emit(f"missing-{kind}-{field}", message, 1)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/issue87-accept.QAXjlALz/evidence/wire-probe.py", line 44, in emit
+    case_dir.mkdir(exist_ok=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 724, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/workspace/work/issue87-accept.QAXjlALz/cases-system-python/missing-handoff-receipt_checkpoint'

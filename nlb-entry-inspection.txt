@@ -1,0 +1,28 @@
+3:Отвечать и писать комментарии, сообщения коммитов и документацию — на русском языке.
+23:  в модулях), веб-плеер и NLBNavigator — `bookScale` темы.
+31:  (`screen.js` — экран VN и STANDARD как GameScreen NLBNavigator). Темы INSTEAD:
+96:2. **NLBNavigator** (github.com/Antokolos/NLBNavigator, ветка `main`) — C++-плеер, в котором эта
+107:### Осознанные решения NLBNavigator (сохранить и в Java)
+115:  перечитать; следующий щелчок снова открывает варианты (`GameScreen::click` в NLBNavigator,
+136:- Медиа — отдача файлов книги по HTTP; формат пакета `.nlbpack` описан в NLBNavigator
+139:  (`nlb_main`/`nlb_sdl --log` в NLBNavigator пишут текст страниц, объекты, инвентарь и выбор).
+.gitattributes
+.github
+.gitignore
+CLAUDE.md
+LICENSE
+NLBB
+NLBL
+NLBW
+README.md
+bootstrap.bat
+bootstrap.sh
+build.bat
+build.sh
+bump-version.bat
+bump-version.sh
+docs
+icons
+pom.xml
+stuff
+tools

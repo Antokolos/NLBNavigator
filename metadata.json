@@ -1,0 +1,47 @@
+{
+  "task": "nlb.protocol-87",
+  "role": "NLB Tester",
+  "verdict": "partial",
+  "assignment_comment": 7615881837,
+  "assignment_message_id": "5c71824d-40f8-4820-86c8-593bf4caa915",
+  "assignment_raw_sha256": "fcb30550b90ff7a619154849a1c58c6f038a8366b672023706b17a6952875108",
+  "canonical_repository": "Antokolos/NLBNavigator",
+  "base": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+  "intermediate": "14a42ad61f56e48814b57d16439af1b91fb4977b",
+  "tested_commit": "cd961fac8d79d07561ff4c153ae52b9ccf69c536",
+  "tested_tree": "897583e07ffd2b662fe4faeccda12fbd18bd01a4",
+  "nlb_repository": "Antokolos/NLB",
+  "nlb_baseline": "c81a500a96c0389486ac9abe301297d44c676975",
+  "environment": "ad813ef924152b7fec706ac89c3fbe551f97d2b8a0e64bba7b53a685dde62c1e~cecfgver_6b142e7e20488199b17762b68ca95ee2",
+  "platform": "Cloud Linux x86_64 6.18.64",
+  "git": "2.56.1",
+  "interpreters": [
+    {
+      "python": "3.12.14",
+      "jsonschema": "4.26.0",
+      "unit_exit": 0,
+      "wire_exit": 0
+    },
+    {
+      "python": "3.13.5",
+      "jsonschema": "4.19.2",
+      "unit_exit": 0,
+      "wire_exit": 0
+    }
+  ],
+  "published_input_audits": [
+    10,
+    11
+  ],
+  "procedure_worker_cases": 35,
+  "procedure_worker_exits": {
+    "0": 28,
+    "73": 6,
+    "74": 1
+  },
+  "procedure_exit": 0,
+  "fresh_agent_probe_exit": 124,
+  "code_or_repository_writes": false,
+  "publication_authorized": false,
+  "proposed_evidence_branch": "evidence/issue-87-protocol-tester-cd961fa"
+}

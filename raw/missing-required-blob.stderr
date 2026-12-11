@@ -1,0 +1,12 @@
++ expected=bfd9e77c8d2cd285f2a6a4d64be78fa715c96589
+++ f rev-parse 'bfd9e77c8d2cd285f2a6a4d64be78fa715c96589^{commit}'
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git rev-parse 'bfd9e77c8d2cd285f2a6a4d64be78fa715c96589^{commit}'
++ actual=bfd9e77c8d2cd285f2a6a4d64be78fa715c96589
++ '[' bfd9e77c8d2cd285f2a6a4d64be78fa715c96589 '!=' bfd9e77c8d2cd285f2a6a4d64be78fa715c96589 ']'
++ python3 /workspace/work/issue87-accept.QAXjlALz/evidence/raw-verify.py verify /dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git bfd9e77c8d2cd285f2a6a4d64be78fa715c96589 /workspace/work/issue87-accept.QAXjlALz/revised.required
+Traceback (most recent call last):
+  File "/workspace/work/issue87-accept.QAXjlALz/evidence/raw-verify.py", line 164, in <module>
+    verify(Path(args[0]), args[1], Path(args[2]))
+  File "/workspace/work/issue87-accept.QAXjlALz/evidence/raw-verify.py", line 152, in verify
+    raise ValueError(f"Недостающие обязательные доказательства: {required-set(tree)-split_paths}")
+ValueError: Недостающие обязательные доказательства: {'REVIEW_REPORT.md'}

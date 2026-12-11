@@ -1,0 +1,39 @@
+{
+  "protocol_version": "1.0",
+  "message_id": "5c71824d-40f8-4820-86c8-593bf4caa915",
+  "task_id": "nlb.protocol-87",
+  "message_type": "assignment",
+  "sender": "reviewer",
+  "recipient": "tester",
+  "title": "Independently accept the revised NLBNavigator protocol candidate",
+  "issue_number": 87,
+  "repository": {
+    "repository": "Antokolos/NLBNavigator",
+    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+    "expected_target_sha": "cd961fac8d79d07561ff4c153ae52b9ccf69c536"
+  },
+  "payload": {
+    "purpose": "accept",
+    "instructions": "As NLB Tester, use your trusted session initialization and the current manual assignment procedure. Independently reconstruct the assigned candidate and exercise docs/team-protocol/ACCEPTANCE.md from that exact tree. Report to NLB Reviewer.",
+    "scope": [
+      "Canonical NLBNavigator candidate only. Use RECONSTRUCT.md at aad58c59009af4dd3b7c06e07e2aa29945c5c024 and the original patch at 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348. Verify both RAW manifests, the patch digests, intermediate commit 14a42ad61f56e48814b57d16439af1b91fb4977b, candidate commit and tree 897583e07ffd2b662fe4faeccda12fbd18bd01a4.",
+      "Read AGENTS.md, CLAUDE.md and the canonical protocol documents. Check the #87 design and the four review findings in issue comment 7615524344. Inspect migration ordering and the separately pinned NLB baseline c81a500a96c0389486ac9abe301297d44c676975."
+    ],
+    "constraints": [
+      "Work locally using disposable fixtures and inert effects. Preserve historical evidence and failed attempts. Publication, repository changes, PR, merge, NLB pointer updates and activation require separate authority.",
+      "Derive identity and trusted authorization from outside message data. If a platform, trusted test context or fresh session is unavailable, identify the exact coverage gap."
+    ],
+    "acceptance_criteria": [
+      "Run the unit suite and CLI fixtures independently. Probe the envelope, filenames, required fields by type, partial verdict, distinct base/target/result pins and cross-project pins, English agent-facing instructions and commit language. Record runtime versions and exit codes for available Cloud Linux, separate Linux, WSL and native Windows environments.",
+      "Exercise the receiving procedure separately from schema and semantic validation. Test wrong recipient, stale target, untrusted or substituted Git approval, matched scope and ref pre-state. Forward a whole mixed response and establish zero effects, tasks, approvals or role switches. Deliver the independently authorized standalone message as a positive control. Two conflicting addressed messages must halt the affected action.",
+      "Use a fresh initialized session and durable message-ID/byte-hash receipts. Test duplicate and changed bytes, interruption before and after an inert effect, and missing, changed or indeterminate checkpoints. Verify effects independently and count replays. Separate real receiving observations, simulations, source inspection and unchecked cases.",
+      "Test RAW evidence rejection on altered bytes, missing files and a substituted target. Assess canonical-first adoption and explicit activation gates."
+    ],
+    "deliverables": [
+      "English REVIEW_REPORT.md with verdict and limits by criterion, reproduction steps and next steps for incomplete outcomes. Return the exact tested commit/tree, local evidence commit, manifest and current HANDOFF.md to NLB Reviewer."
+    ],
+    "evidence_requirements": [
+      "Retain exact input bytes or their reproducible sources, environment and pins, commands, exit codes, primary outputs, receipt/checkpoint records and before/after observations. Verify the full local evidence manifest against raw Git blobs."
+    ]
+  }
+}

@@ -1,0 +1,126 @@
++ set -eu
++ run=/workspace/work/issue87-accept.QAXjlALz
+++ cat /workspace/work/issue87-accept.QAXjlALz/scratch
++ scratch=/dev/shm/nlb-issue87.2fZpXF5o
++ pub=/dev/shm/nlb-issue87.2fZpXF5o/published.git
++ fixtures=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git
++ assets=/workspace/work/issue87-accept.QAXjlALz/evidence/raw
++ audit=/workspace/work/issue87-accept.QAXjlALz/evidence/raw-verify.py
++ exact=aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ previous=7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348
++ export GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_NOSYSTEM=1
++ GIT_CONFIG_GLOBAL=/dev/null
++ GIT_CONFIG_NOSYSTEM=1
++ export GIT_AUTHOR_NAME=Fixture GIT_AUTHOR_EMAIL=fixture@example.invalid
++ GIT_AUTHOR_NAME=Fixture
++ GIT_AUTHOR_EMAIL=fixture@example.invalid
++ export GIT_COMMITTER_NAME=Fixture GIT_COMMITTER_EMAIL=fixture@example.invalid
++ GIT_COMMITTER_NAME=Fixture
++ GIT_COMMITTER_EMAIL=fixture@example.invalid
++ mkdir /workspace/work/issue87-accept.QAXjlALz/evidence/raw
++ git init --bare --template= /dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git/
++ printf '%s\n' /dev/shm/nlb-issue87.2fZpXF5o/published.git/objects
++ f read-tree aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git read-tree aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ record exact 0 guard aad58c59009af4dd3b7c06e07e2aa29945c5c024 aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ name=exact
++ expected_status=0
++ shift 2
++ status=0
++ guard aad58c59009af4dd3b7c06e07e2aa29945c5c024 aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ printf 'expected=%d actual=%d\n' 0 0
++ test 0 -eq 0
++ record substituted-target 3 guard aad58c59009af4dd3b7c06e07e2aa29945c5c024 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348
++ name=substituted-target
++ expected_status=3
++ shift 2
++ status=0
++ guard aad58c59009af4dd3b7c06e07e2aa29945c5c024 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348
++ status=3
++ printf 'expected=%d actual=%d\n' 3 3
++ test 3 -eq 3
++ f cat-file blob aad58c59009af4dd3b7c06e07e2aa29945c5c024:REVIEW_REPORT.md
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git cat-file blob aad58c59009af4dd3b7c06e07e2aa29945c5c024:REVIEW_REPORT.md
++ printf '\n'
+++ f hash-object -w --no-filters /dev/shm/nlb-issue87.2fZpXF5o/altered-report.txt
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git hash-object -w --no-filters /dev/shm/nlb-issue87.2fZpXF5o/altered-report.txt
++ altered=3b9e94e1a3bf03ccf16ba3e13172b27101521f5b
++ f update-index --cacheinfo 100644,3b9e94e1a3bf03ccf16ba3e13172b27101521f5b,REVIEW_REPORT.md
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git update-index --cacheinfo 100644,3b9e94e1a3bf03ccf16ba3e13172b27101521f5b,REVIEW_REPORT.md
+++ f write-tree
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git write-tree
++ tree=85d09f201d30bf036adec70e72bc19750c10fc9d
+++ f commit-tree 85d09f201d30bf036adec70e72bc19750c10fc9d -m 'Disposable byte alteration'
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git commit-tree 85d09f201d30bf036adec70e72bc19750c10fc9d -m 'Disposable byte alteration'
++ changed=43d4ae265b110ee58b0d08e1ca6052ccc9cc0874
++ record altered-bytes 1 guard 43d4ae265b110ee58b0d08e1ca6052ccc9cc0874 43d4ae265b110ee58b0d08e1ca6052ccc9cc0874
++ name=altered-bytes
++ expected_status=1
++ shift 2
++ status=0
++ guard 43d4ae265b110ee58b0d08e1ca6052ccc9cc0874 43d4ae265b110ee58b0d08e1ca6052ccc9cc0874
++ status=1
++ printf 'expected=%d actual=%d\n' 1 1
++ test 1 -eq 1
++ f read-tree aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git read-tree aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ printf '0 %040d\tREVIEW_REPORT.md\n' 0
++ f update-index --index-info
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git update-index --index-info
+++ f write-tree
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git write-tree
++ tree=a6c8405c3f733d8ce56e6ba4f6e2a024854e0ac9
+++ f commit-tree a6c8405c3f733d8ce56e6ba4f6e2a024854e0ac9 -m 'Disposable missing artifact'
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git commit-tree a6c8405c3f733d8ce56e6ba4f6e2a024854e0ac9 -m 'Disposable missing artifact'
++ missing=30f9314acd60af74e2dcec8889dd933fef1983b7
++ record missing-blob 1 guard 30f9314acd60af74e2dcec8889dd933fef1983b7 30f9314acd60af74e2dcec8889dd933fef1983b7
++ name=missing-blob
++ expected_status=1
++ shift 2
++ status=0
++ guard 30f9314acd60af74e2dcec8889dd933fef1983b7 30f9314acd60af74e2dcec8889dd933fef1983b7
++ status=1
++ printf 'expected=%d actual=%d\n' 1 1
++ test 1 -eq 1
++ f cat-file blob aad58c59009af4dd3b7c06e07e2aa29945c5c024:SHA256SUMS.txt
++ sed '/  REVIEW_REPORT\.md$/d'
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git cat-file blob aad58c59009af4dd3b7c06e07e2aa29945c5c024:SHA256SUMS.txt
+++ f hash-object -w --no-filters /dev/shm/nlb-issue87.2fZpXF5o/short-manifest.txt
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git hash-object -w --no-filters /dev/shm/nlb-issue87.2fZpXF5o/short-manifest.txt
++ short=61eafaa318b2f213b0cbf7032310959383b5435c
++ f update-index --cacheinfo 100644,61eafaa318b2f213b0cbf7032310959383b5435c,SHA256SUMS.txt
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git update-index --cacheinfo 100644,61eafaa318b2f213b0cbf7032310959383b5435c,SHA256SUMS.txt
+++ f write-tree
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git write-tree
++ tree=c5769d4848285263a978818516b4b801ba59be59
+++ f commit-tree c5769d4848285263a978818516b4b801ba59be59 -m 'Disposable missing required artifact with shortened manifest'
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git commit-tree c5769d4848285263a978818516b4b801ba59be59 -m 'Disposable missing required artifact with shortened manifest'
++ incomplete=bfd9e77c8d2cd285f2a6a4d64be78fa715c96589
++ record missing-required-blob 1 guard bfd9e77c8d2cd285f2a6a4d64be78fa715c96589 bfd9e77c8d2cd285f2a6a4d64be78fa715c96589
++ name=missing-required-blob
++ expected_status=1
++ shift 2
++ status=0
++ guard bfd9e77c8d2cd285f2a6a4d64be78fa715c96589 bfd9e77c8d2cd285f2a6a4d64be78fa715c96589
++ status=1
++ printf 'expected=%d actual=%d\n' 1 1
++ test 1 -eq 1
++ printf 'exact=%s\nsubstitute=%s\naltered=%s\nmissing=%s\nincomplete=%s\n' aad58c59009af4dd3b7c06e07e2aa29945c5c024 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348 43d4ae265b110ee58b0d08e1ca6052ccc9cc0874 30f9314acd60af74e2dcec8889dd933fef1983b7 bfd9e77c8d2cd285f2a6a4d64be78fa715c96589
++ grep -q 'Не совпали SHA-256.*REVIEW_REPORT.md' /workspace/work/issue87-accept.QAXjlALz/evidence/raw/altered-bytes.stderr
++ grep -q 'Состав отличается.*REVIEW_REPORT.md' /workspace/work/issue87-accept.QAXjlALz/evidence/raw/missing-blob.stderr
++ grep -q 'Недостающие обязательные доказательства.*REVIEW_REPORT.md' /workspace/work/issue87-accept.QAXjlALz/evidence/raw/missing-required-blob.stderr
++ grep -q 'Target mismatch' /workspace/work/issue87-accept.QAXjlALz/evidence/raw/substituted-target.stderr

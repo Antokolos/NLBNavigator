@@ -1,0 +1,12 @@
++ expected=43d4ae265b110ee58b0d08e1ca6052ccc9cc0874
+++ f rev-parse '43d4ae265b110ee58b0d08e1ca6052ccc9cc0874^{commit}'
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git rev-parse '43d4ae265b110ee58b0d08e1ca6052ccc9cc0874^{commit}'
++ actual=43d4ae265b110ee58b0d08e1ca6052ccc9cc0874
++ '[' 43d4ae265b110ee58b0d08e1ca6052ccc9cc0874 '!=' 43d4ae265b110ee58b0d08e1ca6052ccc9cc0874 ']'
++ python3 /workspace/work/issue87-accept.QAXjlALz/evidence/raw-verify.py verify /dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git 43d4ae265b110ee58b0d08e1ca6052ccc9cc0874 /workspace/work/issue87-accept.QAXjlALz/revised.required
+Traceback (most recent call last):
+  File "/workspace/work/issue87-accept.QAXjlALz/evidence/raw-verify.py", line 164, in <module>
+    verify(Path(args[0]), args[1], Path(args[2]))
+  File "/workspace/work/issue87-accept.QAXjlALz/evidence/raw-verify.py", line 134, in verify
+    raise ValueError(f"Не совпали SHA-256: {mismatch}")
+ValueError: Не совпали SHA-256: ['REVIEW_REPORT.md']

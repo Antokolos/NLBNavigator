@@ -1,0 +1,1 @@
+{"commit": "aad58c59009af4dd3b7c06e07e2aa29945c5c024", "root": ".", "files": 12, "manifest_entries": 11, "matching": 11, "mismatches": 0, "complete": true, "split_originals_verified": 0, "required": 12, "method": "git ls-tree -r -z / git cat-file blob / sha256", "exit": 0}

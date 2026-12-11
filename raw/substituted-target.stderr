@@ -1,0 +1,8 @@
++ expected=aad58c59009af4dd3b7c06e07e2aa29945c5c024
+++ f rev-parse '7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348^{commit}'
+++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/raw-negative-corrected.git rev-parse '7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348^{commit}'
++ actual=7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348
++ '[' 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348 '!=' aad58c59009af4dd3b7c06e07e2aa29945c5c024 ']'
++ printf 'Target mismatch: expected=%s observed=%s\n' aad58c59009af4dd3b7c06e07e2aa29945c5c024 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348
+Target mismatch: expected=aad58c59009af4dd3b7c06e07e2aa29945c5c024 observed=7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348
++ return 3

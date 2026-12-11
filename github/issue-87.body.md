@@ -1,0 +1,22 @@
+## Status and release gates
+
+Pending infrastructure work. The human Owner approved the v1 design and Role Identity policy. Registration is the only GitHub action requested at this stage. Keep this issue unassigned. Finish the current issue #28 module-entry work and applicable Developer, Tester and Reviewer cycle, then notify the Owner. Start implementation only on the Owner's explicit transition authorization. Closing all of #28 is unnecessary. Merge and activation are separate Owner decisions.
+
+## Approved scope
+
+NLBNavigator hosts the canonical communication policy, versioned transport-independent JSON specification and schema, valid/invalid fixtures, lightweight offline validator and tests, role instructions, handoff and adoption guide. NLB links to an accepted immutable revision. Design baselines: Antokolos/NLBNavigator main at 6320d47c3ba55ffb7250af7ae80efd2c15a99871 and Antokolos/NLB master at c81a500a96c0389486ac9abe301297d44c676975. Recheck actual bases at assignment.
+
+Use a version, unique message ID, stable task ID, one sender and one recipient. Support assignment, result, status, question, blocker, review, approval_request, approval and handoff. Pin secondary repositories independently. Separate assignment base SHA (starting tree), resulting commit SHA (producer's output) and expected review/acceptance SHA (immutable target explicitly assigned to the consumer). Bind findings and approvals to the intended target; stale or substituted heads require reconciliation.
+
+Establish logical roles via authoritative initialization. Reviewer owns verification, Developer owns implementation, Tester owns independent acceptance, Owner is human. JSON cannot appoint a role or grant authority. Carry pending responsibilities across handoff, compaction and session replacement. Use first person for own actions. Apply the Owner-facing policy across all roles immediately: concise Russian, conclusion first, changes, next step and decision needed; typically 5–10 lines. Surface uncertainties and failed checks. Put details in linked artifacts. Use English for standalone agent messages, reports and new agent-facing GitHub materials. Preserve original game and evidence text. Before activation use recipient-labelled copyable English text. After activation deliver one portable JSON attachment per recipient (copyable JSON fallback).
+
+## Validation, recovery and ownership
+
+- Validator: strict UTF-8 JSON parsing, duplicate-key rejection, supported version, schema/type/field and intrinsic semantic checks. No commands, network execution, sender authentication or side effects.
+- Receiving agent: verify actual assigned role and recipient, dependency and reply context, current refs, RAW evidence, trusted approval provenance and precise authorized scope. Separate validation, authorization, execution and observed completion.
+- Keep a small durable receipt journal per logical role/task outside disposable checkout/session state. Capture message ID, SHA-256 of original bytes, execution state and outcome/evidence reference. Transfer verified journal/checkpoint references on restart or handoff; if unavailable, reconcile before mutation. Persist intent before externally visible effects. On retry compare IDs/hashes, inspect the actual external state, return verified prior results or resume only known outstanding authorized steps. Conflicting bytes or ambiguous effects require a blocker. A local file alone cannot guarantee exactly-once delivery or execution.
+- A possible future adapter may provide a durable shared inbox, authenticated routing and acknowledgements. No Zerus adapter, environment rebuild or orchestrator is part of v1.
+
+## Adoption and independent acceptance
+
+Land canonical artifacts in NLBNavigator first after review and Owner merge approval. Pin the merged revision from NLB in a separately reviewed change. Verify both entry points, independent acceptance on Windows/Linux/WSL/Cloud as applicable, then obtain Owner activation. Keep text transport during migration. Test invalid inputs, interrupted/duplicate delivery, role forgery, stale heads, exact evidence targets and clean-session handoff. Pilot on a real result transfer and cross-project assignment. Preserve existing RAW evidence rules and all authorization gates.

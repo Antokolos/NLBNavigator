@@ -1,0 +1,99 @@
++ git init --bare --template= /dev/shm/nlb-issue87.2fZpXF5o/published.git
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /dev/shm/nlb-issue87.2fZpXF5o/published.git/
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/published.git fetch --depth=1 --no-tags https://github.com/Antokolos/NLBNavigator.git 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348 aad58c59009af4dd3b7c06e07e2aa29945c5c024
+From https://github.com/Antokolos/NLBNavigator
+ * branch            7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348 -> FETCH_HEAD
+ * branch            aad58c59009af4dd3b7c06e07e2aa29945c5c024 -> FETCH_HEAD
++ audit=/workspace/work/page42.pn8LWpsC/evidence-bytes.py
++ printf '%s\n' SHA256SUMS.txt HANDOFF.md RECONSTRUCT.md REVIEW_REPORT.md REVIEW_RESULT.txt candidate.txt changed-paths.txt checks.log metadata.json replay-tests.log issue-87-protocol-v1.patch
++ printf '%s\n' SHA256SUMS.txt HANDOFF.md RECONSTRUCT.md REVIEW_REPORT.md REVIEW_RESULT.txt candidate.txt changed-paths.txt checks.log initial-checks.log metadata.json replay-tests.log issue-87-protocol-v1-revision.patch
++ for batch in original revised
++ sha=7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348
++ python3 /workspace/work/page42.pn8LWpsC/evidence-bytes.py verify /dev/shm/nlb-issue87.2fZpXF5o/published.git 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348 /workspace/work/issue87-accept.QAXjlALz/original.required
++ tee /workspace/work/issue87-accept.QAXjlALz/evidence/original-raw.json
+{"commit": "7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348", "root": ".", "files": 11, "manifest_entries": 10, "matching": 10, "mismatches": 0, "complete": true, "split_originals_verified": 0, "required": 11, "method": "git ls-tree -r -z / git cat-file blob / sha256", "exit": 0}
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/published.git ls-tree -r --full-tree 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/published.git cat-file blob 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348:SHA256SUMS.txt
++ for batch in original revised
++ sha=aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ python3 /workspace/work/page42.pn8LWpsC/evidence-bytes.py verify /dev/shm/nlb-issue87.2fZpXF5o/published.git aad58c59009af4dd3b7c06e07e2aa29945c5c024 /workspace/work/issue87-accept.QAXjlALz/revised.required
++ tee /workspace/work/issue87-accept.QAXjlALz/evidence/revised-raw.json
+{"commit": "aad58c59009af4dd3b7c06e07e2aa29945c5c024", "root": ".", "files": 12, "manifest_entries": 11, "matching": 11, "mismatches": 0, "complete": true, "split_originals_verified": 0, "required": 12, "method": "git ls-tree -r -z / git cat-file blob / sha256", "exit": 0}
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/published.git ls-tree -r --full-tree aad58c59009af4dd3b7c06e07e2aa29945c5c024
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/published.git cat-file blob aad58c59009af4dd3b7c06e07e2aa29945c5c024:SHA256SUMS.txt
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/published.git cat-file blob 7ecb16a145eae925cc6c8d8cd3c3948d0ddd4348:issue-87-protocol-v1.patch
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/published.git cat-file blob aad58c59009af4dd3b7c06e07e2aa29945c5c024:issue-87-protocol-v1-revision.patch
++ git --git-dir=/dev/shm/nlb-issue87.2fZpXF5o/published.git cat-file blob aad58c59009af4dd3b7c06e07e2aa29945c5c024:RECONSTRUCT.md
++ cd /dev/shm/nlb-issue87.2fZpXF5o
++ printf '%s\n' '1d77bdee239dd95eeccca5ee0ae57a4d73087d5d3e786a6707deffcf7561c005  original.patch' '56aa781d8bda9851f323a03280660d5f83bc83ec83861b5d5b3a3a6511fffbfd  revision.patch'
++ sha256sum -c -
+original.patch: OK
+revision.patch: OK
++ repo=/dev/shm/nlb-issue87.2fZpXF5o/candidate
++ git init --template= /dev/shm/nlb-issue87.2fZpXF5o/candidate
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /dev/shm/nlb-issue87.2fZpXF5o/candidate/.git/
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate config core.autocrlf false
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate config core.hooksPath /dev/null
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate config commit.gpgSign false
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate remote add origin https://github.com/Antokolos/NLBNavigator.git
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate fetch --depth=1 --no-tags origin 6320d47c3ba55ffb7250af7ae80efd2c15a99871
+From https://github.com/Antokolos/NLBNavigator
+ * branch            6320d47c3ba55ffb7250af7ae80efd2c15a99871 -> FETCH_HEAD
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate checkout --detach FETCH_HEAD
+HEAD is now at 6320d47 Merge pull request #86 from Antokolos/test/issue-28-page42
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate rev-parse HEAD
++ test 6320d47c3ba55ffb7250af7ae80efd2c15a99871 = 6320d47c3ba55ffb7250af7ae80efd2c15a99871
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate rev-parse 'HEAD^{tree}'
++ test 44d24df0c2540c1bf69de041def9685b10673a08 = 44d24df0c2540c1bf69de041def9685b10673a08
++ apply_at 2026-12-11T05:16:52+06:00 /dev/shm/nlb-issue87.2fZpXF5o/original.patch
++ env -u GIT_AUTHOR_NAME -u GIT_AUTHOR_EMAIL -u GIT_AUTHOR_DATE 'GIT_COMMITTER_NAME=NLB Developer' GIT_COMMITTER_EMAIL=nlb-developer@users.noreply.github.com GIT_COMMITTER_DATE=2026-12-11T05:16:52+06:00 git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate am /dev/shm/nlb-issue87.2fZpXF5o/original.patch
+Applying: Ввести канонический протокол общения команды NLB v1
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate rev-parse HEAD
++ test 14a42ad61f56e48814b57d16439af1b91fb4977b = 14a42ad61f56e48814b57d16439af1b91fb4977b
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate rev-parse 'HEAD^'
++ test 6320d47c3ba55ffb7250af7ae80efd2c15a99871 = 6320d47c3ba55ffb7250af7ae80efd2c15a99871
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate rev-parse 'HEAD^{tree}'
++ test 12c196a90e8e92cc6ad73c9b5300744ff16f2acf = 12c196a90e8e92cc6ad73c9b5300744ff16f2acf
++ apply_at 2026-12-11T15:12:38+06:00 /dev/shm/nlb-issue87.2fZpXF5o/revision.patch
++ env -u GIT_AUTHOR_NAME -u GIT_AUTHOR_EMAIL -u GIT_AUTHOR_DATE 'GIT_COMMITTER_NAME=NLB Developer' GIT_COMMITTER_EMAIL=nlb-developer@users.noreply.github.com GIT_COMMITTER_DATE=2026-12-11T15:12:38+06:00 git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate am /dev/shm/nlb-issue87.2fZpXF5o/revision.patch
+Applying: Restore the approved NLB protocol v1 wire contract
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate rev-parse HEAD
++ test cd961fac8d79d07561ff4c153ae52b9ccf69c536 = cd961fac8d79d07561ff4c153ae52b9ccf69c536
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate rev-parse 'HEAD^'
++ test 14a42ad61f56e48814b57d16439af1b91fb4977b = 14a42ad61f56e48814b57d16439af1b91fb4977b
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate rev-parse 'HEAD^{tree}'
++ test 897583e07ffd2b662fe4faeccda12fbd18bd01a4 = 897583e07ffd2b662fe4faeccda12fbd18bd01a4
+++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate status --porcelain=v1
++ test -z ''
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate log -3 --format=raw
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate diff --name-status 6320d47c3ba55ffb7250af7ae80efd2c15a99871 cd961fac8d79d07561ff4c153ae52b9ccf69c536
++ git -C /dev/shm/nlb-issue87.2fZpXF5o/candidate ls-tree HEAD AGENTS.md CLAUDE.md docs/team-protocol
+100644 blob fab80321d4910ffe1d5dca35813f7bfe460907f3	AGENTS.md
+100644 blob bacd07fad28f79f4fd3d60964339607229abfb1d	CLAUDE.md
+040000 tree ae818209dbb39d2734e9cb76bb7a054cd2ff1c06	docs/team-protocol
