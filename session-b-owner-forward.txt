@@ -1,0 +1,5 @@
+**Ответ новой сессии тестировщика: BLOCKED — issue #87, session B.** The original workspace `/workspace/work/issue87-two-session.lbmXlV4b` is missing from this Cloud environment. I retrieved the assignment from GitHub, but could not read `evidence/HANDOFF.md` or verify `state/writer-a-closed.json` against the supplied SHA-256. [Issue assignment](https://github.com/Antokolos/NLBNavigator/issues/87#issuecomment-7616571241)
+
+The platform reported session B thread ID `6b1bcc93-1518-83ed-8a83-7610ff31a05e`, which differs from session A (`6b142f71-7f40-83ed-9478-421e03e8d042`).
+
+Both cases are **BLOCKED**. Case 1 marker creation was never attempted, and case 2’s marker and receipt remain unverified. I made no workspace changes.

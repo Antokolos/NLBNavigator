@@ -1,0 +1,7 @@
+Observer platform thread 6b142f71-7f40-83ed-9478-421e03e8d042
+/workspace/work/issue87-two-session.lbmXlV4b/state/writer-a-closed.json: OK
+f56b8b4c28b24f90b7283612793d6074e078c44edde19ccd30cca256f93cd746  /workspace/work/issue87-two-session.lbmXlV4b/state/case-1/checkpoint.json
+42cba9529d2da85621cf6b3905441e70007eb27eb83184b9381d2c814c5b1fec  /workspace/work/issue87-two-session.lbmXlV4b/state/case-2/checkpoint.json
+cff9232fb60aee1eb0acb5708de337e312a7e2b46f83e492080eb270c284259f  /workspace/work/issue87-two-session.lbmXlV4b/state/case-2/marker.txt
+case-1 attempts=0
+case-2 attempts=1
