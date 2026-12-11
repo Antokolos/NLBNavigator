@@ -22,3 +22,35 @@ Use disposable inputs and inert test effects unless the Owner authorizes a named
 | RAW evidence | Compare all required primary artifacts with the manifest at the exact approved evidence SHA. Demonstrate that a substituted target, incomplete evidence tree and edited bytes are rejected. |
 
 Report each check as observed pass, fail or unchecked. Separate simulated protocol checks from live process outcomes. Test assets and temporary outputs belong in the evidence transfer if authorized, with RAW SHA-256 and immutable references.
+
+
+## Observed private pilot and limits
+
+The Owner-approved [private Git pilot](TRANSPORT.md) verified an addressed
+standalone assignment and independent binary transfer at a pinned transport
+commit. The recipient fetched raw bytes and matched size and SHA-256. Another
+receipt verified a transferred recovery archive and its file manifest and
+closure digest before extraction into an isolated workspace.
+
+In the independent receiving session, recovery resumed an authorized effect
+whose marker was absent and created it once. For a marker that already existed
+with the expected bytes, recovery recorded completion and preserved the marker
+and single attempt. Identical redelivery left recovered state unchanged.
+Changed bytes with the same ID, a missing or altered checkpoint, or an
+indeterminate marker blocked without an extra attempt. This was verified
+snapshot recovery. Restart on the original executor remains unchecked.
+
+The Owner separately forwarded the actual mixed response in a live turn. A
+link-only delivery did not exercise that scenario. The observed role, accepted
+tasks, approvals and marker attempts did not change, and the compared
+checkpoint and effect state stayed intact. The earlier standalone assignment
+served as a separate positive control. The comparison used the visible chat
+representation with documented normalization. Raw platform transport bytes
+were unavailable for that comparison, which does not serve as RAW binary
+transfer evidence.
+
+These observations cover the scoped pilot. Private continuity details and
+primary records stay in the private repository. Cross-platform Windows,
+Linux/WSL and Cloud acceptance as applicable, original-executor continuity,
+the separately approved NLB pointer and broader adoption remain open.
+Activation remains an explicit Owner decision.
