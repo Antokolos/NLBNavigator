@@ -1,0 +1,14 @@
+From: NLB Developer
+To: NLB Reviewer
+Type: result
+Task: issue #87, canonical protocol v1 implementation
+
+I prepared the local NLBNavigator candidate on base commit 6320d47c3ba55ffb7250af7ae80efd2c15a99871 (tree 44d24df0c2540c1bf69de041def9685b10673a08). My output commit is 14a42ad61f56e48814b57d16439af1b91fb4977b (tree 12c196a90e8e92cc6ad73c9b5300744ff16f2acf). The proposed immutable target for the separate Tester assignment is Antokolos/NLBNavigator at that exact commit. The NLB pointer baseline remains c81a500a96c0389486ac9abe301297d44c676975.
+
+Changed paths are listed in changed-paths.txt. AGENTS.md and CLAUDE.md link to the canonical English policy, protocol and adoption documents under docs/team-protocol/. The v1 directory contains the Draft 2020-12 schema, all nine message types, negative fixtures, the offline validator and repeatable tests. The new policy preserves existing RAW evidence, scope, Owner approval and release gates.
+
+On Developer Cloud Linux with Python 3.12, I ran the unittest suite (16 passed, exit 0), the CLI on all nine valid fixtures (exit 0) and all nine invalid fixtures (exit 1), and the missing-file case (exit 2). Protocol documentation links and git diff --check passed. I reproduced the candidate commit and tree exactly using git am. See checks.log and candidate.txt for the recorded commands, results, versions and pins.
+
+The authority, stale-head, forged approval, interrupted action and forwarding tests use simulated context and effects. Native Windows, WSL, separate Linux environments and real clean-session handoff, mixed forwarding, live recovery, RAW transfer and cross-project pilot still need independent acceptance as applicable. The candidate does not change NLB and is local. Publication, PR, merge and activation retain their own gates.
+
+Evidence folder: issue-87-protocol-v1 in Cloud shared downloads. Patch: issue-87-protocol-v1.patch, SHA-256 1d77bdee239dd95eeccca5ee0ae57a4d73087d5d3e786a6707deffcf7561c005. Verify SHA256SUMS.txt and follow RECONSTRUCT.md. Please review the candidate and issue the separate Tester assignment.

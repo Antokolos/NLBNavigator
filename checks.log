@@ -1,0 +1,67 @@
+Linux 6.18.64 x86_64
+Python 3.12.14
+jsonschema 4.26.0
++ python3 -B -m unittest discover -s docs/team-protocol/v1/tests -v
+test_clean_session_restart_reconciles_interrupted_effect (test_protocol.ProcedureExamples.test_clean_session_restart_reconciles_interrupted_effect) ... ok
+test_conflicting_addressed_artifacts_need_reconciliation (test_protocol.ProcedureExamples.test_conflicting_addressed_artifacts_need_reconciliation) ... ok
+test_forged_and_substituted_approval (test_protocol.ProcedureExamples.test_forged_and_substituted_approval) ... ok
+test_mixed_forward_and_standalone_control (test_protocol.ProcedureExamples.test_mixed_forward_and_standalone_control) ... ok
+test_role_identity_and_recipient_are_external (test_protocol.ProcedureExamples.test_role_identity_and_recipient_are_external) ... ok
+test_stale_head_blocks_assignment (test_protocol.ProcedureExamples.test_stale_head_blocks_assignment) ... ok
+test_all_message_types (test_protocol.WireTests.test_all_message_types) ... ok
+test_assignment_review_target_is_mandatory (test_protocol.WireTests.test_assignment_review_target_is_mandatory) ... ok
+test_cli_exit_codes_and_raw_hash (test_protocol.WireTests.test_cli_exit_codes_and_raw_hash) ... ok
+test_command_text_is_inert (test_protocol.WireTests.test_command_text_is_inert) ... ok
+test_invalid_files (test_protocol.WireTests.test_invalid_files) ... ok
+test_rejects_extra_fields (test_protocol.WireTests.test_rejects_extra_fields) ... ok
+test_rejects_unsafe_evidence_paths (test_protocol.WireTests.test_rejects_unsafe_evidence_paths) ... ok
+test_self_reference_and_self_handoff_rejected (test_protocol.WireTests.test_self_reference_and_self_handoff_rejected) ... ok
+test_strict_decoding (test_protocol.WireTests.test_strict_decoding) ... ok
+test_version_must_use_integer_notation (test_protocol.WireTests.test_version_must_use_integer_notation) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.366s
+
+OK
++ set +x
+unittest_exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000007 sha256=40b6831ab187aeaf97c22fec28de0e82e2b16dd603c0aab33d51158c83bcc6d5
+docs/team-protocol/v1/examples/valid/approval-request.json exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000008 sha256=f4accf3e20b913eafbe3dcc564175b829f09672ae13fc735f15755d75a47ded0
+docs/team-protocol/v1/examples/valid/approval.json exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000001 sha256=8c4157c715fbbb483d8b8f7e873a66bbe95e0586ce695edb5de4269743a6d38f
+docs/team-protocol/v1/examples/valid/assignment-cross-project.json exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000005 sha256=0fd8582693a83355e2dde5cebb01831418d01afaa0bca9833641e271d057bd3e
+docs/team-protocol/v1/examples/valid/blocker.json exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000009 sha256=3297bbdb48f9f509485ac53e310481c2516228fd449a7092188828c9faa27ed7
+docs/team-protocol/v1/examples/valid/handoff.json exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000004 sha256=560f1c76a5c8df7ae4b0b60da7c5406950863e647dad5c1abb534439b36378f3
+docs/team-protocol/v1/examples/valid/question.json exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000002 sha256=99e1c68023ab3f00f1c7ffce5aae2c2c7da299046fcbf2087d829bc2e5401159
+docs/team-protocol/v1/examples/valid/result.json exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000006 sha256=fbcb55e9405a8ec56d5bec59233263244948da59461b762dc2d364cdd270861c
+docs/team-protocol/v1/examples/valid/review.json exit=0
+VALID f67ef1d8-f523-4dc6-a6c3-000000000003 sha256=a57a1c67cce35d874269330378f802b977ec672e75fe36425de24b54b62a87d7
+docs/team-protocol/v1/examples/valid/status.json exit=0
+INVALID: repository pins must be unique, ignoring case
+docs/team-protocol/v1/examples/invalid/conflicting-repository-pins.json exit=1
+INVALID: duplicate key 'state'
+docs/team-protocol/v1/examples/invalid/duplicate-key.json exit=1
+INVALID: sender: schema constraint 'const' failed
+docs/team-protocol/v1/examples/invalid/forged-owner-role.json exit=1
+INVALID: invalid UTF-8 or JSON
+docs/team-protocol/v1/examples/invalid/malformed.json exit=1
+INVALID: recipient: schema constraint 'type' failed
+docs/team-protocol/v1/examples/invalid/recipient-array.json exit=1
+INVALID: result_sha is allowed only in a result
+docs/team-protocol/v1/examples/invalid/result-pin-in-assignment.json exit=1
+INVALID: repositories.0: schema constraint 'required' failed
+docs/team-protocol/v1/examples/invalid/review-missing-target.json exit=1
+INVALID: missing or unsupported protocol_version
+docs/team-protocol/v1/examples/invalid/unsupported-version.json exit=1
+INVALID: assignment sender cannot assign this purpose
+docs/team-protocol/v1/examples/invalid/wrong-assigner.json exit=1
+ERROR: [Errno 2] No such file or directory: 'docs/team-protocol/v1/examples/missing.json'
+missing_file_exit=2
+protocol documentation links checked in 7 files
+staged_diff_check_exit=0
