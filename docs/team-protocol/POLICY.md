@@ -18,7 +18,10 @@ Roles speak in the first person about their own work. Report what was observed s
 ## Addressing and forwarding
 
 - Use concise Russian with the Owner, normally five to ten lines. Lead with the conclusion, then changes, next step and any decision needed. Surface failed checks and uncertainty. Link details instead of embedding several tasks in the summary.
-- Use English for standalone agent messages, reports and new agent-facing GitHub material. Preserve original quotations, game wording and evidence bytes. Write new commit messages in English. Preserve historical commit messages, original evidence and quotations.
+- Write GitHub pull request and issue descriptions in Russian in NLB and NLBNavigator, including when agents author them. This rule for descriptions takes precedence over the general English rule for agent-facing GitHub material.
+- Use English for standalone inter-agent messages, agent reports, other new agent-facing GitHub material and new commit messages.
+- Use English or Russian for new source code comments in either project. Preserve historical content, existing comments, original quotations, game wording and evidence bytes. Follow the existing local documentation conventions.
+- These language rules apply independently of v1 protocol activation.
 - During migration, use one standalone, copyable English text artifact per recipient as the default. An Owner-approved [private transport pilot](TRANSPORT.md) may deliver one labelled, commit-pinned JSON link per recipient under its authorized scope. This does not activate the protocol. After activation, use one portable JSON artifact per recipient with the recipient--task_id--message_type--message_id.json basename, through an approved delivery method. Use separate copyable blocks if attachments are unavailable. Keep the Owner-facing commentary outside all payloads.
 - Put the exact Russian label above the corresponding artifact. Replace the role placeholder with the actual role. Forward each selected artifact whole, including its explicit sender, recipient and type. The examples show one addressed artifact per file.
 
