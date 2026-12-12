@@ -1,0 +1,28 @@
+{
+  "protocol_version": "1.0",
+  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000008",
+  "task_id": "fixture.nlb.protocol-87",
+  "sender": "owner",
+  "recipient": "developer",
+  "payload": {
+    "decision": "granted",
+    "scope": {
+      "operation": "create_ref",
+      "repository": "Antokolos/NLBNavigator",
+      "ref": "refs/heads/evidence/fixture-protocol-87",
+      "target_sha": "1111111111111111111111111111111111111111",
+      "precondition": {
+        "state": "absent"
+      }
+    }
+  },
+  "repository": {
+    "repository": "Antokolos/NLBNavigator",
+    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+    "expected_target_sha": "1111111111111111111111111111111111111111"
+  },
+  "message_type": "approval",
+  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000007",
+  "title": "Approval",
+  "issue_number": 87
+}
