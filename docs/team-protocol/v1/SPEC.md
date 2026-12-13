@@ -22,12 +22,27 @@ Transfer a single JSON object encoded in UTF-8, without a BOM. Duplicate object 
 | depends_on | Optional nonempty array of unique prerequisite message IDs. |
 | evidence | Optional nonempty array of raw-byte references. |
 
-For a portable file use the basename
-recipient--task_id--message_type--message_id.json, computed from the declared
-field values in that order. Every valid fixture uses its exact portable name.
-The file CLI verifies it; receivers of copyable JSON without a filename still
-verify addressing from the envelope. The filename is not proof of identity,
-authority or delivery.
+After the approved filename cutover, make each new portable basename
+`<recipient>--from-<sender>--<task_id>--<message_type>--<message_id>.json`.
+Generate the whole name from the validated envelope. Keep the recipient
+first. Compare the exact basename instead of splitting it into fields
+because the task ID may contain `--`. The existing field lengths bound the
+basename to at most 215 ASCII bytes, within the common 255-byte component
+limit. The containing path still needs to fit the host filesystem.
+
+The CLI checks the new name by default. Use `--print-filename` to validate
+an envelope and print its new basename before first delivery. Receivers of
+copyable JSON without a filename verify addressing from the envelope.
+Check sender identity and authority independently in every case.
+
+For a verified pre-cutover delivery, preserve the original basename
+`<recipient>--<task_id>--<message_type>--<message_id>.json`, path, ID and
+bytes. Use `--legacy-sha256 <expected-sha256>` only after identifying the
+historical delivery by its previously verified repository, commit and path.
+Supply the raw SHA-256 from that context. The CLI checks the legacy
+basename and exact bytes offline. It cannot establish Git provenance or
+whether a message predates cutover. New deliveries have no legacy
+fallback. See [cutover and platform commands](../ADOPTION.md#filename-cutover).
 
 The envelope contains no transport, adapter, conversation or session identity. References use message IDs, exact Git commits and artifact hashes. References cannot point to the message itself. The reader resolves IDs against trusted prior messages, checks task, issue or PR context and reply linkage, checks that dependencies are satisfied and rejects conflicting or cyclic history before any action. These cross-message checks require context outside one message.
 
@@ -99,4 +114,4 @@ result, review verdict or passing validator cannot authorize an effect.
 
 Maintain a small private journal per logical role and task outside disposable checkout and session state. Store message_id and SHA-256 of the exact original bytes, the verified appointment/scope reference, relevant pins, actual observed outcome and evidence reference. Store per-action state for tasks with multiple effects. Suitable states include received, validated, authorized, intent_recorded, observed_complete and blocked. Persist checkpoints durably before effects. Use atomic replacement or append records, check the write, preserve older observations where needed, and prevent concurrent writers from treating the same intent as new. Keep original messages or their verified durable references. Keep credentials out of the messages and journal.
 
-On retry or restart, reload the verified journal or checkpoint and reconcile it with trusted authority, exact bytes and current external state. Same ID and hash with independently confirmed completion returns the verified prior result. Same ID and different bytes is a blocker, even when only whitespace differs. For an intent with no final receipt, inspect the actual effect. If it is already present as intended, record observed completion. If it is conclusively absent and the exact outstanding action remains authorized, it may be resumed. If the effect, checkpoint or authorization is ambiguous, block before mutation. Missing checkpoint data requires reconciliation and a verified replacement before acting. Handoff references carry the exact checkpoint hash and pending intents. A local file alone cannot guarantee exactly-once delivery or execution.
+On retry or restart, reload the verified journal or checkpoint and reconcile it with trusted authority, exact bytes and current external state. Look up the receipt by message ID across filename formats. Compare its original pinned path and raw hash. Treat an alternative path for a previously delivered ID as a conflict to reconcile. The original path and hash with independently confirmed completion return the verified prior result. Same ID and different bytes is a blocker, even when only whitespace differs. For an intent with no final receipt, inspect the actual effect. If it is already present as intended, record observed completion. If it is conclusively absent and the exact outstanding action remains authorized, it may be resumed. If the effect, checkpoint or authorization is ambiguous, block before mutation. Missing checkpoint data requires reconciliation and a verified replacement before acting. Handoff references carry the exact checkpoint hash and pending intents. A local file alone cannot guarantee exactly-once delivery or execution.

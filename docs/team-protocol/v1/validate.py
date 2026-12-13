@@ -117,10 +117,15 @@ def check_scope(scope, pins):
 
 
 def portable_filename(message):
-    return "--".join(message[key] for key in ("recipient", "task_id", "message_type", "message_id")) + ".json"
+    """Return the new portable basename for a validated envelope."""
+    return f"{message['recipient']}--from-{message['sender']}--{_filename_tail(message)}"
 
 
-def parse_message(raw, schema_validator, *, filename=None):
+def _filename_tail(message):
+    return f"{message['task_id']}--{message['message_type']}--{message['message_id']}.json"
+
+
+def parse_message(raw, schema_validator, *, filename=None, legacy_sha256=None):
     """Validate original bytes without authenticating the sender or acting on the payload."""
     try:
         message = json.loads(raw.decode("utf-8", errors="strict"), object_pairs_hook=unique_object,
@@ -134,8 +139,16 @@ def parse_message(raw, schema_validator, *, filename=None):
             # Do not echo potentially large or sensitive payload fields.
             raise InvalidMessage(f"{location}: schema constraint {error.validator!r} failed")
         check_intrinsic(message)
-        if filename is not None:
-            require(filename == portable_filename(message), "filename does not match recipient, task, type and message ID")
+        if legacy_sha256 is not None:
+            require(filename is not None, "legacy verification requires the original basename")
+            require(re.fullmatch(r"[0-9a-f]{64}", legacy_sha256), "invalid expected legacy SHA-256")
+            require(filename == f"{message['recipient']}--{_filename_tail(message)}",
+                    "filename does not match the historical portable basename")
+            require(hashlib.sha256(raw).hexdigest() == legacy_sha256,
+                    "original bytes do not match the expected legacy SHA-256")
+        elif filename is not None:
+            require(filename == portable_filename(message),
+                    "filename does not match recipient, sender, task, type and message ID")
         return message
     except InvalidMessage:
         raise
@@ -158,7 +171,14 @@ def load_validator():
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("message", type=Path, help="One standalone UTF-8 JSON message")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--legacy-sha256", metavar="SHA256",
+                      help="verify a historical basename using the raw digest from a verified pinned delivery")
+    mode.add_argument("--print-filename", action="store_true",
+                      help="validate the envelope and print its new basename")
     args = parser.parse_args(argv)
+    if args.legacy_sha256 is not None and not re.fullmatch(r"[0-9a-f]{64}", args.legacy_sha256):
+        parser.error("--legacy-sha256 requires 64 lowercase hexadecimal digits")
     try:
         raw = args.message.read_bytes()
         validator = load_validator()
@@ -166,11 +186,16 @@ def main(argv=None):
         print(f"ERROR: {error}", file=sys.stderr)
         return 2
     try:
-        message = parse_message(raw, validator, filename=args.message.name)
+        message = parse_message(raw, validator,
+                                filename=None if args.print_filename else args.message.name,
+                                legacy_sha256=args.legacy_sha256)
     except InvalidMessage as error:
         print(f"INVALID: {error}", file=sys.stderr)
         return 1
-    print(f"VALID {message['message_id']} sha256={hashlib.sha256(raw).hexdigest()}")
+    if args.print_filename:
+        print(portable_filename(message))
+    else:
+        print(f"VALID {message['message_id']} sha256={hashlib.sha256(raw).hexdigest()}")
     return 0
 
 

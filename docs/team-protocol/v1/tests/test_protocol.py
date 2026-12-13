@@ -1,6 +1,7 @@
 """Wire conformance and isolated receiver procedure examples."""
 
 from copy import deepcopy
+from itertools import permutations
 import hashlib
 import json
 from pathlib import Path
@@ -73,14 +74,85 @@ class WireTests(ProtocolTests):
             with self.assertRaises(InvalidMessage):
                 self.parse(encode(msg))
 
-    def test_filename_matches_all_four_fields(self):
+    def test_filename_round_trip_for_distinct_roles(self):
+        for sender, recipient in permutations(("owner", "reviewer", "developer", "tester"), 2):
+            with self.subTest(sender=sender, recipient=recipient):
+                message = self.parse(fixture("status"))
+                message.update(sender=sender, recipient=recipient, task_id="test--task")
+                raw = encode(message)
+                name = f"{recipient}--from-{sender}--test--task--status--{message['message_id']}.json"
+                self.assertEqual(portable_filename(message), name)
+                self.assertEqual(parse_message(raw, self.validator, filename=name), message)
+
+    def test_filename_matches_both_roles_task_type_and_id(self):
         raw = fixture("status")
         message = self.parse(raw)
-        self.assertEqual(portable_filename(message), fixture_path("status").name)
-        for field, value in (("recipient", "tester"), ("task_id", "other"), ("message_type", "review"),
-                             ("message_id", "2" * 36)):
+        name = fixture_path("status").name
+        self.assertEqual(portable_filename(message), name)
+        wrong = {
+            "recipient": portable_filename(dict(message, recipient="tester")),
+            "sender": portable_filename(dict(message, sender="owner")),
+            "swapped": portable_filename(dict(message, sender=message["recipient"],
+                                               recipient=message["sender"])),
+            "omitted": name.replace("--from-developer", ""),
+            "task": portable_filename(dict(message, task_id="other")),
+            "type": portable_filename(dict(message, message_type="review")),
+            "id": portable_filename(dict(message, message_id="2" * 36)),
+        }
+        for field, incorrect in wrong.items():
             with self.subTest(field=field), self.assertRaises(InvalidMessage):
-                parse_message(raw, self.validator, filename=portable_filename(dict(message, **{field: value})))
+                parse_message(raw, self.validator, filename=incorrect)
+
+    def test_portable_basename_at_schema_limits(self):
+        message = self.parse(fixture("approval-request"))
+        message.update(task_id="a" + "-" * 127)
+        raw = encode(message)
+        name = portable_filename(self.parse(raw))
+        self.assertEqual(len(name.encode("ascii")), 212)
+        self.assertLessEqual(len(name.encode("ascii")), 255)
+        self.assertEqual(parse_message(raw, self.validator, filename=name), message)
+        message["task_id"] += "-"
+        with self.assertRaises(InvalidMessage):
+            parse_message(encode(message), self.validator, filename=portable_filename(message))
+
+    def test_legacy_requires_verified_digest_and_historical_basename(self):
+        historical, = (ROOT / "examples/legacy").glob("*.json")
+        raw = historical.read_bytes()
+        digest = "b895a86cfeabb57b8a058c04f1c5a493950bab161e0572fb37bb2c53608656ea"
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), digest)
+        self.assertEqual(raw, fixture("status"))
+        message = self.parse(raw)
+        self.assertEqual(parse_message(raw, self.validator, filename=historical.name,
+                                       legacy_sha256=digest), message)
+        for data, name, expected in ((raw, historical.name, None),
+                                      (raw, historical.name, "0" * 64),
+                                      (raw, historical.name, "x"),
+                                      (raw + b"\n", historical.name, digest),
+                                      (raw, None, digest),
+                                      (raw, portable_filename(message), digest)):
+            with self.subTest(name=name, digest=expected), self.assertRaises(InvalidMessage):
+                parse_message(data, self.validator, filename=name, legacy_sha256=expected)
+        self.assertEqual(historical.read_bytes(), raw)
+
+    def test_legacy_and_generator_cli(self):
+        historical, = (ROOT / "examples/legacy").glob("*.json")
+        raw = historical.read_bytes()
+        digest = hashlib.sha256(raw).hexdigest()
+        command = [sys.executable, "-B", str(ROOT / "validate.py")]
+        for args, expected in (([], 1), (["--legacy-sha256", digest], 0),
+                               (["--legacy-sha256", "0" * 64], 1),
+                               (["--legacy-sha256", "invalid"], 2),
+                               (["--print-filename"], 0),
+                               (["--print-filename", "--legacy-sha256", digest], 2)):
+            with self.subTest(args=args):
+                result = subprocess.run([*command, *args, str(historical)], capture_output=True,
+                                        text=True, check=False)
+                self.assertEqual(result.returncode, expected, result.stderr)
+                if args == ["--print-filename"]:
+                    self.assertEqual(result.stdout.strip(), fixture_path("status").name)
+                elif expected == 0:
+                    self.assertIn(digest, result.stdout)
+        self.assertEqual(historical.read_bytes(), raw)
 
     def test_assignment_required_information(self):
         for field in ("constraints", "acceptance_criteria", "deliverables", "evidence_requirements"):
@@ -282,6 +354,31 @@ class ProcedureExamples(ProtocolTests):
         self.assertEqual(len({msg["task_id"] for msg in pair}), 1)
         self.assertNotEqual(pair[0]["payload"]["scope"], pair[1]["payload"]["scope"])
         # Individually eligible artifacts still require reconciliation as a batch.
+
+    def test_redelivery_across_filename_formats_uses_one_receipt(self):
+        historical, = (ROOT / "examples/legacy").glob("*.json")
+        raw = historical.read_bytes()
+        digest = hashlib.sha256(raw).hexdigest()
+        original = parse_message(raw, self.validator, filename=historical.name, legacy_sha256=digest)
+        receipts = {original["message_id"]: (historical.name, digest)}
+
+        # Simulated receiver policy. Matching names or hashes do not authorize a new effect.
+        def receive(data, filename, *, trusted_sender, legacy_sha256=None):
+            message = parse_message(data, self.validator, filename=filename, legacy_sha256=legacy_sha256)
+            if message["sender"] != trusted_sender:
+                return "unverified sender"
+            prior_name, prior_hash = receipts[message["message_id"]]
+            if hashlib.sha256(data).hexdigest() != prior_hash:
+                return "conflicting bytes"
+            return "prior receipt" if filename == prior_name else "conflicting path"
+
+        new_name = portable_filename(original)
+        self.assertEqual(receive(raw, historical.name, trusted_sender="developer",
+                                 legacy_sha256=digest), "prior receipt")
+        self.assertEqual(receive(raw, new_name, trusted_sender="developer"), "conflicting path")
+        self.assertEqual(receive(raw + b"\n", new_name, trusted_sender="developer"), "conflicting bytes")
+        self.assertEqual(receive(raw, new_name, trusted_sender="owner"), "unverified sender")
+        self.assertEqual(receipts, {original["message_id"]: (historical.name, digest)})
 
     def test_clean_session_restart_reconciles_interrupted_effect(self):
         with TemporaryDirectory() as temp:
