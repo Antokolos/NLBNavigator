@@ -4,7 +4,7 @@ The Reviewer issues a separate Tester assignment naming the exact NLBNavigator c
 
 ## Wire conformance
 
-Use the [portable validation commands](ADOPTION.md#offline-validator). The files under [valid examples](v1/examples/valid/) cover all nine types. The [invalid examples](v1/examples/invalid/) contain deliberate defects. Use the test suite to check complete fixture coverage, strict UTF-8, nested duplicates, version, unpinned targets, required assignment fields, completed-result evidence, partial reviews, Git approval scope, portable filenames, roles, canonical evidence paths and CLI exit codes. Verify that command-looking strings do not execute and that the input file is unchanged. The valid cross-project example pins NLB and NLBNavigator independently. Those fixtures are synthetic and confer no authority.
+Use the [portable validation commands](ADOPTION.md#offline-validator). The files under [valid examples](v1/examples/valid/) cover all nine types. The [invalid examples](v1/examples/invalid/) contain deliberate defects. Use the test suite to check complete fixture coverage, strict UTF-8, nested duplicates, version, unpinned targets, required assignment fields, completed-result evidence, partial reviews, Git approval scope, both filename profiles, roles, canonical evidence paths and CLI exit codes. Test explicit legacy verification from a pinned historical path, rejection of a mismatched digest and duplicate ID handling across filename profiles before cutover. Verify that command-looking strings do not execute and that the input file is unchanged. The valid cross-project example pins NLB and NLBNavigator independently. Those fixtures are synthetic and confer no authority.
 
 ## Procedure-level acceptance
 
