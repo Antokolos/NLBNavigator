@@ -60,10 +60,23 @@ py -3 -B -m unittest discover -s docs/team-protocol/v1/tests -v
 
 Use an already provisioned interpreter or an isolated environment for installation. Validation and tests use only local files, with no fetching of remote schemas. A dependency or setup failure is a blocker for that check.
 
+Every mode validates the envelope against the v1 schema and intrinsic
+checks. The following table describes the additional checks and success
+output. Digest checks operate on the original input bytes.
+
+| Mode | Basename and digest checks | Stdout on exit 0 |
+| --- | --- | --- |
+| Default validation | Requires the exact new basename derived from the envelope. Computes the raw SHA-256 for reporting. | `VALID <message_id> sha256=<raw_sha256>` |
+| Historical validation (`--legacy-sha256 <expected_sha256>`) | Requires the exact historical basename and compares the raw SHA-256 with the expected digest from verified prior delivery context. | `VALID <message_id> sha256=<raw_sha256>` |
+| Print proposed name (`--print-filename`) | Skips input basename verification and does not compare or report a raw digest. | Only the proposed new basename. |
+
 | CLI exit | Meaning |
 | --- | --- |
-| 0 | Message conformance passed. Output includes the message ID and SHA-256 of the original bytes. |
-| 1 | Input bytes fail UTF-8, JSON, version, schema or intrinsic invariants, or the selected filename or expected legacy digest does not match. |
-| 2 | Invocation, file read or validator setup failed. |
+| 0 | The selected mode succeeded. |
+| 1 | Input fails UTF-8, JSON, version, schema or intrinsic checks, or an applicable basename or expected legacy digest does not match. |
+| 2 | Invocation, file read or validator setup failed. An invalid `--legacy-sha256` argument is an invocation failure. |
 
-Exit 0 is evidence of conformance only. Preserve the standalone wire artifact's bytes through transfer. On Windows, prefix manual digest checks with Get-FileHash -Algorithm SHA256 and pass the file path, or read the file in binary mode. Avoid PowerShell text pipelines for raw hashing.
+Print-only success confirms envelope conformance and name generation. It
+cannot establish delivery validation. Validation success establishes
+offline conformance only. Verify delivery provenance, sender authority,
+and receipt state independently. Preserve the standalone wire artifact's bytes through transfer. On Windows, prefix manual digest checks with Get-FileHash -Algorithm SHA256 and pass the file path, or read the file in binary mode. Avoid PowerShell text pipelines for raw hashing.
