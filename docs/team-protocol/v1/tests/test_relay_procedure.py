@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 import tempfile
 import sys
+import subprocess
+from itertools import permutations
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,7 +42,7 @@ def receive(role, text, url, raw, journal, *, expected_url, expected_digest,
         if markdown:
             if markdown.groups() != (label, url):
                 return 'clarify'
-        elif text != url:
+        elif text not in (url, f'{label}\n{url}', f'{label}\r\n{url}'):
             if re.fullmatch(r'https://\S+(?:\s+https://\S+)+', text):
                 return 'clarify'
             if text.startswith('Переслать NLB ') or re.fullmatch(r'\[https://[^\]]+\]\(.+\)', text):
@@ -64,7 +66,11 @@ def receive(role, text, url, raw, journal, *, expected_url, expected_digest,
     state = json.loads(journal.read_text()) if journal.exists() else {'receipts': {}, 'effects': 0}
     key = msg['message_id']
     if key in state['receipts']:
-        return 'replay' if state['receipts'][key] == [url, digest] else 'receipt_conflict'
+        if state['receipts'][key] != [url, digest]:
+            return 'receipt_conflict'
+        if digest != expected_digest:
+            return 'digest_mismatch'
+        return 'replay'
     if digest != expected_digest:
         return 'digest_mismatch'
     if not permission:
@@ -76,20 +82,36 @@ def receive(role, text, url, raw, journal, *, expected_url, expected_digest,
 
 
 class RelayProcedure(unittest.TestCase):
-    def test_three_roles_both_orders_across_restart(self):
+    def test_three_roles_all_forms_across_fresh_process(self):
+        child = (
+            "import json,runpy,sys; from pathlib import Path; "
+            "receive=runpy.run_path(sys.argv[1])['receive']; "
+            "role,text,url,raw,journal,digest=json.loads(sys.stdin.read()); "
+            "print(receive(role,text,url,bytes.fromhex(raw),Path(journal),"
+            "expected_url=url,expected_digest=digest))"
+        )
         for role in ('reviewer', 'developer', 'tester'):
             raw, url = fixture(role)
-            forms = (url, f'[**Переслать NLB {role.title()}**]({url})')
-            for first, repeat in (forms, forms[::-1]):
-                with self.subTest(role=role, first=first), tempfile.TemporaryDirectory() as tmp:
+            label = f'Переслать NLB {role.title()}'
+            forms = (url, f'[**{label}**]({url})', f'{label}\n{url}', f'{label}\r\n{url}')
+            digest = hashlib.sha256(raw).hexdigest()
+            for first, repeat in permutations(forms, 2):
+                with (self.subTest(role=role, first=first, repeat=repeat),
+                      tempfile.TemporaryDirectory() as tmp):
                     journal = Path(tmp) / 'journal.json'
-                    anchors = dict(expected_url=url, expected_digest=hashlib.sha256(raw).hexdigest())
-                    self.assertEqual(receive(role, first, url, raw, journal, **anchors), 'admitted')
+                    def fresh(body, payload, expected):
+                        args = [role, body, url, payload.hex(), str(journal), expected]
+                        return subprocess.check_output(
+                            [sys.executable, '-B', '-c', child, __file__],
+                            input=json.dumps(args), text=True,
+                        ).strip()
+                    self.assertEqual(fresh(first, raw, digest), 'admitted')
                     before = journal.read_bytes()
                     state = json.loads(before)
                     self.assertEqual((len(state['receipts']), state['effects']), (1, 1))
-                    self.assertEqual(receive(role, repeat, url, raw, Path(str(journal)), **anchors), 'replay')
-                    self.assertEqual(receive(role, repeat, url, raw+b' ', journal, **anchors), 'receipt_conflict')
+                    self.assertEqual(fresh(repeat, raw, digest), 'replay')
+                    self.assertEqual(fresh(repeat, raw, '0' * 64), 'digest_mismatch')
+                    self.assertEqual(fresh(repeat, raw+b' ', digest), 'receipt_conflict')
                     self.assertEqual(journal.read_bytes(), before)
 
     def test_single_guard_negatives_have_passing_controls(self):
@@ -121,6 +143,8 @@ class RelayProcedure(unittest.TestCase):
                 ('Full response\n'+url, url, 'inert'),
                 ('Internal handoff\n'+url, url, 'inert'),
                 (f'[**Переслать NLB Tester**]({url})', url, 'clarify'),
+                ('Переслать NLB Tester\r\n'+url, url, 'clarify'),
+                ('Переслать NLB Developer\n'+url+'\nextra', url, 'clarify'),
                 (f'[{url}]({url}x)', url+'x', 'clarify'),
                 (f'[{url}]({foreign_url})', foreign_url, 'clarify'),
                 (BASE, BASE, 'invalid_url'),
