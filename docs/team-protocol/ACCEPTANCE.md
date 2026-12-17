@@ -59,8 +59,10 @@ Activation remains an explicit Owner decision.
 
 In individually initialized Reviewer, Developer and Tester sessions,
 use separate Owner-relayed fictional test messages. Alternate standalone
-bare and correctly labelled URLs, including a mobile copy and paste.
-Repeat after verified checkpoint recovery. Compare role, intake ID,
+bare URLs, correctly labelled relays, and the standalone Markdown link
+with identical visible URL and destination produced by the web editor.
+Include mobile copy and paste where available and record the actual form
+received. Repeat across forms after verified checkpoint recovery. Compare role, intake ID,
 original bytes, receipt, and effect counters. Confirm identical
 eligibility and at most one intake and effect. Verify that conflicting
 labels or ambiguous actionable deliveries require clarification.
