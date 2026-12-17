@@ -42,7 +42,7 @@ def receive(role, text, url, raw, journal, *, expected_url, expected_digest,
         if markdown:
             if markdown.groups() != (label, url):
                 return 'clarify'
-        elif text not in (url, f'{label}\n{url}', f'{label}\r\n{url}'):
+        elif text not in (url, f'[{url}]({url})', f'{label}\n{url}', f'{label}\r\n{url}'):
             if re.fullmatch(r'https://\S+(?:\s+https://\S+)+', text):
                 return 'clarify'
             if text.startswith('Переслать NLB ') or re.fullmatch(r'\[https://[^\]]+\]\(.+\)', text):
@@ -93,7 +93,8 @@ class RelayProcedure(unittest.TestCase):
         for role in ('reviewer', 'developer', 'tester'):
             raw, url = fixture(role)
             label = f'Переслать NLB {role.title()}'
-            forms = (url, f'[**{label}**]({url})', f'{label}\n{url}', f'{label}\r\n{url}')
+            forms = (url, f'[{url}]({url})',
+                     f'[**{label}**]({url})', f'{label}\n{url}', f'{label}\r\n{url}')
             digest = hashlib.sha256(raw).hexdigest()
             for first, repeat in permutations(forms, 2):
                 with (self.subTest(role=role, first=first, repeat=repeat),
@@ -125,7 +126,7 @@ class RelayProcedure(unittest.TestCase):
         for reason, mode, change in cases:
             with self.subTest(reason=reason), tempfile.TemporaryDirectory() as tmp:
                 j = Path(tmp) / 'negative'
-                text = '' if mode else url
+                text = '' if mode else f'[{url}]({url})'
                 self.assertEqual(receive('developer', text, url, raw, Path(tmp)/'positive',
                                          **anchors, **mode), 'admitted')
                 self.assertEqual(receive('developer', text, url, raw, j, **(anchors | mode | change)), reason)
@@ -134,6 +135,8 @@ class RelayProcedure(unittest.TestCase):
     def test_exact_path_and_presentation(self):
         raw, url = fixture('developer')
         foreign, foreign_url = fixture('tester')
+        escaped = url.replace('https:', r'https\:')
+        fenced = '`' * 3
         digest = hashlib.sha256(raw).hexdigest()
         with tempfile.TemporaryDirectory() as tmp:
             j = Path(tmp)/'journal'
@@ -147,6 +150,12 @@ class RelayProcedure(unittest.TestCase):
                 ('Переслать NLB Developer\n'+url+'\nextra', url, 'clarify'),
                 (f'[{url}]({url}x)', url+'x', 'clarify'),
                 (f'[{url}]({foreign_url})', foreign_url, 'clarify'),
+                (f'[{url}]({url.replace(".json", "%2Ejson")})', url, 'clarify'),
+                (f'[{url}]({escaped})', url, 'clarify'),
+                (f'> [{url}]({url})', url, 'inert'),
+                (f'Note\n[{url}]({url})', url, 'inert'),
+                (f'[{url}]({url})\n[{url}]({url})', url, 'inert'),
+                (f'{fenced}\n[{url}]({url})\n{fenced}', url, 'inert'),
                 (BASE, BASE, 'invalid_url'),
                 (url.replace('/blob/', '/tree/'), url.replace('/blob/', '/tree/'), 'invalid_url'),
                 (url.replace('1'*40,'main'), url.replace('1'*40,'main'), 'invalid_url'),
@@ -155,10 +164,18 @@ class RelayProcedure(unittest.TestCase):
                 with self.subTest(reason=reason, text=text):
                     self.assertEqual(receive('developer',text,destination,raw,j,
                                              expected_url=url,expected_digest=digest),reason)
+            for destination in (url.replace('1'*40, 'main'),
+                                url.replace('.json', '%2Ejson'),
+                                escaped):
+                self.assertEqual(receive('developer', f'[{destination}]({destination})',
+                                         destination, raw, j, expected_url=url,
+                                         expected_digest=digest), 'invalid_url')
             for token, alternate in (('developer','tester'), ('fixture.nlb.protocol-87','other'),
                                      ('--status--','--result--'), ('000000000003','000000000099')):
                 wrong = url.replace(token, alternate)
                 self.assertNotEqual(wrong, url)
+                self.assertEqual(receive('developer', f'[{wrong}]({wrong})', wrong, raw, j,
+                                         expected_url=url, expected_digest=digest), 'path_mismatch')
                 self.assertEqual(receive('developer',wrong,wrong,raw,j,expected_url=wrong,
                                          expected_digest=digest),'path_mismatch')
             self.assertEqual(receive('developer',foreign_url,foreign_url,foreign,j,expected_url=foreign_url,

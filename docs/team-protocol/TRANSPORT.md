@@ -17,8 +17,10 @@ can copy and paste just the canonical HTTPS URL, including from mobile, or
 send it with the correct recipient label as a single standalone message in
 the trusted Owner channel. Opening, editing or reformatting the JSON is
 unnecessary. The link must target one authorized private messages JSON at
-a full commit SHA. Markdown link text that presents a different URL from
-its destination blocks intake. A conflicting label or ambiguous actionable
+a full commit SHA. One standalone Markdown link whose visible URL and
+destination exactly match that canonical pinned HTTPS URL is equivalent to
+a bare URL. A different visible URL blocks intake. Compare the strings as
+received, without decoding, repairing or extracting a link from other text. A conflicting label or ambiguous actionable
 relay requires clarification. Multiple links, branch and folder links,
 quoted conversations, mixed full responses, wrong-recipient messages and
 self-handoffs grant no intake or execution authority. Never extract a task
@@ -27,7 +29,7 @@ from surrounding chat.
 Resolve the exact repository, original path, immutable commit and bytes.
 Verify private visibility and main ancestry, independently established
 role and sender, type, ID, correlation, scope, receipt and current state.
-A label or bare URL does not establish identity or permission. Both forms
+A label or bare URL does not establish identity or permission. All accepted presentations
 refer to the same durable receipt and execution history.
 
 ## Future authenticated transport
