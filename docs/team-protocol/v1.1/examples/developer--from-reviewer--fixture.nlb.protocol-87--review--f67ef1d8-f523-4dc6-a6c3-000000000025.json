@@ -1,0 +1,39 @@
+{
+  "protocol_version": "1.1",
+  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000025",
+  "task_id": "fixture.nlb.protocol-87",
+  "sender": "reviewer",
+  "recipient": "developer",
+  "payload": {
+    "verdict": "partial",
+    "summary": "The pointer needs another review.",
+    "findings": [
+      {
+        "repository": "Antokolos/NLB",
+        "detail": "Show that the pointer resolves to the approved canonical revision."
+      }
+    ],
+    "next_steps": [
+      "Record proof that the pointer resolves at the pinned SHA"
+    ],
+    "effort_assessment": {
+      "assessment": "Settings were unavailable; verification scope is unchanged."
+    }
+  },
+  "repository": {
+    "repository": "Antokolos/NLB",
+    "base_sha": "c81a500a96c0389486ac9abe301297d44c676975",
+    "expected_target_sha": "2222222222222222222222222222222222222222"
+  },
+  "dependencies": [
+    {
+      "repository": "Antokolos/NLBNavigator",
+      "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871",
+      "expected_target_sha": "1111111111111111111111111111111111111111"
+    }
+  ],
+  "message_type": "review",
+  "in_reply_to": "f67ef1d8-f523-4dc6-a6c3-000000000002",
+  "title": "Review",
+  "pr_number": 101
+}

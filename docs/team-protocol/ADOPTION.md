@@ -80,3 +80,7 @@ Print-only success confirms envelope conformance and name generation. It
 cannot establish delivery validation. Validation success establishes
 offline conformance only. Verify delivery provenance, sender authority,
 and receipt state independently. Preserve the standalone wire artifact's bytes through transfer. On Windows, prefix manual digest checks with Get-FileHash -Algorithm SHA256 and pass the file path, or read the file in binary mode. Avoid PowerShell text pipelines for raw hashing.
+
+## Proposed v1.1 reader-first rollout
+
+See the [v1.1 candidate specification](v1.1/SPEC.md) for explicit version selection, execution recommendations, escalation and evaluation. Keep v1.0 producers and historical bytes through verified dual-reader rollout. Any live reader selection, producer switch or protocol activation requires separate Owner authorization.
