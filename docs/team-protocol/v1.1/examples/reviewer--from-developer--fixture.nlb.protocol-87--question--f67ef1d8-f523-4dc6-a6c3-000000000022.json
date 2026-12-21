@@ -1,0 +1,39 @@
+{
+  "protocol_version": "1.1",
+  "message_id": "f67ef1d8-f523-4dc6-a6c3-000000000022",
+  "task_id": "fixture.nlb.protocol-87",
+  "sender": "developer",
+  "recipient": "reviewer",
+  "payload": {
+    "question": "Which immutable revision should be used for the next check?",
+    "effort_escalation": {
+      "current_profile": {
+        "model": "unknown",
+        "reasoning_effort": "unknown"
+      },
+      "proposed_profile": {
+        "recommended_model": "Sol",
+        "recommended_reasoning_effort": "Medium",
+        "rationale": "Deterministic documentation verification.",
+        "escalation_conditions": [
+          "A pinned source does not match."
+        ]
+      },
+      "technical_reason": "Inconsistent receipt checkpoint after recovery.",
+      "completed_checks": [
+        "Read-only ref comparison."
+      ],
+      "saved_checkpoint": "synthetic checkpoint",
+      "remaining_work": [
+        "Reconcile recorded receipt."
+      ]
+    }
+  },
+  "repository": {
+    "repository": "Antokolos/NLBNavigator",
+    "base_sha": "6320d47c3ba55ffb7250af7ae80efd2c15a99871"
+  },
+  "message_type": "question",
+  "title": "Question",
+  "issue_number": 87
+}
