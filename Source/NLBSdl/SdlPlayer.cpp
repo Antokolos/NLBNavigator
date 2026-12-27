@@ -8,6 +8,9 @@
 #include <algorithm>
 #include <cmath>
 #include <cstdio>
+#include <cstdlib>
+#include <filesystem>
+#include <utility>
 #include <fstream>
 #include <iostream>
 
@@ -21,6 +24,9 @@
 using namespace nlb::presentation;
 
 namespace {
+
+constexpr char wolvesContainer[] = "f293bb53-86f5-4600-ac29-3b60e8da760e";
+constexpr char wolvesEntryPage[] = "e10b657b-d06c-4b34-be66-a7322266755c";
 
 /// Шрифт по умолчанию: свой каталог fonts/, затем системные шрифты с кириллицей
 std::string findFont(const std::string& bookPath) {
@@ -549,6 +555,14 @@ bool SdlPlayer::saveScreenshot(const std::string& path) {
 }
 
 bool SdlPlayer::scriptCommand(const std::string& line) {
+    struct CommandEntries {
+        size_t count = 0;
+        size_t*& active;
+        size_t* parent;
+        explicit CommandEntries(size_t*& slot) : active(slot), parent(std::exchange(slot, &count)) {}
+        ~CommandEntries() { active = parent; }
+    } entries(m_scriptEntryCount);
+
     auto starts = [&](const char* p) { return line.rfind(p, 0) == 0; };
     PlayerEngine& engine = m_session->engine();
     auto findObj = [&](const std::vector<PlayerEngine::ObjectView>& list, const std::string& label) {
@@ -728,7 +742,9 @@ bool SdlPlayer::scriptCommand(const std::string& line) {
         m_screen->afterCommand();
     }
     std::cout << (ok ? "" : "[НЕ ВЫПОЛНЕНО] ") << line << std::endl;
-    writeState(++m_commandIndex, line, ok);
+    const size_t index = ++m_commandIndex;
+    if (entries.count) writeAutoEntries(index, entries.count);
+    writeState(index, line, ok);
     return ok;
 }
 
@@ -785,11 +801,48 @@ void SdlPlayer::writeState(size_t index, const std::string& command, bool ok) {
     r += "},\"model\":" + json::screenModel(screen) + "}";
     m_stateLog << r << '\n';
     m_stateLog.flush();
+    if (m_autoEntryLog.is_open() && !m_stateLog) {
+        throw std::ios_base::failure("Не записан снимок --state-log");
+    }
 }
 
-bool SdlPlayer::runScript() {
+void SdlPlayer::writeAutoEntries(size_t index, size_t count) {
+    const auto ref = json::str("sdl:index:" + std::to_string(index));
+    const auto source = json::str(wolvesContainer);
+    const auto target = json::str(wolvesEntryPage);
+    const auto edge = json::str(std::string("enter:") + wolvesContainer);
+    for (size_t i = 0; i < count; ++i) {
+        m_autoEntryLog << "{\"event\":\"edge_followed\",\"input_ref\":" << ref
+                       << ",\"edge_id\":" << edge << ",\"source_page\":" << source
+                       << ",\"target_page\":" << target << ",\"trigger\":\"auto\"}\n";
+    }
+    m_autoEntryLog.flush();
+    if (!m_autoEntryLog) throw std::ios_base::failure("Не записан edge_followed");
+    m_autoEntryLog << "{\"event\":\"snapshot_begin\",\"input_ref\":" << ref << "}\n";
+    m_autoEntryLog.flush();
+    if (!m_autoEntryLog) throw std::ios_base::failure("Не записан snapshot_begin");
+}
+
+bool SdlPlayer::runScript() try {
     std::ifstream in(FileUtils::nativePath(m_options.scriptPath));
     if (!in) { std::cerr << "Нет сценария: " << m_options.scriptPath << std::endl; return false; }
+    const char* entryPath = std::getenv("NLB_TEST_SDL_AUTO_ENTRY_LOG");
+    if (entryPath && *entryPath) {
+        const auto destination = std::filesystem::path(FileUtils::nativePath(entryPath));
+        const auto snapshot = std::filesystem::path(FileUtils::nativePath(m_options.stateLogPath));
+        if (snapshot.empty() || std::filesystem::exists(std::filesystem::symlink_status(destination))
+            || std::filesystem::weakly_canonical(destination) == std::filesystem::weakly_canonical(snapshot)) {
+            std::cerr << "Для NLB_TEST_SDL_AUTO_ENTRY_LOG нужен новый отдельный файл и --state-log\n";
+            return false;
+        }
+        m_autoEntryLog.open(destination, std::ios::binary);
+        if (!m_autoEntryLog) throw std::ios_base::failure("Не открыть NLB_TEST_SDL_AUTO_ENTRY_LOG");
+        m_session->engine().setAutoTraverseObserver([this](const std::string& source, const std::string& target) {
+            if (m_scriptEntryCount && source == wolvesContainer && target == wolvesEntryPage) {
+                ++*m_scriptEntryCount;
+            }
+        });
+    }
     if (!m_options.stateLogPath.empty()) {
         m_stateLog.open(FileUtils::nativePath(m_options.stateLogPath), std::ios::binary | std::ios::trunc);
         // запрошенный снимок не пишется — сценарий не выполняется: иначе тест прошёл бы без
@@ -809,4 +862,10 @@ bool SdlPlayer::runScript() {
         if (m_screen->quitRequested()) { std::cout << "ВЫХОД" << std::endl; break; }
     }
     return all;
+} catch (const std::ios_base::failure& error) {
+    std::cerr << error.what() << '\n';
+    return false;
+} catch (const std::filesystem::filesystem_error& error) {
+    std::cerr << error.what() << '\n';
+    return false;
 }

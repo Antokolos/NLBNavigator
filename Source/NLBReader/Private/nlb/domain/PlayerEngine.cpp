@@ -619,7 +619,14 @@ void PlayerEngine::followLink(const PlayerLink& link, bool fromPageContext) {
     const auto gotoTarget = m_context->takeGoto();
     // enter(s, f): f.autowired истинно, только если переход совершает сама autowired-страница
     const bool fromAutowired = fromPageContext && page->isAutowire();
+    const int previousTransitions = m_transitions;
     walkTo(gotoTarget ? *gotoTarget : link.target, fromAutowired);
+    // Вложенный GOTO в enterPage тоже может привести на исходную цель.
+    if (m_autoTraverseObserver && fromPageContext && link.autoFlag && link.kind == LinkKind::Traverse
+        && !gotoTarget && m_transitions == previousTransitions + 1
+        && m_page && m_page != page && m_page->getId() == link.target) {
+        m_autoTraverseObserver(page->getId(), m_page->getId());
+    }
 }
 
 // ============================================================================ переходы

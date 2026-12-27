@@ -146,6 +146,10 @@ public:
         std::string returnPageId;  ///< страница, на которую вернётся новелла
     };
     /// Какие имена считаются внешними играми; по умолчанию — никакие (будет предупреждение)
+    // Диагностика успешного автоматического входа в модуль.
+    void setAutoTraverseObserver(std::function<void(const std::string&, const std::string&)> observer) {
+        m_autoTraverseObserver = std::move(observer);
+    }
     void setExternalGameFilter(std::function<bool(const std::string&)> isExternalGame);
     const std::optional<ExternalGame>& externalGame() const { return m_externalGame; }
     /// Завершить внешнюю игру: как walk(_returnto) в INSTEAD — возврат на страницу вызова
@@ -393,6 +397,7 @@ private:
     /// Ставит игру в состояние из проверенного сохранения (или снимка) и показывает страницу
     void applySave(const std::vector<std::vector<std::string>>& records);
     std::function<bool(const std::string&)> m_isExternalGame;
+    std::function<void(const std::string&, const std::string&)> m_autoTraverseObserver;
     void startPendingExternalGame();
     Placement objPlacement(const std::string& instanceId) const;
     /// Показанные картинки: страницы (ключ — id страницы) и объектов на ней
