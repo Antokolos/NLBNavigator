@@ -52,6 +52,46 @@ if state.path ~= trace_path then
     state.path, state.sequence = trace_path, last_seq
 end
 
+-- Узкая диагностика P2-02. Отдельный новый файл на процесс, вне профиля игры.
+local entry_path = os.getenv("NLB_TEST_INSTEAD_AUTO_ENTRY_LOG")
+local wolves_id = "f293bb53-86f5-4600-ac29-3b60e8da760e"
+local target_id = "e10b657b-d06c-4b34-be66-a7322266755c"
+local wolves, target, page16_choices
+if entry_path and entry_path ~= "" then
+    wolves = rawget(_G, "v_f293bb53_86f5_4600_ac29_3b60e8da760e")
+    target = rawget(_G, "v_e10b657b_d06c_4b34_be66_a7322266755c")
+    page16_choices = rawget(_G, "v_3792ac23_4da9_4539_a393_95780a98771a_choices")
+    assert(wolves and target and page16_choices, "P2-02: не найдены комнаты закреплённого экспорта")
+    if state.entry_path ~= entry_path then
+        local existing = io.open(entry_path, "rb")
+        if existing then
+            existing:close()
+            error("P2-02: для событий нужен новый отдельный файл")
+        end
+        local file = assert(io.open(entry_path, "wb"))
+        assert(file:close())
+        state.entry_path = entry_path
+    end
+else
+    entry_path = nil
+end
+
+local function entry_line(line)
+    assert(append_line(entry_path, line), "P2-02: не записана диагностика автовхода")
+end
+
+local function write_entries(frame, kind, sequence)
+    if not frame or frame.entries == 0 then return end
+    assert(kind == "scene", "P2-02: у выбора с автовходом отсутствует итоговая сцена")
+    local ref = '"instead:seq:' .. sequence .. '"'
+    for _ = 1, frame.entries do
+        entry_line('{"event":"edge_followed","input_ref":' .. ref
+            .. ',"edge_id":"enter:' .. wolves_id .. '","source_page":"' .. wolves_id
+            .. '","target_page":"' .. target_id .. '","trigger":"auto"}')
+    end
+    entry_line('{"event":"snapshot_begin","input_ref":' .. ref .. '}')
+end
+
 -- Состояние отрисовки публикуется отдельно от семантических строк и seq.
 -- Проверка только читает флаги экспорта и никогда не завершает анимацию.
 local readiness_path = os.getenv("NLB_TEST_READINESS")
@@ -101,7 +141,9 @@ local function split_location_id(name)
     return "", false
 end
 
-local function snapshot(command, kind, arguments, rendered, room_text, action_text, objects_text, player_text)
+local function snapshot(command, kind, arguments, rendered, room_text, action_text, objects_text, player_text, frame)
+    local sequence = state.sequence + 1
+    write_entries(frame, kind, sequence)
     local location = safe_value(function() return nlb:curloc() end)
     local room = safe_value(function() return here() end)
     local location_name = location and id_by_object[location] or ""
@@ -169,7 +211,6 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
         more = not pg._last
     end
 
-    local sequence = state.sequence + 1
     local fields = {
         sequence, kind, command, arguments, rendered, page_id, location_name, room_name,
         screen_kind, page_name, background, portion_index, portion_count, more,
@@ -182,6 +223,8 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
     if append_line(state.path, table.concat(encoded, "\t")) then
         state.sequence = sequence
         if kind == "scene" then state.last_scene = sequence end
+    elseif entry_path then
+        error("P2-02: не записана строка основной трассы")
     end
 end
 
@@ -201,8 +244,9 @@ local function record(...)
     if current and current.snapshot then current.snapshot(...) end
 end
 
-local function install(key, make_wrapper)
-    local original = iface[key]
+local function install(key, make_wrapper, owner)
+    owner = owner or iface
+    local original = owner[key]
     if type(original) ~= "function" then
         state.active[key] = nil
         return
@@ -211,9 +255,78 @@ local function install(key, make_wrapper)
         local wrapper
         wrapper = make_wrapper(original, function() return is_active(key, wrapper) end)
         state.wrapped[wrapper] = true
-        iface[key] = wrapper
+        owner[key] = wrapper
     end
-    state.active[key] = iface[key]
+    state.active[key] = owner[key]
+end
+
+-- При ошибке восстанавливаем область вызова и передаём исходную ошибку.
+local function scoped(key, value, fn, ...)
+    local previous = state[key]
+    state[key] = value
+    local result = pack(pcall(fn, ...))
+    state[key] = previous
+    if not result[1] then error(result[2], 0) end
+    return unpack_values(result, 2, result.n)
+end
+
+if entry_path then
+    install("autos", function(original, active)
+        return function(self, ...)
+            if not active() or self ~= wolves then return original(self, ...) end
+            return scoped("wolves_autos", self, original, self, ...)
+        end
+    end, wolves)
+
+    install("go", function(original, active)
+        return function(player, destination, ...)
+            local probe = active() and state.wolves_walk
+            if probe then
+                probe.calls = probe.calls + 1
+                if probe.calls == 1 then probe.destination = stead.ref(destination) end
+            end
+            return original(player, destination, ...)
+        end
+    end, stead)
+
+    install("enter", function(original, active)
+        return function(self, ...)
+            local probe = active() and state.wolves_walk
+            local result = pack(original(self, ...))
+            if probe and self == target then
+                probe.enters = probe.enters + 1
+                -- Условие отказа в активном stead2/walk.lua для API 2.3.0.
+                probe.rejected = result[2] == false or (result[1] == false and result[2] == nil)
+            end
+            return unpack_values(result, 1, result.n)
+        end
+    end, target)
+
+    install("nlbwalk", function(original, active)
+        return function(self, source, destination, technical, ...)
+            if not active() or state.wolves_autos ~= wolves or self ~= nlb
+                or source ~= wolves or destination ~= target or technical ~= true then
+                return original(self, source, destination, technical, ...)
+            end
+            if state.wolves_walk then
+                -- Сохраняем внешний probe, чтобы вложенный stead.go был виден.
+                return original(self, source, destination, technical, ...)
+            end
+            local before = stead.here()
+            local probe = { calls = 0, enters = 0 }
+            local result = pack(scoped("wolves_walk", probe, original, self, source, destination, technical, ...))
+            if before == wolves and stead.here() == target and probe.calls == 1
+                and probe.destination == target and probe.enters == 1 and not probe.rejected then
+                local frame = state.choice_command
+                if frame then
+                    frame.entries = frame.entries + 1
+                else
+                    entry_line('{"event":"edge_attribution_gap","edge_id":"enter:' .. wolves_id .. '"}')
+                end
+            end
+            return unpack_values(result, 1, result.n)
+        end
+    end, nlb)
 end
 
 -- iface.fmt остаётся диагностическим источником для STANDARD.
@@ -235,8 +348,16 @@ install("cmd", function(original, active)
     return function(self, command, ...)
         local log = active()
         local arguments = pack(...)
-        local returns = pack(original(self, command, ...))
         local command_name = tostring(command)
+        local frame, returns
+        if log and entry_path then
+            if command_name:match("^act%s+0*2$") and stead.here() == page16_choices then
+                frame = { entries = 0 }
+            end
+            returns = pack(scoped("choice_command", frame, original, self, command, ...))
+        else
+            returns = pack(original(self, command, ...))
+        end
         if log and command_name ~= "user_timer" then
             local result = returns[1]
             local kind = command_name == "inv" and "inventory"
@@ -245,7 +366,7 @@ install("cmd", function(original, active)
                 or "event"
             local argument_text = {}
             for index = 1, arguments.n do argument_text[index] = tostring(arguments[index]) end
-            record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil)
+            record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil, frame)
         end
         local current = rawget(_G, "__nlb_trace_state")
         if log and current and current.report_readiness then current.report_readiness() end

@@ -96,6 +96,9 @@ private:
     /// Строка --state-log после команды сценария (index — номер команды, с 1; 0 — начало)
     void writeState(size_t index, const std::string& command, bool ok);
     std::ofstream m_stateLog;
+    std::ofstream m_autoEntryLog;
+    size_t* m_scriptEntryCount = nullptr;
+    void writeAutoEntries(size_t index, size_t count);
     size_t m_commandIndex = 0;
     bool saveScreenshot(const std::string& path);
 
