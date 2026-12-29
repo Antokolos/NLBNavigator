@@ -621,6 +621,22 @@ void PlayerEngine::followLink(const PlayerLink& link, bool fromPageContext) {
     const bool fromAutowired = fromPageContext && page->isAutowire();
     const int previousTransitions = m_transitions;
     walkTo(gotoTarget ? *gotoTarget : link.target, fromAutowired);
+    // A rejected entry leaves the previous page in place. An enter-time GOTO
+    // is a separate walk and must not be reported as the link's own destination.
+    if (m_linkObserver && !gotoTarget && m_transitions == previousTransitions + 1
+        && m_page && m_page != page && m_page->getId() == link.target) {
+        const char* moduleChange = "none";
+        std::string edge = link.id;
+        if (link.kind == LinkKind::Return && book->getParentNLB() == m_book) {
+            moduleChange = "pop";
+            if (!page->isUseMPL()) edge = "return:" + page->getId();
+        } else if (link.kind == LinkKind::Traverse && m_book->getParentNLB() == book) {
+            moduleChange = "push";
+            edge = "enter:" + page->getId();
+        }
+        m_linkObserver(edge, page->getId(), m_page->getId(), fromPageContext && link.autoFlag,
+                       moduleChange);
+    }
     // Вложенный GOTO в enterPage тоже может привести на исходную цель.
     if (m_autoTraverseObserver && fromPageContext && link.autoFlag && link.kind == LinkKind::Traverse
         && !gotoTarget && m_transitions == previousTransitions + 1

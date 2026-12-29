@@ -97,6 +97,8 @@ private:
     void writeState(size_t index, const std::string& command, bool ok);
     std::ofstream m_stateLog;
     std::ofstream m_autoEntryLog;
+    std::ofstream m_page10TransitionLog;
+    bool m_page10Click = false;
     size_t* m_scriptEntryCount = nullptr;
     void writeAutoEntries(size_t index, size_t count);
     size_t m_commandIndex = 0;
