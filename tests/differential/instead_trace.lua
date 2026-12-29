@@ -141,7 +141,11 @@ local function split_location_id(name)
     return "", false
 end
 
-local function snapshot(command, kind, arguments, rendered, room_text, action_text, objects_text, player_text, frame)
+local function snapshot(command, kind, arguments, rendered, room_text, action_text, objects_text, player_text,
+                        frame, page10_frame)
+    if state.page10_failed_path == state.path then
+        error("Page10 primary snapshot write failed; trace cannot continue")
+    end
     local sequence = state.sequence + 1
     write_entries(frame, kind, sequence)
     local location = safe_value(function() return nlb:curloc() end)
@@ -223,6 +227,10 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
     if append_line(state.path, table.concat(encoded, "\t")) then
         state.sequence = sequence
         if kind == "scene" then state.last_scene = sequence end
+    elseif page10_frame then
+        -- The sidecar already named this sequence. A later snapshot must not reuse it.
+        state.page10_failed_path = state.path
+        error("Page10 primary snapshot write failed (" .. kind .. ")")
     elseif entry_path then
         error("P2-02: не записана строка основной трассы")
     end
@@ -443,8 +451,10 @@ install("fmt", function(original, active)
             room_text, action_text, objects_text, player_text, ...
         ))
         if log and command ~= "inv" and command ~= "user_timer" then
-            write_page10(state.page10_input, "fmt")
-            record(tostring(command), "fmt", "", returns[1], room_text, action_text, objects_text, player_text)
+            local page10_frame = state.page10_input
+            write_page10(page10_frame, "fmt")
+            record(tostring(command), "fmt", "", returns[1], room_text, action_text, objects_text, player_text,
+                nil, page10_frame)
         end
         return unpack_values(returns, 1, returns.n)
     end
@@ -478,7 +488,7 @@ install("cmd", function(original, active)
             local argument_text = {}
             for index = 1, arguments.n do argument_text[index] = tostring(arguments[index]) end
             write_page10(page10_frame, kind)
-            record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil, frame)
+            record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil, frame, page10_frame)
         end
         local current = rawget(_G, "__nlb_trace_state")
         if log and current and current.report_readiness then current.report_readiness() end
