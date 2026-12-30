@@ -570,6 +570,8 @@ bool SdlPlayer::scriptCommand(const std::string& line) {
         return std::string();
     };
     const PlayerEngine::PageView v = engine.view();
+    m_page10Click = m_page10TransitionLog.is_open() && line == "click:960,540"
+        && v.pageId == "e40f707a-3934-43b4-b302-9ea6b4461531";
     bool ok = true;
     if (starts("c:")) {
         ok = false;
@@ -743,6 +745,13 @@ bool SdlPlayer::scriptCommand(const std::string& line) {
     }
     std::cout << (ok ? "" : "[НЕ ВЫПОЛНЕНО] ") << line << std::endl;
     const size_t index = ++m_commandIndex;
+    if (m_page10Click) {
+        m_page10Click = false;
+        m_page10TransitionLog << "{\"event\":\"snapshot_begin\",\"input_ref\":\"sdl:index:"
+                              << index << "\"}\n";
+        m_page10TransitionLog.flush();
+        if (!m_page10TransitionLog) throw std::ios_base::failure("Could not write page10 transitions");
+    }
     if (entries.count) writeAutoEntries(index, entries.count);
     writeState(index, line, ok);
     return ok;
@@ -801,7 +810,7 @@ void SdlPlayer::writeState(size_t index, const std::string& command, bool ok) {
     r += "},\"model\":" + json::screenModel(screen) + "}";
     m_stateLog << r << '\n';
     m_stateLog.flush();
-    if (m_autoEntryLog.is_open() && !m_stateLog) {
+    if ((m_autoEntryLog.is_open() || m_page10TransitionLog.is_open()) && !m_stateLog) {
         throw std::ios_base::failure("Не записан снимок --state-log");
     }
 }
@@ -824,6 +833,7 @@ void SdlPlayer::writeAutoEntries(size_t index, size_t count) {
 }
 
 bool SdlPlayer::runScript() try {
+    namespace json = nlb::presentation::json;
     std::ifstream in(FileUtils::nativePath(m_options.scriptPath));
     if (!in) { std::cerr << "Нет сценария: " << m_options.scriptPath << std::endl; return false; }
     const char* entryPath = std::getenv("NLB_TEST_SDL_AUTO_ENTRY_LOG");
@@ -842,6 +852,27 @@ bool SdlPlayer::runScript() try {
                 ++*m_scriptEntryCount;
             }
         });
+    }
+    if (const char* path = std::getenv("NLB_TEST_SDL_PAGE10_TRANSITIONS"); path && *path) {
+        const auto destination = std::filesystem::path(FileUtils::nativePath(path));
+        const auto snapshot = std::filesystem::path(FileUtils::nativePath(m_options.stateLogPath));
+        if (snapshot.empty() || std::filesystem::exists(std::filesystem::symlink_status(destination))
+            || std::filesystem::weakly_canonical(destination) == std::filesystem::weakly_canonical(snapshot)) {
+            std::cerr << "NLB_TEST_SDL_PAGE10_TRANSITIONS requires a new separate file and --state-log\n";
+            return false;
+        }
+        m_page10TransitionLog.open(destination, std::ios::binary);
+        if (!m_page10TransitionLog) throw std::ios_base::failure("Could not open page10 transitions");
+        m_session->engine().setLinkObserver(
+            [this](const std::string& edge, const std::string& source, const std::string& target,
+                   bool automatic, const char* moduleChange) {
+                if (!m_page10Click) return;
+                m_page10TransitionLog << "{\"event\":\"edge_followed\",\"input_ref\":\"sdl:index:"
+                    << m_commandIndex + 1 << "\",\"edge_id\":" << json::str(edge)
+                    << ",\"source_page\":" << json::str(source) << ",\"target_page\":" << json::str(target)
+                    << ",\"trigger\":" << json::str(automatic ? "auto" : "choice")
+                    << ",\"module_change\":" << json::str(moduleChange) << "}\n";
+            });
     }
     if (!m_options.stateLogPath.empty()) {
         m_stateLog.open(FileUtils::nativePath(m_options.stateLogPath), std::ios::binary | std::ios::trunc);

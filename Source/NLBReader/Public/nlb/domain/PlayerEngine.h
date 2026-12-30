@@ -150,6 +150,10 @@ public:
     void setAutoTraverseObserver(std::function<void(const std::string&, const std::string&)> observer) {
         m_autoTraverseObserver = std::move(observer);
     }
+    using LinkObserver = std::function<void(const std::string& edge, const std::string& source,
+                                            const std::string& target, bool automatic,
+                                            const char* moduleChange)>;
+    void setLinkObserver(LinkObserver observer) { m_linkObserver = std::move(observer); }
     void setExternalGameFilter(std::function<bool(const std::string&)> isExternalGame);
     const std::optional<ExternalGame>& externalGame() const { return m_externalGame; }
     /// Завершить внешнюю игру: как walk(_returnto) в INSTEAD — возврат на страницу вызова
@@ -398,6 +402,7 @@ private:
     void applySave(const std::vector<std::vector<std::string>>& records);
     std::function<bool(const std::string&)> m_isExternalGame;
     std::function<void(const std::string&, const std::string&)> m_autoTraverseObserver;
+    LinkObserver m_linkObserver;
     void startPendingExternalGame();
     Placement objPlacement(const std::string& instanceId) const;
     /// Показанные картинки: страницы (ключ — id страницы) и объектов на ней

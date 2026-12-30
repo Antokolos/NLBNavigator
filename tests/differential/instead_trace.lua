@@ -141,7 +141,11 @@ local function split_location_id(name)
     return "", false
 end
 
-local function snapshot(command, kind, arguments, rendered, room_text, action_text, objects_text, player_text, frame)
+local function snapshot(command, kind, arguments, rendered, room_text, action_text, objects_text, player_text,
+                        frame, page10_frame)
+    if state.page10_failed_path == state.path then
+        error("Page10 primary snapshot write failed; trace cannot continue")
+    end
     local sequence = state.sequence + 1
     write_entries(frame, kind, sequence)
     local location = safe_value(function() return nlb:curloc() end)
@@ -223,6 +227,10 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
     if append_line(state.path, table.concat(encoded, "\t")) then
         state.sequence = sequence
         if kind == "scene" then state.last_scene = sequence end
+    elseif page10_frame then
+        -- The sidecar already named this sequence. A later snapshot must not reuse it.
+        state.page10_failed_path = state.path
+        error("Page10 primary snapshot write failed (" .. kind .. ")")
     elseif entry_path then
         error("P2-02: не записана строка основной трассы")
     end
@@ -244,20 +252,21 @@ local function record(...)
     if current and current.snapshot then current.snapshot(...) end
 end
 
-local function install(key, make_wrapper, owner)
+local function install(key, make_wrapper, owner, field)
     owner = owner or iface
-    local original = owner[key]
+    field = field or key
+    local original = owner[field]
     if type(original) ~= "function" then
         state.active[key] = nil
         return
     end
-    if not state.wrapped[original] then
+    if state.wrapped[original] ~= key then
         local wrapper
         wrapper = make_wrapper(original, function() return is_active(key, wrapper) end)
-        state.wrapped[wrapper] = true
-        owner[key] = wrapper
+        state.wrapped[wrapper] = key
+        owner[field] = wrapper
     end
-    state.active[key] = owner[key]
+    state.active[key] = owner[field]
 end
 
 -- При ошибке восстанавливаем область вызова и передаём исходную ошибку.
@@ -329,6 +338,110 @@ if entry_path then
     end, nlb)
 end
 
+-- The pinned page10 click can enter several rooms inside one stead.go.
+-- Buffer walks in dispatch order and confirm each at the real room entry.
+local page10_path = os.getenv("NLB_TEST_INSTEAD_PAGE10_TRANSITIONS")
+if page10_path == "" then page10_path = nil end
+local page10 = "e40f707a-3934-43b4-b302-9ea6b4461531"
+local bar = "34e50ebc-ea2b-4714-81a1-ae8fca22c399"
+local forest = "5ce20904-0ac9-422b-b8c6-ad6dbc89d981"
+local intro = "8bee9a84-d4f6-4ccd-857e-873bd07eb922"
+local page15 = "05837065-8160-469f-8b29-e07d87549656"
+local page10_edges = {
+    [page10] = { target = bar, edge = "return:" .. page10, trigger = "choice" },
+    [bar] = { target = forest, edge = "aba85d01-e4bf-4c0f-bea9-3a93948914ed", trigger = "auto" },
+    [forest] = { target = intro, edge = "enter:" .. forest, trigger = "auto" },
+    [intro] = { target = page15, edge = "enter:" .. intro, trigger = "auto" },
+}
+
+local function room_name(room)
+    local name = room and stead.deref(room)
+    return type(name) == "string" and name or id_by_object[room]
+end
+
+local function room_id(room)
+    return split_location_id(room_name(room))
+end
+
+if page10_path then
+    assert(not entry_path, "Select one INSTEAD transition diagnostic per run")
+    if state.page10_path ~= page10_path then
+        local existing = io.open(page10_path, "rb")
+        if existing then
+            existing:close()
+            error("Page10 transitions require a new separate file")
+        end
+        local file = assert(io.open(page10_path, "wb"))
+        assert(file:close())
+        state.page10_path = page10_path
+    end
+
+    install("call", function(original, active)
+        return function(room, method, ...)
+            local walk = active() and state.page10_go
+            if not walk or method ~= "enter" or room ~= walk.destination or stead.here() ~= room then
+                return original(room, method, ...)
+            end
+            local result = pack(original(room, method, ...))
+            local rejected = result[2] == false or (result[1] == false and result[2] == nil)
+            walk.entered = not rejected
+            return unpack_values(result, 1, result.n)
+        end
+    end, stead)
+
+    install("page10_go", function(original, active)
+        return function(player, destination, ...)
+            local walk = active() and state.page10_walk
+            if not walk or stead.ref(destination) ~= walk.destination then
+                return original(player, destination, ...)
+            end
+            local physical_source = stead.here()
+            local parent = state.page10_go
+            local result = pack(scoped("page10_go", walk, original, player, destination, ...))
+            if walk.entered and (stead.here() == walk.destination or walk.departed)
+                and room_id(physical_source) == walk.source then
+                walk.confirmed = true
+                if parent and physical_source == parent.destination then parent.departed = true end
+            end
+            return unpack_values(result, 1, result.n)
+        end
+    end, stead, "go")
+
+    install("page10_nlbwalk", function(original, active)
+        return function(self, source, destination, technical, ...)
+            local frame = active() and state.page10_input
+            local from = frame and room_id(source)
+            local info = from and page10_edges[from]
+            local target = type(destination) == "string" and stead.ref(destination) or destination
+            if not info or room_id(target) ~= info.target then
+                return original(self, source, destination, technical, ...)
+            end
+            local walk = { source = from, destination = target, info = info, technical = technical == true }
+            frame.walks[#frame.walks + 1] = walk
+            return scoped("page10_walk", walk, original, self, source, destination, technical, ...)
+        end
+    end, nlb, "nlbwalk")
+end
+
+local function write_page10(frame, kind)
+    if not frame or frame.written then return end
+    frame.written = true
+    local ref = '"instead:seq:' .. frame.sequence .. '"'
+    for _, walk in ipairs(frame.walks) do
+        if walk.confirmed then
+            local info = walk.info
+            assert(append_line(page10_path, '{"event":"edge_followed","input_ref":' .. ref
+                .. ',"edge_id":"' .. info.edge .. '","source_page":"' .. walk.source
+                .. '","target_page":"' .. room_id(walk.destination) .. '","trigger":"' .. info.trigger
+                .. '","technical":' .. tostring(walk.technical) .. '}'))
+        end
+    end
+    local actual_room = room_name(stead.here()) or ""
+    assert(append_line(page10_path, '{"event":"snapshot_begin","input_ref":' .. ref
+        .. ',"trace_seq":' .. (state.sequence + 1) .. ',"trace_kind":"' .. kind
+        .. '","room_id":"' .. actual_room .. '"}'))
+end
+
 -- iface.fmt остаётся диагностическим источником для STANDARD.
 install("fmt", function(original, active)
     return function(self, command, state_changed, moved, room_text, action_text, objects_text, player_text, ...)
@@ -338,7 +451,10 @@ install("fmt", function(original, active)
             room_text, action_text, objects_text, player_text, ...
         ))
         if log and command ~= "inv" and command ~= "user_timer" then
-            record(tostring(command), "fmt", "", returns[1], room_text, action_text, objects_text, player_text)
+            local page10_frame = state.page10_input
+            write_page10(page10_frame, "fmt")
+            record(tostring(command), "fmt", "", returns[1], room_text, action_text, objects_text, player_text,
+                nil, page10_frame)
         end
         return unpack_values(returns, 1, returns.n)
     end
@@ -350,7 +466,12 @@ install("cmd", function(original, active)
         local arguments = pack(...)
         local command_name = tostring(command)
         local frame, returns
-        if log and entry_path then
+        local page10_frame
+        if log and page10_path and command_name == "click true,1,960,540"
+            and room_id(stead.here()) == page10 then
+            page10_frame = { walks = {}, sequence = state.sequence + 1 }
+            returns = pack(scoped("page10_input", page10_frame, original, self, command, ...))
+        elseif log and entry_path then
             if command_name:match("^act%s+0*2$") and stead.here() == page16_choices then
                 frame = { entries = 0 }
             end
@@ -366,7 +487,8 @@ install("cmd", function(original, active)
                 or "event"
             local argument_text = {}
             for index = 1, arguments.n do argument_text[index] = tostring(arguments[index]) end
-            record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil, frame)
+            write_page10(page10_frame, kind)
+            record(command_name, kind, table.concat(argument_text, ","), result, nil, nil, nil, nil, frame, page10_frame)
         end
         local current = rawget(_G, "__nlb_trace_state")
         if log and current and current.report_readiness then current.report_readiness() end
