@@ -39,6 +39,19 @@ def validate_route(route, route_name="<route>"):
         if not isinstance(step, dict):
             continue
         step_id = step.get("id", "<без id>")
+
+        expected = step.get("expect")
+        if isinstance(expected, dict) and "variables" in expected:
+            variables = expected["variables"]
+            if not isinstance(variables, dict):
+                errors.append("{}: {}: expect.variables должен быть объектом".format(route_name, step_id))
+            elif any(not isinstance(name, str) or not name.strip() or name == "*"
+                     or "," in name or any(ord(char) < 32 for char in name) for name in variables):
+                errors.append("{}: {}: некорректное имя в expect.variables".format(route_name, step_id))
+            elif any(value is not None and type(value) not in (bool, int, float, str)
+                     for value in variables.values()):
+                errors.append("{}: {}: expect.variables принимает только скалярные значения".format(
+                    route_name, step_id))
         previous = steps[index - 1] if index else None
         previous_id = previous.get("id") if isinstance(previous, dict) else None
 

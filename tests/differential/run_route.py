@@ -267,6 +267,8 @@ def nlbnavigator_sequence_item(record):
 
 def instead_sequence_item(record):
     """Состояние INSTEAD после щелчка advance_until (из Lua trace)"""
+    variables = {name: record.get(name, "") for name in TRACE_VARIABLES}
+    variables.update({name: variable_text(value) for name, value in record.get("variables", {}).items()})
     return {
         "page_id": record.get("page_id", ""),
         "screen": record.get("screen_kind", ""),
@@ -275,7 +277,7 @@ def instead_sequence_item(record):
         "text": comparable_text(record.get("rendered", ""))[:SEQUENCE_TEXT],
         "rendered": comparable_text(record.get("rendered", "")),
         "end_screen": record.get("end_screen") is True,
-        "variables": {name: record.get(name, "") for name in TRACE_VARIABLES},
+        "variables": variables,
     }
 
 
@@ -286,6 +288,28 @@ def variable_text(value):
     if isinstance(value, float) and value.is_integer():
         return str(int(value))
     return "" if value is None else str(value)
+
+
+def route_variable_names(route):
+    return sorted({name for step in route.get("steps", []) for name in step.get("expect", {}).get("variables", {})})
+
+
+def check_expected_variables(expected, record, runtime, step_id, errors, missing):
+    observed = record.get("variables")
+    for name, value in expected.items():
+        if observed is not None and name in observed:
+            actual = observed[name]
+            matches = actual == value and isinstance(actual, bool) == isinstance(value, bool)
+        elif observed is None and runtime == "instead" and name in TRACE_VARIABLES and record.get(name, "") != "":
+            # Legacy TSV logs recorded these values as text, with no type tag.
+            actual = record[name]
+            matches = actual == variable_text(value)
+        else:
+            missing.append("{}: {}: нет наблюдения переменной {}".format(step_id, runtime, name))
+            continue
+        if not matches:
+            errors.append("{}: {}: переменная {}={!r}, ожидалось {!r}".format(
+                step_id, runtime, name, actual, value))
 
 
 def page_sequence(sequence):
@@ -404,9 +428,11 @@ def nlbnavigator_visible_text(record):
 
 def validate_run(route, output_dir, runtime, screen_records, log_path=None, state_records=None):
     errors = []
+    missing = []
     step_results = []
     text_checks = []
     by_id = {step["id"]: step for step in route["steps"]}
+    state_by_id = {record["step_id"]: record for record in (state_records or [])}
     for step in route["steps"]:
         path = screenshot_path(output_dir, step)
         result = {"id": step["id"], "screenshot": str(path)}
@@ -451,8 +477,11 @@ def validate_run(route, output_dir, runtime, screen_records, log_path=None, stat
 
         step_results.append(result)
 
+    for step in route["steps"]:
+        check_expected_variables(step.get("expect", {}).get("variables", {}),
+                                 state_by_id.get(step["id"], {}), runtime, step["id"], errors, missing)
+
     if runtime == "nlbnavigator":
-        state_by_id = {record["step_id"]: record for record in (state_records or [])}
         for step in route["steps"]:
             expected = step.get("expect", {})
             record = state_by_id.get(step["id"])
@@ -490,13 +519,6 @@ def validate_run(route, output_dir, runtime, screen_records, log_path=None, stat
                         errors.append("{}: среди вариантов нет {!r}; получены {}".format(
                             step["id"], fragment, choice_texts
                         ))
-
-            for variable, value in expected.get("variables", {}).items():
-                actual = record.get("variables", {}).get(variable)
-                if actual != value:
-                    errors.append("{}: переменная {}={}, ожидалось {}".format(
-                        step["id"], variable, actual, value
-                    ))
 
             suffix = expected.get("image_suffix")
             image = model.get("pageImage", {}).get("file", "")
@@ -544,7 +566,6 @@ def validate_run(route, output_dir, runtime, screen_records, log_path=None, stat
                                              "INSTEAD" if runtime == "instead" else "NLBNavigator"))
 
     if runtime == "instead":
-        state_by_id = {record["step_id"]: record for record in (state_records or [])}
         for step in route["steps"]:
             expected = step.get("expect", {})
             record = state_by_id.get(step["id"])
@@ -561,13 +582,6 @@ def validate_run(route, output_dir, runtime, screen_records, log_path=None, stat
                 errors.append("{}: INSTEAD ожидался экран {}, получен {}".format(
                     step["id"], expected["instead_screen_kind"], record.get("screen_kind")
                 ))
-            for variable, value in expected.get("variables", {}).items():
-                actual = record.get("wolfiness" if variable == "wolfiness" else "hp" if variable == "hp" else variable)
-                expected_value = ("true" if value else "false") if isinstance(value, bool) else str(value)
-                if actual != expected_value:
-                    errors.append("{}: INSTEAD переменная {}={}, ожидалось {}".format(
-                        step["id"], variable, actual, value
-                    ))
             expected_choices = expected.get("instead_choices_contains", [])
             if expected_choices:
                 rendered = record.get("rendered", "")
@@ -614,10 +628,12 @@ def validate_run(route, output_dir, runtime, screen_records, log_path=None, stat
 
     return {
         "runtime": runtime,
-        "ok": not errors,
+        "ok": not (errors or missing),
+        "outcome": "FAIL" if errors else "BLOCKED" if missing else "PASS",
         "steps": step_results,
         "text_checks": text_checks,
-        "errors": errors,
+        "errors": errors + missing,
+        "missing_observations": missing,
     }
 
 
@@ -786,7 +802,7 @@ def run_nlbnavigator(args, route, output_dir):
         "--window", "{}x{}".format(window["width"], window["height"]),
         "--script", str(script_path.resolve()),
         "--state-log", str(state_log_path.resolve()),
-        "--state-vars", "wolfiness,hp,barExit,forestExit,wolvesTalk,guardDone",
+        "--state-vars", ",".join(dict.fromkeys((*TRACE_VARIABLES, *route_variable_names(route)))),
     ] + list(args.player_arg or [])
     # Свой HOME на каждый прогон, как у INSTEAD: nlb_sdl хранит в ~/.nlbnavigator сохранения,
     # settings.ini и достижения, а язык из settings.ini важнее --lang. Без изоляции прогоны (и
@@ -1374,7 +1390,7 @@ def semantic_state(record):
     if not record:
         return None
     state = tuple(record.get(field) for field in TRACE_SEMANTIC_FIELDS)
-    return state if None not in state else None
+    return (*state, record.get("variables", {})) if None not in state else None
 
 
 def _instead_quick_slot_seq(records, verb):
@@ -1406,9 +1422,9 @@ def _load_expected_errors(record, expected):
     if "portion_count" in expected and record.get("portion_count") != expected["portion_count"]:
         errors.append("загрузка дала число порций {}, ожидалось {}".format(
             record.get("portion_count"), expected["portion_count"]))
-    for name, value in (expected.get("variables") or {}).items():
-        if str(record.get(name, "")).lower() != str(value).lower():
-            errors.append("загрузка дала {}={}, ожидалось {}".format(name, record.get(name, ""), value))
+    missing = []
+    check_expected_variables(expected.get("variables") or {}, record, "instead", "загрузка", errors, missing)
+    errors.extend(missing)
     return errors
 
 
@@ -1492,9 +1508,19 @@ def read_instead_trace(path):
             fields = [unquote(value) for value in line.rstrip("\n").split("\t")]
             if len(fields) == len(columns) - 1:
                 fields.append("")  # трасса без столбца end_screen (до его появления)
+            variables = None
+            if len(fields) == len(columns) + 1:
+                try:
+                    variables = json.loads(fields.pop())
+                except ValueError:
+                    continue
+                if not isinstance(variables, dict):
+                    continue
             if len(fields) != len(columns):
                 continue
             record = dict(zip(columns, fields))
+            if variables is not None:
+                record["variables"] = variables
             try:
                 record["seq"] = int(record["seq"])
                 record["portion_index"] = int(record["portion_index"] or 0)
@@ -1550,6 +1576,7 @@ def trace_state_signature(record):
         record.get("screen_kind", ""),
         record.get("portion_index", 0),
         normalize_story_text(record.get("rendered", "")),
+        record.get("variables", {}),
     )
 
 
@@ -1727,6 +1754,7 @@ def _run_instead(args, route, output_dir, diagnostics):
     env["SDL_AUDIODRIVER"] = "dummy"
     env["NLB_TEST_TRACE"] = str(trace_path)
     env["NLB_TEST_TRACE_ADAPTER"] = str(adapter)
+    env["NLB_TEST_STATE_VARS"] = ",".join(route_variable_names(route))
     if readiness_path is not None:
         env["NLB_TEST_READINESS"] = str(readiness_path)
     if IS_WINDOWS:
@@ -2049,6 +2077,8 @@ def _run_instead(args, route, output_dir, diagnostics):
         trace_errors.append("процесс INSTEAD остался запущен после завершения раннера")
     report["errors"].extend(trace_errors)
     report["ok"] = not report["errors"]
+    if trace_errors:
+        report["outcome"] = "FAIL"
     record_by_id = {record["id"]: record for record in records}
     state_by_id = {record["step_id"]: record for record in state_records}
     for step_result in report["steps"]:
@@ -2082,6 +2112,7 @@ def compare_runtimes(route, output_dir):
     diff_dir.mkdir(parents=True, exist_ok=True)
     results = []
     errors = []
+    missing = []
     for step in route["steps"]:
         left_path = screenshot_path(left_dir, step)
         right_path = screenshot_path(right_dir, step)
@@ -2112,18 +2143,21 @@ def compare_runtimes(route, output_dir):
         results.append(result)
 
     runtime_reports = {}
-    for runtime_name in ("instead", "nlbnavigator"):
-        report_path = output_dir / runtime_name / "route-report.json"
-        if report_path.is_file():
-            with report_path.open("r", encoding="utf-8") as source:
-                runtime_reports[runtime_name] = json.load(source).get("metadata", {})
-
     runtime_checks = {}
+    sequences = {}
     for runtime_name in ("instead", "nlbnavigator"):
         report_path = output_dir / runtime_name / "route-report.json"
+        runtime_report = {}
         if report_path.is_file():
             with report_path.open("r", encoding="utf-8") as source:
-                runtime_checks[runtime_name] = json.load(source).get("text_checks", [])
+                runtime_report = json.load(source)
+        runtime_reports[runtime_name] = runtime_report.get("metadata", {})
+        runtime_checks[runtime_name] = runtime_report.get("text_checks", [])
+        states = {item.get("step_id"): item for item in runtime_report.get("state_records", [])}
+        sequences[runtime_name] = {step_id: item.get("advance_sequence") for step_id, item in states.items()}
+        for step in route["steps"]:
+            check_expected_variables(step.get("expect", {}).get("variables", {}),
+                                     states.get(step["id"], {}), runtime_name, step["id"], errors, missing)
 
     text_comparison = []
     for step in route["steps"]:
@@ -2146,15 +2180,6 @@ def compare_runtimes(route, output_dir):
 
     # advance_until: движки — друг против друга по каждому щелчку (не рекомендательно: первое
     # расхождение — ошибка). Текст — начало порции NLBNavigator в тексте INSTEAD после типографики
-    sequences = {}
-    for runtime_name in ("instead", "nlbnavigator"):
-        report_path = output_dir / runtime_name / "route-report.json"
-        if report_path.is_file():
-            with report_path.open("r", encoding="utf-8") as source:
-                sequences[runtime_name] = {
-                    record.get("step_id"): record.get("advance_sequence")
-                    for record in json.load(source).get("state_records", [])
-                }
     advance_comparison = []
     for step in route["steps"]:
         if step["action"]["type"] != "advance_until":
@@ -2172,14 +2197,16 @@ def compare_runtimes(route, output_dir):
         "advance_comparison": advance_comparison,
         "runtime_metadata": runtime_reports,
         "text_comparison": text_comparison,
-        "ok": not errors,
+        "ok": not (errors or missing),
+        "outcome": "FAIL" if errors else "BLOCKED" if missing else "PASS",
         "steps": results,
-        "errors": errors,
+        "errors": errors + missing,
+        "missing_observations": missing,
         "note": "Разные рендереры могут отличаться сглаживанием и композитингом; метрики не являются pixel-perfect критерием."
     }
     write_json(output_dir / "comparison-report.json", report)
-    if errors:
-        raise RuntimeError("Сравнение движков не выполнено: " + "; ".join(errors))
+    if not report["ok"]:
+        raise RuntimeError("Сравнение движков не выполнено: " + "; ".join(report["errors"]))
     return report
 
 

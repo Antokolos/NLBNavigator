@@ -4,6 +4,11 @@ if not trace_path or not iface or type(iface.cmd) ~= "function" or not nlb then
     return
 end
 
+local watched_variables = {}
+for name in (os.getenv("NLB_TEST_STATE_VARS") or ""):gmatch("[^,]+") do
+    watched_variables[#watched_variables + 1] = name
+end
+
 -- main.lua исполняется повторно при загрузке. Обе обёртки читают одно состояние
 -- из _G, а при создании новой Lua VM счётчик восстанавливается из TSV.
 local state = rawget(_G, "__nlb_trace_state")
@@ -45,6 +50,7 @@ if state.path ~= trace_path then
         existing:close()
     end
     local header = "# seq\tkind\tcommand\targuments\trendered\tpage_id\tlocation_id\troom_id\tscreen_kind\tpage_name\tbackground\tportion_index\tportion_count\tmore\troom_text\taction_text\tobjects_text\tplayer_text\twolfiness\thp\tbarExit\tforestExit\twolvesTalk\tguardDone\tend_screen"
+    if #watched_variables > 0 then header = header .. "\tvariables" end
     if need_header and not append_line(trace_path, header) then
         state.snapshot = nil
         return
@@ -123,6 +129,31 @@ local function safe_value(fn)
     local ok, value = pcall(fn)
     if ok then return value end
     return nil
+end
+
+local function json_string(value)
+    return '"' .. (value:gsub('[%z\1-\31\\"]', function(character)
+        return string.format("\\u%04x", string.byte(character))
+    end)) .. '"'
+end
+
+local function book_variables_json()
+    local entries = {}
+    for _, name in ipairs(watched_variables) do
+        local value = safe_value(function() return _G["_" .. name] end)
+        local encoded
+        if type(value) == "string" then
+            encoded = json_string(value)
+        elseif type(value) == "boolean" then
+            encoded = tostring(value)
+        elseif type(value) == "number" and value == value and math.abs(value) ~= math.huge then
+            encoded = string.format("%.17g", value)
+        end
+        if encoded ~= nil then
+            entries[#entries + 1] = json_string(name) .. ":" .. encoded
+        end
+    end
+    return "{" .. table.concat(entries, ",") .. "}"
 end
 
 local id_by_object = {}
@@ -224,6 +255,7 @@ local function snapshot(command, kind, arguments, rendered, room_text, action_te
     local encoded = {}
     -- Numeric iteration preserves empty fields when a Lua value is nil.
     for index = 1, 25 do encoded[index] = encode_field(fields[index]) end
+    if #watched_variables > 0 then encoded[26] = encode_field(book_variables_json()) end
     if append_line(state.path, table.concat(encoded, "\t")) then
         state.sequence = sequence
         if kind == "scene" then state.last_scene = sequence end
