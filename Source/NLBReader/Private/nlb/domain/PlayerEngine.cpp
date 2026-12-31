@@ -216,7 +216,9 @@ bool PlayerEngine::actOnObject(const std::string& instanceId) {
     m_transitions = 0;
     m_context->countIncrement(PlayerContext::CountAct);
     const std::string& instance = target;
-    if (obj->isTakable()) {
+    // Щелчок по графическому объекту VN вызывает act напрямую (gobj.onclick в INSTEAD).
+    const bool graphicalActivation = isVnPage(m_page) && obj->isGraphical();
+    if (obj->isTakable() && !graphicalActivation) {
         // decorateObjTak: tak = act(); затем либо взять общий объект, либо этот (return true -> take)
         m_interpreter->objActA(instance);
         const Obj* common = m_interpreter->commonOf(obj);
