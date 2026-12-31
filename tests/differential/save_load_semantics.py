@@ -1,11 +1,13 @@
 """Строгая сверка состояний и подтверждений save/load Wolfman."""
 import json
+import math
 import re
 from pathlib import Path, PurePosixPath
 
 from run_route import (CHOICE_LINK, TRACE_VARIABLES, file_sha256, normalize_story_text, paragraphs_text,
                        read_instead_trace, read_state_log, semantic_state,
                        variable_text)
+from run_route import INSTEAD_TRACE_COLUMNS as TRACE_COLUMNS
 from wolfman_save_load_cases import (HERE, A, A0, A1, B, B0, B1, B2, B3, CHOICES, CORPSE, ENDING,
                                     NEXT, OPTIONS, PAGE5, READING, TITLE)
 
@@ -15,11 +17,6 @@ SDL_HOME_SLOT = ".nlbnavigator/wolfman.saves/slot1.sav"
 SLOTS = {SDL: Path("nlbnavigator-home") / SDL_HOME_SLOT,
          INSTEAD: Path("instead-appdata/saves/instead-game-overlay/save9")}
 MISSING = "load-missing"
-TRACE_COLUMNS = (
-    "seq", "kind", "command", "arguments", "rendered", "page_id", "location_id", "room_id",
-    "screen_kind", "page_name", "background", "portion_index", "portion_count", "more",
-    "room_text", "action_text", "objects_text", "player_text", *TRACE_VARIABLES, "end_screen",
-)
 EXPECTED_INSTEAD_ERRORS = {
     f"{MISSING}: отсутствует Lua state trace для контрольной точки",
     f"{MISSING}: нет свежей записи команды load для save9 — выполнение не подтверждено",
@@ -43,21 +40,28 @@ def raw_rows(output, engine):
     path = output / "instead-state.tsv"
     content = path.read_text(encoding="utf-8")
     header, _, _ = content.partition("\n")
-    require(header == "# " + "\t".join(TRACE_COLUMNS), "TSV: неверный заголовок")
+    base_header = "# " + "\t".join(TRACE_COLUMNS)
+    has_variables = header == base_header + "\tvariables"
+    require(header == base_header or has_variables, "TSV: неверный заголовок")
     lines = content.splitlines()[1:]
     require(content.endswith("\n") and bool(lines), "Неполная TSV-трасса")
-    columns = len(TRACE_COLUMNS)
+    end_screen_column = len(TRACE_COLUMNS) - 1
+    columns = len(TRACE_COLUMNS) + int(has_variables)
     for line in lines:
         fields = line.split("\t")
         require(len(fields) == columns and fields[1] in ("fmt", "scene", "event", "inventory")
                 and fields[11].isdigit() and fields[12].isdigit()
-                and fields[13] in ("true", "false") and fields[-1] in ("true", "false"),
+                and fields[13] in ("true", "false") and fields[end_screen_column] in ("true", "false"),
                 "Повреждённая строка TSV")
     rows = read_instead_trace(path)
     # В новом overlay трасса пишет каждую запись и начинает с 1.
     # Общий раннер по-прежнему допускает произвольный строго возрастающий seq.
     require(len(rows) == len(lines) and all(row["seq"] == i for i, row in enumerate(rows, 1)),
             "TSV: повреждены строки или нарушена непрерывность seq")
+    if has_variables:
+        require(all(type(value) in (bool, int, float, str) and (type(value) is not float or math.isfinite(value))
+                    for row in rows for value in row["variables"].values()),
+                "TSV: некорректные значения variables")
     return rows
 
 

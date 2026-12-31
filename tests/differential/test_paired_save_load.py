@@ -253,6 +253,28 @@ class PairTests(unittest.TestCase):
                 path.write_text(content, encoding="utf-8")
                 raw_rows(self.root, INSTEAD)
 
+    def test_fresh_tsv_with_variables_preserves_records_and_rejects_bad_columns(self):
+        path = self.root / "instead-state.tsv"
+        header = TSV_HEADER.rstrip("\n") + "\tvariables\n"
+        variables = {"skill": False, "count": 0, "message": ""}
+        payload = quote(json.dumps(variables), safe="")
+        first = tsv_row(title_row()).rstrip("\n")
+        second = tsv_row(title_row(2)).rstrip("\n")
+        invalid_end_screen = first.rsplit("\t", 1)[0] + "\tother"
+        path.write_text(f"{header}{first}\t{payload}\n{second}\t{{}}\n", encoding="utf-8")
+        self.assertEqual([row["variables"] for row in raw_rows(self.root, INSTEAD)], [variables, {}])
+        for content, message in (
+            (f"{TSV_HEADER}{first}\t{payload}\n", "Повреждённая строка"),
+            (f"{header}{first}\n", "Повреждённая строка"),
+            (f"{header}{invalid_end_screen}\t{payload}\n", "Повреждённая строка"),
+            (f"{header}{first}\t[]\n", "повреждены строки"),
+            (f'{header}{first}\t{{"skill":[]}}\n', "некорректные значения"),
+            (f"{header}{first}\t{payload}\n{first}\t{payload}\n", "непрерывность seq"),
+        ):
+            with self.subTest(content=content), self.assertRaisesRegex(ValueError, message):
+                path.write_text(content, encoding="utf-8")
+                raw_rows(self.root, INSTEAD)
+
     def test_rejects_choices_that_close_immediately_after_saving(self):
         phase = replace(self.phases["choices-live"], commands=(("save-choices", "save"),))
         (self.root / "playthrough.log").write_text("Сохранить в слот 1\n", encoding="utf-8")

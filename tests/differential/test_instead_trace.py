@@ -1,8 +1,11 @@
 """Граничные случаи trace INSTEAD при save/load (issue #69)."""
+import json
 import sys
+import tempfile
 import unittest
 from unittest import mock
 from pathlib import Path
+from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run_route  # noqa: E402
@@ -33,6 +36,32 @@ def load_evidence(seq, rendered="Загруженный текст", page="page-
 def load_command(seq):
     """Запись команды load без сцены; в реальной трассе обычно совмещена со scene."""
     return record(seq, command="load D:/saves/save9", kind="event", rendered="")
+
+
+class BookVariableTraceTest(unittest.TestCase):
+    def test_new_tsv_column_preserves_scalar_values_and_missing_fields(self):
+        observed = {"zero": 0, "flag": False, "text": "", "escaped": 'a%\t"\nб'}
+        legacy_fields = ["1", "scene", "look"] + [""] * 22
+        extended_fields = ["2", *legacy_fields[1:], quote(json.dumps(observed), safe="")]
+        with tempfile.TemporaryDirectory() as directory:
+            trace = Path(directory) / "trace.tsv"
+            trace.write_text("\t".join(legacy_fields) + "\n" + "\t".join(extended_fields) + "\n", encoding="utf-8")
+            legacy, extended = run_route.read_instead_trace(trace)
+        self.assertNotIn("variables", legacy)
+        self.assertEqual(extended["variables"], observed)
+        errors, missing = [], []
+        run_route.check_expected_variables({**observed, "unset": False}, extended, "instead", "step", errors, missing)
+        self.assertEqual(errors, [])
+        self.assertEqual(missing, ["step: instead: нет наблюдения переменной unset"])
+
+    def test_boolean_observation_does_not_match_a_number(self):
+        for runtime in ("instead", "nlbnavigator"):
+            with self.subTest(runtime=runtime):
+                errors, missing = [], []
+                run_route.check_expected_variables({"flag": 0}, {"variables": {"flag": False}},
+                                                   runtime, "step", errors, missing)
+                self.assertEqual(len(errors), 1)
+                self.assertEqual(missing, [])
 
 
 class InsteadMenuKindTest(unittest.TestCase):
