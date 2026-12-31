@@ -13,6 +13,8 @@ Initialize from an authoritative Owner instruction or a role assignment whose au
 | NLB Developer | Confirm the Owner's instruction or the Reviewer's delegated assignment. Work from the assigned base in isolation, implement within scope, record producer output and verification, return it to the Reviewer. |
 | NLB Tester | Confirm the independent acceptance assignment and exact expected SHA. Reconstruct or check out that SHA, verify primary evidence and reproduce the checks appropriate to the assignment. Report to the Reviewer. Existing limits on production code, runner, CI and configuration still apply. |
 
+The Owner may appoint an NLB Reviewer as **Lead Reviewer** to lead technical reviews, define acceptance criteria and coordinate checks with Nota. For review and coordination, use the existing `reviewer` protocol role and its forwarding label. A separate Owner instruction may authorize local diagnosis or implementation within the task scope. Record that scope, authorship and author-run checks in the report and handoff. If the Lead Reviewer authors a change, a different Reviewer reviews the exact candidate and a Tester performs independent acceptance. The Owner decides publication, Ready and merge.
+
 Roles speak in the first person about their own work. Report what was observed separately from what other agents reported. Keep authorizations and pending responsibilities across handoff, context compaction, and session replacement.
 
 ## Addressing and forwarding
