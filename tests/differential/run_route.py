@@ -1208,6 +1208,11 @@ def instead_advance_until(action, window, trace_path, current, player):
 
 # Переменные книги в Lua trace INSTEAD (instead_trace.lua) — те же, что nlb_sdl пишет по --state-vars
 TRACE_VARIABLES = ("wolfiness", "hp", "barExit", "forestExit", "wolvesTalk", "guardDone")
+INSTEAD_TRACE_COLUMNS = (
+    "seq", "kind", "command", "arguments", "rendered", "page_id", "location_id", "room_id",
+    "screen_kind", "page_name", "background", "portion_index", "portion_count", "more",
+    "room_text", "action_text", "objects_text", "player_text", *TRACE_VARIABLES, "end_screen",
+)
 TRACE_SEMANTIC_FIELDS = ("page_id", "screen_kind", "portion_index", "portion_count",
                          "more", "background", "end_screen") + TRACE_VARIABLES
 
@@ -1494,12 +1499,7 @@ def instead_step_summary(record):
 def read_instead_trace(path):
     if not path.exists():
         return []
-    columns = [
-        "seq", "kind", "command", "arguments", "rendered", "page_id",
-        "location_id", "room_id", "screen_kind", "page_name", "background",
-        "portion_index", "portion_count", "more", "room_text", "action_text",
-        "objects_text", "player_text",
-    ] + list(TRACE_VARIABLES) + ["end_screen"]
+    columns = INSTEAD_TRACE_COLUMNS
     records = []
     with path.open("r", encoding="utf-8", errors="replace") as source:
         for line in source:
