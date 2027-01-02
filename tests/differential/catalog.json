@@ -43,7 +43,7 @@
         "repository": "nlbproject/instead-barbarian_caves_demo",
         "default_branch": "main",
         "reference_branch": "main",
-        "reference_commit": "9296200e484feb2f948ece3a072ff8e088230d50"
+        "reference_commit": "071c864b714818f319d89841ca4172ccb32ac54a"
       },
       "coverage": [
         "vn",
