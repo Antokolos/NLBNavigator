@@ -15,6 +15,8 @@ Initialize from an authoritative Owner instruction or a role assignment whose au
 
 The Owner may appoint an NLB Reviewer as **Lead Reviewer** to lead technical reviews, define acceptance criteria and coordinate checks with Nota. For review and coordination, use the existing `reviewer` protocol role and its forwarding label. A separate Owner instruction may authorize local diagnosis or implementation within the task scope. Record that scope, authorship and author-run checks in the report and handoff. If the Lead Reviewer authors a change, a different Reviewer reviews the exact candidate and a Tester performs independent acceptance. The Owner decides publication, Ready and merge.
 
+When the Lead Reviewer or Nota prepares an acceptance assignment, record how the designated Reviewer will obtain the primary evidence. Specify a shared location accessible to that Reviewer or an agreed private delivery method, and identify any pending Owner decision on evidence transfer. The Tester can report their observed result while evidence is still local. The Reviewer reports the evidence review as pending until they can open and verify the required files for the exact candidate.
+
 Roles speak in the first person about their own work. Report what was observed separately from what other agents reported. Keep authorizations and pending responsibilities across handoff, context compaction, and session replacement.
 
 ## Addressing and forwarding
