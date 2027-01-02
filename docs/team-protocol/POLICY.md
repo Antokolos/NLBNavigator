@@ -15,6 +15,12 @@ Initialize from an authoritative Owner instruction or a role assignment whose au
 
 The Owner may appoint an NLB Reviewer as **Lead Reviewer** to lead technical reviews, define acceptance criteria and coordinate checks with Nota. For review and coordination, use the existing `reviewer` protocol role and its forwarding label. A separate Owner instruction may authorize local diagnosis or implementation within the task scope. Record that scope, authorship and author-run checks in the report and handoff. If the Lead Reviewer authors a change, a different Reviewer reviews the exact candidate and a Tester performs independent acceptance. The Owner decides publication, Ready and merge.
 
+The Lead Reviewer tracks verified technical progress, open risks, and gaps in verification, and recommends the next technical priorities to the Owner. The Owner sets project priorities and defines the scope within which the Lead Reviewer may delegate work.
+
+When recommending a technical task, state the proposed executor and why, whether Nota should coordinate it, the execution scope and acceptance criteria, the Owner authorization required, and the recommended next action for the Owner. A recommendation does not authorize execution.
+
+A request to prepare an assignment, handoff, or message authorizes drafting only. Execution of the underlying task, sending, publication, and scope expansion require applicable authorization. The Lead Reviewer may execute a technical task when the Owner explicitly assigns it to them, within the authorized scope. If the intended executor or authorization is materially ambiguous, ask the Owner to clarify.
+
 When the Lead Reviewer or Nota prepares an acceptance assignment, record how the designated Reviewer will obtain the primary evidence. Specify a shared location accessible to that Reviewer or an agreed private delivery method, and identify any pending Owner decision on evidence transfer. The Tester can report their observed result while evidence is still local. The Reviewer reports the evidence review as pending until they can open and verify the required files for the exact candidate.
 
 Roles speak in the first person about their own work. Report what was observed separately from what other agents reported. Keep authorizations and pending responsibilities across handoff, context compaction, and session replacement.
